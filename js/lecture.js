@@ -189,11 +189,19 @@ function showLecture(lecture, semester) {
     for (const warning of data.contentWarnings) {
       content.append(createTextElement("p", warning));
     }
+    const renderedBlocks = [];
     for (const block of data.blocks) {
       const element = renderBlock(block);
+      renderedBlocks.push(element ?? null);
       if (element) content.append(element);
     }
     lectureContent.append(content);
+    const targetBlock = Number(new URLSearchParams(location.search).get("block"));
+    const target = renderedBlocks[targetBlock];
+    if (target && new URLSearchParams(location.search).has("block")) {
+      target.classList.add("lecture-block-highlight");
+      target.scrollIntoView({ block: "center" });
+    }
     lectureStatus.textContent = lecture.reviewStatus === "needs-review" ? "Content needs review." : "";
     lectureStatus.hidden = !lectureStatus.textContent;
   });

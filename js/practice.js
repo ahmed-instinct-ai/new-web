@@ -17,6 +17,23 @@ function createQuestionBadge(question) {
   return badge;
 }
 
+function createCitations(question) {
+  if (!Array.isArray(question.citations) || question.citations.length === 0) return null;
+  const box = document.createElement("div");
+  box.className = "mcq-citations";
+  box.hidden = true;
+  for (const citation of question.citations) {
+    const item = document.createElement("blockquote");
+    item.className = "mcq-citation";
+    const link = document.createElement("a");
+    link.href = `lecture.html?id=${encodeURIComponent(citation.lectureId)}&block=${citation.blockIndex}`;
+    link.textContent = `From the lecture: ${citation.lectureTitle} (open in lecture)`;
+    item.append(createTextElement("p", citation.excerpt), link);
+    box.append(item);
+  }
+  return box;
+}
+
 function renderQuestion(question, index) {
   const fieldset = document.createElement("fieldset");
   const legend = createTextElement("legend", `${index + 1}. ${question.question}`);
@@ -37,12 +54,16 @@ function renderQuestion(question, index) {
     input.addEventListener("change", () => {
       const result = input.value === question.correctOptionId ? "Correct." : "Incorrect.";
       feedback.textContent = `${result} ${question.explanation}`;
+      const box = fieldset.querySelector(".mcq-citations");
+      if (box) box.hidden = false;
     });
     label.append(input, createTextElement("span", option.text));
     fieldset.append(label);
   }
 
   fieldset.append(feedback);
+  const citations = createCitations(question);
+  if (citations) fieldset.append(citations);
   return fieldset;
 }
 

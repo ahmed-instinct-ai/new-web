@@ -512,3 +512,24 @@ main {
     font-size: 0.75rem;
 }
 .lecture-credit a { color: #a9ceff; }
+
+.mcq-citations {
+    margin-top: 10px;
+}
+.mcq-citation {
+    margin: 8px 0 0;
+    padding: 8px 12px;
+    border-left: 3px solid #a9ceff;
+    color: #ddd;
+}
+.mcq-citation p {
+    margin: 0 0 6px;
+}
+.mcq-citation a {
+    color: #a9ceff;
+}
+.lecture-block-highlight {
+    background: rgba(169, 206, 255, 0.18);
+    outline: 2px solid #a9ceff;
+    border-radius: 6px;
+}

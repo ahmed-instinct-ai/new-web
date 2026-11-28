@@ -15352,7 +15352,9 @@ window.practiceQuestions = [
     "id": "must101_08526c47cdb3fb213ab8",
     "moduleId": "msk101-1",
     "lectureIds": [
-      "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u"
+      "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+      "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9"
     ],
     "topic": "Radial nerve in axilla",
     "examStages": [],
@@ -15387,7 +15389,21 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 47,
+        "excerpt": "2nd part PosteriorRELATIONS OF 3rd PART: - It extends from the lower border of pectoralis minor to the lower border of teres major muscle. It is superficial and its lower 1/2 can be felt pulsating under the skin."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 51,
+        "excerpt": "PosteriorPosterior: -Axillary nerve: separating the artery from the subscapularis. -Radial nerve: separating the artery from the insertions of latissimus dorsi and teres major. Medial: -Axillary vein, -ulnar nerve -Medial cutaneous nerve of the arm (separating the artery from the axillary vein). -Medial cutaneous nerve of the forearm. Lateral: . Coracobrachialis muscle. . Lateral root of median nerve . Trunk of median nerve . Musculocutaneous nerve"
+      }
+    ]
   },
   {
     "id": "must101_2cd537f3609b2346714f",
