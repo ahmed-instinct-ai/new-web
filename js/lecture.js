@@ -1,3 +1,10 @@
+if (new URLSearchParams(location.search).has("embed")) {
+  document.body.classList.add("embedded");
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") window.parent.postMessage({ lecturePanel: "close" }, location.origin);
+  });
+}
+
 const lectureTitle = document.getElementById("lecture-title");
 const lectureStatus = document.getElementById("lecture-status");
 const lectureContent = document.getElementById("lecture-content");

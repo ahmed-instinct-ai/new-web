@@ -17,6 +17,63 @@ function createQuestionBadge(question) {
   return badge;
 }
 
+let lecturePanel = null;
+let lecturePanelFrame = null;
+let lecturePanelOpenedFromHistory = false;
+
+function closeLecturePanel() {
+  if (lecturePanel?.open) lecturePanel.close();
+}
+
+function createLecturePanel() {
+  const panel = document.createElement("dialog");
+  const close = createTextElement("button", "X");
+  const frame = document.createElement("iframe");
+  panel.id = "lecture-panel";
+  panel.className = "lecture-panel";
+  close.type = "button";
+  close.className = "lecture-panel-close";
+  close.setAttribute("aria-label", "Close lecture");
+  frame.title = "Lecture";
+  panel.append(close, frame);
+
+  // X button and Escape both just close the dialog; the "close" event below tidies up.
+  close.addEventListener("click", closeLecturePanel);
+  panel.addEventListener("close", () => {
+    frame.contentWindow.location.replace("about:blank");
+    document.body.style.overflow = "";
+    // Remove the history entry we added on open, so Back does not land on a dead step.
+    if (lecturePanelOpenedFromHistory) {
+      lecturePanelOpenedFromHistory = false;
+      history.back();
+    }
+  });
+  // Escape pressed while the lecture inside the frame has focus: the frame sends us a message.
+  window.addEventListener("message", event => {
+    if (event.origin === location.origin && event.data?.lecturePanel === "close") close.click();
+  });
+  // Back button: the history entry is already gone, so just close the panel.
+  window.addEventListener("popstate", () => {
+    lecturePanelOpenedFromHistory = false;
+    closeLecturePanel();
+  });
+  document.body.append(panel);
+  lecturePanel = panel;
+  lecturePanelFrame = frame;
+}
+
+function openLecturePanel(citation) {
+  if (!lecturePanel) createLecturePanel();
+  // replace() loads the page without adding a browser-history step, so Back stays simple.
+  lecturePanelFrame.contentWindow.location.replace(`lecture.html?id=${encodeURIComponent(citation.lectureId)}&block=${citation.blockIndex}&embed=1`);
+  document.body.style.overflow = "hidden";
+  if (!lecturePanel.open) lecturePanel.showModal();
+  if (!lecturePanelOpenedFromHistory) {
+    history.pushState({ lecturePanel: true }, "");
+    lecturePanelOpenedFromHistory = true;
+  }
+}
+
 function createCitations(question) {
   if (!Array.isArray(question.citations) || question.citations.length === 0) return null;
   const box = document.createElement("div");
@@ -25,10 +82,13 @@ function createCitations(question) {
   for (const citation of question.citations) {
     const item = document.createElement("blockquote");
     item.className = "mcq-citation";
-    const link = document.createElement("a");
-    link.href = `lecture.html?id=${encodeURIComponent(citation.lectureId)}&block=${citation.blockIndex}`;
-    link.textContent = `From the lecture: ${citation.lectureTitle} (open in lecture)`;
-    item.append(createTextElement("p", citation.excerpt), link);
+    const label = createTextElement("strong", "Related passage from the lecture");
+    label.className = "mcq-citation-label";
+    const open = createTextElement("button", `Open in lecture: ${citation.lectureTitle}`);
+    open.type = "button";
+    open.className = "mcq-citation-open";
+    open.addEventListener("click", () => openLecturePanel(citation));
+    item.append(label, createTextElement("p", citation.excerpt), open);
     box.append(item);
   }
   return box;
