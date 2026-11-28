@@ -1,0 +1,74 @@
+param(
+    [ValidatePattern('^\d{3}$')]
+    [string]$Semester = '402',
+    [string]$SourceFolder = "E:\website\app2\app\content\study-library\$Semester\lectures"
+)
+
+$ErrorActionPreference = 'Stop'
+$projectFolder = Split-Path -Parent $PSScriptRoot
+$semesterFolder = Join-Path $projectFolder "content/$Semester"
+$outputFolder = Join-Path $semesterFolder 'lectures'
+$catalogScript = Get-Content -Raw -Encoding utf8 -LiteralPath (Join-Path $semesterFolder 'catalog.js')
+$catalog = ($catalogScript -replace '^window\.libraryCatalog = ', '' -replace ';\s*$', '') | ConvertFrom-Json
+$utf8 = [System.Text.UTF8Encoding]::new($false)
+$sourceAssets = Join-Path (Split-Path -Parent $SourceFolder) 'assets'
+$localAssets = Join-Path $semesterFolder 'assets'
+$copiedAssets = [System.Collections.Generic.HashSet[string]]::new()
+
+function Copy-FigureAsset($assetPath) {
+    if (-not $assetPath) { return $null }
+    if ($assetPath -notmatch "^/data/study-library/$Semester/assets/([a-f0-9]+\.(webp|png|jpe?g))$") {
+        throw "Unexpected figure path: $assetPath"
+    }
+    $fileName = $Matches[1]
+    if ($copiedAssets.Add($fileName)) {
+        [void][System.IO.Directory]::CreateDirectory($localAssets)
+        Copy-Item -LiteralPath (Join-Path $sourceAssets $fileName) -Destination (Join-Path $localAssets $fileName)
+    }
+    return "content/$Semester/assets/$fileName"
+}
+
+[void][System.IO.Directory]::CreateDirectory($outputFolder)
+foreach ($entry in $catalog.lectures) {
+    $sourcePath = Join-Path $SourceFolder $entry.file
+    $lecture = Get-Content -Raw -Encoding utf8 -LiteralPath $sourcePath | ConvertFrom-Json
+    if ($lecture.id -ne $entry.id -or $entry.id -notmatch '^[a-z0-9-]+$') {
+        throw "Unexpected lecture ID in $sourcePath"
+    }
+
+    $blocks = foreach ($block in $lecture.blocks) {
+        # Keep page and slide citations while omitting private source references.
+        if ($block.type -eq 'citation' -and $block.role -eq 'front-matter') {
+            continue
+        }
+        if ($block.type -eq 'figure') {
+            if ($block.assetStatus -ne 'available') {
+                @{ type = 'paragraph'; text = "Figure unavailable: $($block.caption)" }
+                continue
+            }
+            @{
+                type = 'figure'
+                caption = $block.caption
+                alt = $block.alt
+                width = $block.width
+                height = $block.height
+                assetPath = Copy-FigureAsset $block.assetPath
+                detailAssetPath = Copy-FigureAsset $block.detailAssetPath
+            }
+            continue
+        }
+        $block | Select-Object type, level, text, items, ordered, itemNumbers, columns, rows
+    }
+
+    $data = @{
+        id = $lecture.id
+        contentWarnings = @($lecture.contentWarnings | Where-Object { $_ })
+        blocks = @($blocks)
+    }
+    $json = $data | ConvertTo-Json -Depth 12 -Compress
+    $outputFile = Join-Path $outputFolder "$($entry.id).js"
+    [System.IO.File]::WriteAllText($outputFile, "window.lectureData = $json;`n", $utf8)
+}
+
+Write-Output "Generated $($catalog.lectures.Count) lecture files."
+Write-Output "Copied $($copiedAssets.Count) referenced figure files."

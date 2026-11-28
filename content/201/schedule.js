@@ -1,0 +1,1696 @@
+window.scheduleData = {
+  "semester": "201",
+  "lectureGroups": [
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "practicalGroups": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M"
+  ],
+  "practicalLabel": "Practicals",
+  "entries": [
+    {
+      "id": "must-201-lec-g1-sun-1100",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Sunday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "(HIM) PARA",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-sun-1200",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Sunday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "(RES) PARA",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-sun-1300",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Sunday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "(RES) HSTL",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-sun-1400",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Sunday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "(HIM) HSTL",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-sun-1500",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Sunday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "(RES) PHRM",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-sun-1600",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Sunday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "(CVS) PHRM",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-sun-1700",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Sunday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "HMD E / HMN E",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-sun-1800",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Sunday",
+      "start": "18:00",
+      "end": "20:00",
+      "subject": "Early Clinical Exposure",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-tue-1100",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Tuesday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "(CVS) MICRO",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-tue-1200",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Tuesday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "(HIM) MICRO",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-tue-1300",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Tuesday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "(RES) HPHY",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-tue-1400",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Tuesday",
+      "start": "14:00",
+      "end": "16:00",
+      "subject": "MET",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-tue-1600",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Tuesday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "(HIM) PHRM",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-tue-1700",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Tuesday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "SPN E / ICO E / COSK E / ELM E / LDS E",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-tue-1800",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Tuesday",
+      "start": "18:00",
+      "end": "20:00",
+      "subject": "Early Clinical Exposure",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-wed-1100",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Wednesday",
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "(CVS) HPHY",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-wed-1300",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Wednesday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "(CVS) PATH",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-wed-1400",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Wednesday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "(HIM) PATH",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-wed-1500",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Wednesday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "(CVS) ANAT",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-wed-1600",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Wednesday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "(RES) ANAT",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g1-wed-1800",
+      "kind": "lecture",
+      "group": "G1",
+      "day": "Wednesday",
+      "start": "18:00",
+      "end": "20:00",
+      "subject": "Early Clinical Exposure",
+      "location": "260 TH MC"
+    },
+    {
+      "id": "must-201-lec-g2-sun-1100",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Sunday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "(RES) HSTL",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-sun-1200",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Sunday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "(HIM) HSTL",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-sun-1300",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Sunday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "(HIM) PARA",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-sun-1400",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Sunday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "(RES) PARA",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-sun-1500",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Sunday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "(CVS) MICRO",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-sun-1600",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Sunday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "(HIM) MICRO",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-sun-1700",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Sunday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "HMD E / HMN E",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-sun-1800",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Sunday",
+      "start": "18:00",
+      "end": "20:00",
+      "subject": "Early Clinical Exposure",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-tue-1100",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Tuesday",
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "MET",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-tue-1300",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Tuesday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "(RES) PHRM",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-tue-1400",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Tuesday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "(CVS) PHRM",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-tue-1500",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Tuesday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "(HIM) PHRM",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-tue-1600",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Tuesday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "(RES) HPHY",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-tue-1700",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Tuesday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "SPN E / ICO E / COSK E / ELM E / LDS E",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-tue-1800",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Tuesday",
+      "start": "18:00",
+      "end": "20:00",
+      "subject": "Early Clinical Exposure",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-wed-1100",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Wednesday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "(CVS) PATH",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-wed-1200",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Wednesday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "(HIM) PATH",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-wed-1300",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Wednesday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "(CVS) ANAT",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-wed-1400",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Wednesday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "(RES) ANAT",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-wed-1500",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Wednesday",
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "(CVS) HPHY",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g2-wed-1700",
+      "kind": "lecture",
+      "group": "G2",
+      "day": "Wednesday",
+      "start": "17:00",
+      "end": "20:00",
+      "subject": "Early Clinical Exposure",
+      "location": "Must knowledge centre 1"
+    },
+    {
+      "id": "must-201-lec-g3-sun-1100",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Sunday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "(CVS) MICRO",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-sun-1200",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Sunday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "(HIM) MICRO",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-sun-1300",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Sunday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "(HIM) PATH",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-sun-1400",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Sunday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "(CVS) PATH",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-sun-1500",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Sunday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "(RES) HSTL",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-sun-1600",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Sunday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "(HIM) HSTL",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-sun-1700",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Sunday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "HMD E / HMN E",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-sun-1800",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Sunday",
+      "start": "18:00",
+      "end": "20:00",
+      "subject": "Early Clinical Exposure",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-tue-1100",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Tuesday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "(RES) PHRM",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-tue-1200",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Tuesday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "(CVS) PHRM",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-tue-1300",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Tuesday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "(HIM) PHRM",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-tue-1400",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Tuesday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "(RES) HPHY",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-tue-1500",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Tuesday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "(RES) PARA",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-tue-1600",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Tuesday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "(HIM) PARA",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-tue-1700",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Tuesday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "SPN E / ICO E / COSK E / ELM E / LDS E",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-tue-1800",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Tuesday",
+      "start": "18:00",
+      "end": "20:00",
+      "subject": "Early Clinical Exposure",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-wed-1100",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Wednesday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "(CVS) ANAT",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-wed-1200",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Wednesday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "(RES) ANAT",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-wed-1300",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Wednesday",
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "(CVS) HPHY",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-wed-1500",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Wednesday",
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "MET",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-lec-g3-wed-1700",
+      "kind": "lecture",
+      "group": "G3",
+      "day": "Wednesday",
+      "start": "17:00",
+      "end": "20:00",
+      "subject": "Early Clinical Exposure",
+      "location": "219 A TH SS"
+    },
+    {
+      "id": "must-201-prac-a-sat-0900",
+      "kind": "practical",
+      "group": "A",
+      "day": "Saturday",
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Anat A (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-a-sat-1000",
+      "kind": "practical",
+      "group": "A",
+      "day": "Saturday",
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Hphy A (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-a-sat-1100",
+      "kind": "practical",
+      "group": "A",
+      "day": "Saturday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Hist A (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-a-sat-1200",
+      "kind": "practical",
+      "group": "A",
+      "day": "Saturday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Path A (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-a-sat-1300",
+      "kind": "practical",
+      "group": "A",
+      "day": "Saturday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Micro A (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-a-sat-1400",
+      "kind": "practical",
+      "group": "A",
+      "day": "Saturday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Para A (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-a-sat-1500",
+      "kind": "practical",
+      "group": "A",
+      "day": "Saturday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Pharm A (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-a-thu-1300",
+      "kind": "practical",
+      "group": "A",
+      "day": "Thursday",
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "MET A",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-b-sat-0900",
+      "kind": "practical",
+      "group": "B",
+      "day": "Saturday",
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Hphy B (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-b-sat-1000",
+      "kind": "practical",
+      "group": "B",
+      "day": "Saturday",
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Anat B (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-b-sat-1100",
+      "kind": "practical",
+      "group": "B",
+      "day": "Saturday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Path B (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-b-sat-1200",
+      "kind": "practical",
+      "group": "B",
+      "day": "Saturday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Hist B (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-b-sat-1300",
+      "kind": "practical",
+      "group": "B",
+      "day": "Saturday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Para B (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-b-sat-1400",
+      "kind": "practical",
+      "group": "B",
+      "day": "Saturday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Micro B (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-b-mon-1600",
+      "kind": "practical",
+      "group": "B",
+      "day": "Monday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Pharm B (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-b-mon-1700",
+      "kind": "practical",
+      "group": "B",
+      "day": "Monday",
+      "start": "17:00",
+      "end": "19:00",
+      "subject": "MET B",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-c-sat-1300",
+      "kind": "practical",
+      "group": "C",
+      "day": "Saturday",
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "MET C",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-c-sat-1500",
+      "kind": "practical",
+      "group": "C",
+      "day": "Saturday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Anat C (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-c-sat-1600",
+      "kind": "practical",
+      "group": "C",
+      "day": "Saturday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Hphy C (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-c-mon-0900",
+      "kind": "practical",
+      "group": "C",
+      "day": "Monday",
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Hist C (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-c-mon-1000",
+      "kind": "practical",
+      "group": "C",
+      "day": "Monday",
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Path C (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-c-mon-1300",
+      "kind": "practical",
+      "group": "C",
+      "day": "Monday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Micro C (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-c-mon-1400",
+      "kind": "practical",
+      "group": "C",
+      "day": "Monday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Para C (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-c-mon-1500",
+      "kind": "practical",
+      "group": "C",
+      "day": "Monday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Pharm C (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-d-sat-1500",
+      "kind": "practical",
+      "group": "D",
+      "day": "Saturday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Hphy D (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-d-sat-1600",
+      "kind": "practical",
+      "group": "D",
+      "day": "Saturday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Anat D (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-d-sat-1700",
+      "kind": "practical",
+      "group": "D",
+      "day": "Saturday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "Pharm D (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-d-mon-0900",
+      "kind": "practical",
+      "group": "D",
+      "day": "Monday",
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Path D (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-d-mon-1000",
+      "kind": "practical",
+      "group": "D",
+      "day": "Monday",
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Hist D (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-d-mon-1300",
+      "kind": "practical",
+      "group": "D",
+      "day": "Monday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Para D (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-d-mon-1400",
+      "kind": "practical",
+      "group": "D",
+      "day": "Monday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Micro D (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-d-mon-1500",
+      "kind": "practical",
+      "group": "D",
+      "day": "Monday",
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "MET D",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-e-sat-0900",
+      "kind": "practical",
+      "group": "E",
+      "day": "Saturday",
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Pharm E (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-e-sat-1200",
+      "kind": "practical",
+      "group": "E",
+      "day": "Saturday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Hphy E (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-e-sat-1500",
+      "kind": "practical",
+      "group": "E",
+      "day": "Saturday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Micro E (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-e-mon-1100",
+      "kind": "practical",
+      "group": "E",
+      "day": "Monday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Hist E (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-e-mon-1200",
+      "kind": "practical",
+      "group": "E",
+      "day": "Monday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Path E (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-e-mon-1500",
+      "kind": "practical",
+      "group": "E",
+      "day": "Monday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Anat E (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-e-mon-1800",
+      "kind": "practical",
+      "group": "E",
+      "day": "Monday",
+      "start": "18:00",
+      "end": "19:00",
+      "subject": "Para E (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-e-thu-0900",
+      "kind": "practical",
+      "group": "E",
+      "day": "Thursday",
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "MET E",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-f-sat-1000",
+      "kind": "practical",
+      "group": "F",
+      "day": "Saturday",
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Pharm F (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-f-sat-1100",
+      "kind": "practical",
+      "group": "F",
+      "day": "Saturday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Hphy F (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-f-sat-1600",
+      "kind": "practical",
+      "group": "F",
+      "day": "Saturday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Micro F (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-f-mon-0900",
+      "kind": "practical",
+      "group": "F",
+      "day": "Monday",
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "MET F",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-f-mon-1100",
+      "kind": "practical",
+      "group": "F",
+      "day": "Monday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Path F (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-f-mon-1200",
+      "kind": "practical",
+      "group": "F",
+      "day": "Monday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Hist F (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-f-mon-1600",
+      "kind": "practical",
+      "group": "F",
+      "day": "Monday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Anat F (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-f-mon-1700",
+      "kind": "practical",
+      "group": "F",
+      "day": "Monday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "Para F (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-g-sat-1600",
+      "kind": "practical",
+      "group": "G",
+      "day": "Saturday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Pharm G (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-g-sat-1700",
+      "kind": "practical",
+      "group": "G",
+      "day": "Saturday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "Anat G (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-g-sat-1800",
+      "kind": "practical",
+      "group": "G",
+      "day": "Saturday",
+      "start": "18:00",
+      "end": "19:00",
+      "subject": "Hphy G (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-g-mon-1300",
+      "kind": "practical",
+      "group": "G",
+      "day": "Monday",
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "MET G",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-g-mon-1700",
+      "kind": "practical",
+      "group": "G",
+      "day": "Monday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "Hist G (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-g-mon-1800",
+      "kind": "practical",
+      "group": "G",
+      "day": "Monday",
+      "start": "18:00",
+      "end": "19:00",
+      "subject": "Path G (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-g-thu-1100",
+      "kind": "practical",
+      "group": "G",
+      "day": "Thursday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Micro G (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-g-thu-1200",
+      "kind": "practical",
+      "group": "G",
+      "day": "Thursday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Para G (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-h-sat-1700",
+      "kind": "practical",
+      "group": "H",
+      "day": "Saturday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "Hphy H (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-h-sat-1800",
+      "kind": "practical",
+      "group": "H",
+      "day": "Saturday",
+      "start": "18:00",
+      "end": "19:00",
+      "subject": "Anat H (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-h-mon-1100",
+      "kind": "practical",
+      "group": "H",
+      "day": "Monday",
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "MET H",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-h-mon-1700",
+      "kind": "practical",
+      "group": "H",
+      "day": "Monday",
+      "start": "17:00",
+      "end": "18:00",
+      "subject": "Path H (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-h-mon-1800",
+      "kind": "practical",
+      "group": "H",
+      "day": "Monday",
+      "start": "18:00",
+      "end": "19:00",
+      "subject": "Hist H (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-h-thu-1100",
+      "kind": "practical",
+      "group": "H",
+      "day": "Thursday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Para H (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-h-thu-1200",
+      "kind": "practical",
+      "group": "H",
+      "day": "Thursday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Micro H (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-h-thu-1300",
+      "kind": "practical",
+      "group": "H",
+      "day": "Thursday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Pharm H (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-i-sat-1400",
+      "kind": "practical",
+      "group": "I",
+      "day": "Saturday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Hphy I (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-i-sat-1500",
+      "kind": "practical",
+      "group": "I",
+      "day": "Saturday",
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "MET I",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-i-sat-1800",
+      "kind": "practical",
+      "group": "I",
+      "day": "Saturday",
+      "start": "18:00",
+      "end": "19:00",
+      "subject": "Pharm I (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-i-mon-0900",
+      "kind": "practical",
+      "group": "I",
+      "day": "Monday",
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Micro I (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-i-mon-1000",
+      "kind": "practical",
+      "group": "I",
+      "day": "Monday",
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Para I (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-i-mon-1300",
+      "kind": "practical",
+      "group": "I",
+      "day": "Monday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Hist I (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-i-mon-1400",
+      "kind": "practical",
+      "group": "I",
+      "day": "Monday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Path I (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-i-thu-0900",
+      "kind": "practical",
+      "group": "I",
+      "day": "Thursday",
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Anat I (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-j-sat-1100",
+      "kind": "practical",
+      "group": "J",
+      "day": "Saturday",
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "MET J",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-j-sat-1300",
+      "kind": "practical",
+      "group": "J",
+      "day": "Saturday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Hphy J (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-j-mon-0900",
+      "kind": "practical",
+      "group": "J",
+      "day": "Monday",
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Para J (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-j-mon-1000",
+      "kind": "practical",
+      "group": "J",
+      "day": "Monday",
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Micro J (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-j-mon-1300",
+      "kind": "practical",
+      "group": "J",
+      "day": "Monday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Path J (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-j-mon-1400",
+      "kind": "practical",
+      "group": "J",
+      "day": "Monday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Hist J (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-j-thu-1000",
+      "kind": "practical",
+      "group": "J",
+      "day": "Thursday",
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Anat J (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-j-thu-1400",
+      "kind": "practical",
+      "group": "J",
+      "day": "Thursday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Pharm J (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-k-sat-1300",
+      "kind": "practical",
+      "group": "K",
+      "day": "Saturday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Hist K (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-k-sat-1400",
+      "kind": "practical",
+      "group": "K",
+      "day": "Saturday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Path K (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-k-sat-1700",
+      "kind": "practical",
+      "group": "K",
+      "day": "Saturday",
+      "start": "17:00",
+      "end": "19:00",
+      "subject": "MET K",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-k-mon-1100",
+      "kind": "practical",
+      "group": "K",
+      "day": "Monday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Micro K (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-k-mon-1200",
+      "kind": "practical",
+      "group": "K",
+      "day": "Monday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Para K (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-k-thu-1100",
+      "kind": "practical",
+      "group": "K",
+      "day": "Thursday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Pharm K (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-k-thu-1300",
+      "kind": "practical",
+      "group": "K",
+      "day": "Thursday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Anat K (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-k-thu-1400",
+      "kind": "practical",
+      "group": "K",
+      "day": "Thursday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Hphy K (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-l-sat-1300",
+      "kind": "practical",
+      "group": "L",
+      "day": "Saturday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Path L (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-l-sat-1400",
+      "kind": "practical",
+      "group": "L",
+      "day": "Saturday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Hist L (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-l-mon-1100",
+      "kind": "practical",
+      "group": "L",
+      "day": "Monday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Para L (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-l-mon-1200",
+      "kind": "practical",
+      "group": "L",
+      "day": "Monday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Micro L (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-l-thu-0900",
+      "kind": "practical",
+      "group": "L",
+      "day": "Thursday",
+      "start": "09:00",
+      "end": "10:00",
+      "subject": "Pharm L (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-l-thu-1100",
+      "kind": "practical",
+      "group": "L",
+      "day": "Thursday",
+      "start": "11:00",
+      "end": "13:00",
+      "subject": "MET L",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-l-thu-1300",
+      "kind": "practical",
+      "group": "L",
+      "day": "Thursday",
+      "start": "13:00",
+      "end": "14:00",
+      "subject": "Hphy L (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-l-thu-1400",
+      "kind": "practical",
+      "group": "L",
+      "day": "Thursday",
+      "start": "14:00",
+      "end": "15:00",
+      "subject": "Anat L (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-m-sat-0900",
+      "kind": "practical",
+      "group": "M",
+      "day": "Saturday",
+      "start": "09:00",
+      "end": "11:00",
+      "subject": "MET M",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-m-sat-1100",
+      "kind": "practical",
+      "group": "M",
+      "day": "Saturday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Micro M (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-m-sat-1200",
+      "kind": "practical",
+      "group": "M",
+      "day": "Saturday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Para M (HIM)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-m-mon-1500",
+      "kind": "practical",
+      "group": "M",
+      "day": "Monday",
+      "start": "15:00",
+      "end": "16:00",
+      "subject": "Hist M (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-m-mon-1600",
+      "kind": "practical",
+      "group": "M",
+      "day": "Monday",
+      "start": "16:00",
+      "end": "17:00",
+      "subject": "Path M (RES)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-m-thu-1000",
+      "kind": "practical",
+      "group": "M",
+      "day": "Thursday",
+      "start": "10:00",
+      "end": "11:00",
+      "subject": "Pharm M (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-m-thu-1100",
+      "kind": "practical",
+      "group": "M",
+      "day": "Thursday",
+      "start": "11:00",
+      "end": "12:00",
+      "subject": "Anat M (CVS)",
+      "location": ""
+    },
+    {
+      "id": "must-201-prac-m-thu-1200",
+      "kind": "practical",
+      "group": "M",
+      "day": "Thursday",
+      "start": "12:00",
+      "end": "13:00",
+      "subject": "Hphy M (CVS)",
+      "location": ""
+    }
+  ]
+};

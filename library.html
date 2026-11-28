@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Library | Study Go</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <main>
+      <nav class="page-navigation" aria-label="Main navigation">
+        <a class="navigation-link" href="index.html">Home</a>
+        <a class="navigation-link active" href="library.html" aria-current="page">Library</a>
+        <a class="navigation-link" href="news.html">News</a>
+      </nav>
+      <h1>Library</h1>
+      <label for="library-semester">Semester</label>
+      <select id="library-semester" class="semester-select"></select>
+      <section class="library-browser" aria-labelledby="library-path">
+        <div class="library-toolbar">
+          <button id="library-back" class="library-back" type="button" hidden>← Back</button>
+          <h2 id="library-path">Subjects</h2>
+          <a id="library-exam-practice" class="library-back library-exam-link" hidden>Exam Practice</a>
+        </div>
+        <div id="library-options" class="library-options"></div>
+        <ul id="library-lectures" class="library-lectures" hidden></ul>
+      </section>
+    </main>
+    <script src="js/semester-navigation.js"></script>
+    <script src="js/library-catalog.js"></script>
+    <script src="js/library.js"></script>
+  </body>
+</html>

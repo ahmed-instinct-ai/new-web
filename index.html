@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>study go</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <main>
+      <nav class="page-navigation" aria-label="Main navigation">
+        <a class="navigation-link active" href="index.html" aria-current="page">Home</a>
+        <a class="navigation-link" href="library.html">Library</a>
+        <a class="navigation-link" href="news.html">News</a>
+      </nav>
+      <div class="schedule-toolbar">
+        <h1 id="schedule-heading">Semester 402</h1>
+        <label for="schedule-semester">Semester</label>
+        <select id="schedule-semester" class="semester-select"></select>
+      </div>
+        <section>
+            <div id="schedule-controls" class="schedule-controls"></div>
+            <p id="schedule-status" class="schedule-status" role="status">Loading schedule…</p>
+            <div class="calendar-scroll">
+              <div id="week-calendar" class="week-calendar">
+                <div id="calendar-days" class="calendar-days"></div>
+                <div id="calendar-body" class="calendar-body"></div>
+              </div>
+            </div>
+        </section>
+        <section>
+          <h2>Assignments</h2>
+          <ul id="active-assignments"></ul>
+          <details>
+            <summary>Completed ✅</summary>
+            <ul id="completed-assignments"></ul>
+          </details>
+        </section>
+    </main>
+    <script src="js/semester-navigation.js"></script>
+    <script src="js/schedule-loader.js"></script>
+    <script src="js/assignments-loader.js"></script>
+    <script src="js/assignments.js"></script>
+    <script src="js/schedule.js"></script>
+  </body>
+</html>

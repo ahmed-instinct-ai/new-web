@@ -1,0 +1,185 @@
+const lectureTitle = document.getElementById("lecture-title");
+const lectureStatus = document.getElementById("lecture-status");
+const lectureContent = document.getElementById("lecture-content");
+const lectureBack = document.getElementById("lecture-back");
+
+function setupLectureViews(semester, lectureId) {
+  const viewSwitch = document.getElementById("lecture-switch");
+  const readingButton = document.getElementById("reading-button");
+  const mcqButton = document.getElementById("mcq-button");
+  const readingPanel = document.getElementById("reading-panel");
+  const mcqPanel = document.getElementById("mcq-panel");
+
+  let questionsRequested = false;
+
+  async function displayQuestions() {
+    questionsRequested = true;
+    const status = createTextElement("p", "Loading MCQs…");
+    status.setAttribute("role", "status");
+    mcqPanel.append(status);
+
+    try {
+      const bank = await loadPracticeQuestions(semester);
+      const questions = bank.filter(question => question.lectureIds.includes(lectureId));
+      if (questions.length === 0) {
+        status.textContent = "No MCQs for this lecture yet.";
+        return;
+      }
+      const items = questions.map(renderQuestion);
+      mcqPanel.replaceChildren(...items);
+    } catch {
+      status.textContent = "MCQs could not be loaded.";
+    }
+  }
+
+  function showView(showMcqs) {
+    const mcqsAreVisible = !mcqPanel.hidden;
+    if (showMcqs === mcqsAreVisible) return;
+
+    const wasPinned = viewSwitch.getBoundingClientRect().top <= 0;
+    readingPanel.hidden = showMcqs;
+    mcqPanel.hidden = !showMcqs;
+    readingButton.classList.toggle("active", !showMcqs);
+    mcqButton.classList.toggle("active", showMcqs);
+    readingButton.setAttribute("aria-pressed", String(!showMcqs));
+    mcqButton.setAttribute("aria-pressed", String(showMcqs));
+
+    if (wasPinned) lectureTitle.scrollIntoView({ block: "start" });
+  }
+
+  readingButton.addEventListener("click", () => showView(false));
+  mcqButton.addEventListener("click", () => {
+    showView(true);
+    if (!questionsRequested) displayQuestions();
+  });
+  viewSwitch.hidden = false;
+}
+
+function renderTable(block) {
+  const wrapper = document.createElement("div");
+  const table = document.createElement("table");
+  const header = table.createTHead().insertRow();
+  const body = table.createTBody();
+
+  wrapper.className = "lecture-table";
+  for (const column of block.columns) {
+    const cell = createTextElement("th", column);
+    cell.scope = "col";
+    header.append(cell);
+  }
+  for (const values of block.rows) {
+    const row = body.insertRow();
+    for (const value of values) {
+      row.insertCell().textContent = value;
+    }
+  }
+  wrapper.append(table);
+  return wrapper;
+}
+
+function renderBlock(block) {
+  switch (block.type) {
+    case "heading": {
+      const level = Math.min(6, Math.max(2, block.level || 2));
+      return createTextElement(`h${level}`, block.text);
+    }
+    case "paragraph":
+      return createTextElement("p", block.text);
+    case "citation": {
+      const citation = createTextElement("p", block.text);
+      citation.className = "lecture-citation";
+      return citation;
+    }
+    case "list": {
+      const list = document.createElement(block.ordered ? "ol" : "ul");
+      for (const [index, text] of block.items.entries()) {
+        const item = createTextElement("li", text);
+        const number = block.itemNumbers?.[index];
+        if (block.ordered && Number.isInteger(number)) {
+          item.value = number;
+        }
+        list.append(item);
+      }
+      return list;
+    }
+    case "table":
+      return renderTable(block);
+    case "figure": {
+      const figure = document.createElement("figure");
+      const image = document.createElement("img");
+      image.src = block.assetPath;
+      image.alt = block.alt ?? block.caption ?? "";
+      image.loading = "lazy";
+      image.width = block.width;
+      image.height = block.height;
+      if (block.detailAssetPath) {
+        const link = document.createElement("a");
+        link.href = block.detailAssetPath;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.append(image);
+        figure.append(link);
+      } else {
+        figure.append(image);
+      }
+      if (block.caption) figure.append(createTextElement("figcaption", block.caption));
+      return figure;
+    }
+  }
+}
+
+function showLecture(lecture, semester) {
+  lectureTitle.textContent = lecture.title;
+  document.title = `${lecture.title} | Study Go`;
+  lectureBack.href = `library.html?from=${encodeURIComponent(lecture.id)}`;
+
+  // A classic script also loads when the site is opened directly from disk.
+  const dataScript = document.createElement("script");
+  dataScript.src = `content/${semester}/lectures/${encodeURIComponent(lecture.id)}.js`;
+  dataScript.addEventListener("load", () => {
+    const data = window.lectureData;
+    if (data?.id !== lecture.id) {
+      lectureStatus.textContent = "Lecture content could not be loaded.";
+      return;
+    }
+
+    const content = document.createDocumentFragment();
+    for (const warning of data.contentWarnings) {
+      content.append(createTextElement("p", warning));
+    }
+    for (const block of data.blocks) {
+      const element = renderBlock(block);
+      if (element) content.append(element);
+    }
+    lectureContent.append(content);
+    lectureStatus.textContent = lecture.reviewStatus === "needs-review" ? "Content needs review." : "";
+    lectureStatus.hidden = !lectureStatus.textContent;
+  });
+  dataScript.addEventListener("error", () => {
+    lectureStatus.textContent = "Lecture content could not be loaded.";
+  });
+  document.head.append(dataScript);
+}
+
+async function openLecture() {
+  const lectureId = new URLSearchParams(location.search).get("id");
+  const semester = lectureId?.split("-")[0];
+  if (!isSupportedSemester(semester)) {
+    lectureStatus.textContent = "Lecture not found.";
+    return;
+  }
+
+  setNavigationSemester(semester);
+  const { lectures } = await loadCatalog(semester);
+  const lecture = lectures.find(entry => entry.id === lectureId);
+  if (!lecture) {
+    lectureStatus.textContent = "Lecture not found.";
+    return;
+  }
+  showLecture(lecture, semester);
+  setupLectureViews(semester, lecture.id);
+}
+
+openLecture().catch(() => {
+  lectureStatus.textContent = "Lecture catalog could not be loaded.";
+});

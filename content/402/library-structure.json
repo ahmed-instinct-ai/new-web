@@ -1,0 +1,53 @@
+{
+  "showModules": false,
+  "subjects": [
+    {
+      "id": "med402-1",
+      "title": "Medicine 402-1",
+      "branches": [
+        {
+          "id": "endocrinology",
+          "title": "Endocrinology"
+        },
+        {
+          "id": "geriatrics",
+          "title": "Geriatrics"
+        }
+      ]
+    },
+    {
+      "id": "med402-2",
+      "title": "Medicine 402-2",
+      "branches": [
+        {
+          "id": "neurology",
+          "title": "Neurology"
+        },
+        {
+          "id": "psychiatry",
+          "title": "Psychiatry"
+        }
+      ]
+    },
+    {
+      "id": "sur402-1",
+      "title": "Surgery 402-1"
+    },
+    {
+      "id": "sur402-2",
+      "title": "Surgery 402-2"
+    },
+    {
+      "id": "ped402",
+      "title": "Pediatrics 402"
+    },
+    {
+      "id": "gyna402",
+      "title": "Gynecology & Obstetrics 402"
+    },
+    {
+      "id": "rad402",
+      "title": "Radiology 402"
+    }
+  ]
+}
