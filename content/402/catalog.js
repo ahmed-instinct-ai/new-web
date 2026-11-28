@@ -63,7 +63,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-020",
-      "title": "Clinical und.ppt",
+      "title": "Clinical und",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -73,7 +73,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-019",
-      "title": "Clinical pos.ppt",
+      "title": "Clinical pos",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -83,7 +83,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-018",
-      "title": "Dr.Mohamed Salah Rickets.ppt",
+      "title": "Dr.Mohamed Salah Rickets",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -93,7 +93,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-017",
-      "title": "Dr.Mohamed Salah marasmus and Kwashiorkor 55.pptx",
+      "title": "Dr.Mohamed Salah marasmus and Kwashiorkor 55",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -103,7 +103,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-016",
-      "title": "Dr.Mohamed Salah marasmus 1975.ppt",
+      "title": "Dr.Mohamed Salah marasmus 1975",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -113,7 +113,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-015",
-      "title": "Dr.Mohamed Salah Kashiorkor.pptx",
+      "title": "Dr.Mohamed Salah Kashiorkor",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -123,7 +123,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-014",
-      "title": "Dr.Mohamed Salah RDS 2.pptx",
+      "title": "Dr.Mohamed Salah RDS 2",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -133,7 +133,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-013",
-      "title": "Dr.Mohamed Salah Neonatal respiratory distress syndrome.pptx",
+      "title": "Dr.Mohamed Salah Neonatal respiratory distress syndrome",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -143,7 +143,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-012",
-      "title": "Dr.Mohamed Salah infant of diabetic mother.pptx",
+      "title": "Dr.Mohamed Salah infant of diabetic mother",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -153,7 +153,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-011",
-      "title": "Dr.Mohamed Salah Growth and development 3.pptx",
+      "title": "Dr.Mohamed Salah Growth and development 3",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -163,7 +163,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-010",
-      "title": "Dr.Mohamed Salah growth and development 2.pptx",
+      "title": "Dr.Mohamed Salah growth and development 2",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -173,7 +173,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-009",
-      "title": "Dr,Mohamed Salah growth and development 1.pptx",
+      "title": "Dr,Mohamed Salah growth and development 1",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -183,7 +183,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-008",
-      "title": "Dr.Mohamed Salah rheumatic fever 3.pptx",
+      "title": "Dr.Mohamed Salah rheumatic fever 3",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -193,7 +193,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-007",
-      "title": "dr.Mohamed Salah rheumatic fever 2.pptx",
+      "title": "dr.Mohamed Salah rheumatic fever 2",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -203,7 +203,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-006",
-      "title": "Dr.Mohamed Salah rheumatic fever 1.pptx",
+      "title": "Dr.Mohamed Salah rheumatic fever 1",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -213,7 +213,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-005",
-      "title": "Dr.Mohamed Salah infective endocarditis 2.pptx",
+      "title": "Dr.Mohamed Salah infective endocarditis 2",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -223,7 +223,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-004",
-      "title": "Dr.Mohamed Salah infective endocarditis 1.pptx",
+      "title": "Dr.Mohamed Salah infective endocarditis 1",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -233,7 +233,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-003",
-      "title": "Dr.Mohamed Salah congenital heart disease 55.pptx",
+      "title": "Dr.Mohamed Salah congenital heart disease 55",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -243,7 +243,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-002",
-      "title": "Dr.Moahmed Salah congenital heart disease.pptx",
+      "title": "Dr.Moahmed Salah congenital heart disease",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -253,7 +253,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-001",
-      "title": "Dr. Mohamed Salah Down syndrome.ppt",
+      "title": "Dr. Mohamed Salah Down syndrome",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -263,7 +263,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-012",
-      "title": "Dr.Hassan Elwan Neurology.pdf",
+      "title": "Dr.Hassan Elwan Neurology",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "neurology",
@@ -273,7 +273,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-011",
-      "title": "Headache.pdf",
+      "title": "Headache",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "neurology",
@@ -283,7 +283,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-010",
-      "title": "anxiety disorders and OCD.pptx",
+      "title": "anxiety disorders and OCD",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -293,7 +293,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-009",
-      "title": "Psychiatric history taking and MSE.pptx",
+      "title": "Psychiatric history taking and MSE",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -303,7 +303,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-008",
-      "title": "child psychiatry.pptx",
+      "title": "child psychiatry",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -313,7 +313,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-007",
-      "title": "Antidepressants.pptx",
+      "title": "Antidepressants",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -323,7 +323,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-006",
-      "title": "Mood Stabilizers.pptx",
+      "title": "Mood Stabilizers",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -333,7 +333,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-021",
-      "title": "Abdomen_Clinical_Examination_Undergraduate (1).pptx aya sayed.pptx",
+      "title": "Abdomen_Clinical_Examination_Undergraduate (1).pptx aya sayed",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -343,7 +343,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-022",
-      "title": "Abdomen-Clinical sheet.pptx",
+      "title": "Abdomen-Clinical sheet",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -353,7 +353,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-023",
-      "title": "Down_Syndrome_Practical_Clinical_Round.pptx",
+      "title": "Down_Syndrome_Practical_Clinical_Round",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -363,7 +363,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-024",
-      "title": "Rickets_Practical_Undergraduate_Book_Based.pptx",
+      "title": "Rickets_Practical_Undergraduate_Book_Based",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -373,7 +373,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-2-005",
-      "title": "SOLs.pptx",
+      "title": "SOLs",
       "subjectId": "sur402-2",
       "subjectTitle": "Surgery 402-2",
       "branch": null,
@@ -383,7 +383,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-2-004",
-      "title": "Hydrocephalus.pptx",
+      "title": "Hydrocephalus",
       "subjectId": "sur402-2",
       "subjectTitle": "Surgery 402-2",
       "branch": null,
@@ -393,7 +393,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-2-003",
-      "title": "Head Trauma.pptx",
+      "title": "Head Trauma",
       "subjectId": "sur402-2",
       "subjectTitle": "Surgery 402-2",
       "branch": null,
@@ -403,7 +403,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-2-002",
-      "title": "Disc Prolapse.pptx",
+      "title": "Disc Prolapse",
       "subjectId": "sur402-2",
       "subjectTitle": "Surgery 402-2",
       "branch": null,
@@ -413,7 +413,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-2-001",
-      "title": "Cranial & Peripheral nerve injury.pptx",
+      "title": "Cranial & Peripheral nerve injury",
       "subjectId": "sur402-2",
       "subjectTitle": "Surgery 402-2",
       "branch": null,
@@ -423,7 +423,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-012",
-      "title": "TEF, CDH & H-Biliary.pptx",
+      "title": "TEF, CDH & H-Biliary",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -433,7 +433,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-011",
-      "title": "Session 5 last.pptx",
+      "title": "Session 5 last",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -443,7 +443,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-010",
-      "title": "session 4 GIT 2.pptx",
+      "title": "session 4 GIT 2",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -453,7 +453,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-009",
-      "title": "Introduction neck swelling abdominal wall.pptx",
+      "title": "Introduction neck swelling abdominal wall",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -463,7 +463,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-008",
-      "title": "inguinoscrotal and GIT a.pptx",
+      "title": "inguinoscrotal and GIT a",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -473,7 +473,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-007",
-      "title": "thyroid.pptx",
+      "title": "thyroid",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -493,7 +493,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-005",
-      "title": "parathyroid copy.pptx",
+      "title": "parathyroid copy",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -503,7 +503,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-005",
-      "title": "eating disorders.pptx",
+      "title": "eating disorders",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -513,7 +513,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-004",
-      "title": "Inguinoscrotal swellings.pptx",
+      "title": "Inguinoscrotal swellings",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -523,7 +523,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-002",
-      "title": "Breast cancer.pptx",
+      "title": "Breast cancer",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -533,7 +533,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-001",
-      "title": "Abdominal wall hernias.pptx",
+      "title": "Abdominal wall hernias",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -543,7 +543,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-rad402-009",
-      "title": "Urogenital Radiology audio anatomy 4th year.pptx",
+      "title": "Urogenital Radiology audio anatomy 4th year",
       "subjectId": "rad402",
       "subjectTitle": "Radiology 402",
       "branch": null,
@@ -553,7 +553,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-rad402-008",
-      "title": "Small_and_Large_Bowel_Anatomy.pptx",
+      "title": "Small_and_Large_Bowel_Anatomy",
       "subjectId": "rad402",
       "subjectTitle": "Radiology 402",
       "branch": null,
@@ -563,7 +563,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-rad402-007",
-      "title": "MSK imaging  anatomy.pptx",
+      "title": "MSK imaging anatomy",
       "subjectId": "rad402",
       "subjectTitle": "Radiology 402",
       "branch": null,
@@ -573,7 +573,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-rad402-006",
-      "title": "Hepato_Biliary_System_Anatomy.pptx",
+      "title": "Hepato_Biliary_System_Anatomy",
       "subjectId": "rad402",
       "subjectTitle": "Radiology 402",
       "branch": null,
@@ -583,7 +583,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-rad402-005",
-      "title": "Cardiothoracic Imaging 3.pptx",
+      "title": "Cardiothoracic Imaging 3",
       "subjectId": "rad402",
       "subjectTitle": "Radiology 402",
       "branch": null,
@@ -593,7 +593,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-rad402-004",
-      "title": "Cardiothoracic Imaging 2.pptx",
+      "title": "Cardiothoracic Imaging 2",
       "subjectId": "rad402",
       "subjectTitle": "Radiology 402",
       "branch": null,
@@ -603,7 +603,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-rad402-003",
-      "title": "Breast imaging 4th year.pptx",
+      "title": "Breast imaging 4th year",
       "subjectId": "rad402",
       "subjectTitle": "Radiology 402",
       "branch": null,
@@ -613,7 +613,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-rad402-002",
-      "title": "basics of NM 4t year.pptx",
+      "title": "basics of NM 4t year",
       "subjectId": "rad402",
       "subjectTitle": "Radiology 402",
       "branch": null,
@@ -623,7 +623,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-rad402-001",
-      "title": "3)Introduction to CNS radiology & anatomy.pptx",
+      "title": "3)Introduction to CNS radiology & anatomy",
       "subjectId": "rad402",
       "subjectTitle": "Radiology 402",
       "branch": null,
@@ -633,7 +633,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-026",
-      "title": "Dr.Mohamed Salah Rickets.ppt",
+      "title": "Dr.Mohamed Salah Rickets",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -643,7 +643,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-ped402-025",
-      "title": "Dr. Mohamed Salah Down syndrome.ppt",
+      "title": "Dr. Mohamed Salah Down syndrome",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
@@ -653,7 +653,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-1-003",
-      "title": "Breast diseases .pptx",
+      "title": "Breast diseases",
       "subjectId": "sur402-1",
       "subjectTitle": "Surgery 402-1",
       "branch": null,
@@ -663,7 +663,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-2-006",
-      "title": "Spina Bifida.pptx",
+      "title": "Spina Bifida",
       "subjectId": "sur402-2",
       "subjectTitle": "Surgery 402-2",
       "branch": null,
@@ -673,7 +673,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-004",
-      "title": "mood disorders.pptx",
+      "title": "mood disorders",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -683,7 +683,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-002",
-      "title": "schizophrenia.pptx",
+      "title": "schizophrenia",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -693,7 +693,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-009",
-      "title": "ANTEPARTUM HAEMORRHAGE.ppt",
+      "title": "ANTEPARTUM HAEMORRHAGE",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -703,7 +703,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-008",
-      "title": "Amenorrhea (2).ppt",
+      "title": "Amenorrhea (2)",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -713,7 +713,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-007",
-      "title": "9- HYDATIDIFORM  MOLE.ppt",
+      "title": "9- HYDATIDIFORM MOLE",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -723,7 +723,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-006",
-      "title": "urinary incontinince1.pptx",
+      "title": "urinary incontinince1",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -733,7 +733,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-005",
-      "title": "Urinary Incontinence.pptx",
+      "title": "Urinary Incontinence",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -743,7 +743,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-004",
-      "title": "Genito-Urinary Fistula & RVF.pptx",
+      "title": "Genito-Urinary Fistula & RVF",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -753,7 +753,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-003",
-      "title": "GENITAL PROLAPSE.pptx",
+      "title": "GENITAL PROLAPSE",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -763,7 +763,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-002",
-      "title": "Embryology.ppt",
+      "title": "Embryology",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -773,7 +773,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-001",
-      "title": "Anatomy (Best).ppt",
+      "title": "Anatomy (Best)",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -963,7 +963,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-010",
-      "title": "AUB DUB.pptx",
+      "title": "AUB DUB",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -973,7 +973,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-011",
-      "title": "Dysmenorrhea.ppt",
+      "title": "Dysmenorrhea",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -983,7 +983,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-012",
-      "title": "Physiology of Menstruation.ppt",
+      "title": "Physiology of Menstruation",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -993,7 +993,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-013",
-      "title": "revised ECTOPIC PREGNANCY.ppt",
+      "title": "revised ECTOPIC PREGNANCY",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -1003,7 +1003,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-001",
-      "title": "antipsychotics.pptx",
+      "title": "antipsychotics",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -1013,7 +1013,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-021",
-      "title": "acromegaly (1).pdf",
+      "title": "acromegaly (1)",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1023,7 +1023,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-020",
-      "title": "SIADH.pdf",
+      "title": "SIADH",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1033,7 +1033,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-019",
-      "title": "Diabetes Mellitus Med 402 Fall 2025-2026.pdf",
+      "title": "Diabetes Mellitus Med 402 Fall 2025-2026",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1043,7 +1043,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-018",
-      "title": "pharmacotherapy in elder;y - Copy.pptx",
+      "title": "pharmacotherapy in elder;y - Copy",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "geriatrics",
@@ -1053,7 +1053,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-017",
-      "title": "osteoporosis.pptx",
+      "title": "osteoporosis",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "geriatrics",
@@ -1063,7 +1063,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-016",
-      "title": "Lec 8 Urinary Incontinence.pptx",
+      "title": "Lec 8 Urinary Incontinence",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "geriatrics",
@@ -1073,7 +1073,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-015",
-      "title": "kidney and aging.pptx",
+      "title": "kidney and aging",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "geriatrics",
@@ -1083,7 +1083,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-014",
-      "title": "Geriatric Rehabilitation.pptx",
+      "title": "Geriatric Rehabilitation",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "geriatrics",
@@ -1093,7 +1093,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-013",
-      "title": "Dementia, Delirium & Depression.pptx",
+      "title": "Dementia, Delirium & Depression",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "geriatrics",
@@ -1103,7 +1103,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-012",
-      "title": "3 Geriatric assessment and changes MUST template.pptx",
+      "title": "3 Geriatric assessment and changes MUST template",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "geriatrics",
@@ -1113,7 +1113,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-011",
-      "title": "Panhypopituatarism.pptx",
+      "title": "Panhypopituatarism",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1123,7 +1123,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-010",
-      "title": "Hyperprolactenemia.pptx",
+      "title": "Hyperprolactenemia",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1133,7 +1133,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-2-003",
-      "title": "stress related disorders.pptx",
+      "title": "stress related disorders",
       "subjectId": "med402-2",
       "subjectTitle": "Medicine 402-2",
       "branch": "psychiatry",
@@ -1143,7 +1143,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-009",
-      "title": "Diabetes Mellitus lecture 1.pptx",
+      "title": "Diabetes Mellitus lecture 1",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1153,7 +1153,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-007",
-      "title": "roq Pheochromocytoma-1.pptx",
+      "title": "roq Pheochromocytoma-1",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1163,7 +1163,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-006",
-      "title": "primary aldosteronism.pptx",
+      "title": "primary aldosteronism",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1173,7 +1173,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-005",
-      "title": "Parathyroid ppt.pptx",
+      "title": "Parathyroid ppt",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1183,7 +1183,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-004",
-      "title": "gonadism .pptx",
+      "title": "gonadism",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1193,7 +1193,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-003",
-      "title": "Diseases of thyroid gland.pptx",
+      "title": "Diseases of thyroid gland",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1203,7 +1203,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-002",
-      "title": "cushing , addison_9a69e9def70f78db3e8e55031ebed467.pptx",
+      "title": "cushing , addison_9a69e9def70f78db3e8e55031ebed467",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1213,7 +1213,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-001",
-      "title": "Addison .pptx",
+      "title": "Addison",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1223,7 +1223,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-019",
-      "title": "7- Revised ABORTION.pdf",
+      "title": "7- Revised ABORTION",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -1233,7 +1233,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-018",
-      "title": "Obstetric history , examination and common investigations.pptx",
+      "title": "Obstetric history , examination and common investigations",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -1243,7 +1243,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-017",
-      "title": "VAGINITIS.pptx",
+      "title": "VAGINITIS",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -1253,7 +1253,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-016",
-      "title": "MATERNAL CHANGES DURING PREGNANCY.pptx",
+      "title": "MATERNAL CHANGES DURING PREGNANCY",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -1263,7 +1263,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-015",
-      "title": "Antenatal Care.pptx",
+      "title": "Antenatal Care",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -1273,7 +1273,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-gyna402-014",
-      "title": "4- DIAGNOSIS OF PREGNANCY.pptx",
+      "title": "4- DIAGNOSIS OF PREGNANCY",
       "subjectId": "gyna402",
       "subjectTitle": "Gynecology & Obstetrics 402",
       "branch": null,
@@ -1283,7 +1283,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-med402-1-008",
-      "title": "Diabetes Insipidus.pptx",
+      "title": "Diabetes Insipidus",
       "subjectId": "med402-1",
       "subjectTitle": "Medicine 402-1",
       "branch": "endocrinology",
@@ -1293,7 +1293,7 @@ window.libraryCatalog = {
     },
     {
       "id": "402-sur402-2-007",
-      "title": "spine trauma 2.pptx",
+      "title": "spine trauma 2",
       "subjectId": "sur402-2",
       "subjectTitle": "Surgery 402-2",
       "branch": null,

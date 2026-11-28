@@ -363,7 +363,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-histology-2-nasopharynx-larynx-and-bronchi-ppt-db7ac174",
-      "title": "[2] Nasopharynx, larynx and bronchi.ppt",
+      "title": "[2] Nasopharynx, larynx and bronchi",
       "subjectId": "histology",
       "subjectTitle": "Histology",
       "branch": null,
@@ -523,7 +523,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-histology-3-bronchi-and-bronchioles-pptx-456a6ecc",
-      "title": "[3] Bronchi and bronchioles.pptx",
+      "title": "[3] Bronchi and bronchioles",
       "subjectId": "histology",
       "subjectTitle": "Histology",
       "branch": null,
@@ -583,7 +583,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-cvs-histology-arteriovenous-connections-veins-pptx-b26070bf",
-      "title": "Arteriovenous connections & Veins.pptx",
+      "title": "Arteriovenous connections & Veins",
       "subjectId": "histology",
       "subjectTitle": "Histology",
       "branch": null,
@@ -703,7 +703,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-histology-4-bronchioles-lung-pleura-ppt-67c3efa6",
-      "title": "[4] Bronchioles, lung pleura.ppt",
+      "title": "[4] Bronchioles, lung pleura",
       "subjectId": "histology",
       "subjectTitle": "Histology",
       "branch": null,
@@ -1063,7 +1063,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-histology-lymph-vessels-ppt-15bef7c6",
-      "title": "Lymph vessels.ppt",
+      "title": "Lymph vessels",
       "subjectId": "histology",
       "subjectTitle": "Histology",
       "branch": null,
@@ -1103,7 +1103,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-histology-schistosoma-ppt-89e57de3",
-      "title": "Schistosoma.ppt",
+      "title": "Schistosoma",
       "subjectId": "histology",
       "subjectTitle": "Histology",
       "branch": null,
@@ -1743,7 +1743,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-microbiology-chapter-3-humoral-immunity-fall-2025-e9ca5266",
-      "title": "Chapter 3: Humoral immunity Fall 2025.",
+      "title": "Chapter 3: Humoral immunity Fall 2025",
       "subjectId": "microbiology",
       "subjectTitle": "Microbiology",
       "branch": null,
@@ -2103,7 +2103,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-parasitology-paragonimus-pptx-65fa11ed",
-      "title": "Paragonimus.pptx",
+      "title": "Paragonimus",
       "subjectId": "parasitology",
       "subjectTitle": "Parasitology",
       "branch": null,
@@ -2143,7 +2143,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-parasitology-parasites-causing-asthma-201-pptx-a5832f8f",
-      "title": "parasites causing asthma 201.pptx",
+      "title": "parasites causing asthma 201",
       "subjectId": "parasitology",
       "subjectTitle": "Parasitology",
       "branch": null,
@@ -2263,7 +2263,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-parasitology-african-trypanosomes-pptx-c5cba717",
-      "title": "African trypanosomes.pptx",
+      "title": "African trypanosomes",
       "subjectId": "parasitology",
       "subjectTitle": "Parasitology",
       "branch": null,
@@ -2303,7 +2303,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-parasitology-leishmania-201-ppt-pptx-323ebb9e",
-      "title": "Leishmania 201 ppt.pptx",
+      "title": "Leishmania 201 ppt",
       "subjectId": "parasitology",
       "subjectTitle": "Parasitology",
       "branch": null,
@@ -2323,7 +2323,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-parasitology-malaria-babesia-pptx-f8931365",
-      "title": "Malaria & Babesia.pptx",
+      "title": "Malaria & Babesia",
       "subjectId": "parasitology",
       "subjectTitle": "Parasitology",
       "branch": null,
@@ -2363,7 +2363,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
-      "title": "parasites causing anaemia 201.pptx",
+      "title": "parasites causing anaemia 201",
       "subjectId": "parasitology",
       "subjectTitle": "Parasitology",
       "branch": null,
@@ -2383,7 +2383,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-parasitology-toxoplasmosis-pptx-86f2b6cc",
-      "title": "Toxoplasmosis.pptx",
+      "title": "Toxoplasmosis",
       "subjectId": "parasitology",
       "subjectTitle": "Parasitology",
       "branch": null,
@@ -2403,7 +2403,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-parasitology-trypanosoma-cruzi-pptx-37de33e0",
-      "title": "Trypanosoma cruzi .pptx",
+      "title": "Trypanosoma cruzi",
       "subjectId": "parasitology",
       "subjectTitle": "Parasitology",
       "branch": null,
@@ -2423,7 +2423,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-parasitology-wucheraria-bancrofti-pptx-7e2ed6a5",
-      "title": "Wucheraria bancrofti.pptx",
+      "title": "Wucheraria bancrofti",
       "subjectId": "parasitology",
       "subjectTitle": "Parasitology",
       "branch": null,
@@ -2443,7 +2443,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529",
-      "title": "Lymphatic system 1 Dr Nafessa.pptx",
+      "title": "Lymphatic system 1 Dr Nafessa",
       "subjectId": "pathology",
       "subjectTitle": "Pathology",
       "branch": null,
@@ -2463,7 +2463,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-cvs-pathology-cvs-1-dr-nafessa-pptx-a87034c4",
-      "title": "CVS 1 Dr Nafessa.pptx",
+      "title": "CVS 1 Dr Nafessa",
       "subjectId": "pathology",
       "subjectTitle": "Pathology",
       "branch": null,
@@ -2503,7 +2503,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-pathology-lymphatic-system-2-pptx-1ad1eb57",
-      "title": "Lymphatic system 2.pptx",
+      "title": "Lymphatic system 2",
       "subjectId": "pathology",
       "subjectTitle": "Pathology",
       "branch": null,
@@ -2523,7 +2523,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-cvs-pathology-cvs-2-dr-nafessa-pptx-e8ec4c60",
-      "title": "CVS 2 Dr Nafessa.pptx",
+      "title": "CVS 2 Dr Nafessa",
       "subjectId": "pathology",
       "subjectTitle": "Pathology",
       "branch": null,
@@ -3623,7 +3623,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-physiology-central-chemoreceptors-pptx-cd89da5f",
-      "title": "central chemoreceptors.pptx",
+      "title": "central chemoreceptors",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3663,7 +3663,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-physiology-control-of-respiration-pptx-92ae5980",
-      "title": "Control of respiration.pptx",
+      "title": "Control of respiration",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3723,7 +3723,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-physiology-dead-space-diffusion-of-gases-pptx-a55eda49",
-      "title": "dead space - diffusion of gases.pptx",
+      "title": "dead space - diffusion of gases",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3743,7 +3743,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-physiology-hypoxia-cyanosis-pptx-35f3fc81",
-      "title": "hypoxia cyanosis.pptx",
+      "title": "hypoxia cyanosis",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3803,7 +3803,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-physiology-mechanis-and-respiratory-pressures-1-ppt-afe8247c",
-      "title": "Mechanis and Respiratory pressures -1.ppt",
+      "title": "Mechanis and Respiratory pressures -1",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3823,7 +3823,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-physiology-non-chemical-regulation-pptx-7c2ca9d3",
-      "title": "non chemical regulation.pptx",
+      "title": "non chemical regulation",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3863,7 +3863,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-physiology-oxygen-transport-pptx-e79a2ae5",
-      "title": "Oxygen transport.pptx",
+      "title": "Oxygen transport",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -4063,7 +4063,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-cvs-physiology-cvs-1-cardiac-properties-pptx-9fd929a9",
-      "title": "CVS-1 cardiac properties.pptx",
+      "title": "CVS-1 cardiac properties",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -4103,7 +4103,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-cvs-physiology-cvs-3-cardiac-cycle-pptx-fa23800a",
-      "title": "CVS-3 cardiac cycle.pptx",
+      "title": "CVS-3 cardiac cycle",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -4163,7 +4163,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-cvs-physiology-cvs-4-cardiac-output-venous-return-pptx-0e03e3a5",
-      "title": "CVS-4 cardiac output venous return.pptx",
+      "title": "CVS-4 cardiac output venous return",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -4183,7 +4183,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-cvs-physiology-cvs-5-arterial-blood-pressure-pptx-7d14ce0a",
-      "title": "CVS-5 arterial blood pressure.pptx",
+      "title": "CVS-5 arterial blood pressure",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -4243,7 +4243,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-cvs-physiology-cvs-6-capillary-venous-circulations-pptx-72f44e3e",
-      "title": "CVS-6 capillary venous circulations.pptx",
+      "title": "CVS-6 capillary venous circulations",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -4263,7 +4263,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-physiology-surfactant-compliance-work-of-breathing-ppt-4b7b1bc8",
-      "title": "Surfactant, Compliance work of breathing.ppt",
+      "title": "Surfactant, Compliance work of breathing",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -4283,7 +4283,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-cvs-physiology-cvs-7-pulmonary-coronary-circulations-circulatory-shock-pptx-20e79f99",
-      "title": "CVS-7 pulmonary, coronary circulations circulatory shock.pptx",
+      "title": "CVS-7 pulmonary, coronary circulations circulatory shock",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -4303,7 +4303,7 @@ window.libraryCatalog = {
     },
     {
       "id": "201-res-physiology-ventilation-perfusion-ratio-pptx-a5f31c5d",
-      "title": "ventilation perfusion ratio.pptx",
+      "title": "ventilation perfusion ratio",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,

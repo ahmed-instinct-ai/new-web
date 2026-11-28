@@ -243,7 +243,7 @@ window.libraryCatalog = {
     },
     {
       "id": "302-lmt-source-37fb96ddd2",
-      "title": "L12 PPT - Analgesics & Antipyretics.pptx",
+      "title": "L12 PPT - Analgesics & Antipyretics",
       "subjectId": "course-materials",
       "subjectTitle": "Course Materials",
       "branch": null,
@@ -383,7 +383,7 @@ window.libraryCatalog = {
     },
     {
       "id": "302-lmt-source-2fc8edc485",
-      "title": "L15 PPT - Physical injuries ",
+      "title": "L15 PPT - Physical injuries",
       "subjectId": "course-materials",
       "subjectTitle": "Course Materials",
       "branch": null,
@@ -803,7 +803,7 @@ window.libraryCatalog = {
     },
     {
       "id": "302-lmt-source-def0e1669e",
-      "title": "L7 PPT - Plant poisioning.pptx",
+      "title": "L7 PPT - Plant poisioning",
       "subjectId": "course-materials",
       "subjectTitle": "Course Materials",
       "branch": null,

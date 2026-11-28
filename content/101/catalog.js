@@ -43,7 +43,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-fhb101-anatomy-2-fhb-101-anatomy-lec-2-2025-5cccd76d",
-      "title": "2\\. FHB 101 Anatomy LEC 2 2025",
+      "title": "2. FHB 101 Anatomy LEC 2 2025",
       "subjectId": "anatomy",
       "subjectTitle": "Anatomy",
       "branch": null,
@@ -303,7 +303,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-1-anatomy-drive-1n29b8xjkkp5vd3iwxhu3fo5muyu8zpbq",
-      "title": "14\\\\. Post. compartement - forearm",
+      "title": "14. Post. compartement - forearm",
       "subjectId": "anatomy",
       "subjectTitle": "Anatomy",
       "branch": null,
@@ -543,7 +543,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-1-anatomy-drive-1q3ah8in4xyncgszgeosvqwbkavvjzux4",
-      "title": "2\\\\. Pectoral region",
+      "title": "2. Pectoral region",
       "subjectId": "anatomy",
       "subjectTitle": "Anatomy",
       "branch": null,
@@ -583,7 +583,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-1-anatomy-drive-1dkxmgxx2tish77ykvcya96nkcyqvowcg",
-      "title": "3\\\\. Axilla & Brachial plexus",
+      "title": "3. Axilla & Brachial plexus",
       "subjectId": "anatomy",
       "subjectTitle": "Anatomy",
       "branch": null,
@@ -623,7 +623,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-1-anatomy-drive-1efpi7b4qvzgwcrjswakakh1r56wspueu",
-      "title": "4\\\\. Shoulder region and back muscles",
+      "title": "4. Shoulder region and back muscles",
       "subjectId": "anatomy",
       "subjectTitle": "Anatomy",
       "branch": null,
@@ -683,7 +683,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
-      "title": "5\\\\. Axilla, Axillary artery, vein, lymph",
+      "title": "5. Axilla, Axillary artery, vein, lymph",
       "subjectId": "anatomy",
       "subjectTitle": "Anatomy",
       "branch": null,
@@ -883,7 +883,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-1-anatomy-drive-1ze6cc0hgs0a4k4prucx4mvtz1hfx5l-n",
-      "title": "9\\\\_BACK\\\\_OF\\\\_THE\\\\_FOREARM\\\\_Anatomical\\\\_snuff\\\\_box\\\\_Extensor\\\\_retenaculum",
+      "title": "9_BACK_OF_THE_FOREARM_Anatomical_snuff_box_Extensor_retenaculum",
       "subjectId": "anatomy",
       "subjectTitle": "Anatomy",
       "branch": null,
@@ -1403,7 +1403,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-bio101-carbohydrates-of-physiological-significance-a07071803f",
-      "title": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference].pdf",
+      "title": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
       "subjectId": "biochemistry",
       "subjectTitle": "Biochemistry",
       "branch": null,
@@ -2083,7 +2083,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-fhb101-histology-8-epithelium-i-simple-epithelium-2d50d792",
-      "title": "8- Epithelium I\\\\_Simple epithelium",
+      "title": "8- Epithelium I_Simple epithelium",
       "subjectId": "histology",
       "subjectTitle": "Histology",
       "branch": null,
@@ -2103,7 +2103,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-fhb101-histology-9-epithelium-ii-sitratified-special-epithelium-24-7da9b832",
-      "title": "9-Epithelium II\\\\_Sitratified & special epithelium 24",
+      "title": "9-Epithelium II_Sitratified & special epithelium 24",
       "subjectId": "histology",
       "subjectTitle": "Histology",
       "branch": null,
@@ -2823,7 +2823,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1nhkuimulgcbg9xywj163ohacpociq75p",
-      "title": "1\\\\. ANS Lec 1 PDF",
+      "title": "1. ANS Lec 1 PDF",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -2843,7 +2843,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1u3kntbps-6sxpic2wyqaklpa9cf3w3wm",
-      "title": "1\\\\. ANS Lec 1 PowerPoint",
+      "title": "1. ANS Lec 1 PowerPoint",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -2883,7 +2883,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-fhb101-physiology-2-blood-ae5af8f7",
-      "title": "2\\. Blood",
+      "title": "2. Blood",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -2903,7 +2903,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k",
-      "title": "1\\\\. Physiology Autonomic",
+      "title": "1. Physiology Autonomic",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -2963,7 +2963,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm",
-      "title": "2\\\\. ANS Lec 2 PDF",
+      "title": "2. ANS Lec 2 PDF",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -2983,7 +2983,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-fhb101-physiology-3-hemoglobin-d6015f3e",
-      "title": "3\\. Hemoglobin",
+      "title": "3. Hemoglobin",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3023,7 +3023,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1on2tdfgs8b2vzfupfk-swcghjrrki2yd",
-      "title": "2\\\\. ANS Lec 2 PowerPoint",
+      "title": "2. ANS Lec 2 PowerPoint",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3043,7 +3043,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-fhb101-physiology-4-erythrocytes-0b6a535b",
-      "title": "4\\. Erythrocytes",
+      "title": "4. Erythrocytes",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3063,7 +3063,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1zm4iiujkpbhvwifvxjqoxfk7ziq-lrir",
-      "title": "2\\\\_Physiology\\\\_TRANSPORT\\\\_OF\\\\_MATERIALS\\\\_ACROSS\\\\_THE\\\\_CELL\\\\_MEMBRANE",
+      "title": "2_Physiology_TRANSPORT_OF_MATERIALS_ACROSS_THE_CELL_MEMBRANE",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3143,7 +3143,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e",
-      "title": "3\\\\. ANS 3 Lec 3 \\\\[PDF\\\\]",
+      "title": "3. ANS 3 Lec 3 [PDF]",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3163,7 +3163,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-fhb101-physiology-5-iron-191c52e3",
-      "title": "5\\. Iron",
+      "title": "5. Iron",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3183,7 +3183,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
-      "title": "3\\\\. ANS Lec 3 \\\\[PowerPoint\\\\]",
+      "title": "3. ANS Lec 3 [PowerPoint]",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3203,7 +3203,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1doajpvsnguu3ylpqv4rgujuofq7gmzcr",
-      "title": "3\\\\. Nerve",
+      "title": "3. Nerve",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3243,7 +3243,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1f5f4d-goxwyihtxg7ou4pidrd5piti",
-      "title": "3\\\\. Physiology NERVE",
+      "title": "3. Physiology NERVE",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3323,7 +3323,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa",
-      "title": "4\\\\. ANS Lec 4 \\\\[PDF\\\\]",
+      "title": "4. ANS Lec 4 [PDF]",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3383,7 +3383,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry",
-      "title": "4\\\\. ANS Lec 4 \\\\[PowerPoint\\\\]",
+      "title": "4. ANS Lec 4 [PowerPoint]",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3403,7 +3403,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-msk101-2-physiology-drive-1gzculpk1bfvtoohng6llg67tixbpkm-w",
-      "title": "4\\\\. Physiology SKELETAL MUSCLE",
+      "title": "4. Physiology SKELETAL MUSCLE",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
@@ -3783,7 +3783,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-psy101-psychology-2-developmental-psychology-4df4e502",
-      "title": "2\\. Developmental psychology",
+      "title": "2. Developmental psychology",
       "subjectId": "psychology",
       "subjectTitle": "Psychology",
       "branch": null,
@@ -3823,7 +3823,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-psy101-psychology-3-personality-e028521b",
-      "title": "3\\. Personality",
+      "title": "3. Personality",
       "subjectId": "psychology",
       "subjectTitle": "Psychology",
       "branch": null,
@@ -3843,7 +3843,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-psy101-psychology-4-learning-c9c004ae",
-      "title": "4\\. Learning",
+      "title": "4. Learning",
       "subjectId": "psychology",
       "subjectTitle": "Psychology",
       "branch": null,
@@ -3863,7 +3863,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-psy101-psychology-5-attention-and-perception-6548eab5",
-      "title": "5\\. Attention and perception",
+      "title": "5. Attention and perception",
       "subjectId": "psychology",
       "subjectTitle": "Psychology",
       "branch": null,
@@ -3883,7 +3883,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-psy101-psychology-6-aggression-and-violence-96a72757",
-      "title": "6\\. Aggression and violence",
+      "title": "6. Aggression and violence",
       "subjectId": "psychology",
       "subjectTitle": "Psychology",
       "branch": null,
@@ -3903,7 +3903,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-psy101-psychology-7-memory-8370c9ef",
-      "title": "7\\. Memory",
+      "title": "7. Memory",
       "subjectId": "psychology",
       "subjectTitle": "Psychology",
       "branch": null,
@@ -3923,7 +3923,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-psy101-psychology-8-intelligence-aa026c52",
-      "title": "8\\. Intelligence",
+      "title": "8. Intelligence",
       "subjectId": "psychology",
       "subjectTitle": "Psychology",
       "branch": null,
@@ -3943,7 +3943,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-psy101-psychology-9-stress-20e5ff6b",
-      "title": "9\\. Stress",
+      "title": "9. Stress",
       "subjectId": "psychology",
       "subjectTitle": "Psychology",
       "branch": null,
@@ -3963,7 +3963,7 @@ window.libraryCatalog = {
     },
     {
       "id": "101-psy101-psychology-10-thinking-d7c5822b",
-      "title": "10\\. Thinking",
+      "title": "10. Thinking",
       "subjectId": "psychology",
       "subjectTitle": "Psychology",
       "branch": null,

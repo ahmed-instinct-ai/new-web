@@ -170,7 +170,13 @@ async function openLecture() {
   }
 
   setNavigationSemester(semester);
-  const { lectures } = await loadCatalog(semester);
+  const { lectures, aliases } = await loadCatalog(semester);
+  const canonicalId = aliases?.[lectureId];
+  if (canonicalId) {
+    // Merged duplicate: the old ID keeps working and opens the kept lecture.
+    location.replace(`lecture.html?id=${encodeURIComponent(canonicalId)}`);
+    return;
+  }
   const lecture = lectures.find(entry => entry.id === lectureId);
   if (!lecture) {
     lectureStatus.textContent = "Lecture not found.";

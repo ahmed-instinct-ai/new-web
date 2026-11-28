@@ -942,6 +942,86 @@ window.libraryCatalog = {
       }
     },
     {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "cns-1",
+        "title": "CNS-1",
+        "order": 2
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-cns-1-anatomy-scalp-face-19220ebe",
+      "title": "Scalp & Face",
+      "order": 8,
+      "file": "301-cns-1-anatomy-scalp-face-19220ebe.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "cns-1",
+        "title": "CNS-1",
+        "order": 2
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-cns-1-anatomy-parotid-submandibular-glands-carotid-she-8868088a",
+      "title": "Parotid, Submandibular Glands, Carotid Sheath, ECA",
+      "order": 9,
+      "file": "301-cns-1-anatomy-parotid-submandibular-glands-carotid-she-8868088a.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "cns-1",
+        "title": "CNS-1",
+        "order": 2
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-cns-1-anatomy-maxillary-artery-mandibular-nerve-thyroi-f03cf24e",
+      "title": "Maxillary artery, Mandibular nerve, Thyroid Gland",
+      "order": 10,
+      "file": "301-cns-1-anatomy-maxillary-artery-mandibular-nerve-thyroi-f03cf24e.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "cns-1",
+        "title": "CNS-1",
+        "order": 2
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-cns-1-anatomy-maxillary-nerve-triangles-of-neck-tongue-61a3c366",
+      "title": "Maxillary nerve, Triangles of neck, Tongue, Cavernous Sinus",
+      "order": 11,
+      "file": "301-cns-1-anatomy-maxillary-nerve-triangles-of-neck-tongue-61a3c366.json",
+      "reviewStatus": "needs-review"
+    },
+    {
       "id": "301-rep-junqueira-histology-rep-3000b03e45",
       "title": "Junqueira Histology - REP",
       "subjectId": "histology",
@@ -2562,6 +2642,26 @@ window.libraryCatalog = {
       }
     },
     {
+      "subjectId": "pharmacology",
+      "subjectTitle": "Pharmacology",
+      "branch": null,
+      "module": {
+        "id": "cns-2",
+        "title": "CNS-2",
+        "order": 3
+      },
+      "subject": {
+        "id": "pharmacology",
+        "title": "Pharmacology",
+        "order": 3
+      },
+      "id": "301-cns-2-pharmacology-psychotropic-e2afd875",
+      "title": "Psychotropic",
+      "order": 11,
+      "file": "301-cns-2-pharmacology-psychotropic-e2afd875.json",
+      "reviewStatus": "needs-review"
+    },
+    {
       "id": "301-urs-physiology-midterm-01-introduction-to-renal-physiology",
       "title": "L1 · Introduction to Renal Physiology",
       "subjectId": "physiology",
@@ -2920,6 +3020,146 @@ window.libraryCatalog = {
         "title": "Physiology",
         "order": 2
       }
+    },
+    {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "urs",
+        "title": "URS",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-urs-anatomy-kidneys-with-notes-db4534cc",
+      "title": "Kidneys (With Notes)",
+      "order": 1,
+      "file": "301-urs-anatomy-kidneys-with-notes-db4534cc.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "urs",
+        "title": "URS",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-urs-anatomy-kidneys-embryology-50065deb",
+      "title": "Kidneys + Embryology",
+      "order": 2,
+      "file": "301-urs-anatomy-kidneys-embryology-50065deb.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "urs",
+        "title": "URS",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-urs-anatomy-posterior-abdominal-wall-7f4b6a46",
+      "title": "Posterior abdominal wall",
+      "order": 3,
+      "file": "301-urs-anatomy-posterior-abdominal-wall-7f4b6a46.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "urs",
+        "title": "URS",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-urs-anatomy-urinary-bladder-ea5e7dd5",
+      "title": "Urinary Bladder",
+      "order": 4,
+      "file": "301-urs-anatomy-urinary-bladder-ea5e7dd5.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "urs",
+        "title": "URS",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-urs-anatomy-urethra-d9269918",
+      "title": "Urethra",
+      "order": 5,
+      "file": "301-urs-anatomy-urethra-d9269918.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "module": {
+        "id": "urs",
+        "title": "URS",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      },
+      "id": "301-urs-anatomy-abdominal-aorta-ivc-af276642",
+      "title": "Abdominal Aorta & IVC",
+      "order": 6,
+      "file": "301-urs-anatomy-abdominal-aorta-ivc-af276642.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "subjectId": "parasitology",
+      "subjectTitle": "Parasitology",
+      "branch": null,
+      "module": {
+        "id": "urs",
+        "title": "URS",
+        "order": 1
+      },
+      "subject": {
+        "id": "parasitology",
+        "title": "Parasitology",
+        "order": 6
+      },
+      "id": "301-urs-parasitology-diagnosis-of-parasitic-infection-in-urin-bf4064ba",
+      "title": "Diagnosis of Parasitic Infection in Urine",
+      "order": 1,
+      "file": "301-urs-parasitology-diagnosis-of-parasitic-infection-in-urin-bf4064ba.json",
+      "reviewStatus": "needs-review"
     },
     {
       "id": "301-rep-physiology-mammary-glands",

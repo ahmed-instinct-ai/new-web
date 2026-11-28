@@ -3082,26 +3082,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "202-end-202-pathology-l1-goiter-midterm-7914afd4",
-      "title": "L1 - Goiter [Midterm]",
-      "subjectId": "pathology",
-      "subjectTitle": "Pathology",
-      "branch": null,
-      "order": 179,
-      "file": "202-end-202-pathology-l1-goiter-midterm-7914afd4.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "end-202",
-        "title": "END 202",
-        "order": 2
-      },
-      "subject": {
-        "id": "pathology",
-        "title": "Pathology",
-        "order": 7
-      }
-    },
-    {
       "id": "202-end-202-pathology-l2-neoplasms-of-thyroid-final-a4851548",
       "title": "L2 - Neoplasms of Thyroid [Final]",
       "subjectId": "pathology",
@@ -4400,6 +4380,29 @@ window.libraryCatalog = {
         "title": "Research Methods",
         "order": 8
       }
+    },
+    {
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "module": {
+        "id": "end-202",
+        "title": "END 202",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 2
+      },
+      "id": "202-end-202-physiology-lec-5-physio-end-notes-913ba67e",
+      "title": "Endocrine Physiology Lec 5 - Thyroid disorders (notes)",
+      "order": 1,
+      "file": "202-end-202-physiology-lec-5-physio-end-notes-913ba67e.json",
+      "reviewStatus": "needs-review"
     }
-  ]
+  ],
+  "aliases": {
+    "202-end-202-pathology-l1-goiter-midterm-7914afd4": "202-end-202-pathology-l1-goiter-midterm-4a8ed75a"
+  }
 };
