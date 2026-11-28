@@ -422,3 +422,93 @@ main {
     margin-inline: auto;
     padding: 16px 16px 72px;
 }
+
+/* Study format blocks */
+#lecture-content h2 {
+    margin: 28px 0 8px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #333;
+    font-size: 1.25rem;
+}
+
+#lecture-content h3 {
+    margin: 20px 0 6px;
+    color: #a9ceff;
+    font-size: 1.05rem;
+}
+
+#lecture-content li {
+    margin: 3px 0;
+}
+
+#lecture-content li > ul {
+    margin-top: 4px;
+}
+
+.lecture-callout {
+    margin: 16px 0;
+    padding: 10px 14px;
+    border: 1px solid #444;
+    border-left: 4px solid #a9ceff;
+    border-radius: 10px;
+    background-color: #1c1c1e;
+}
+
+#lecture-content .lecture-callout h2 {
+    margin: 0 0 6px;
+    padding: 0;
+    border: 0;
+    font-size: 1rem;
+}
+
+.lecture-callout p,
+.lecture-callout ul {
+    margin: 4px 0;
+}
+
+.lecture-callout-note {
+    border-left-color: #e0b84a;
+}
+
+.lecture-list-columns {
+    columns: 2 220px;
+    column-gap: 24px;
+}
+
+.lecture-details {
+    margin: 24px 0;
+    color: #aaa;
+}
+
+.lecture-details summary {
+    cursor: pointer;
+}
+
+.lecture-table th {
+    background-color: #1c1c1e;
+}
+
+#lecture-content figure {
+    max-width: 420px;
+    margin: 18px auto;
+    text-align: center;
+}
+
+#lecture-content figure img {
+    margin-inline: auto;
+    border-radius: 8px;
+    background-color: white;
+}
+
+#lecture-content figcaption {
+    margin-top: 6px;
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+.lecture-credit {
+    display: block;
+    color: #888;
+    font-size: 0.75rem;
+}
+.lecture-credit a { color: #a9ceff; }

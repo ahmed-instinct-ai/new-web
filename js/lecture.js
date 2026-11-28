@@ -92,8 +92,15 @@ function renderBlock(block) {
     }
     case "list": {
       const list = document.createElement(block.ordered ? "ol" : "ul");
+      if (block.layout === "columns") list.className = "lecture-list-columns";
       for (const [index, text] of block.items.entries()) {
         const item = createTextElement("li", text);
+        const nested = block.nested?.[index];
+        if (nested?.length) {
+          const sublist = document.createElement("ul");
+          for (const subText of nested) sublist.append(createTextElement("li", subText));
+          item.append(sublist);
+        }
         const number = block.itemNumbers?.[index];
         if (block.ordered && Number.isInteger(number)) {
           item.value = number;
@@ -104,6 +111,25 @@ function renderBlock(block) {
     }
     case "table":
       return renderTable(block);
+    case "callout": {
+      const box = document.createElement("aside");
+      box.className = `lecture-callout lecture-callout-${block.variant || "key"}`;
+      if (block.title) box.append(createTextElement("h2", block.title));
+      if (block.text) box.append(createTextElement("p", block.text));
+      if (block.items) {
+        const list = document.createElement("ul");
+        for (const text of block.items) list.append(createTextElement("li", text));
+        box.append(list);
+      }
+      return box;
+    }
+    case "details": {
+      const details = document.createElement("details");
+      details.className = "lecture-details";
+      details.append(createTextElement("summary", block.summary));
+      details.append(createTextElement("p", block.text));
+      return details;
+    }
     case "figure": {
       const figure = document.createElement("figure");
       const image = document.createElement("img");
@@ -123,6 +149,22 @@ function renderBlock(block) {
         figure.append(image);
       }
       if (block.caption) figure.append(createTextElement("figcaption", block.caption));
+      if (block.credit) {
+        const credit = document.createElement("small");
+        credit.className = "lecture-credit";
+        credit.append("Image: ");
+        if (block.creditUrl) {
+          const link = document.createElement("a");
+          link.href = block.creditUrl;
+          link.target = "_blank";
+          link.rel = "noopener";
+          link.textContent = block.credit;
+          credit.append(link);
+        } else {
+          credit.append(block.credit);
+        }
+        figure.append(credit);
+      }
       return figure;
     }
   }
