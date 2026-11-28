@@ -246,7 +246,10 @@ window.practiceQuestions = [
   {
     "id": "must101_efa527d0817c3f6208f1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -286,7 +289,10 @@ window.practiceQuestions = [
   {
     "id": "must101_e2de88f4d9533554a424",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -333,7 +339,10 @@ window.practiceQuestions = [
   {
     "id": "must101_aff6c7a68bbaaf482877",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -388,7 +397,10 @@ window.practiceQuestions = [
   {
     "id": "must101_aa6351e48eec99eba5dc",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -435,7 +447,10 @@ window.practiceQuestions = [
   {
     "id": "must101_08356f2832264c4eacf1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -490,7 +505,10 @@ window.practiceQuestions = [
   {
     "id": "must101_dffe431c8a45dc186215",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -530,7 +548,10 @@ window.practiceQuestions = [
   {
     "id": "must101_770e8c30fa686863e1c0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -577,7 +598,10 @@ window.practiceQuestions = [
   {
     "id": "must101_55e955bba4836852ae04",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -617,7 +641,10 @@ window.practiceQuestions = [
   {
     "id": "must101_b71b8fad61350b9334f2",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -664,7 +691,10 @@ window.practiceQuestions = [
   {
     "id": "must101_0e3b87ebbaa0d68be538",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -704,7 +734,10 @@ window.practiceQuestions = [
   {
     "id": "must101_6bc87cea8bfe7e254a6a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -744,7 +777,10 @@ window.practiceQuestions = [
   {
     "id": "must101_a9b9d4f43c84631ae52b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -784,7 +820,11 @@ window.practiceQuestions = [
   {
     "id": "must101_60c2475fa0dc7dd61195",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -826,7 +866,10 @@ window.practiceQuestions = [
   {
     "id": "must101_f12778f09ca3137dc958",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -866,7 +909,11 @@ window.practiceQuestions = [
   {
     "id": "must101_c8dd3aa3d0132f1de754",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -908,7 +955,10 @@ window.practiceQuestions = [
   {
     "id": "must101_c9a2c5fdd880141e6015",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -948,7 +998,11 @@ window.practiceQuestions = [
   {
     "id": "must101_01dfe3adc254fddcae93",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -990,7 +1044,11 @@ window.practiceQuestions = [
   {
     "id": "must101_5c2c5dbd57e96c78fc64",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1032,7 +1090,11 @@ window.practiceQuestions = [
   {
     "id": "must101_9e461d7818e8673682b9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1074,7 +1136,10 @@ window.practiceQuestions = [
   {
     "id": "must101_509e8a383108a3707815",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -1114,7 +1179,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2bd44bfe3683293c1e6f",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -1154,7 +1222,10 @@ window.practiceQuestions = [
   {
     "id": "must101_5211e0637b0a9cd1f79a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -1194,7 +1265,11 @@ window.practiceQuestions = [
   {
     "id": "must101_cb072414c0294dbbbf63",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1236,7 +1311,10 @@ window.practiceQuestions = [
   {
     "id": "must101_65e4802b6218651fc82a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -1276,7 +1354,10 @@ window.practiceQuestions = [
   {
     "id": "must101_1eb22ca6472a311d4cd6",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -1316,7 +1397,10 @@ window.practiceQuestions = [
   {
     "id": "must101_62d9854c2326e4ca4581",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -1356,7 +1440,11 @@ window.practiceQuestions = [
   {
     "id": "must101_aff830f22343e441db17",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1398,7 +1486,11 @@ window.practiceQuestions = [
   {
     "id": "must101_1a77c0fc2234315eb9a2",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1440,7 +1532,11 @@ window.practiceQuestions = [
   {
     "id": "must101_b015465b03246a527b54",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1482,7 +1578,11 @@ window.practiceQuestions = [
   {
     "id": "must101_43457a4a0cb9539ddc6b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1524,7 +1624,11 @@ window.practiceQuestions = [
   {
     "id": "must101_6b72f12790b472ab2a64",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1566,7 +1670,11 @@ window.practiceQuestions = [
   {
     "id": "must101_5d93a57cfce0739ae958",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1608,7 +1716,11 @@ window.practiceQuestions = [
   {
     "id": "must101_3510fe11190b71d0b91c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1650,7 +1762,11 @@ window.practiceQuestions = [
   {
     "id": "must101_74553af58b7bf0cedf43",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1692,7 +1808,11 @@ window.practiceQuestions = [
   {
     "id": "must101_406d1c64bd444074709d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1734,7 +1854,11 @@ window.practiceQuestions = [
   {
     "id": "must101_6d82ee97f3747408597a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1776,7 +1900,11 @@ window.practiceQuestions = [
   {
     "id": "must101_386d0abf4cb7d30fa243",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1818,7 +1946,11 @@ window.practiceQuestions = [
   {
     "id": "must101_c12e54f17a2756508060",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1860,7 +1992,11 @@ window.practiceQuestions = [
   {
     "id": "must101_ad7a2811e41553a77b64",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1902,7 +2038,11 @@ window.practiceQuestions = [
   {
     "id": "must101_27bfe960ec8ff78950f9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1944,7 +2084,11 @@ window.practiceQuestions = [
   {
     "id": "must101_db85d1d20cf3ed82bbd4",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -1986,7 +2130,11 @@ window.practiceQuestions = [
   {
     "id": "must101_b952f647273d0f39c091",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2028,7 +2176,11 @@ window.practiceQuestions = [
   {
     "id": "must101_5b5e1845fad1335a2429",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2070,7 +2222,11 @@ window.practiceQuestions = [
   {
     "id": "must101_0a8bb87d1a0a45924776",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2112,7 +2268,11 @@ window.practiceQuestions = [
   {
     "id": "must101_8f3f2cfc9108b290152c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2154,7 +2314,11 @@ window.practiceQuestions = [
   {
     "id": "must101_45e2fde3ae6d2eb33d33",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2196,7 +2360,11 @@ window.practiceQuestions = [
   {
     "id": "must101_58f78053b97ac7eb2649",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2238,7 +2406,11 @@ window.practiceQuestions = [
   {
     "id": "must101_064f43d87392cde96761",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2280,7 +2452,11 @@ window.practiceQuestions = [
   {
     "id": "must101_140c88e3f06e85ff3217",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2322,7 +2498,11 @@ window.practiceQuestions = [
   {
     "id": "must101_21e31747be7129902134",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2364,7 +2544,11 @@ window.practiceQuestions = [
   {
     "id": "must101_b0b179b0aba9a4f23594",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2406,7 +2590,11 @@ window.practiceQuestions = [
   {
     "id": "must101_fc6699af62b937551fb9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2448,7 +2636,11 @@ window.practiceQuestions = [
   {
     "id": "must101_9cb353deafd6f999aefa",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2490,7 +2682,11 @@ window.practiceQuestions = [
   {
     "id": "must101_02a15462cdabc75a320b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2532,7 +2728,11 @@ window.practiceQuestions = [
   {
     "id": "must101_749a1d9503b8a9ac14c4",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2574,7 +2774,11 @@ window.practiceQuestions = [
   {
     "id": "must101_85115efa8221b7a9f6c0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2616,7 +2820,11 @@ window.practiceQuestions = [
   {
     "id": "must101_81eedd72aac03e9fce3a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2658,7 +2866,11 @@ window.practiceQuestions = [
   {
     "id": "must101_e61cb788df098997b460",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2700,7 +2912,11 @@ window.practiceQuestions = [
   {
     "id": "must101_f183376e9fa5fcb85bc8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2742,7 +2958,11 @@ window.practiceQuestions = [
   {
     "id": "must101_38d8a95257494ffecd02",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2784,7 +3004,11 @@ window.practiceQuestions = [
   {
     "id": "must101_26a6a885d99b25263851",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2826,7 +3050,11 @@ window.practiceQuestions = [
   {
     "id": "must101_7503f186d6e5d95357f3",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2868,7 +3096,11 @@ window.practiceQuestions = [
   {
     "id": "must101_75acca58ca5658f0fe78",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2910,7 +3142,11 @@ window.practiceQuestions = [
   {
     "id": "must101_93c8a3ed21be5759ccb3",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2952,7 +3188,11 @@ window.practiceQuestions = [
   {
     "id": "must101_e2dea9acb68bffdcf92c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -2994,7 +3234,11 @@ window.practiceQuestions = [
   {
     "id": "must101_f300096d4c398077ee95",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3036,7 +3280,11 @@ window.practiceQuestions = [
   {
     "id": "must101_1f98e469ba2b3a4dbee4",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3078,7 +3326,11 @@ window.practiceQuestions = [
   {
     "id": "must101_b2ebf8bbcceeb9ed0a47",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3120,7 +3372,11 @@ window.practiceQuestions = [
   {
     "id": "must101_0666e45dd2cbf5954eda",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3162,7 +3418,11 @@ window.practiceQuestions = [
   {
     "id": "must101_ab66934801e81eba9353",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3204,7 +3464,11 @@ window.practiceQuestions = [
   {
     "id": "must101_a00ad3b1aced943daa7c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3246,7 +3510,11 @@ window.practiceQuestions = [
   {
     "id": "must101_c7278f716ce376829361",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3288,7 +3556,11 @@ window.practiceQuestions = [
   {
     "id": "must101_415d54cfc2d4c6f56889",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3330,7 +3602,11 @@ window.practiceQuestions = [
   {
     "id": "must101_e7ef0e0670b1e6ba307e",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3372,7 +3648,11 @@ window.practiceQuestions = [
   {
     "id": "must101_aa9c716c2fc8c1890b7f",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3414,7 +3694,11 @@ window.practiceQuestions = [
   {
     "id": "must101_8dbc71da0ca1f06be89b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3456,7 +3740,11 @@ window.practiceQuestions = [
   {
     "id": "must101_5715f588ca988f2faf52",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3498,7 +3786,11 @@ window.practiceQuestions = [
   {
     "id": "must101_5ee7633360c6ba45cf99",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3540,7 +3832,11 @@ window.practiceQuestions = [
   {
     "id": "must101_b23347929497941934f1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3582,7 +3878,11 @@ window.practiceQuestions = [
   {
     "id": "must101_57e9d751d6390416792f",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3624,7 +3924,11 @@ window.practiceQuestions = [
   {
     "id": "must101_0b6dc8e04dc1ef1c7932",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3666,7 +3970,11 @@ window.practiceQuestions = [
   {
     "id": "must101_9a190bede1d08517d7a6",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3708,7 +4016,11 @@ window.practiceQuestions = [
   {
     "id": "must101_7107da5ba4a3c8b31f45",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3750,7 +4062,11 @@ window.practiceQuestions = [
   {
     "id": "must101_98891ef9020a4f9e72f8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3792,7 +4108,11 @@ window.practiceQuestions = [
   {
     "id": "must101_b7f19998dedfb1a23218",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3834,7 +4154,11 @@ window.practiceQuestions = [
   {
     "id": "must101_1c93357ee78aa8455962",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3876,7 +4200,11 @@ window.practiceQuestions = [
   {
     "id": "must101_329c51bc8e8f439b467c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3918,7 +4246,11 @@ window.practiceQuestions = [
   {
     "id": "must101_1164bb6db5dd4d07f656",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -3960,7 +4292,11 @@ window.practiceQuestions = [
   {
     "id": "must101_75d4ac68a79e15a98ba3",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4002,7 +4338,11 @@ window.practiceQuestions = [
   {
     "id": "must101_7e0767272d467e281e3b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4044,7 +4384,11 @@ window.practiceQuestions = [
   {
     "id": "must101_59dbf05d3e9878546875",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4086,7 +4430,11 @@ window.practiceQuestions = [
   {
     "id": "must101_5c26f60bc30e4678e4ce",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4128,7 +4476,11 @@ window.practiceQuestions = [
   {
     "id": "must101_e76d04db8452bf595df2",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4170,7 +4522,11 @@ window.practiceQuestions = [
   {
     "id": "must101_ddc70ee7c79071a5a62e",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4212,7 +4568,11 @@ window.practiceQuestions = [
   {
     "id": "must101_32adba4d76c916dbd67c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4254,7 +4614,11 @@ window.practiceQuestions = [
   {
     "id": "must101_6f16bddbe1cd2a5ec9f6",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4296,7 +4660,11 @@ window.practiceQuestions = [
   {
     "id": "must101_dfc07c7258b3f7758f55",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4338,7 +4706,11 @@ window.practiceQuestions = [
   {
     "id": "must101_34c08bed05cbd4d6a06c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4380,7 +4752,11 @@ window.practiceQuestions = [
   {
     "id": "must101_7ecc01b06eb65ebb7115",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4422,7 +4798,11 @@ window.practiceQuestions = [
   {
     "id": "must101_ddb00e33f0a0eaaa9e04",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4464,7 +4844,11 @@ window.practiceQuestions = [
   {
     "id": "must101_51eaecdc69a4eb1e3f17",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4506,7 +4890,11 @@ window.practiceQuestions = [
   {
     "id": "must101_19436e6dd023d5cc45de",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4548,7 +4936,11 @@ window.practiceQuestions = [
   {
     "id": "must101_11eb0c0585993e974dc1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4590,7 +4982,11 @@ window.practiceQuestions = [
   {
     "id": "must101_2c37b41b2d2fa5e829af",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4632,7 +5028,11 @@ window.practiceQuestions = [
   {
     "id": "must101_9455360f0f4675824a44",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4674,7 +5074,11 @@ window.practiceQuestions = [
   {
     "id": "must101_a7268854ee88b5edb97e",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4716,7 +5120,11 @@ window.practiceQuestions = [
   {
     "id": "must101_3adbb4c3df8a885faaf9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4758,7 +5166,10 @@ window.practiceQuestions = [
   {
     "id": "must101_5d7d18bcd16154d4337f",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -4806,7 +5217,10 @@ window.practiceQuestions = [
   {
     "id": "must101_ca381f3ad817c42bb16d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -4846,7 +5260,10 @@ window.practiceQuestions = [
   {
     "id": "must101_493c3e0d8ec18fbb8584",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -4888,7 +5305,11 @@ window.practiceQuestions = [
   {
     "id": "must101_b064074bc6304c3c69ab",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4922,7 +5343,11 @@ window.practiceQuestions = [
   {
     "id": "must101_36ba09d27a0d01dc9234",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4956,7 +5381,11 @@ window.practiceQuestions = [
   {
     "id": "must101_07a92118da1818f9d446",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -4990,7 +5419,11 @@ window.practiceQuestions = [
   {
     "id": "must101_91c6db63476782f5bb06",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5024,7 +5457,11 @@ window.practiceQuestions = [
   {
     "id": "must101_278969820689683a0e76",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5058,7 +5495,11 @@ window.practiceQuestions = [
   {
     "id": "must101_0c6e08dc232de4186463",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5092,7 +5533,11 @@ window.practiceQuestions = [
   {
     "id": "must101_dfbbc14a5c64246b6db4",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5126,7 +5571,11 @@ window.practiceQuestions = [
   {
     "id": "must101_27b2807d12b512b8d183",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5160,7 +5609,11 @@ window.practiceQuestions = [
   {
     "id": "must101_538f9d59ebef75601a11",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5194,7 +5647,11 @@ window.practiceQuestions = [
   {
     "id": "must101_88363bd0252bbc504016",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5228,7 +5685,11 @@ window.practiceQuestions = [
   {
     "id": "must101_e515db78f99e7378fd70",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5262,7 +5723,11 @@ window.practiceQuestions = [
   {
     "id": "must101_341248161cfbdda0d4d0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5296,7 +5761,11 @@ window.practiceQuestions = [
   {
     "id": "must101_c9b475abe29dc158ca4d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5330,7 +5799,11 @@ window.practiceQuestions = [
   {
     "id": "must101_6d38c272f96b9012de33",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5364,7 +5837,11 @@ window.practiceQuestions = [
   {
     "id": "must101_449e7cd9492da7672ca5",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5398,7 +5875,11 @@ window.practiceQuestions = [
   {
     "id": "must101_774cc63cfcb773cc908b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5432,7 +5913,11 @@ window.practiceQuestions = [
   {
     "id": "must101_3a81f61d90623d04ea7a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5466,7 +5951,11 @@ window.practiceQuestions = [
   {
     "id": "must101_4c16c4237279ed1e2050",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5500,7 +5989,11 @@ window.practiceQuestions = [
   {
     "id": "must101_14a414a3a7680a224a28",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5534,7 +6027,11 @@ window.practiceQuestions = [
   {
     "id": "must101_9040508ae83ab2dd81a5",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5568,7 +6065,11 @@ window.practiceQuestions = [
   {
     "id": "must101_bc4dd420afafc8f28c7b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5610,7 +6111,11 @@ window.practiceQuestions = [
   {
     "id": "must101_c2d8980f5db9b2f004ad",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5652,7 +6157,11 @@ window.practiceQuestions = [
   {
     "id": "must101_2d2ea5cb700f832fe601",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5694,7 +6203,11 @@ window.practiceQuestions = [
   {
     "id": "must101_b3310f4f959f23bf05c8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5736,7 +6249,11 @@ window.practiceQuestions = [
   {
     "id": "must101_cf6a9c8feed61439f9ca",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5778,7 +6295,11 @@ window.practiceQuestions = [
   {
     "id": "must101_53e9f3eba46b0e10aaeb",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5820,7 +6341,11 @@ window.practiceQuestions = [
   {
     "id": "must101_9ff54ee1869c2f5cb0a9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5862,7 +6387,11 @@ window.practiceQuestions = [
   {
     "id": "must101_528f73a31e6fd6fa170c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5904,7 +6433,11 @@ window.practiceQuestions = [
   {
     "id": "must101_946f0d0e4ff205c4adfe",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5946,7 +6479,11 @@ window.practiceQuestions = [
   {
     "id": "must101_843d2e8cc3a70ce842b2",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -5988,7 +6525,11 @@ window.practiceQuestions = [
   {
     "id": "must101_da3b44e6b65d4d510b04",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -6030,7 +6571,11 @@ window.practiceQuestions = [
   {
     "id": "must101_860803a189462bd71152",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -6072,7 +6617,11 @@ window.practiceQuestions = [
   {
     "id": "must101_a7e8824d9fc3e7446cef",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -6114,7 +6663,11 @@ window.practiceQuestions = [
   {
     "id": "must101_2e668c8db39c24326323",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -6156,7 +6709,11 @@ window.practiceQuestions = [
   {
     "id": "must101_5161f46838431bce1349",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -6198,7 +6755,10 @@ window.practiceQuestions = [
   {
     "id": "must101_85c79d73bd458fa3ac75",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -6238,7 +6798,10 @@ window.practiceQuestions = [
   {
     "id": "must101_30f853a1199844f611dd",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -6278,7 +6841,10 @@ window.practiceQuestions = [
   {
     "id": "must101_c83e3cc517f8dd5a002f",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -6318,7 +6884,10 @@ window.practiceQuestions = [
   {
     "id": "must101_f135e47b301fe9cbfcd8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -6358,7 +6927,10 @@ window.practiceQuestions = [
   {
     "id": "must101_548aaf284637d8d6517c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -6398,7 +6970,10 @@ window.practiceQuestions = [
   {
     "id": "must101_3e1743c446d8d704b776",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -6438,7 +7013,10 @@ window.practiceQuestions = [
   {
     "id": "must101_5341987ab6bc2c8b3952",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -6478,7 +7056,10 @@ window.practiceQuestions = [
   {
     "id": "must101_7a08320361acdee70d17",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6520,7 +7101,10 @@ window.practiceQuestions = [
   {
     "id": "must101_a6310e0a2a717c5e0a29",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6562,7 +7146,10 @@ window.practiceQuestions = [
   {
     "id": "must101_71bf136a89424bdf3dd8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6604,7 +7191,10 @@ window.practiceQuestions = [
   {
     "id": "must101_5f45b71684d1380f23a5",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6646,7 +7236,10 @@ window.practiceQuestions = [
   {
     "id": "must101_d03c05a6680b32b32dcf",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6688,7 +7281,10 @@ window.practiceQuestions = [
   {
     "id": "must101_7fe0eb26fda3eeab4e82",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6730,7 +7326,10 @@ window.practiceQuestions = [
   {
     "id": "must101_b13a3366f16e7956131f",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6772,7 +7371,10 @@ window.practiceQuestions = [
   {
     "id": "must101_fb3f1c39d5bff4fc1b4d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6814,7 +7416,10 @@ window.practiceQuestions = [
   {
     "id": "must101_30d7861ef1ec7f29db6a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6856,7 +7461,10 @@ window.practiceQuestions = [
   {
     "id": "must101_d92fcd323723015dc311",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6898,7 +7506,10 @@ window.practiceQuestions = [
   {
     "id": "must101_5478d558eaedebd9a1d7",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6940,7 +7551,10 @@ window.practiceQuestions = [
   {
     "id": "must101_da8bac11f9dbd5597b59",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -6982,7 +7596,10 @@ window.practiceQuestions = [
   {
     "id": "must101_f60d4082cfe3cbfb2454",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7024,7 +7641,10 @@ window.practiceQuestions = [
   {
     "id": "must101_a192e78b145a434dc025",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7066,7 +7686,10 @@ window.practiceQuestions = [
   {
     "id": "must101_b7c3e6918de29082a5ca",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7108,7 +7731,10 @@ window.practiceQuestions = [
   {
     "id": "must101_8ab94be41f9a79e176fc",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7150,7 +7776,10 @@ window.practiceQuestions = [
   {
     "id": "must101_270cffea3c26e45c9257",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7192,7 +7821,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2acd1a75b87c52cc02aa",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7234,7 +7866,10 @@ window.practiceQuestions = [
   {
     "id": "must101_4df5cba05697cff81a03",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7276,7 +7911,10 @@ window.practiceQuestions = [
   {
     "id": "must101_de8d001b2d0a0819b026",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7318,7 +7956,10 @@ window.practiceQuestions = [
   {
     "id": "must101_190b082559f9d9b3ae7b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7360,7 +8001,10 @@ window.practiceQuestions = [
   {
     "id": "must101_6f864c65dc95c79d569d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7402,7 +8046,10 @@ window.practiceQuestions = [
   {
     "id": "must101_58a252bb1f6813091b72",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7444,7 +8091,10 @@ window.practiceQuestions = [
   {
     "id": "must101_8dcc12014b6d250ed1a9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7486,7 +8136,10 @@ window.practiceQuestions = [
   {
     "id": "must101_5989e97688937260f7b9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7528,7 +8181,10 @@ window.practiceQuestions = [
   {
     "id": "must101_34bfb30dd5805b6b96dd",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7570,7 +8226,10 @@ window.practiceQuestions = [
   {
     "id": "must101_920124e608833136279c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7612,7 +8271,10 @@ window.practiceQuestions = [
   {
     "id": "must101_b773d476e642425ca5a3",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7654,7 +8316,10 @@ window.practiceQuestions = [
   {
     "id": "must101_13c6831ff0fd74f24ebb",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7696,7 +8361,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2960495dbeeefc72d2bb",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7738,7 +8406,10 @@ window.practiceQuestions = [
   {
     "id": "must101_9ff2c2bd08dcac0454c9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7780,7 +8451,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2bd810e6992f45999531",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7822,7 +8496,10 @@ window.practiceQuestions = [
   {
     "id": "must101_51f715b06427267502a3",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7864,7 +8541,10 @@ window.practiceQuestions = [
   {
     "id": "must101_f5b22279214cf453a487",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7906,7 +8586,10 @@ window.practiceQuestions = [
   {
     "id": "must101_371962c45010a12dc81f",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7948,7 +8631,10 @@ window.practiceQuestions = [
   {
     "id": "must101_0468a897cbee92187752",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -7990,7 +8676,10 @@ window.practiceQuestions = [
   {
     "id": "must101_c3b7762964bb60922755",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8032,7 +8721,10 @@ window.practiceQuestions = [
   {
     "id": "must101_7eda83dea8d3314c0a94",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8074,7 +8766,10 @@ window.practiceQuestions = [
   {
     "id": "must101_ab218f30ecee317c8495",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8116,7 +8811,10 @@ window.practiceQuestions = [
   {
     "id": "must101_58770595049c5e4fceec",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8158,7 +8856,10 @@ window.practiceQuestions = [
   {
     "id": "must101_0169d5a24ac870fd0e6e",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8200,7 +8901,10 @@ window.practiceQuestions = [
   {
     "id": "must101_27c390f5be4b87544d1c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8242,7 +8946,10 @@ window.practiceQuestions = [
   {
     "id": "must101_f989eb50450a818bd3cb",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8284,7 +8991,10 @@ window.practiceQuestions = [
   {
     "id": "must101_638f1fdba33caa5b9bc2",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8326,7 +9036,10 @@ window.practiceQuestions = [
   {
     "id": "must101_39a3a770ecf149342715",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8368,7 +9081,10 @@ window.practiceQuestions = [
   {
     "id": "must101_e35cad7d207ab51cbf5c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8410,7 +9126,10 @@ window.practiceQuestions = [
   {
     "id": "must101_46525760dbb8e24b222a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8452,7 +9171,10 @@ window.practiceQuestions = [
   {
     "id": "must101_df35885df4f4db422be9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8494,7 +9216,10 @@ window.practiceQuestions = [
   {
     "id": "must101_9b974d9380a961b2d78c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8536,7 +9261,10 @@ window.practiceQuestions = [
   {
     "id": "must101_1859d043a4ca110c231c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8578,7 +9306,10 @@ window.practiceQuestions = [
   {
     "id": "must101_acb54c0bea0c0765c1a0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8620,7 +9351,10 @@ window.practiceQuestions = [
   {
     "id": "must101_c5763e177992b07100e0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8662,7 +9396,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2b66ed04fffb1f8c3c40",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8704,7 +9441,10 @@ window.practiceQuestions = [
   {
     "id": "must101_1ecd9254ba5c6fedf803",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8746,7 +9486,10 @@ window.practiceQuestions = [
   {
     "id": "must101_4c2bae19843bdf01b6cb",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8788,7 +9531,10 @@ window.practiceQuestions = [
   {
     "id": "must101_d0aaf9b4fd8d41b3e5d1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8830,7 +9576,10 @@ window.practiceQuestions = [
   {
     "id": "must101_6e08250ea625fdcc5971",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8872,7 +9621,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2485cc481fdb04d97e3a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8914,7 +9666,10 @@ window.practiceQuestions = [
   {
     "id": "must101_81dcdb7b120407956a9c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8956,7 +9711,10 @@ window.practiceQuestions = [
   {
     "id": "must101_3f9691de90a187365bd1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -8998,7 +9756,10 @@ window.practiceQuestions = [
   {
     "id": "must101_eea90758f58daff7a73a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9040,7 +9801,10 @@ window.practiceQuestions = [
   {
     "id": "must101_b09f05c89e519ebee372",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9082,7 +9846,10 @@ window.practiceQuestions = [
   {
     "id": "must101_eec46d84eb9433627bc1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9124,7 +9891,10 @@ window.practiceQuestions = [
   {
     "id": "must101_ab77cdf87638ec5893aa",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9166,7 +9936,10 @@ window.practiceQuestions = [
   {
     "id": "must101_10a26e8a8cfd183049da",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9208,7 +9981,10 @@ window.practiceQuestions = [
   {
     "id": "must101_20bac61407247a6d8a10",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9250,7 +10026,10 @@ window.practiceQuestions = [
   {
     "id": "must101_e82901a654784b4e0ce5",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9292,7 +10071,10 @@ window.practiceQuestions = [
   {
     "id": "must101_9a656c93fd520e0115ff",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9334,7 +10116,10 @@ window.practiceQuestions = [
   {
     "id": "must101_d35b48e0c753e885d7ea",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9376,7 +10161,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2e814f2d8a1e4efe65cc",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9418,7 +10206,10 @@ window.practiceQuestions = [
   {
     "id": "must101_0ef8b352e88e79f00ff3",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9460,7 +10251,10 @@ window.practiceQuestions = [
   {
     "id": "must101_59814bb9a144739eddc0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9502,7 +10296,10 @@ window.practiceQuestions = [
   {
     "id": "must101_4e307e2cebb05d91456d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9544,7 +10341,10 @@ window.practiceQuestions = [
   {
     "id": "must101_c246703a76736db90570",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9586,7 +10386,10 @@ window.practiceQuestions = [
   {
     "id": "must101_11a501078d5600f62556",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9628,7 +10431,10 @@ window.practiceQuestions = [
   {
     "id": "must101_570ed7034c4a25ef0707",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9670,7 +10476,10 @@ window.practiceQuestions = [
   {
     "id": "must101_8e135ca98ea5e64d50e9",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9712,7 +10521,10 @@ window.practiceQuestions = [
   {
     "id": "must101_b0cb4846e06ce0fe0c3e",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9754,7 +10566,10 @@ window.practiceQuestions = [
   {
     "id": "must101_e8d06d59c96b99feaacd",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9796,7 +10611,10 @@ window.practiceQuestions = [
   {
     "id": "must101_9e0396eb2134e12adc2d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9838,7 +10656,10 @@ window.practiceQuestions = [
   {
     "id": "must101_1df48f45289b2733731c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9880,7 +10701,10 @@ window.practiceQuestions = [
   {
     "id": "must101_ac2505fa07779607c9f3",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9922,7 +10746,10 @@ window.practiceQuestions = [
   {
     "id": "must101_4428310b138d2c1bbb4a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -9964,7 +10791,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2f41c2f43803543aae4a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10006,7 +10836,10 @@ window.practiceQuestions = [
   {
     "id": "must101_e914db4a4f9b392c75c8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10048,7 +10881,10 @@ window.practiceQuestions = [
   {
     "id": "must101_a7d7ff5cd36cf0444e04",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10090,7 +10926,10 @@ window.practiceQuestions = [
   {
     "id": "must101_8c731b982ecded74b6cf",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10132,7 +10971,10 @@ window.practiceQuestions = [
   {
     "id": "must101_9ba101c028a8ed323f93",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10174,7 +11016,10 @@ window.practiceQuestions = [
   {
     "id": "must101_e586022e81029d3a2056",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10216,7 +11061,10 @@ window.practiceQuestions = [
   {
     "id": "must101_631757d8dc10a6312d21",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10258,7 +11106,10 @@ window.practiceQuestions = [
   {
     "id": "must101_11b6523569370a304137",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10300,7 +11151,10 @@ window.practiceQuestions = [
   {
     "id": "must101_c307f8b9af87003cf205",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10342,7 +11196,10 @@ window.practiceQuestions = [
   {
     "id": "must101_bf7ee813e1609a117f41",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10384,7 +11241,10 @@ window.practiceQuestions = [
   {
     "id": "must101_1e70d5d220e882c45e48",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10426,7 +11286,10 @@ window.practiceQuestions = [
   {
     "id": "must101_f39c3280643f3aed7114",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10468,7 +11331,10 @@ window.practiceQuestions = [
   {
     "id": "must101_9ffdf190dce8dac2dda8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10510,7 +11376,10 @@ window.practiceQuestions = [
   {
     "id": "must101_b7dfdce359378549fa62",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10552,7 +11421,10 @@ window.practiceQuestions = [
   {
     "id": "must101_c4be119ba180c942032d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10594,7 +11466,10 @@ window.practiceQuestions = [
   {
     "id": "must101_03715e45e8dc90af84e4",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10636,7 +11511,10 @@ window.practiceQuestions = [
   {
     "id": "must101_4794e19803ac8c67ff8a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10678,7 +11556,10 @@ window.practiceQuestions = [
   {
     "id": "must101_ab14e41d81c466491ad1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10720,7 +11601,10 @@ window.practiceQuestions = [
   {
     "id": "must101_d29523933a9da72b654c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10762,7 +11646,10 @@ window.practiceQuestions = [
   {
     "id": "must101_19a627fe68e28f912935",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10804,7 +11691,10 @@ window.practiceQuestions = [
   {
     "id": "must101_6c342f568b9504cf45ef",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10846,7 +11736,10 @@ window.practiceQuestions = [
   {
     "id": "must101_377a27067ed62d831cbe",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10888,7 +11781,10 @@ window.practiceQuestions = [
   {
     "id": "must101_5632a3ade646e43df5c6",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10930,7 +11826,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2153bf7f9dc812c6e26b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
@@ -10972,7 +11871,10 @@ window.practiceQuestions = [
   {
     "id": "must101_f7e83ab044e21ffe574b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11012,7 +11914,10 @@ window.practiceQuestions = [
   {
     "id": "must101_3e481931a44d5407bbe1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11052,7 +11957,10 @@ window.practiceQuestions = [
   {
     "id": "must101_9e6815e92646bcd69826",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11092,7 +12000,10 @@ window.practiceQuestions = [
   {
     "id": "must101_35011ed8d20e2888ccfd",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11132,7 +12043,10 @@ window.practiceQuestions = [
   {
     "id": "must101_12c26c4fb57c1831a164",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11172,7 +12086,10 @@ window.practiceQuestions = [
   {
     "id": "must101_36119c26f594375c966c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11212,7 +12129,10 @@ window.practiceQuestions = [
   {
     "id": "must101_552efbf0774204174f95",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11252,7 +12172,10 @@ window.practiceQuestions = [
   {
     "id": "must101_de60ad24bc6c7e312df7",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11292,7 +12215,10 @@ window.practiceQuestions = [
   {
     "id": "must101_f4d6fc30e17b72c8e485",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11332,7 +12258,10 @@ window.practiceQuestions = [
   {
     "id": "must101_e46cc44243c0acbb1126",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11372,7 +12301,10 @@ window.practiceQuestions = [
   {
     "id": "must101_c3561d67f701dd444feb",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11412,7 +12344,10 @@ window.practiceQuestions = [
   {
     "id": "must101_57582c1e7f69ab534a41",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11452,7 +12387,10 @@ window.practiceQuestions = [
   {
     "id": "must101_166deb864c903a7cdfcc",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11492,7 +12430,10 @@ window.practiceQuestions = [
   {
     "id": "must101_72efaeb8fdf72a26ea37",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11532,7 +12473,10 @@ window.practiceQuestions = [
   {
     "id": "must101_fdeaea7b785f9ca5f316",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11572,7 +12516,10 @@ window.practiceQuestions = [
   {
     "id": "must101_189eb17db5c02cd99104",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11612,7 +12559,10 @@ window.practiceQuestions = [
   {
     "id": "must101_345d44b746cffe2d1792",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11652,7 +12602,10 @@ window.practiceQuestions = [
   {
     "id": "must101_773a6068aa92f1719d71",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11692,7 +12645,10 @@ window.practiceQuestions = [
   {
     "id": "must101_eccf9350a141c770bf90",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11732,7 +12688,10 @@ window.practiceQuestions = [
   {
     "id": "must101_828166097d04dd58db6f",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11772,7 +12731,10 @@ window.practiceQuestions = [
   {
     "id": "must101_d327260b6f13b0f8f81c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11812,7 +12774,10 @@ window.practiceQuestions = [
   {
     "id": "must101_a33e5e667e050b35143e",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11852,7 +12817,10 @@ window.practiceQuestions = [
   {
     "id": "must101_a2090b9598cc91e7f726",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -11892,7 +12860,11 @@ window.practiceQuestions = [
   {
     "id": "must101_82f271dfe202a38785b6",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -11931,7 +12903,11 @@ window.practiceQuestions = [
   {
     "id": "must101_64e10d52154b415beefc",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -11970,7 +12946,11 @@ window.practiceQuestions = [
   {
     "id": "must101_7a3e9551b39540989034",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12009,7 +12989,11 @@ window.practiceQuestions = [
   {
     "id": "must101_37e285553097896fe291",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12048,7 +13032,11 @@ window.practiceQuestions = [
   {
     "id": "must101_af43d52bb8332d6a73f5",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12087,7 +13075,11 @@ window.practiceQuestions = [
   {
     "id": "must101_fd3ad21db98e4854faf2",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12126,7 +13118,11 @@ window.practiceQuestions = [
   {
     "id": "must101_ac9d0a17e133f9c1c9ef",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12165,7 +13161,11 @@ window.practiceQuestions = [
   {
     "id": "must101_0d227cc9dc25d47ac7ee",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12204,7 +13204,11 @@ window.practiceQuestions = [
   {
     "id": "must101_6a2f70c28ef8c2e4287c",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12243,7 +13247,11 @@ window.practiceQuestions = [
   {
     "id": "must101_575fa2ce8b3cb977192e",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12282,7 +13290,11 @@ window.practiceQuestions = [
   {
     "id": "must101_b1d608b4c3eac15b2fd0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12321,7 +13333,11 @@ window.practiceQuestions = [
   {
     "id": "must101_c541669c858b1558c9de",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12360,7 +13376,11 @@ window.practiceQuestions = [
   {
     "id": "must101_317b1673286139e880b4",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12399,7 +13419,11 @@ window.practiceQuestions = [
   {
     "id": "must101_94ebfc6ed74312a7ffe1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12438,7 +13462,11 @@ window.practiceQuestions = [
   {
     "id": "must101_67496bbee0d127527bdd",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12477,7 +13505,11 @@ window.practiceQuestions = [
   {
     "id": "must101_ea4da357bcd1b4da7cdb",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12516,7 +13548,11 @@ window.practiceQuestions = [
   {
     "id": "must101_71c07240116b898898ba",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12555,7 +13591,11 @@ window.practiceQuestions = [
   {
     "id": "must101_a479f0abe23bf2f6b27b",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12594,7 +13634,11 @@ window.practiceQuestions = [
   {
     "id": "must101_923b22bf848843dc741d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12633,7 +13677,11 @@ window.practiceQuestions = [
   {
     "id": "must101_a839baf0d627aca68808",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12672,7 +13720,11 @@ window.practiceQuestions = [
   {
     "id": "must101_adfba81765b3b3ce45d4",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12711,7 +13763,11 @@ window.practiceQuestions = [
   {
     "id": "must101_a558b771fcb84395cce8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12750,7 +13806,11 @@ window.practiceQuestions = [
   {
     "id": "must101_2e0ffeb659fc1f278d29",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12789,7 +13849,11 @@ window.practiceQuestions = [
   {
     "id": "must101_521bebbb9f50e96e5b68",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12828,7 +13892,11 @@ window.practiceQuestions = [
   {
     "id": "must101_5dccc70e1fb2fe2e6567",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
@@ -12867,7 +13935,10 @@ window.practiceQuestions = [
   {
     "id": "must101_c23105a1f9a5637447e0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -12906,7 +13977,10 @@ window.practiceQuestions = [
   {
     "id": "must101_8a7a55f84622f06ea397",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -12945,7 +14019,10 @@ window.practiceQuestions = [
   {
     "id": "must101_6584daa4796dd4d49bd0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -12984,7 +14061,10 @@ window.practiceQuestions = [
   {
     "id": "must101_b6955c69f07461ee71c8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13023,7 +14103,10 @@ window.practiceQuestions = [
   {
     "id": "must101_6349b2adb41ceff40267",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13062,7 +14145,10 @@ window.practiceQuestions = [
   {
     "id": "must101_be599a3f381dfa3b02b3",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13101,7 +14187,10 @@ window.practiceQuestions = [
   {
     "id": "must101_81e926a1cda225a645db",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13140,7 +14229,10 @@ window.practiceQuestions = [
   {
     "id": "must101_6e1c2f3bbdbe1c02f314",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13179,7 +14271,10 @@ window.practiceQuestions = [
   {
     "id": "must101_68c8c7213003c343c2b5",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13218,7 +14313,10 @@ window.practiceQuestions = [
   {
     "id": "must101_3f21e2f0f96450f8abd7",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13257,7 +14355,10 @@ window.practiceQuestions = [
   {
     "id": "must101_d3306dd61318ed5ed7d5",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13296,7 +14397,10 @@ window.practiceQuestions = [
   {
     "id": "must101_9f3ff62bc1f570b31eb8",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13335,7 +14439,10 @@ window.practiceQuestions = [
   {
     "id": "must101_bedc35873f4386232f21",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13374,7 +14481,10 @@ window.practiceQuestions = [
   {
     "id": "must101_82f370b4aabbfc75eee5",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13413,7 +14523,10 @@ window.practiceQuestions = [
   {
     "id": "must101_a967a47192120d9ae7ed",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13452,7 +14565,10 @@ window.practiceQuestions = [
   {
     "id": "must101_ce092fbce414679acaa0",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13491,7 +14607,10 @@ window.practiceQuestions = [
   {
     "id": "must101_2911e75c585dbf7e876a",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13530,7 +14649,10 @@ window.practiceQuestions = [
   {
     "id": "must101_166b73473d64f6588006",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
@@ -13570,7 +14692,10 @@ window.practiceQuestions = [
   {
     "id": "must101_b39b6c4a0cb24db23544",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -13616,7 +14741,11 @@ window.practiceQuestions = [
   {
     "id": "must101_9444896223b769f03ae1",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -13655,7 +14784,10 @@ window.practiceQuestions = [
   {
     "id": "must101_387fa3b9e1fcb756af0d",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c",
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
@@ -13694,7 +14826,11 @@ window.practiceQuestions = [
   {
     "id": "must101_3bd26bad0fbc16f2a145",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -13733,7 +14869,11 @@ window.practiceQuestions = [
   {
     "id": "must101_fa1bacd92f729a3ec809",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -13772,7 +14912,11 @@ window.practiceQuestions = [
   {
     "id": "must101_8ba579886bd9c93a6173",
     "moduleId": "bio101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367",
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
@@ -13811,7 +14955,9 @@ window.practiceQuestions = [
   {
     "id": "must101_7b9804f1a4f235f2801f",
     "moduleId": "fhb101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-fhb101-physiology-3-hemoglobin-d6015f3e"
+    ],
     "topic": "Hemoglobin concentration",
     "examStages": [
       "midterm"
@@ -13895,7 +15041,9 @@ window.practiceQuestions = [
   {
     "id": "must101_23fd741adc3f3c05ab21",
     "moduleId": "fhb101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-fhb101-physiology-1-l1-body-fluids-6b3ac176"
+    ],
     "topic": "Fluid compartments",
     "examStages": [
       "midterm"
@@ -13975,7 +15123,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c9e4e3bdee26feab7e8e",
     "moduleId": "fhb101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
     "topic": "Blood and body fluids",
     "examStages": [],
     "showInExamPractice": true,
@@ -14050,7 +15200,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f299dee7eafa1d85df36",
     "moduleId": "fhb101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-fhb101-histology-2-cell-membrane-mitochondria-er-45f2236f"
+    ],
     "topic": "Endoplasmic reticulum",
     "examStages": [],
     "showInExamPractice": true,
@@ -14087,7 +15239,9 @@ window.practiceQuestions = [
   {
     "id": "must101_63e35b96cc7639142987",
     "moduleId": "fhb101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-fhb101-histology-3-cytology-3-golgi-lysosome-26-27-f061fb13"
+    ],
     "topic": "Golgi apparatus",
     "examStages": [],
     "showInExamPractice": true,
@@ -14197,7 +15351,9 @@ window.practiceQuestions = [
   {
     "id": "must101_08526c47cdb3fb213ab8",
     "moduleId": "msk101-1",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u"
+    ],
     "topic": "Radial nerve in axilla",
     "examStages": [],
     "showInExamPractice": true,
@@ -14275,7 +15431,10 @@ window.practiceQuestions = [
   {
     "id": "must101_4835526d92093b390c47",
     "moduleId": "msk101-1",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1kvvc8e5odz6wukocj29mg4ufvccbd482",
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
     "topic": "Brachial plexus",
     "examStages": [],
     "showInExamPractice": true,
@@ -14314,7 +15473,10 @@ window.practiceQuestions = [
   {
     "id": "must101_465dfc5ff0e5df402f73",
     "moduleId": "msk101-1",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1kvvc8e5odz6wukocj29mg4ufvccbd482",
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
     "topic": "Brachial plexus",
     "examStages": [],
     "showInExamPractice": true,
@@ -14353,7 +15515,10 @@ window.practiceQuestions = [
   {
     "id": "must101_ce5e377c7e4f96774cbd",
     "moduleId": "msk101-1",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1kvvc8e5odz6wukocj29mg4ufvccbd482",
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
     "topic": "Brachial plexus",
     "examStages": [],
     "showInExamPractice": true,
@@ -14392,7 +15557,9 @@ window.practiceQuestions = [
   {
     "id": "must101_7fc6ad9893db6c989cd4",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -14437,7 +15604,9 @@ window.practiceQuestions = [
   {
     "id": "must101_22d5ca21c2f948cf58c1",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -14482,7 +15651,9 @@ window.practiceQuestions = [
   {
     "id": "must101_002a111a21aebcbcdc81",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1u3kntbps-6sxpic2wyqaklpa9cf3w3wm"
+    ],
     "topic": "1\\. ANS Lec 1 PowerPoint",
     "examStages": [],
     "showInExamPractice": true,
@@ -14531,7 +15702,9 @@ window.practiceQuestions = [
   {
     "id": "must101_944b7c747814116a2763",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -14576,7 +15749,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8ee8645ca62b535db399",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -14621,7 +15796,9 @@ window.practiceQuestions = [
   {
     "id": "must101_faa0dc89754c5e6e2f85",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -14666,7 +15843,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f259da69a0c6963e41ab",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -14712,7 +15891,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8e2ae773afbdc57af62b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k"
+    ],
     "topic": "1\\. Physiology Autonomic",
     "examStages": [],
     "showInExamPractice": true,
@@ -14751,7 +15932,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c8634b1f2c2738e7fe06",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -14794,7 +15977,9 @@ window.practiceQuestions = [
   {
     "id": "must101_489952c3796d91571486",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -14833,7 +16018,9 @@ window.practiceQuestions = [
   {
     "id": "must101_5f5f08ecb465e210f9d8",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1on2tdfgs8b2vzfupfk-swcghjrrki2yd"
+    ],
     "topic": "2\\. ANS Lec 2 PowerPoint",
     "examStages": [],
     "showInExamPractice": true,
@@ -14872,7 +16059,9 @@ window.practiceQuestions = [
   {
     "id": "must101_7ba8bc2d9e5142cd689c",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm"
+    ],
     "topic": "2\\. ANS Lec 2 PDF",
     "examStages": [],
     "showInExamPractice": true,
@@ -14915,7 +16104,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1e7ca52009d967b90319",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -14954,7 +16145,9 @@ window.practiceQuestions = [
   {
     "id": "must101_fa10baccda99883c90da",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -14993,7 +16186,9 @@ window.practiceQuestions = [
   {
     "id": "must101_46662f2a4ef11b9a9b7e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -15032,7 +16227,9 @@ window.practiceQuestions = [
   {
     "id": "must101_3174fc30a19ade3d9122",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -15071,7 +16268,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f61a23480fb4d72e42c1",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -15110,7 +16309,9 @@ window.practiceQuestions = [
   {
     "id": "must101_83460c173a7231894305",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15149,7 +16350,9 @@ window.practiceQuestions = [
   {
     "id": "must101_595a8e9b6555a70ecb25",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15188,7 +16391,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1f9352be163b98febd4a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15227,7 +16432,9 @@ window.practiceQuestions = [
   {
     "id": "must101_e5b3b74f91c35b38e75e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15266,7 +16473,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f9e7f04dad1d331b540d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15305,7 +16514,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6352ba7c8da4ab41fb38",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k"
+    ],
     "topic": "1\\. Physiology Autonomic",
     "examStages": [],
     "showInExamPractice": true,
@@ -15344,7 +16555,9 @@ window.practiceQuestions = [
   {
     "id": "must101_a51de4b2ea8e46818cd7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15390,7 +16603,9 @@ window.practiceQuestions = [
   {
     "id": "must101_223ec3fbbd80af875af8",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -15429,7 +16644,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2e762b13686f38cf5ef6",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -15468,7 +16685,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2c8e8ba87c2798285802",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -15507,7 +16726,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f63bba1eb4349e182d72",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15546,7 +16767,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2ddc979cf6b04f5fd738",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15585,7 +16808,9 @@ window.practiceQuestions = [
   {
     "id": "must101_5383be6c58ff1d86441e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+    ],
     "topic": "3\\. ANS 3 Lec 3 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15624,7 +16849,9 @@ window.practiceQuestions = [
   {
     "id": "must101_473315c3e2a6daed73f2",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15663,7 +16890,9 @@ window.practiceQuestions = [
   {
     "id": "must101_cdc009c6042620a5ba0d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx"
+    ],
     "topic": "Autonomic Summary",
     "examStages": [],
     "showInExamPractice": true,
@@ -15702,7 +16931,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b8d26bd7139f735d36da",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15741,7 +16972,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b8d3269886e23edfe19a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+    ],
     "topic": "3\\. ANS 3 Lec 3 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15780,7 +17013,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b58172d6b0e9cdaba9f2",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -15819,7 +17054,9 @@ window.practiceQuestions = [
   {
     "id": "must101_213091ec5eecc133bdbc",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15858,7 +17095,9 @@ window.practiceQuestions = [
   {
     "id": "must101_4956c3b68ed9f0690f49",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -15915,7 +17154,9 @@ window.practiceQuestions = [
   {
     "id": "must101_7062a56e43aa3e490c94",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+    ],
     "topic": "3\\. ANS 3 Lec 3 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -15993,7 +17234,9 @@ window.practiceQuestions = [
   {
     "id": "must101_db6b8e04d645f28e237f",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -16043,7 +17286,9 @@ window.practiceQuestions = [
   {
     "id": "must101_4c903edff783f18a4d69",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -16121,7 +17366,9 @@ window.practiceQuestions = [
   {
     "id": "must101_ff70b34ac03f1c7439f2",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -16159,7 +17406,9 @@ window.practiceQuestions = [
   {
     "id": "must101_45b3360c9da55309d37b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -16216,7 +17465,9 @@ window.practiceQuestions = [
   {
     "id": "must101_eb9c776850df993fa6cd",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -16273,7 +17524,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6e19b10d3929d3cffaf0",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -16312,7 +17565,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b31dd3f13f66734ddc69",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+    ],
     "topic": "3\\. ANS 3 Lec 3 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -16355,7 +17610,9 @@ window.practiceQuestions = [
   {
     "id": "must101_9938d20231a626aa5639",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -16398,7 +17655,9 @@ window.practiceQuestions = [
   {
     "id": "must101_9606417ae9028524ce00",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -16437,7 +17696,9 @@ window.practiceQuestions = [
   {
     "id": "must101_639ccfa2bcef53105179",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx"
+    ],
     "topic": "Autonomic Summary",
     "examStages": [],
     "showInExamPractice": true,
@@ -16476,7 +17737,9 @@ window.practiceQuestions = [
   {
     "id": "must101_388def976fc63091b09b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -16515,7 +17778,9 @@ window.practiceQuestions = [
   {
     "id": "must101_30bc98eb66746fc658e7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm"
+    ],
     "topic": "2\\. ANS Lec 2 PDF",
     "examStages": [],
     "showInExamPractice": true,
@@ -16554,7 +17819,9 @@ window.practiceQuestions = [
   {
     "id": "must101_334e106abf5aa76df197",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -16618,7 +17885,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b5b887fb5714f001342e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -16671,7 +17940,9 @@ window.practiceQuestions = [
   {
     "id": "must101_320c8fb0b3eb83a95df7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -16716,7 +17987,9 @@ window.practiceQuestions = [
   {
     "id": "must101_cb22551a34205488b71d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -16761,7 +18034,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c434d182bed1f9a508f9",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -16806,7 +18081,9 @@ window.practiceQuestions = [
   {
     "id": "must101_42fb25f1f6d257e88cff",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
+    ],
     "topic": "Pharmacodynamics — Part 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -16851,7 +18128,9 @@ window.practiceQuestions = [
   {
     "id": "must101_09c987edba1fc574f142",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -16896,7 +18175,9 @@ window.practiceQuestions = [
   {
     "id": "must101_862050e4eaed4594c079",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
+    ],
     "topic": "Pharmacodynamics — Part 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -16941,7 +18222,9 @@ window.practiceQuestions = [
   {
     "id": "must101_74c304989b82a73f3369",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -16994,7 +18277,9 @@ window.practiceQuestions = [
   {
     "id": "must101_30b1c3a8ce31ebb3bba3",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -17039,7 +18324,9 @@ window.practiceQuestions = [
   {
     "id": "must101_d8daeb626f81d2df59a7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -17088,7 +18375,9 @@ window.practiceQuestions = [
   {
     "id": "must101_26a6724f6be460b5e545",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17141,7 +18430,9 @@ window.practiceQuestions = [
   {
     "id": "must101_38129da690430193ae52",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17186,7 +18477,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8da106bb7244774cf459",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17260,7 +18553,9 @@ window.practiceQuestions = [
   {
     "id": "must101_4842be83dc0ceadf7fcb",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -17305,7 +18600,9 @@ window.practiceQuestions = [
   {
     "id": "must101_bef952594744d3e2e389",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17350,7 +18647,9 @@ window.practiceQuestions = [
   {
     "id": "must101_285a64aeaeb03bfe4537",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17395,7 +18694,9 @@ window.practiceQuestions = [
   {
     "id": "must101_eb39d40540f24734ece3",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx"
+    ],
     "topic": "1-Pharmacokinetics",
     "examStages": [],
     "showInExamPractice": true,
@@ -17448,7 +18749,9 @@ window.practiceQuestions = [
   {
     "id": "must101_7d69236c8d181545ff3c",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17493,7 +18796,9 @@ window.practiceQuestions = [
   {
     "id": "must101_21d3736adad6fdbb8baf",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17574,7 +18879,9 @@ window.practiceQuestions = [
   {
     "id": "must101_7f7f38e497969243eb9f",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1ighqypalce4-x1g2yx3pum9o-isaojkn"
+    ],
     "topic": "7- Cholinergic 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17627,7 +18934,9 @@ window.practiceQuestions = [
   {
     "id": "must101_73418853f6943b64bd92",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx"
+    ],
     "topic": "1-Pharmacokinetics",
     "examStages": [],
     "showInExamPractice": true,
@@ -17672,7 +18981,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6040b77d21dee79da171",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
+    ],
     "topic": "Pharmacodynamics — Part 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -17717,7 +19028,9 @@ window.practiceQuestions = [
   {
     "id": "must101_5ea7df25bbe9eab6dd85",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17762,7 +19075,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8977edfc723595f8c73d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -17836,7 +19151,9 @@ window.practiceQuestions = [
   {
     "id": "must101_9bad873be613de43cad3",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -17881,7 +19198,9 @@ window.practiceQuestions = [
   {
     "id": "must101_932bfabe8af9b3742bf9",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
     "topic": "Autonomic Pharmacology (M.Haitham)",
     "examStages": [],
     "showInExamPractice": true,
@@ -17926,7 +19245,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1353487dbd2009e533dc",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g"
+    ],
     "topic": "3-MSK 101-2 Pharmacokinetics-3",
     "examStages": [],
     "showInExamPractice": true,
@@ -17971,7 +19292,9 @@ window.practiceQuestions = [
   {
     "id": "must101_19bc1da13230b522ae5f",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -18049,7 +19372,9 @@ window.practiceQuestions = [
   {
     "id": "must101_21fd0731309b13101924",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -18094,7 +19419,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1eb436f54a73e1fa3b36",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
     "topic": "Autonomic Pharmacology (M.Haitham)",
     "examStages": [],
     "showInExamPractice": true,
@@ -18139,7 +19466,9 @@ window.practiceQuestions = [
   {
     "id": "must101_9121d7c983c8ce446ccd",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -18192,7 +19521,9 @@ window.practiceQuestions = [
   {
     "id": "must101_7f80eb8539faa37288a0",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -18266,7 +19597,9 @@ window.practiceQuestions = [
   {
     "id": "must101_5079934b78c3361458c9",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -18319,7 +19652,9 @@ window.practiceQuestions = [
   {
     "id": "must101_99685c092ede09d10f44",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -18364,7 +19699,9 @@ window.practiceQuestions = [
   {
     "id": "must101_0f5224325f3508097ed5",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
+    ],
     "topic": "Pharmacodynamics — Part 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -18417,7 +19754,9 @@ window.practiceQuestions = [
   {
     "id": "must101_bb5bcdb60252ce571cee",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-16d5mx8mchptrnh0ry0ycm1csxl57u07o"
+    ],
     "topic": "Autonomic Drugs (M.Haitham)",
     "examStages": [],
     "showInExamPractice": true,
@@ -18462,7 +19801,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2310393aa4516ece4804",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -18507,7 +19848,9 @@ window.practiceQuestions = [
   {
     "id": "must101_82ba03db593eabe4f40f",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx"
+    ],
     "topic": "1-Pharmacokinetics",
     "examStages": [],
     "showInExamPractice": true,
@@ -18556,7 +19899,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1ce7ce9d413d3471a32a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
+    ],
     "topic": "Pharmacodynamics — Part 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -18601,7 +19946,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c0e9a1d8d8664fcec7f3",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -18646,7 +19993,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1b1833547a44b31ba921",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wqwl05wugptkxleoc7j-pp4bichpqv0l"
+    ],
     "topic": "7-Adrenergic Receptors Blockers",
     "examStages": [],
     "showInExamPractice": true,
@@ -18720,7 +20069,9 @@ window.practiceQuestions = [
   {
     "id": "must101_75762f31bd9c26af5aeb",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-19hfk4oyrfeldfhqtqknb8fpinag8ziuo"
+    ],
     "topic": "5-MSK_101_2_Pharmacodynamics_2",
     "examStages": [],
     "showInExamPractice": true,
@@ -18765,7 +20116,9 @@ window.practiceQuestions = [
   {
     "id": "must101_ff68a253b9b83334e453",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -18815,7 +20168,9 @@ window.practiceQuestions = [
   {
     "id": "must101_dc5bf30f1d5f4450bb30",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -18879,7 +20234,9 @@ window.practiceQuestions = [
   {
     "id": "must101_4b274fa6e783312381d8",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx"
+    ],
     "topic": "1-Pharmacokinetics",
     "examStages": [],
     "showInExamPractice": true,
@@ -18925,7 +20282,9 @@ window.practiceQuestions = [
   {
     "id": "must101_cd5296c8a6b461150bf7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -18971,7 +20330,9 @@ window.practiceQuestions = [
   {
     "id": "must101_626221e3b895bbfbf6b3",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19017,7 +20378,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1d018e2a8fc3f416b09b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g"
+    ],
     "topic": "3-MSK 101-2 Pharmacokinetics-3",
     "examStages": [],
     "showInExamPractice": true,
@@ -19063,7 +20426,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8a94b79b413a2960979b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19113,7 +20478,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6dac54e195503ef63d4d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -19163,7 +20530,9 @@ window.practiceQuestions = [
   {
     "id": "must101_4dbed55d26d7e71c3e9a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -19213,7 +20582,9 @@ window.practiceQuestions = [
   {
     "id": "must101_0bff62adc1eb9901212f",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19287,7 +20658,9 @@ window.practiceQuestions = [
   {
     "id": "must101_5fc277388d172448dd64",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19333,7 +20706,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8c6c053c87047bfc3475",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g"
+    ],
     "topic": "3-MSK 101-2 Pharmacokinetics-3",
     "examStages": [],
     "showInExamPractice": true,
@@ -19379,7 +20754,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c12fc6fa026587f8d14d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g"
+    ],
     "topic": "3-MSK 101-2 Pharmacokinetics-3",
     "examStages": [],
     "showInExamPractice": true,
@@ -19425,7 +20802,9 @@ window.practiceQuestions = [
   {
     "id": "must101_190807f507f1cdd07cb3",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19471,7 +20850,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1218f3420004c694520b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fxi90diudow5eh3awf2gbn5zk018xhos"
+    ],
     "topic": "2-Pharmacodynamics part 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -19521,7 +20902,9 @@ window.practiceQuestions = [
   {
     "id": "must101_d4e10e1eaffef25ad080",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19567,7 +20950,9 @@ window.practiceQuestions = [
   {
     "id": "must101_9d36cb1aa01eaef603e5",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19613,7 +20998,9 @@ window.practiceQuestions = [
   {
     "id": "must101_69648d2a5d3d6043c002",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19663,7 +21050,9 @@ window.practiceQuestions = [
   {
     "id": "must101_952975e9e7933eeaacd1",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
     "topic": "Autonomic Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19709,7 +21098,9 @@ window.practiceQuestions = [
   {
     "id": "must101_71e755193cbbc1c3ce03",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1il4yz6xn-wxqks0bjz6zflvgy7ztqqph"
+    ],
     "topic": "8- Cholinergic 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -19755,7 +21146,9 @@ window.practiceQuestions = [
   {
     "id": "must101_fbf6c631c2b9023faea9",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19801,7 +21194,9 @@ window.practiceQuestions = [
   {
     "id": "must101_4ec5eaa9f58d336a4ed8",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -19847,7 +21242,9 @@ window.practiceQuestions = [
   {
     "id": "must101_66bfe379bf5760581ecb",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
     "topic": "Autonomic Pharmacology (M.Haitham)",
     "examStages": [],
     "showInExamPractice": true,
@@ -19886,7 +21283,9 @@ window.practiceQuestions = [
   {
     "id": "must101_9054ac0ef07ef7d20da8",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -19932,7 +21331,9 @@ window.practiceQuestions = [
   {
     "id": "must101_67dd221aef561c7b3a2a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -19985,7 +21386,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f120e23c1f1721bd2593",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -20031,7 +21434,9 @@ window.practiceQuestions = [
   {
     "id": "must101_bbbf7026bc8e9c372ff0",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20070,7 +21475,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6b353e69c10dc2329b18",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -20116,7 +21523,9 @@ window.practiceQuestions = [
   {
     "id": "must101_745cfad2b974857f4dd3",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx"
+    ],
     "topic": "1-Pharmacokinetics",
     "examStages": [],
     "showInExamPractice": true,
@@ -20162,7 +21571,9 @@ window.practiceQuestions = [
   {
     "id": "must101_555b9b5a03a860fa7d7c",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20208,7 +21619,9 @@ window.practiceQuestions = [
   {
     "id": "must101_7cb4e7af038efd386ab4",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20254,7 +21667,9 @@ window.practiceQuestions = [
   {
     "id": "must101_0eb9469599d003bfed5a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
     "topic": "Autonomic Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -20300,7 +21715,9 @@ window.practiceQuestions = [
   {
     "id": "must101_bf667e3e074d54a17c43",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g"
+    ],
     "topic": "3-MSK 101-2 Pharmacokinetics-3",
     "examStages": [],
     "showInExamPractice": true,
@@ -20350,7 +21767,9 @@ window.practiceQuestions = [
   {
     "id": "must101_40c24105bd4c7fe2b29f",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -20396,7 +21815,9 @@ window.practiceQuestions = [
   {
     "id": "must101_e11bdfd52381df403120",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -20442,7 +21863,9 @@ window.practiceQuestions = [
   {
     "id": "must101_3adae1c53899c3cae4d7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx"
+    ],
     "topic": "1-Pharmacokinetics",
     "examStages": [],
     "showInExamPractice": true,
@@ -20492,7 +21915,9 @@ window.practiceQuestions = [
   {
     "id": "must101_53de22eef6e18822210d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20538,7 +21963,9 @@ window.practiceQuestions = [
   {
     "id": "must101_86023aa1fa236d848d71",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -20584,7 +22011,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2a100b10790ee2c5ddc2",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -20637,7 +22066,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8f94d4e4fa0ffb673157",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20676,7 +22107,9 @@ window.practiceQuestions = [
   {
     "id": "must101_21ec73cb3051862056d5",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-11b1m3-c23lxtahbtz-4worz0yia8rmwg"
+    ],
     "topic": "📌Autonomic Drugs (Not official)",
     "examStages": [],
     "showInExamPractice": true,
@@ -20715,7 +22148,9 @@ window.practiceQuestions = [
   {
     "id": "must101_48d4a4f8661129a90e86",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -20761,7 +22196,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f9ce41e81428b9c02fa7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20800,7 +22237,9 @@ window.practiceQuestions = [
   {
     "id": "must101_56d6924df7e76f38c4e0",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20839,7 +22278,9 @@ window.practiceQuestions = [
   {
     "id": "must101_bec714035b5b04be5db7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20878,7 +22319,9 @@ window.practiceQuestions = [
   {
     "id": "must101_0e090922031e9d8f98a1",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-19hfk4oyrfeldfhqtqknb8fpinag8ziuo"
+    ],
     "topic": "5-MSK_101_2_Pharmacodynamics_2",
     "examStages": [],
     "showInExamPractice": true,
@@ -20917,7 +22360,9 @@ window.practiceQuestions = [
   {
     "id": "must101_5484f9a7466127433242",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20956,7 +22401,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6feb18b16b8a0960ea57",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -20995,7 +22442,9 @@ window.practiceQuestions = [
   {
     "id": "must101_61c7a1bb7408dc68c48c",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21034,7 +22483,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6c94b889102b353e76d6",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21073,7 +22524,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b0281a6c94bd84fcad00",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-19hfk4oyrfeldfhqtqknb8fpinag8ziuo"
+    ],
     "topic": "5-MSK_101_2_Pharmacodynamics_2",
     "examStages": [],
     "showInExamPractice": true,
@@ -21112,7 +22565,9 @@ window.practiceQuestions = [
   {
     "id": "must101_ff500e079b8a3ca44ba1",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21155,7 +22610,9 @@ window.practiceQuestions = [
   {
     "id": "must101_70039fd254ff28cd991e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21194,7 +22651,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1a0d959baad1724d012a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21233,7 +22692,9 @@ window.practiceQuestions = [
   {
     "id": "must101_3649a803c64e81aa2fe2",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21272,7 +22733,9 @@ window.practiceQuestions = [
   {
     "id": "must101_81fb089d7d31da861b78",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
     "topic": "Autonomic Pharmacology (M.Haitham)",
     "examStages": [],
     "showInExamPractice": true,
@@ -21311,7 +22774,9 @@ window.practiceQuestions = [
   {
     "id": "must101_fad773632391f676da2e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21354,7 +22819,9 @@ window.practiceQuestions = [
   {
     "id": "must101_62867143bf77a259cbc9",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21393,7 +22860,9 @@ window.practiceQuestions = [
   {
     "id": "must101_5f2bd34a16724936c139",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -21432,7 +22901,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6399c8631bba44a044e7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21475,7 +22946,9 @@ window.practiceQuestions = [
   {
     "id": "must101_e73848d96a67904ce734",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21514,7 +22987,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c7558b299f4642bbe4a2",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21553,7 +23028,9 @@ window.practiceQuestions = [
   {
     "id": "must101_121b54dcff176db6543d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21592,7 +23069,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f35224f1863ab8d2b4a8",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21635,7 +23114,9 @@ window.practiceQuestions = [
   {
     "id": "must101_ebda771b2e51f926e159",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21674,7 +23155,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2ec6336c84310a6b5549",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21713,7 +23196,9 @@ window.practiceQuestions = [
   {
     "id": "must101_615f905c01aad745c54d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21752,7 +23237,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2fc078cbd49e3c809149",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21791,7 +23278,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6312f11411984da8d8a1",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21830,7 +23319,9 @@ window.practiceQuestions = [
   {
     "id": "must101_af14e1f1351591c58449",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21869,7 +23360,9 @@ window.practiceQuestions = [
   {
     "id": "must101_4605c6c1abe6386945d7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -21918,7 +23411,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b275f3abf8524219cf46",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -21967,7 +23462,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c5d5f61ef546802919f7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -22017,7 +23514,9 @@ window.practiceQuestions = [
   {
     "id": "must101_a42dafcf90e207aa7b8c",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
     "topic": "9-Cholinergic drugs",
     "examStages": [],
     "showInExamPractice": true,
@@ -22067,7 +23566,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c76df688146036d65daa",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -22130,7 +23631,9 @@ window.practiceQuestions = [
   {
     "id": "must101_a6623a4f9c84f8249d8c",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
+    ],
     "topic": "Pharmacodynamics — Part 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -22176,7 +23679,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6b63c51ab1d21a5da705",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g"
+    ],
     "topic": "3-MSK 101-2 Pharmacokinetics-3",
     "examStages": [],
     "showInExamPractice": true,
@@ -22222,7 +23727,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b52d1643812652d14b73",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -22268,7 +23775,9 @@ window.practiceQuestions = [
   {
     "id": "must101_5f5f322fed53ff2dd6ee",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -22318,7 +23827,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6f901dfb40b87e422374",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1on2tdfgs8b2vzfupfk-swcghjrrki2yd"
+    ],
     "topic": "2\\. ANS Lec 2 PowerPoint",
     "examStages": [],
     "showInExamPractice": true,
@@ -22357,7 +23868,9 @@ window.practiceQuestions = [
   {
     "id": "must101_0b86c8f1412dbb231fb4",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -22400,7 +23913,9 @@ window.practiceQuestions = [
   {
     "id": "must101_41263c5e8a75eda7a456",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
     "topic": "9-Cholinergic drugs",
     "examStages": [],
     "showInExamPractice": true,
@@ -22443,7 +23958,9 @@ window.practiceQuestions = [
   {
     "id": "must101_197e111ed089bbdedc3d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
     "topic": "Autonomic Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -22486,7 +24003,9 @@ window.practiceQuestions = [
   {
     "id": "must101_90ec3f0c99257ace2e72",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
     "topic": "Autonomic Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -22529,7 +24048,9 @@ window.practiceQuestions = [
   {
     "id": "must101_84dd1271d3295b7ec858",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1il4yz6xn-wxqks0bjz6zflvgy7ztqqph"
+    ],
     "topic": "8- Cholinergic 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -22572,7 +24093,9 @@ window.practiceQuestions = [
   {
     "id": "must101_fe3501e68d24b287b656",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -22615,7 +24138,9 @@ window.practiceQuestions = [
   {
     "id": "must101_525e4a09144be38ba03b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -22654,7 +24179,9 @@ window.practiceQuestions = [
   {
     "id": "must101_303f14b10db80241efaf",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g"
+    ],
     "topic": "3-MSK 101-2 Pharmacokinetics-3",
     "examStages": [],
     "showInExamPractice": true,
@@ -22693,7 +24220,9 @@ window.practiceQuestions = [
   {
     "id": "must101_864f51442b73848a1f99",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g"
+    ],
     "topic": "3-MSK 101-2 Pharmacokinetics-3",
     "examStages": [],
     "showInExamPractice": true,
@@ -22732,7 +24261,9 @@ window.practiceQuestions = [
   {
     "id": "must101_56810592042c9b90009c",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
+    ],
     "topic": "Pharmacodynamics — Part 2",
     "examStages": [],
     "showInExamPractice": true,
@@ -22771,7 +24302,9 @@ window.practiceQuestions = [
   {
     "id": "must101_27622b3e6876d381a1e4",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
     "topic": "9-Cholinergic drugs",
     "examStages": [],
     "showInExamPractice": true,
@@ -22810,7 +24343,9 @@ window.practiceQuestions = [
   {
     "id": "must101_807263d34b238372854a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
+    ],
     "topic": "Pharmacodynamics — Part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -22849,7 +24384,9 @@ window.practiceQuestions = [
   {
     "id": "must101_937de3c9604745bf34eb",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -22888,7 +24425,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f591e14ae8a74df3e37e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -22927,7 +24466,9 @@ window.practiceQuestions = [
   {
     "id": "must101_bd32f86d9d56ad4ca0b4",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -22966,7 +24507,9 @@ window.practiceQuestions = [
   {
     "id": "must101_78620a0599966ad6a04e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4"
+    ],
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
@@ -23005,7 +24548,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b6f29842f493f587dede",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -23044,7 +24589,9 @@ window.practiceQuestions = [
   {
     "id": "must101_72775662128811dde8f2",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -23083,7 +24630,9 @@ window.practiceQuestions = [
   {
     "id": "must101_ad696c2ce693fa0e897c",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx"
+    ],
     "topic": "1-Pharmacokinetics",
     "examStages": [],
     "showInExamPractice": true,
@@ -23122,7 +24671,9 @@ window.practiceQuestions = [
   {
     "id": "must101_cabc28bcbd8674894cca",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -23161,7 +24712,9 @@ window.practiceQuestions = [
   {
     "id": "must101_716222ef9f06ca0cc201",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-16d5mx8mchptrnh0ry0ycm1csxl57u07o"
+    ],
     "topic": "Autonomic Drugs (M.Haitham)",
     "examStages": [],
     "showInExamPractice": true,
@@ -23200,7 +24753,9 @@ window.practiceQuestions = [
   {
     "id": "must101_a5e4b39c0df1b5dcd7d1",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
@@ -23239,7 +24794,9 @@ window.practiceQuestions = [
   {
     "id": "must101_acae8feb220d34f47717",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1vkh7ku2hj0bjsra5eyfvcm1uomcmjmll"
+    ],
     "topic": "2- Pharmacodynamics part 1",
     "examStages": [],
     "showInExamPractice": true,
@@ -23278,7 +24835,9 @@ window.practiceQuestions = [
   {
     "id": "must101_744f12968582da41b6ba",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
     "topic": "4-MSK 101-2 Pharmacodynamics-1",
     "examStages": [],
     "showInExamPractice": true,
@@ -23317,7 +24876,9 @@ window.practiceQuestions = [
   {
     "id": "must101_b9e457854a3961347e08",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -23366,7 +24927,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2921a2e47b0b3ba9bf67",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -23415,7 +24978,9 @@ window.practiceQuestions = [
   {
     "id": "must101_af3eb5e7702cf8b0dd62",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k"
+    ],
     "topic": "1\\. Physiology Autonomic",
     "examStages": [],
     "showInExamPractice": true,
@@ -23464,7 +25029,9 @@ window.practiceQuestions = [
   {
     "id": "must101_79ab9d50c902ef73e762",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -23509,7 +25076,9 @@ window.practiceQuestions = [
   {
     "id": "must101_323175a07d0869c1fa0d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -23546,7 +25115,9 @@ window.practiceQuestions = [
   {
     "id": "must101_481e4ec678339a838d46",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -23583,7 +25154,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8fe11c653926fbb5deb1",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k"
+    ],
     "topic": "1\\. Physiology Autonomic",
     "examStages": [],
     "showInExamPractice": true,
@@ -23620,7 +25193,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c756a0a92b86c13d6bb4",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -23657,7 +25232,9 @@ window.practiceQuestions = [
   {
     "id": "must101_4b41ef1803add815b39b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -23694,7 +25271,9 @@ window.practiceQuestions = [
   {
     "id": "must101_0b59bde0d8ce8fc27c5f",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -23731,7 +25310,9 @@ window.practiceQuestions = [
   {
     "id": "must101_bef27dc7342cce485700",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -23768,7 +25349,9 @@ window.practiceQuestions = [
   {
     "id": "must101_ba6cc7cacd98c2e56c48",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -23817,7 +25400,9 @@ window.practiceQuestions = [
   {
     "id": "must101_303438589e7cd2903ceb",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -23866,7 +25451,9 @@ window.practiceQuestions = [
   {
     "id": "must101_dc1b2bea090d97ea4e55",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -23915,7 +25502,9 @@ window.practiceQuestions = [
   {
     "id": "must101_3aae1f19126fa803b051",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -23964,7 +25553,9 @@ window.practiceQuestions = [
   {
     "id": "must101_01ca6281a566965cc853",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -24013,7 +25604,9 @@ window.practiceQuestions = [
   {
     "id": "must101_7276382afacd24243665",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -24062,7 +25655,9 @@ window.practiceQuestions = [
   {
     "id": "must101_65b6e64a71dc2db6a87f",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -24111,7 +25706,9 @@ window.practiceQuestions = [
   {
     "id": "must101_6f9e318abe1d66a9adf3",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -24156,7 +25753,9 @@ window.practiceQuestions = [
   {
     "id": "must101_9c3caabe12f8de7b8c82",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx"
+    ],
     "topic": "Autonomic Summary",
     "examStages": [],
     "showInExamPractice": true,
@@ -24201,7 +25800,9 @@ window.practiceQuestions = [
   {
     "id": "must101_984b21327e1b3e983a83",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -24246,7 +25847,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c5843bba1f88792f560e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -24285,7 +25888,9 @@ window.practiceQuestions = [
   {
     "id": "must101_13894594f14719529bb7",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -24324,7 +25929,9 @@ window.practiceQuestions = [
   {
     "id": "must101_9c958b593ac09c8f051b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -24367,7 +25974,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1a58d42e687ce5fa121a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm"
+    ],
     "topic": "2\\. ANS Lec 2 PDF",
     "examStages": [],
     "showInExamPractice": true,
@@ -24410,7 +26019,9 @@ window.practiceQuestions = [
   {
     "id": "must101_ce7f6ef91120b4afe237",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -24460,7 +26071,9 @@ window.practiceQuestions = [
   {
     "id": "must101_ff58d54c0d99409ed501",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -24495,7 +26108,9 @@ window.practiceQuestions = [
   {
     "id": "must101_cae1adb9d427b2e24e03",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k"
+    ],
     "topic": "1\\. Physiology Autonomic",
     "examStages": [],
     "showInExamPractice": true,
@@ -24534,7 +26149,9 @@ window.practiceQuestions = [
   {
     "id": "must101_e1b4af1356ace2758af2",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm"
+    ],
     "topic": "2\\. ANS Lec 2 PDF",
     "examStages": [],
     "showInExamPractice": true,
@@ -24587,7 +26204,9 @@ window.practiceQuestions = [
   {
     "id": "must101_e878dba93653f27dac6e",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1on2tdfgs8b2vzfupfk-swcghjrrki2yd"
+    ],
     "topic": "2\\. ANS Lec 2 PowerPoint",
     "examStages": [],
     "showInExamPractice": true,
@@ -24640,7 +26259,9 @@ window.practiceQuestions = [
   {
     "id": "must101_c73b43d9a54d55c8dbf1",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+    ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -24693,7 +26314,9 @@ window.practiceQuestions = [
   {
     "id": "must101_1fc1f9deced60a0b568a",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -24746,7 +26369,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8731e647e53e39734803",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
     "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
     "examStages": [],
     "showInExamPractice": true,
@@ -24852,7 +26477,9 @@ window.practiceQuestions = [
   {
     "id": "must101_577609799af109a85ce5",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx"
+    ],
     "topic": "Autonomic Summary",
     "examStages": [],
     "showInExamPractice": true,
@@ -24905,7 +26532,9 @@ window.practiceQuestions = [
   {
     "id": "must101_fbe8a8fbeaedc1a7ef34",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -25064,7 +26693,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2dedba097a311e32c2db",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx"
+    ],
     "topic": "Autonomic Summary",
     "examStages": [],
     "showInExamPractice": true,
@@ -25117,7 +26748,9 @@ window.practiceQuestions = [
   {
     "id": "must101_bf43228886bfc2c3a475",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -25170,7 +26803,9 @@ window.practiceQuestions = [
   {
     "id": "must101_f46c6033c03515997437",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -25223,7 +26858,9 @@ window.practiceQuestions = [
   {
     "id": "must101_73c69dfa3715146d95b0",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    ],
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
@@ -25276,7 +26913,9 @@ window.practiceQuestions = [
   {
     "id": "must101_32c087addcf125f1e2c9",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8"
+    ],
     "topic": "6-Adrenergic - Sympathomimetic drugs-1",
     "examStages": [],
     "showInExamPractice": true,
