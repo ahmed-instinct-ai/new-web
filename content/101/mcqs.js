@@ -15394,13 +15394,13 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
         "lectureTitle": "3.Axilla",
-        "blockIndex": 47,
+        "blockIndex": 46,
         "excerpt": "2nd part PosteriorRELATIONS OF 3rd PART: - It extends from the lower border of pectoralis minor to the lower border of teres major muscle. It is superficial and its lower 1/2 can be felt pulsating under the skin."
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
         "lectureTitle": "3.Axilla",
-        "blockIndex": 51,
+        "blockIndex": 50,
         "excerpt": "PosteriorPosterior: -Axillary nerve: separating the artery from the subscapularis. -Radial nerve: separating the artery from the insertions of latissimus dorsi and teres major. Medial: -Axillary vein, -ulnar nerve -Medial cutaneous nerve of the arm (separating the artery from the axillary vein). -Medial cutaneous nerve of the forearm. Lateral: . Coracobrachialis muscle. . Lateral root of median nerve . Trunk of median nerve . Musculocutaneous nerve"
       }
     ]
