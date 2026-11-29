@@ -27033,5 +27033,5681 @@ window.practiceQuestions = [
       }
     ],
     "importance": 1
+  },
+  {
+    "id": "must101_23959a162849e12f620f",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Complete injury of brachial plexus will lead to paralysis of all the following muscles except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serratus anterior"
+      },
+      {
+        "id": "B",
+        "text": "Trapezius"
+      },
+      {
+        "id": "C",
+        "text": "Latissimus dorsi"
+      },
+      {
+        "id": "D",
+        "text": "Rhomboids"
+      },
+      {
+        "id": "E",
+        "text": "Teres minor"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Trapezius is supplied by the spinal accessory nerve and cervical nerves. The other listed muscles are supplied by branches of the brachial plexus.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "9",
+        "question": "55",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 34,
+        "excerpt": "spinesinsertion: 1- upper fibers: posterior border of the lateral 1/3 rd of the clavicle. 2- middle fibers: medial border of the acromion and upper lip of the crest of the spine of scapula 3- lower fibers: medial part of the crest of the spine of scapula (in a tubercle near the root of the spine)Nerve supply: 1- spinal root of accessory nerve. 2-the 3 rd and 4th cervical nerves. Action: 1-The upper fibers rotates the scapula upwards and elevate the shoulder."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 12,
+        "excerpt": "Formed by the ventral rami of C5-8 and T1 nerves. Also, C4 and T2 nerves send branches to C5 and T1 respectively.a. Branches from the roots: 1. C5 gives a branch to the phrenic nerve to the diaphragm. 2. C5 gives a branch to form the dorsal scapular nerve (nerve to rhomboids) to"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 12,
+        "excerpt": "supply rhomboideus major and rhomboideus minor, and levator scapulae muscles."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 13,
+        "excerpt": "3. C5,6,7 give branches to form the long thoracic nerve (nerve to serratus anterior)"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 28,
+        "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
+      }
+    ]
+  },
+  {
+    "id": "must101_04a5e1a4b7b46a9604d4",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "All of the following statements concerning the brachial plexus is true except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Roots and Trunks lies in the neck"
+      },
+      {
+        "id": "B",
+        "text": "Upper trunk is the only trunk that gives branches"
+      },
+      {
+        "id": "C",
+        "text": "Middle trunk formed by C7 only"
+      },
+      {
+        "id": "D",
+        "text": "Medial cord gives 3 branches"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The medial cord gives five branches. The other options agree with the lecture’s descriptions of the roots and trunks.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "7",
+        "question": "41",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 11,
+        "excerpt": "Definition: The brachial plexus is a network of nerve fibers that supplies the skin and muscles of the upper limb.NB. Roots and trunk lie in the neck ,cords lie in the axilla1. Roots of the brachial plexus -Position: The roots are present in the posterior triangle of the neck between the scalenus anterior and scalenus posterior muscles. -Formation:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 15,
+        "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 16,
+        "excerpt": "N.B: No branches arise from the middle and lower trunks.3.Divisions of the brachial plexus: Position: The divisions pass behind the middle 1/3 of the clavicle. Formation: Each trunk divides into anterior and posterior divisions. N.B: No branches arise from the divisions.4. Cords of the brachial plexus Position: present in the axilla. Termination: end at the lower border of pectoralis minor muscle. Formation and number:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 19,
+        "excerpt": "2. The medial cord(C8 &T1): formed by the anterior divisions of the lower trunk. (gives 5 branches) 3. The posterior cord (C5,6,7,8 & T1): formed by the posterior divisions of the upper, middle and lower"
+      }
+    ]
+  },
+  {
+    "id": "must101_ffce29e4dca212659e29",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following nerves separates 3rd part of axillary artery from subscapularis muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ulnar nerve"
+      },
+      {
+        "id": "B",
+        "text": "Axillary nerve"
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "D",
+        "text": "Median nerve8"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The axillary nerve lies between the third part of the axillary artery and subscapularis.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "8",
+        "question": "54",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 50,
+        "excerpt": "PosteriorPosterior: -Axillary nerve: separating the artery from the subscapularis. -Radial nerve: separating the artery from the insertions of latissimus dorsi and teres major. Medial: -Axillary vein, -ulnar nerve -Medial cutaneous nerve of the arm (separating the artery from the axillary vein). -Medial cutaneous nerve of the forearm. Lateral: . Coracobrachialis muscle. . Lateral root of median nerve . Trunk of median nerve . Musculocutaneous nerve"
+      }
+    ]
+  },
+  {
+    "id": "must101_76baaf683fc1b8337a90",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Patient suffer from Sensory Loss over medial side of arm and forearm This symptoms is related to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upper trunk injury"
+      },
+      {
+        "id": "B",
+        "text": "Middle trunk injury"
+      },
+      {
+        "id": "C",
+        "text": "Lower trunk injury"
+      },
+      {
+        "id": "D",
+        "text": "Long thoracic nerve injury"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lower trunk injury can cause sensory loss on the medial side of the arm and forearm.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "8",
+        "question": "48",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 53,
+        "excerpt": "Injury of the brachial plexusIII- Injury of the lower trunk (C8, T1) (Klumpke's paralysis): Cause: -Excessive abduction of the arm. a. Motor changes (Complete claw hand):"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 59,
+        "excerpt": "Loss of sensation of the skin on the medial side of the arm, forearm,hand and the medial 11/2 fingers."
+      }
+    ]
+  },
+  {
+    "id": "must101_d2c9cb5152326678eb45",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Anastomosis around scapula is an anastomosis between ............ part of subclavian artery with ............. part of Axillary artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st part - 2nd part"
+      },
+      {
+        "id": "B",
+        "text": "2nd part - 3rd part"
+      },
+      {
+        "id": "C",
+        "text": "3rd part - 1st part"
+      },
+      {
+        "id": "D",
+        "text": "1st part - 3rd part"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The scapular anastomosis connects branches of the first part of the subclavian artery and the third part of the axillary artery.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "6",
+        "question": "38",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
+        "lectureTitle": "5.Anastomosis of axillary a",
+        "blockIndex": 28,
+        "excerpt": "From brachial arterya. Anastomosis at the inferior angle of the scapula the 1st part of subclavian artery. the 3 rd part of axillary artery Deep branch of transverse cervical artery from thyrocervical trunk Subscapular artery: b. Anastomosis in the infraspinous fossa between:"
+      }
+    ]
+  },
+  {
+    "id": "must101_e58c5846d16fad6165c5",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following is a branch from 3rd part of Axillary artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subscapular artery"
+      },
+      {
+        "id": "B",
+        "text": "Suprascapular artery"
+      },
+      {
+        "id": "C",
+        "text": "Dorsal scapular artery"
+      },
+      {
+        "id": "D",
+        "text": "Thoraco-acromial artery"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The subscapular artery is one of the three branches of the third part of the axillary artery.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "6",
+        "question": "35",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 52,
+        "excerpt": "Posterior 3rd PART BRANCHES OF 3rd PART: (3 branches). -Subscapular artery -Posterior circumflex humeral artery -Anterior circumflex humeral artery3 rd 2 nd 1sti-046"
+      }
+    ]
+  },
+  {
+    "id": "must101_431720b05f3a05c69092",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following is not a branch of Thoraco-acromial artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acromial"
+      },
+      {
+        "id": "B",
+        "text": "Thoracic"
+      },
+      {
+        "id": "C",
+        "text": "Pectoral"
+      },
+      {
+        "id": "D",
+        "text": "Deltoid"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The four listed branches are acromial, pectoral, clavicular, and deltoid; thoracic is not among them.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "6",
+        "question": "36",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+        "lectureTitle": "7 AAxillary Artery",
+        "blockIndex": 16,
+        "excerpt": "It is a short trunk arising behind the upper border of pectoralis minor. It pierces the clavipectoral fascia and ends by dividing into four branches:\na. Acromial branch: runs towards the acromion\nb. Pectoral branch (the largest branch): descends between the\ntwo pectoral muscles supplying them and the breast.\nc. Clavicular branch: supplies subclavius muscle and sternoclavicular joint.\nd. Deltoid branch: passes in the deltopectoral groove and\nsupplies the deltoid and pectoralis major muscle."
+      }
+    ]
+  },
+  {
+    "id": "must101_57b98f07346fb27c4549",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following muscles can adduct the arm:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis minor"
+      },
+      {
+        "id": "B",
+        "text": "Subclavius"
+      },
+      {
+        "id": "C",
+        "text": "Trapezius"
+      },
+      {
+        "id": "D",
+        "text": "Latissimus dorsi Matching:"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The lecture lists latissimus dorsi among the adductors of the arm.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "9",
+        "question": "61",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 30,
+        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
+      }
+    ]
+  },
+  {
+    "id": "must101_14b721fddb29e7f2bb2f",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Complete injury of brachial plexus will lead to loss of sensation on all of the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upper part of deltoid"
+      },
+      {
+        "id": "B",
+        "text": "Lower part of deltoid"
+      },
+      {
+        "id": "C",
+        "text": "Upper lateral side of arm"
+      },
+      {
+        "id": "D",
+        "text": "Lower lateral side of the arm Matching:"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Sensation over the upper part of the deltoid can be spared because supraclavicular nerves supply that area.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "9",
+        "question": "56",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 43,
+        "excerpt": "traction injuries as a result of: 1- The head being forced laterally at the moment of impact. 2- or from traction across the arm during delivery. Results: a. Motor changes: paralysis of all muscles of the upper limb. b. Sensory changes: loss of sensation of the skin of the upper limb except:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 44,
+        "excerpt": "1. The skin over the upper part of the deltoid muscle which"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 45,
+        "excerpt": "is supplied by lateral branches of supraclavicular nerves (C3,4)."
+      }
+    ]
+  },
+  {
+    "id": "must101_f6cfd73b0e71e1389fc2",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following is not a branch from the posterior cord of brachial plexus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thoracodorsal nerve"
+      },
+      {
+        "id": "B",
+        "text": "Dorsal scapular nerve"
+      },
+      {
+        "id": "C",
+        "text": "Subscapular nerve"
+      },
+      {
+        "id": "D",
+        "text": "Axillary nerve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The dorsal scapular nerve arises from the C5 root. The posterior cord gives the thoracodorsal, subscapular and axillary nerves.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "7",
+        "question": "44",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 12,
+        "excerpt": "Formed by the ventral rami of C5-8 and T1 nerves. Also, C4 and T2 nerves send branches to C5 and T1 respectively.a. Branches from the roots: 1. C5 gives a branch to the phrenic nerve to the diaphragm. 2. C5 gives a branch to form the dorsal scapular nerve (nerve to rhomboids) to"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 28,
+        "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
+      }
+    ]
+  },
+  {
+    "id": "must101_573a699c1404f3dbe789",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1efpi7b4qvzgwcrjswakakh1r56wspueu"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Teres major muscle is being supplied by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Axillary nerve"
+      },
+      {
+        "id": "B",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "C",
+        "text": "Subscapular nerve"
+      },
+      {
+        "id": "D",
+        "text": "Musculocutaneous nerve"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The lower subscapular nerve supplies teres major.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "8",
+        "question": "53",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1efpi7b4qvzgwcrjswakakh1r56wspueu",
+        "lectureTitle": "4. Shoulder region and back muscles",
+        "blockIndex": 21,
+        "excerpt": "glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.• Muscles of the backTrapezius"
+      }
+    ]
+  },
+  {
+    "id": "must101_600f82258d9839818435",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following arteries is not a part from the anastomosis around surgical neck of humerus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thoraco-acromial artery"
+      },
+      {
+        "id": "B",
+        "text": "Anterior Circumflex humeral"
+      },
+      {
+        "id": "C",
+        "text": "Posterior Circumflex humeral"
+      },
+      {
+        "id": "D",
+        "text": "Ascending branch of profundity brachii"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The anastomosis at the surgical neck includes both circumflex humeral arteries and the ascending branch of the profunda brachii.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "6",
+        "question": "39",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
+        "lectureTitle": "5.Anastomosis of axillary a",
+        "blockIndex": 30,
+        "excerpt": "from thyrocervical trunk Circumflex scapular artery: from the subscapular artery Anastomosis around surgical neck of the humerus Anastomosis around the scapula 3 rd part of axillary artery brachial Anterior & posterior circumflex humeral artery Ascending branch of profunda brachii"
+      }
+    ]
+  },
+  {
+    "id": "must101_07e8165e347d0906de6d",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following nerves separates 3rd part of axillary artery from teres major muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ulnar nerve"
+      },
+      {
+        "id": "B",
+        "text": "Axillary nerve"
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "D",
+        "text": "Median nerve"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The radial nerve separates the third part of the axillary artery from the insertions of teres major and latissimus dorsi.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "8",
+        "question": "50",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 50,
+        "excerpt": "PosteriorPosterior: -Axillary nerve: separating the artery from the subscapularis. -Radial nerve: separating the artery from the insertions of latissimus dorsi and teres major. Medial: -Axillary vein, -ulnar nerve -Medial cutaneous nerve of the arm (separating the artery from the axillary vein). -Medial cutaneous nerve of the forearm. Lateral: . Coracobrachialis muscle. . Lateral root of median nerve . Trunk of median nerve . Musculocutaneous nerve"
+      }
+    ]
+  },
+  {
+    "id": "must101_be272be1b24050446ab3",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ofrpgtnd5iy8ux9v1pls8tgylvd6dbmf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Inability to Abduct the arm from 15-90 degrees is due to injury of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Axillary nerve"
+      },
+      {
+        "id": "B",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "C",
+        "text": "Long thoracic nerve"
+      },
+      {
+        "id": "D",
+        "text": "Suprascapular nerve"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Axillary nerve injury paralyzes the deltoid, impairing abduction between 15 and 90 degrees.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "8",
+        "question": "51",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1ofrpgtnd5iy8ux9v1pls8tgylvd6dbmf",
+        "lectureTitle": "6 axillary nerve ,",
+        "blockIndex": 8,
+        "excerpt": "* Causes: 1. Fracture of surgical neck of the humerus. 2. Downward dislocation of the head of the humerus. 3. Compression by an axillary crutch. * Effects:: 1. Motor: Paralysis of the deltoid leads to failure of abduction of the arm from 15, to 90'"
+      }
+    ]
+  },
+  {
+    "id": "must101_bfc33c1945f094233129",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Regarding the axillary nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises from lateral cord of brachial plexus"
+      },
+      {
+        "id": "B",
+        "text": "Supply the skin of lower lateral side of the arm"
+      },
+      {
+        "id": "C",
+        "text": "Passes through upper triangular space"
+      },
+      {
+        "id": "D",
+        "text": "Supply deltoid and teres minor muscles"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The axillary nerve is a branch of the posterior cord and supplies the deltoid and teres minor.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "8",
+        "question": "52",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 28,
+        "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
+      }
+    ]
+  },
+  {
+    "id": "must101_1042e4c9cb59b57a5081",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following arteries shares in anastomosis around scapula at infraspinous fossa:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dorsal scapular - Subscapular"
+      },
+      {
+        "id": "B",
+        "text": "Suprascapular - Circumflex scapular"
+      },
+      {
+        "id": "C",
+        "text": "Dorsal scapular - Circumflex scapular"
+      },
+      {
+        "id": "D",
+        "text": "Suprascapular - Subscapular"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The suprascapular and circumflex scapular arteries meet in the infraspinous fossa.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "6",
+        "question": "37",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
+        "lectureTitle": "5.Anastomosis of axillary a",
+        "blockIndex": 18,
+        "excerpt": "scapula. It joins the anastomosis through its circumflex scapular branch.b. Anastomosis in the infraspinous fossa between:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
+        "lectureTitle": "5.Anastomosis of axillary a",
+        "blockIndex": 19,
+        "excerpt": "1. Suprascapular artery: It is a branch from thyrocervical trunk from the 1st part of"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
+        "lectureTitle": "5.Anastomosis of axillary a",
+        "blockIndex": 21,
+        "excerpt": "2. Circumflex scapular artery:"
+      }
+    ]
+  },
+  {
+    "id": "must101_457e437534fbd62284fb",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following is correctly applied to upper trunk of brachial plexus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formed of C8-T1 Roots"
+      },
+      {
+        "id": "B",
+        "text": "It's damage will affect deltoid muscle"
+      },
+      {
+        "id": "C",
+        "text": "It's damage will lead to Klumpeks paralysis"
+      },
+      {
+        "id": "D",
+        "text": "Doesn't gives any Branches"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The upper trunk is formed by C5 and C6. Its injury can paralyze the deltoid through loss of axillary nerve function.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "7",
+        "question": "42",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 15,
+        "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 50,
+        "excerpt": "nerve to subclavius, suprascapular (supraspinatus and infraspinatus) musculo-cutaneous (muscles of front of arm) axillary (teres minor and deltoid) nerves. The upper limb takes the position of policeman's tip hand. 1. The arm is adducted and medially rotated. 2. The forearm is pronated. 3. The elbow is extended. 4. The wrist is flexed."
+      }
+    ]
+  },
+  {
+    "id": "must101_5a5411959243a631a270",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following muscles won't be affected in erbs paralysis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biceps"
+      },
+      {
+        "id": "B",
+        "text": "Deltoid"
+      },
+      {
+        "id": "C",
+        "text": "Supraspinatus"
+      },
+      {
+        "id": "D",
+        "text": "Lavatory scapulae"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The dorsal scapular nerve supplies levator scapulae and arises from the root before the upper trunk. The upper trunk lesion described in the lecture affects biceps, deltoid and supraspinatus.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "7",
+        "question": "43",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 12,
+        "excerpt": "Formed by the ventral rami of C5-8 and T1 nerves. Also, C4 and T2 nerves send branches to C5 and T1 respectively.a. Branches from the roots: 1. C5 gives a branch to the phrenic nerve to the diaphragm. 2. C5 gives a branch to form the dorsal scapular nerve (nerve to rhomboids) to"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 12,
+        "excerpt": "supply rhomboideus major and rhomboideus minor, and levator scapulae muscles."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 50,
+        "excerpt": "nerve to subclavius, suprascapular (supraspinatus and infraspinatus) musculo-cutaneous (muscles of front of arm) axillary (teres minor and deltoid) nerves. The upper limb takes the position of policeman's tip hand. 1. The arm is adducted and medially rotated. 2. The forearm is pronated. 3. The elbow is extended. 4. The wrist is flexed."
+      }
+    ]
+  },
+  {
+    "id": "must101_4a9f9a410d9b0ec89522",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Choose the wrong statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial cord is lying posterior to 1st part of Axillary artery"
+      },
+      {
+        "id": "B",
+        "text": "Posterior cord is lying posterior to 2nd part of Axillary artery"
+      },
+      {
+        "id": "C",
+        "text": "Medial cord separates 2nd part of Axillary artery from Axillary vein"
+      },
+      {
+        "id": "D",
+        "text": "Posterior cord is lying Posterior to 3rd part of axillary artery"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The posterior cord is behind the second part of the artery. It is the branches of that cord that are posterior to the third part.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "10",
+        "question": "65",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 41,
+        "excerpt": "1. The branches of the lateral cord are lateral to the axillary artery. 2. The branches of the medial cord are medial to the axillary artery. 3. The branches of the posterior cord are posterior to the axillary artery Injury of the brachial plexus"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 37,
+        "excerpt": "1. The lateral and posterior cords are lateral to the axillary artery. 2. The medial cord is posterior to the axillary artery."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 43,
+        "excerpt": "PosteriorPosterior:-posterior cord, separating the artery from the subscapularis muscle.. Medial: The medial cord, separating the artery from the axillary vein. Medial pectoral nerve. Lateral: The lateral cord, separating the artery from the coracobrachialis. The arrangement of the 3 cords around the 2nd part of the artery according to their names, i.e. the lateral cord is lateral, the medial cord is medial and the posterior cord is posterior to the artery. Branches: 1. Thoracoacromial artery."
+      }
+    ]
+  },
+  {
+    "id": "must101_1e924222f0467c5a64b1",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Winging of scapula follows paralysis of which nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long thoracic nerve"
+      },
+      {
+        "id": "B",
+        "text": "Thoracodorsal nerve"
+      },
+      {
+        "id": "C",
+        "text": "Subscapular nerve"
+      },
+      {
+        "id": "D",
+        "text": "Axillary nerve"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Long thoracic nerve injury paralyzes serratus anterior, causing winging of the scapula.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "7",
+        "question": "45",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 60,
+        "excerpt": "Injury of the brachial plexusInjury of the long thoracic nerve Results: Paralysis of serratus anterior muscle leads to:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 61,
+        "excerpt": "1. Loss of abduction of the arm more than 90. 2. The medial border of the scapula project backwards, a condition known as winged scapula.i-046"
+      }
+    ]
+  },
+  {
+    "id": "must101_34d02811f865733715a6",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The true order of brachial plexus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Roots - Cords - Divisions - Trunks - Branches"
+      },
+      {
+        "id": "B",
+        "text": "Roots - Trunks - Divisions - Cords - Branches"
+      },
+      {
+        "id": "C",
+        "text": "Roots - Branches - Divisions - Trunks - Cords"
+      },
+      {
+        "id": "D",
+        "text": "Roots - Cords - Divisions - Trunks - Branches6"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The organization is roots, trunks, divisions, cords and branches.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "6",
+        "question": "40",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 4,
+        "excerpt": "Know formation of the spinal nerve and its rami. Describe the Brachial plexus: 1. Roots. 2. Trunks. 3. Divisions. 4. Cords. 5. Branches. 6. Relations of the brachial plexus to the axillary artery."
+      }
+    ]
+  },
+  {
+    "id": "must101_47ab39823f425c60b786",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "34 years old man comes to your clinic after fall on his shoulder after proper examination you discovered injury in the upper trunk of brachial plexus , this patient may suffer from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lateral rotation of the arm"
+      },
+      {
+        "id": "B",
+        "text": "Elbow is flexed"
+      },
+      {
+        "id": "C",
+        "text": "Loss of sensation over the lateral side of the arm"
+      },
+      {
+        "id": "D",
+        "text": "Loss of sensation over the lateral side of forearm"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The upper trunk injury described in the lecture causes sensory loss over the lateral side of the arm. The arm is medially rotated and the elbow is extended.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "7",
+        "question": "46",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 48,
+        "excerpt": "1. In infant: difficult labor. 2. In adults: a blow or fall on the shoulder."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 50,
+        "excerpt": "nerve to subclavius, suprascapular (supraspinatus and infraspinatus) musculo-cutaneous (muscles of front of arm) axillary (teres minor and deltoid) nerves. The upper limb takes the position of policeman's tip hand. 1. The arm is adducted and medially rotated. 2. The forearm is pronated. 3. The elbow is extended. 4. The wrist is flexed."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 52,
+        "excerpt": "1. The skin over the lower part of deltoid. 2. The lateral side of the arm."
+      }
+    ]
+  },
+  {
+    "id": "must101_52424bbe31df519480b5",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Posterior fold of axilla is formed of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "B",
+        "text": "Subscapularis"
+      },
+      {
+        "id": "C",
+        "text": "Teres major"
+      },
+      {
+        "id": "D",
+        "text": "Teres minor"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Teres major and latissimus dorsi form the posterior axillary fold. Teres major is the only one of the two listed here.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "4",
+        "question": "23",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 12,
+        "excerpt": "- It is formed by the teres major and latissimus dorsi."
+      }
+    ]
+  },
+  {
+    "id": "must101_666825691ce554ca02fc",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
+      "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Regarding the axillary artery choose the correct answer:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begins at the inner border of 1st rib"
+      },
+      {
+        "id": "B",
+        "text": "It ends at the lower border of teres minor muscle"
+      },
+      {
+        "id": "C",
+        "text": "It shares with anastomosis around scapula with subscapular artery"
+      },
+      {
+        "id": "D",
+        "text": "Its third part is related medially to the median nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The axillary artery contributes to the scapular anastomosis through its subscapular branch. It starts at the outer border of the first rib.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "5",
+        "question": "31",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
+        "lectureTitle": "5.Anastomosis of axillary a",
+        "blockIndex": 28,
+        "excerpt": "From brachial arterya. Anastomosis at the inferior angle of the scapula the 1st part of subclavian artery. the 3 rd part of axillary artery Deep branch of transverse cervical artery from thyrocervical trunk Subscapular artery: b. Anastomosis in the infraspinous fossa between:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
+        "lectureTitle": "5. Axilla, Axillary artery, vein, lymph",
+        "blockIndex": 16,
+        "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 50,
+        "excerpt": "PosteriorPosterior: -Axillary nerve: separating the artery from the subscapularis. -Radial nerve: separating the artery from the insertions of latissimus dorsi and teres major. Medial: -Axillary vein, -ulnar nerve -Medial cutaneous nerve of the arm (separating the artery from the axillary vein). -Medial cutaneous nerve of the forearm. Lateral: . Coracobrachialis muscle. . Lateral root of median nerve . Trunk of median nerve . Musculocutaneous nerve"
+      }
+    ]
+  },
+  {
+    "id": "must101_2d9596424f27feebec61",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "All of the following statements is true concerning trapezius except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take origin from all thoracic vertebra"
+      },
+      {
+        "id": "B",
+        "text": "It's nervous supply is not arise from brachial plexus"
+      },
+      {
+        "id": "C",
+        "text": "Abduct the arm above 90"
+      },
+      {
+        "id": "D",
+        "text": "Supplied by thoracodorsal nerve"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Trapezius receives the spinal accessory nerve and cervical contributions. The thoracodorsal nerve supplies latissimus dorsi.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "3",
+        "question": "10",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 34,
+        "excerpt": "5- all the 12th thoracic"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 34,
+        "excerpt": "spinesinsertion: 1- upper fibers: posterior border of the lateral 1/3 rd of the clavicle. 2- middle fibers: medial border of the acromion and upper lip of the crest of the spine of scapula 3- lower fibers: medial part of the crest of the spine of scapula (in a tubercle near the root of the spine)Nerve supply: 1- spinal root of accessory nerve. 2-the 3 rd and 4th cervical nerves. Action: 1-The upper fibers rotates the scapula upwards and elevate the shoulder."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 41,
+        "excerpt": "insertion: by a narrow tendon which end in The floor of the intertubercular groove-This tendon has a triple relation to the teres major muscle : -Near the inferior angle of the scapula, the tendon lies behind the teres major. -Then, winds below the teres major. -Near the humerus, the tendon lies in front of the teres major. Nerve supply: Thoraco-dorsal nerve (C6,7,8) from posterior cord of brachial plexues Action: Adduction, extension and medial rotation of the arm.Triangular of auscultation"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 33,
+        "excerpt": "the chest wall so that the glenoid cavity becomes directed upwards, i.e., it is a movement of the shoulder girdle. This is done by upper and lower fibers of trapezius and lower5 digitations serratus anterior muscles."
+      }
+    ]
+  },
+  {
+    "id": "must101_4b189033973feafc169f",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "You can fell the pulse in which part of Axillary artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st part"
+      },
+      {
+        "id": "B",
+        "text": "2nd part"
+      },
+      {
+        "id": "C",
+        "text": "3rd part"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The lower half of the third part of the axillary artery is superficial enough to feel pulsating.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "5",
+        "question": "32",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 46,
+        "excerpt": "2nd part PosteriorRELATIONS OF 3rd PART: - It extends from the lower border of pectoralis minor to the lower border of teres major muscle. It is superficial and its lower 1/2 can be felt pulsating under the skin."
+      }
+    ]
+  },
+  {
+    "id": "must101_334cf3a1e98bc87a5cd2",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Pectoralis minor arise from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "4,5,6 ribs"
+      },
+      {
+        "id": "B",
+        "text": "3,4,5 ribs"
+      },
+      {
+        "id": "C",
+        "text": "5,6,7 rubs"
+      },
+      {
+        "id": "D",
+        "text": "7,8,9 ribs"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Pectoralis minor arises from ribs three through five near their costal cartilages.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "4",
+        "question": "21",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      }
+    ]
+  },
+  {
+    "id": "must101_a3fe736e633ec8a1dae5",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The following muscle insert into the greater tuberosity of humerus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "B",
+        "text": "Teres major"
+      },
+      {
+        "id": "C",
+        "text": "Subscapularis"
+      },
+      {
+        "id": "D",
+        "text": "Teres minor"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Teres minor inserts on the greater tubercle of the humerus. Subscapularis inserts on the lesser tubercle.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 47,
+        "excerpt": "-Cephalic vein. -Deltoid branch of thoraco-acromial artery. -Delto-pectoral lymph nodes (1-2 nodes).B) Deep relations: *Bony parts: lesser tubercle, greater tubercle, coracoid process and surgical neck of the humerus. *Muscles: -One muscle attached to the lesser tubercle: subscapularis. -3 muscles attached to the greater tubercle: supraspinatus, infraspinatus and teres minor. -3 muscles attached to the coracoid process: coracobrachialis, short head of biceps and pectoralis minor. *Vessels: Posterior circumflex humeral vessels"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 53,
+        "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
+      }
+    ]
+  },
+  {
+    "id": "must101_678187e273b0a82715a8",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "According to Pectoralis minor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Has dual nervous supply"
+      },
+      {
+        "id": "B",
+        "text": "Draws scapula downwards forwards"
+      },
+      {
+        "id": "C",
+        "text": "2nd part of Axillary artery lies above it"
+      },
+      {
+        "id": "D",
+        "text": "Forms part of the medial wall of axilla"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Pectoralis minor pulls the shoulder down and forward by depressing and protracting the scapula.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "2",
+        "question": "3",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 14,
+        "excerpt": "1. It pulls the shoulder downwards and forwards in"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 15,
+        "excerpt": "pushing (It forwards, i.e. it protracts the scapula so it assist the serratus anterior. In addition, the muscle depresses the point of the shoulder)."
+      }
+    ]
+  },
+  {
+    "id": "must101_119528efb4ce217fe41e",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The Serratus anterior muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lies in the anterior wall of axilla"
+      },
+      {
+        "id": "B",
+        "text": "Can protract the scapula"
+      },
+      {
+        "id": "C",
+        "text": "Arise from lower 8 ribs"
+      },
+      {
+        "id": "D",
+        "text": "Insert into the dorsal aspect of medial border of scapula"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Serratus anterior protracts the scapula. It arises from the upper ribs and contributes to the medial wall of the axilla.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "2",
+        "question": "7",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 28,
+        "excerpt": "-The nerve is subcutaneous in the medial wall of the axilla and is exposed to injury leading to \"winged-scapula\". -In this deformity, the medial border of the scapula projects away from the chest. Action: 1-The muscle as a whole protracts the scapula."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 26,
+        "excerpt": "Muscle of shoulderSerratus anterior Origin: from the upper 8 ribs by 8 digitations insertion: Into the inner surface of the medial border of the scapula. -1st digitation: arises from both the 1st and 2nd ribs and passes horizontally to be inserted into the superior angle of the scapula. -2nd and 3rd digitations: spread in a fan-like manner to be inserted into the whole length of the medial border of the scapula. -Lower 5 digitations: converge on the inferior angle. (Note that more than 1/2 of the digitations is inserted into the inferior angle, and this is the part which rotates the scapula upwards.)Nerve supply: long thoracic nerve"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 13,
+        "excerpt": "The posterior fold extends downwards more than the anterior fold.Medial Wall: -Upper 5 ribs and related intercostal spaces -upper digitations of the serratus anterior which arise from the upper 5 ribs.Lateral Wall: Upper part of the shaft of the humerus (Bicipital groove of the humerus) Coracobrachialis muscle and short head of biceps (where it joins the coracobrachialis)"
+      }
+    ]
+  },
+  {
+    "id": "must101_c489a63e333cc396eca0",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The vein that which pierces clavi-pectoral Fascia is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lateral pectoral vein"
+      },
+      {
+        "id": "B",
+        "text": "Internal thoracic vein"
+      },
+      {
+        "id": "C",
+        "text": "Basilic vein"
+      },
+      {
+        "id": "D",
+        "text": "Cephalic vein"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The cephalic vein pierces the clavipectoral fascia.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "2",
+        "question": "6",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 25,
+        "excerpt": "* This fascia is pierced by the following 4 structures:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 26,
+        "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
+      }
+    ]
+  },
+  {
+    "id": "must101_6940791f2e6d55145ff3",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The medial rotation of the arm produced by the following muscles except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subscapularis"
+      },
+      {
+        "id": "B",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "C",
+        "text": "Teres major"
+      },
+      {
+        "id": "D",
+        "text": "Teres minor"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Teres minor laterally rotates the arm. Subscapularis, pectoralis major and teres major all medially rotate it.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "4",
+        "question": "19",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 30,
+        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
+      }
+    ]
+  },
+  {
+    "id": "must101_18db2c9d403f44e867d5",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+      "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
+      "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Regarding the axillary artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Divided into 3 part by teres minor"
+      },
+      {
+        "id": "B",
+        "text": "Lies lateral to axillary vein"
+      },
+      {
+        "id": "C",
+        "text": "It's 2nd part share in the anastomosis around scapula"
+      },
+      {
+        "id": "D",
+        "text": "Thoraco-acromial artery is the largest branch"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The axillary vein ascends medial to the axillary artery. Pectoralis minor divides the artery, and subscapular is its largest branch.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "5",
+        "question": "30",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+        "lectureTitle": "7 AAxillary Artery",
+        "blockIndex": 42,
+        "excerpt": "- Course: it ascends on the medial side of the axillary artery in the axilla. - End: at the outer border of the 1st rib at the apex of the axilla by becoming the subclavian"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
+        "lectureTitle": "5. Axilla, Axillary artery, vein, lymph",
+        "blockIndex": 16,
+        "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+        "lectureTitle": "7 AAxillary Artery",
+        "blockIndex": 17,
+        "excerpt": "1. Subscapular Artery (the largest branch of the axillary artery): It arises at the lower"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
+        "lectureTitle": "5.Anastomosis of axillary a",
+        "blockIndex": 28,
+        "excerpt": "From brachial arterya. Anastomosis at the inferior angle of the scapula the 1st part of subclavian artery. the 3 rd part of axillary artery Deep branch of transverse cervical artery from thyrocervical trunk Subscapular artery: b. Anastomosis in the infraspinous fossa between:"
+      }
+    ]
+  },
+  {
+    "id": "must101_07edfb7d5feb5717bb94",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The following muscles arise from Ribs except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis minor"
+      },
+      {
+        "id": "B",
+        "text": "Serratus anterior"
+      },
+      {
+        "id": "C",
+        "text": "Subclavius"
+      },
+      {
+        "id": "D",
+        "text": "Levator scapulae"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Levator scapulae arises from the upper four cervical vertebrae. The other muscles listed have rib attachments at their origins.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "3",
+        "question": "9",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 55,
+        "excerpt": "glenoid cavity during abduction of the shoulder.Levator scapulae Origin: Back of the transverse process of the upper 4 cervical vertebrae. insertion: into the back of the medial border of the scapula from the superior angle to the root of the spine. Nerve supply: nerve to rhomboids (dorsal scapular nerve). Action: 1- if the muscle act alone: it rotates the scapula downwards. 2- acting with upper fibers of trapezius: it elevates the scapula without rotation.Rhomboideus minor Origin: Lower part of the ligamentum nuchae spines of the 7 th cervical and 1st thoracic vertebrae. insertion: the back of the medial border of the scapula opposite the root of the spine of the scapula. Nerve supply: dorsal scapular nerve. Action:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 17,
+        "excerpt": "shoulder is fixed.Relation of pectoralis minor -lies underneath pectoralis major. -It bridges over the axillary artery and related cords of brachial plexus. -lateral pectoral nerve passing above the muscle. -medial pectoral nerve piercing the muscle. -lateral thoracic artery and pectoral group of axillary lymph nodes, along the lower border of the muscle.Subclavius M.- It is a small muscle that lies directly underneath the clavicle. Origin: from the junction of the first rib and its costal cartilages. Insertion: into the groove on the inferior surface of the middle 1/3 of the clavicle. Nerve supply: nerve to subclavius (from upper trunk of brachial plexus) Action: depresses the clavicle and steadies it during movement of the shoulder girdle.Pectoral Fascia: is a strong sheet of connective tissue that lies deep to pectoralis major muscle. 1-Axillary fascia: forms the floor of the axilla 2-Clavipectoral fascia : lies deep to the clavicular head of pectoralis major muscle. -Clavipectoral fascia is attached to"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 26,
+        "excerpt": "Muscle of shoulderSerratus anterior Origin: from the upper 8 ribs by 8 digitations insertion: Into the inner surface of the medial border of the scapula. -1st digitation: arises from both the 1st and 2nd ribs and passes horizontally to be inserted into the superior angle of the scapula. -2nd and 3rd digitations: spread in a fan-like manner to be inserted into the whole length of the medial border of the scapula. -Lower 5 digitations: converge on the inferior angle. (Note that more than 1/2 of the digitations is inserted into the inferior angle, and this is the part which rotates the scapula upwards.)Nerve supply: long thoracic nerve"
+      }
+    ]
+  },
+  {
+    "id": "must101_8d4cc400f906bb5975d9",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ofrpgtnd5iy8ux9v1pls8tgylvd6dbmf",
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Regarding deltoid muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It's middle fibers adducts the arm"
+      },
+      {
+        "id": "B",
+        "text": "It's posterior fibers flex and medially rotate the arm"
+      },
+      {
+        "id": "C",
+        "text": "Its motor fibers arise from lateral cord of brachial plexus"
+      },
+      {
+        "id": "D",
+        "text": "It's paralysis lead to flat shoulder"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Axillary nerve injury can cause deltoid atrophy, which flattens the shoulder.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "3",
+        "question": "13",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1ofrpgtnd5iy8ux9v1pls8tgylvd6dbmf",
+        "lectureTitle": "6 axillary nerve ,",
+        "blockIndex": 9,
+        "excerpt": "-Deformity: flattening shoulder = due to atrophy of deltoid -Paralysis of teres minor."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 43,
+        "excerpt": "It is bounded: i- medially :lower part of lateral border of the trapezius. ii- Laterally: lower part of medial border of the scapula. iii-below: upper free border of the latissimus dorsi Floor: rhomboideus major only. {breath sounds inside the lung are clearly auscultated in the triangular of auscultation}Deltoid Origin: 1- Anterior border of the lateral 1/3 of the clavicle. 2- Lateral border of the acromion process. 3-Lower lip of the crest of the spine of the scapulainsertion: The deltoid tuberosity Nerve supply: Axillary nerve (a branch of posterior cord of brachial plexus ). Action: 1- Anterior fibers: Flexion and medial rotation of the arm."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 44,
+        "excerpt": "2- Posterior fibers: Extention and lateral rotation of the arm"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 45,
+        "excerpt": "3- Middle fibers: Abduction of the arm from 15-90.* Relations of deltoid muscle:"
+      }
+    ]
+  },
+  {
+    "id": "must101_efe138c78b6eb1e39890",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Choose the true statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lower part of clavi-pectoral Fascia called suspensory ligament of cooper"
+      },
+      {
+        "id": "B",
+        "text": "Subclavius muscle originate from Subclavian Groove"
+      },
+      {
+        "id": "C",
+        "text": "Pectoralis major has dual nervous supply"
+      },
+      {
+        "id": "D",
+        "text": "Pectoralis minor insert into the acromion of scapula"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Pectoralis major has dual innervation from the medial and lateral pectoral nerves.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "2",
+        "question": "4",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 10,
+        "excerpt": "into the lateral lip of bicipital groove. By bilaminar tendonNB: 2 heads of origin, 2 (bilaminar) tendon of insertion and 2 nerve supply Nerve supply: medial and lateral pectoral nerves. Action:1- The clavicular head, flexes the arm at the shoulder joint. 2- The sternocostal head, bring the flexed arm to the resting position. In climbing ,pulls the body upward 3- The 2 heads produce adduction , flextion and medial rotation of the arm.RELATIONS OF PECTORALIS MAJOR The pectoralis major lies over the 1-pectoralis minor 2-the clavipectoral fascia 3-separated from the deltoid by the delto-pectoral groove which lodges the cephalic vein 4-deltoid branch of thoraco-acromial artery 5-delto-pectoral lymph nodes.Pectoralis minor muscle"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 17,
+        "excerpt": "shoulder is fixed.Relation of pectoralis minor -lies underneath pectoralis major. -It bridges over the axillary artery and related cords of brachial plexus. -lateral pectoral nerve passing above the muscle. -medial pectoral nerve piercing the muscle. -lateral thoracic artery and pectoral group of axillary lymph nodes, along the lower border of the muscle.Subclavius M.- It is a small muscle that lies directly underneath the clavicle. Origin: from the junction of the first rib and its costal cartilages. Insertion: into the groove on the inferior surface of the middle 1/3 of the clavicle. Nerve supply: nerve to subclavius (from upper trunk of brachial plexus) Action: depresses the clavicle and steadies it during movement of the shoulder girdle.Pectoral Fascia: is a strong sheet of connective tissue that lies deep to pectoralis major muscle. 1-Axillary fascia: forms the floor of the axilla 2-Clavipectoral fascia : lies deep to the clavicular head of pectoralis major muscle. -Clavipectoral fascia is attached to"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 18,
+        "excerpt": "Superiorly: divides into 2 layers which surround the subclavius muscle and attaches to the lips of the groove for subclavius on the inferior surface of the clavicle. In the middle: divided into 2 layers to surround pectoralis minor muscle. In the lower part: attached to the fascial floor of the axilla and called suspensory ligament of the axilla. Medially: attached to the 1st and 2nd costal cartilages and the anterior intercostal membrane between them. Laterally: attached to coracoid process and coraco-clavicular ligament. NB: Just below the subclavius the fascia is especially thickened to form the costo-coracoid ligament which extends along the lower border of the subclavius, from the 1st rib medially to the coracoid process laterally.The clavipectoral fascia is pierced by (CaLL) 1-- Cephalic vein 2- Thoracoacromial artery."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      }
+    ]
+  },
+  {
+    "id": "must101_4ab3ce1d08a357cd4e65",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following muscles is not a part of rotator cuff muscles:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Teres major"
+      },
+      {
+        "id": "B",
+        "text": "Supraspinatus"
+      },
+      {
+        "id": "C",
+        "text": "Infraspinatus"
+      },
+      {
+        "id": "D",
+        "text": "Subscapularis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Supraspinatus, infraspinatus, teres minor and subscapularis form the rotator cuff.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "4",
+        "question": "18",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 21,
+        "excerpt": "The capsule and its ligaments are weak and lax. The capsule is not directly supported by any muscle from below B. The joint is supported by muscles as follow: Above: by tendons of the supraspinatus and long head of biceps In front: by tendon of the subscapularis Behind: by tendons of the infraspinatus and teres minor. The tendons of supraspinatus, subscapularis, infraspinatus and teres minor"
+      }
+    ]
+  },
+  {
+    "id": "must101_c8a164157686d0d62bd9",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following muscles has origin from vertebral column:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "B",
+        "text": "Latissimus dorsi 2"
+      },
+      {
+        "id": "C",
+        "text": "Teres major"
+      },
+      {
+        "id": "D",
+        "text": "Serratus anterior"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Latissimus dorsi originates in part from the lower six thoracic spines.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 38,
+        "excerpt": "3- Lower 6 thoracic spines"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 6,
+        "excerpt": "Origin: 1. Clavicular head: from the medial 1/2 of the anterior surface of the clavicle"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 8,
+        "excerpt": "of the anterior surface of the sternum , upper 6 costal cartilages and"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 53,
+        "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 26,
+        "excerpt": "Muscle of shoulderSerratus anterior Origin: from the upper 8 ribs by 8 digitations insertion: Into the inner surface of the medial border of the scapula. -1st digitation: arises from both the 1st and 2nd ribs and passes horizontally to be inserted into the superior angle of the scapula. -2nd and 3rd digitations: spread in a fan-like manner to be inserted into the whole length of the medial border of the scapula. -Lower 5 digitations: converge on the inferior angle. (Note that more than 1/2 of the digitations is inserted into the inferior angle, and this is the part which rotates the scapula upwards.)Nerve supply: long thoracic nerve"
+      }
+    ]
+  },
+  {
+    "id": "must101_6621ad096fe9596662d2",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Axillary Fascia shares in the formation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lateral wall of axilla"
+      },
+      {
+        "id": "B",
+        "text": "Medial wall of axilla 4"
+      },
+      {
+        "id": "C",
+        "text": "Apex of the axilla"
+      },
+      {
+        "id": "D",
+        "text": "Base of the axilla Matching:"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The axillary fascia forms the floor, or base, of the axilla.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 15,
+        "excerpt": "compared with the medial wall. Thus, the anterior and posterior walls converge on the lateral wall.Base: Is formed by thickened deep fascia, called axillary fascia and skin. This fascia forms the floor of the axilla and connect the anterior and posterior walls. It extends from the pectoralis major in front to the latissimus dorsi behind.Boundaries of Base :"
+      }
+    ]
+  },
+  {
+    "id": "must101_718bbf545c24e74dd3e3",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following muscles being supplied by lateral pectoral nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "B",
+        "text": "Pectoralis minor"
+      },
+      {
+        "id": "C",
+        "text": "Subclavius"
+      },
+      {
+        "id": "D",
+        "text": "Serratus anterior"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The lateral pectoral nerve supplies pectoralis major.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "2",
+        "question": "1",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 20,
+        "excerpt": "1. The lateral pectoral nerve to supply pectoralis major muscle. 2. The musculo-cutaneous nerve to supply muscles of front of forearm"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 13,
+        "excerpt": "3. C5,6,7 give branches to form the long thoracic nerve (nerve to serratus anterior)"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 14,
+        "excerpt": "to supply serratus anterior muscle.2.Trunks of the brachial plexus Position :present in the lower part of the posterior triangle of the neck. Formation : - There are 3 trunks:"
+      }
+    ]
+  },
+  {
+    "id": "must101_f09e836530097f9d51ac",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The following structures doesn't pierce clavi-pectoral Fascia:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lateral thoracic artery"
+      },
+      {
+        "id": "B",
+        "text": "Lateral pectoral nerve"
+      },
+      {
+        "id": "C",
+        "text": "Thoraco-acromial artery"
+      },
+      {
+        "id": "D",
+        "text": "Cephalic vein"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The fascia is pierced by the cephalic vein, thoracoacromial artery, lateral pectoral nerve and lymphatics. The lateral thoracic artery is outside that list.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "2",
+        "question": "5",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 25,
+        "excerpt": "* This fascia is pierced by the following 4 structures:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 26,
+        "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
+      }
+    ]
+  },
+  {
+    "id": "must101_004f0ef54ab0722acf29",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "45 years old man comes to your clinic he complained that he ca not raise his arm above the level of shoulder joint, which of the following nerves most likely damaged:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suprascapular nerve"
+      },
+      {
+        "id": "B",
+        "text": "Axillary nerve"
+      },
+      {
+        "id": "C",
+        "text": "Long thoracic nerve"
+      },
+      {
+        "id": "D",
+        "text": "Thoracodorsal nerve"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Long thoracic nerve injury weakens serratus anterior and can prevent abduction above 90 degrees.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "3",
+        "question": "14",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 60,
+        "excerpt": "Injury of the brachial plexusInjury of the long thoracic nerve Results: Paralysis of serratus anterior muscle leads to:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 61,
+        "excerpt": "1. Loss of abduction of the arm more than 90. 2. The medial border of the scapula project backwards, a condition known as winged scapula.i-046"
+      }
+    ]
+  },
+  {
+    "id": "must101_31bd1a96de43f4757fdb",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "One of the following muscles insert into scapula:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Latissimus dorsi"
+      },
+      {
+        "id": "B",
+        "text": "Pectoralis minor"
+      },
+      {
+        "id": "C",
+        "text": "Subscapularis"
+      },
+      {
+        "id": "D",
+        "text": "Supraspinatus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Pectoralis minor inserts on the coracoid process of the scapula.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "4",
+        "question": "17",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      }
+    ]
+  },
+  {
+    "id": "must101_dae5fbb66642302658d9",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following muscles not part of anterior wall of axilla:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis minor"
+      },
+      {
+        "id": "B",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "C",
+        "text": "Serratus anterior"
+      },
+      {
+        "id": "D",
+        "text": "Clavi-pectoral fascia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Serratus anterior contributes to the medial wall. Pectoralis major, pectoralis minor and clavipectoral fascia contribute to the anterior wall.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "4",
+        "question": "22",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 9,
+        "excerpt": "It has 4 walls (anterior, posterior, medial and lateral),an apex directed upwards, and a base directed downwards.BOUNDARIES OF THE AXILLA Anterior Wall: Superficial layer : pectoralis major muscle. Deep layer: (from above downwards) -subclavius muscle, -clavipectoral fascia, -pectoralis minor and -suspensory ligament of the axillaPosterior Wall: Subscapularis, Teres major"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 13,
+        "excerpt": "The posterior fold extends downwards more than the anterior fold.Medial Wall: -Upper 5 ribs and related intercostal spaces -upper digitations of the serratus anterior which arise from the upper 5 ribs.Lateral Wall: Upper part of the shaft of the humerus (Bicipital groove of the humerus) Coracobrachialis muscle and short head of biceps (where it joins the coracobrachialis)"
+      }
+    ]
+  },
+  {
+    "id": "must101_1d1ba615dc9b45e5c695",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Concerning muscles of the back and scapular region:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rhomboids muscles connects the scapula to the vertebral column"
+      },
+      {
+        "id": "B",
+        "text": "Latissimus dorsi insert into floor of spiral Groove"
+      },
+      {
+        "id": "C",
+        "text": "Supraspinatus insert into the Lesser tuberosity of the humerus"
+      },
+      {
+        "id": "D",
+        "text": "Teres major is one of the rotator cuff muscles"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Both rhomboids arise from vertebral spines and insert along the medial scapula.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "4",
+        "question": "20",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 55,
+        "excerpt": "glenoid cavity during abduction of the shoulder.Levator scapulae Origin: Back of the transverse process of the upper 4 cervical vertebrae. insertion: into the back of the medial border of the scapula from the superior angle to the root of the spine. Nerve supply: nerve to rhomboids (dorsal scapular nerve). Action: 1- if the muscle act alone: it rotates the scapula downwards. 2- acting with upper fibers of trapezius: it elevates the scapula without rotation.Rhomboideus minor Origin: Lower part of the ligamentum nuchae spines of the 7 th cervical and 1st thoracic vertebrae. insertion: the back of the medial border of the scapula opposite the root of the spine of the scapula. Nerve supply: dorsal scapular nerve. Action:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 57,
+        "excerpt": "2–They also assist in bracing the shoulder backwards (l column).Rhomboideus major Origin: spines of the 2 nd ,3 rd ,4 th and 5th thoracic vertebrae. insertion: the back of the medial border of the scapula from the root of the spine to the inferior angle of the scapula. Nerve supply: dorsal scapular nerve. Action:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 41,
+        "excerpt": "insertion: by a narrow tendon which end in The floor of the intertubercular groove-This tendon has a triple relation to the teres major muscle : -Near the inferior angle of the scapula, the tendon lies behind the teres major. -Then, winds below the teres major. -Near the humerus, the tendon lies in front of the teres major. Nerve supply: Thoraco-dorsal nerve (C6,7,8) from posterior cord of brachial plexues Action: Adduction, extension and medial rotation of the arm.Triangular of auscultation"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 49,
+        "excerpt": "Bursa: subacromial bursa: lies under cover of the acromion and extends deep to the deltoid. *Ligament: Coraco-acromial ligament. *Lymph node *Capsule of shoulder Joint and the related 2 long heads: long head of biceps and long head of triceps. Bahega makes very nice biscutes love ly cake) bone muscles vessels nerve bursa ligament lymph capsuleSupraspinatus Origin: Medial 2/3 of supraspinous fossa. insertion: The top of the greater tubercle of the humerus. Nerve supply: suprascapular nerve Action: 1- Starts abduction of the arm from 0 -15."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 21,
+        "excerpt": "The capsule and its ligaments are weak and lax. The capsule is not directly supported by any muscle from below B. The joint is supported by muscles as follow: Above: by tendons of the supraspinatus and long head of biceps In front: by tendon of the subscapularis Behind: by tendons of the infraspinatus and teres minor. The tendons of supraspinatus, subscapularis, infraspinatus and teres minor"
+      }
+    ]
+  },
+  {
+    "id": "must101_6a27e58eb8062287ed4d",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following muscle is supplied by medial pectoral nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis minor"
+      },
+      {
+        "id": "B",
+        "text": "Serratus anterior."
+      },
+      {
+        "id": "C",
+        "text": "Subclavius"
+      },
+      {
+        "id": "D",
+        "text": "Rhomboid major"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The medial pectoral nerve supplies pectoralis minor.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "11",
+        "question": "30",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      }
+    ]
+  },
+  {
+    "id": "must101_812ba0cbfa98d8955437",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Cords of the brachial plexus present in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lower part of the posterior triangle of the neck."
+      },
+      {
+        "id": "B",
+        "text": "Axilla."
+      },
+      {
+        "id": "C",
+        "text": "Behind the middle ⅓ of the clavicle."
+      },
+      {
+        "id": "D",
+        "text": "Lateral part of the posterior triangle of the neck."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The cords are in the axilla. The divisions, by comparison, pass behind the middle third of the clavicle.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 16,
+        "excerpt": "N.B: No branches arise from the middle and lower trunks.3.Divisions of the brachial plexus: Position: The divisions pass behind the middle 1/3 of the clavicle. Formation: Each trunk divides into anterior and posterior divisions. N.B: No branches arise from the divisions.4. Cords of the brachial plexus Position: present in the axilla. Termination: end at the lower border of pectoralis minor muscle. Formation and number:"
+      }
+    ]
+  },
+  {
+    "id": "must101_5955c3fdad8ad04387ca",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following muscles does not attach to bicipital groove?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major."
+      },
+      {
+        "id": "B",
+        "text": "Subscapularis."
+      },
+      {
+        "id": "C",
+        "text": "Latissimus dorsi"
+      },
+      {
+        "id": "D",
+        "text": "Teres major."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Subscapularis inserts on the lesser tubercle. Pectoralis major, latissimus dorsi and teres major attach to the lateral lip, floor and medial lip of the intertubercular groove, respectively.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "9",
+        "question": "15",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 53,
+        "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 10,
+        "excerpt": "into the lateral lip of bicipital groove. By bilaminar tendonNB: 2 heads of origin, 2 (bilaminar) tendon of insertion and 2 nerve supply Nerve supply: medial and lateral pectoral nerves. Action:1- The clavicular head, flexes the arm at the shoulder joint. 2- The sternocostal head, bring the flexed arm to the resting position. In climbing ,pulls the body upward 3- The 2 heads produce adduction , flextion and medial rotation of the arm.RELATIONS OF PECTORALIS MAJOR The pectoralis major lies over the 1-pectoralis minor 2-the clavipectoral fascia 3-separated from the deltoid by the delto-pectoral groove which lodges the cephalic vein 4-deltoid branch of thoraco-acromial artery 5-delto-pectoral lymph nodes.Pectoralis minor muscle"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 41,
+        "excerpt": "insertion: by a narrow tendon which end in The floor of the intertubercular groove-This tendon has a triple relation to the teres major muscle : -Near the inferior angle of the scapula, the tendon lies behind the teres major. -Then, winds below the teres major. -Near the humerus, the tendon lies in front of the teres major. Nerve supply: Thoraco-dorsal nerve (C6,7,8) from posterior cord of brachial plexues Action: Adduction, extension and medial rotation of the arm.Triangular of auscultation"
+      }
+    ]
+  },
+  {
+    "id": "must101_fe0fe97295b9088bdad6",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Axillary artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is the continuation of the subclavian artery."
+      },
+      {
+        "id": "B",
+        "text": "Ends at the upper border the teres major."
+      },
+      {
+        "id": "C",
+        "text": "Begins at the outer border of the clavicle."
+      },
+      {
+        "id": "D",
+        "text": "Divided into 2 parts by the pectoralis minor."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The subclavian artery continues as the axillary artery at the outer border of the first rib.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "3",
+        "question": "17",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
+        "lectureTitle": "5. Axilla, Axillary artery, vein, lymph",
+        "blockIndex": 16,
+        "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
+      }
+    ]
+  },
+  {
+    "id": "must101_a85133c399b39fc97cc9",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The following muscle has origin from the vertebral column:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lattissimus dorsi."
+      },
+      {
+        "id": "B",
+        "text": "Pectroralis minor."
+      },
+      {
+        "id": "C",
+        "text": "Serratus anterior."
+      },
+      {
+        "id": "D",
+        "text": "Pectoralis major."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The lower six thoracic spines are part of the origin of latissimus dorsi.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "10",
+        "question": "23",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 38,
+        "excerpt": "3- Lower 6 thoracic spines"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 6,
+        "excerpt": "Origin: 1. Clavicular head: from the medial 1/2 of the anterior surface of the clavicle"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 8,
+        "excerpt": "of the anterior surface of the sternum , upper 6 costal cartilages and"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 26,
+        "excerpt": "Muscle of shoulderSerratus anterior Origin: from the upper 8 ribs by 8 digitations insertion: Into the inner surface of the medial border of the scapula. -1st digitation: arises from both the 1st and 2nd ribs and passes horizontally to be inserted into the superior angle of the scapula. -2nd and 3rd digitations: spread in a fan-like manner to be inserted into the whole length of the medial border of the scapula. -Lower 5 digitations: converge on the inferior angle. (Note that more than 1/2 of the digitations is inserted into the inferior angle, and this is the part which rotates the scapula upwards.)Nerve supply: long thoracic nerve"
+      }
+    ]
+  },
+  {
+    "id": "must101_7f66a43847a2bd5c123c",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The pectoralis minor has, which one of the following features?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises from the outer surfaces of the upper 8 ribs."
+      },
+      {
+        "id": "B",
+        "text": "It is inserted into the floor of the bicipital groove."
+      },
+      {
+        "id": "C",
+        "text": "It is supplied by the medial pectoral nerve."
+      },
+      {
+        "id": "D",
+        "text": "It is adductor and medial rotator of the arm."
+      },
+      {
+        "id": "E",
+        "text": "It is inserted into the Ist rib."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The medial pectoral nerve supplies pectoralis minor.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "8",
+        "question": "9",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      }
+    ]
+  },
+  {
+    "id": "must101_15bead50781b4ebdf1d6",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which one of the following muscles produces lateral rotation of the arm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major."
+      },
+      {
+        "id": "B",
+        "text": "Latissimus dorsi."
+      },
+      {
+        "id": "C",
+        "text": "Teres minor."
+      },
+      {
+        "id": "D",
+        "text": "Subscapularis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Teres minor is a lateral rotator of the arm.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "9",
+        "question": "14",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 30,
+        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
+      }
+    ]
+  },
+  {
+    "id": "must101_719daad7c1ca5a35d1fe",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+      "101-msk101-1-anatomy-drive-1ewvvw6whro3xujyjmmub5klbcl7z2iwk"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "One of the following is correct concerning the branches of the axillary artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superior thoracie artery ramifies on the lower part of the chest."
+      },
+      {
+        "id": "B",
+        "text": "Lateral thoracie arises from the 3rd part of axillary artery."
+      },
+      {
+        "id": "C",
+        "text": "Thoraco-acromial artery pierces the clavipectoral fascia."
+      },
+      {
+        "id": "D",
+        "text": "Subscapular artery runs in company with the thoracodorsal artery."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The thoracoacromial artery pierces the clavipectoral fascia. The subscapular artery accompanies the thoracodorsal nerve.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+        "lectureTitle": "7 AAxillary Artery",
+        "blockIndex": 16,
+        "excerpt": "It is a short trunk arising behind the upper border of pectoralis minor. It pierces the clavipectoral fascia and ends by dividing into four branches: a. Acromial branch: runs towards the acromion b. Pectoral branch (the largest branch): descends between the two pectoral muscles supplying them and the breast. c. Clavicular branch: supplies subclavius muscle and sternoclavicular joint. d. Deltoid branch: passes in the deltopectoral groove and supplies the deltoid and pectoralis major muscle. 2.Lateral thoracic artery: It arises behind the lower border of pectoralis minor and runs along this lower border to reach the side of the chest. It supplies chest wall . In females, it is large and gives external mammary branches supplying the lateral part of the gland. Third part: Gives three arteries:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+        "lectureTitle": "7 AAxillary Artery",
+        "blockIndex": 14,
+        "excerpt": "First part, gives one branch: The superior thoracic artery: arises at the lower border of subclavius muscle to supply it And upper part of the thoracic wall. Second part gives two branches:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1ewvvw6whro3xujyjmmub5klbcl7z2iwk",
+        "lectureTitle": "4.Axillary a.branches axillary & lymph nodes",
+        "blockIndex": 10,
+        "excerpt": "2) Lateral thoracic artery: descends on the side of the chest (thus called lateral thoracic) along"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1ewvvw6whro3xujyjmmub5klbcl7z2iwk",
+        "lectureTitle": "4.Axillary a.branches axillary & lymph nodes",
+        "blockIndex": 11,
+        "excerpt": "the lower border of pectoralis minor. It gives off mammary branches to the breast.BRANCHES OF 3rd PART: (3 branches). 1-Subscapular artery"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1ewvvw6whro3xujyjmmub5klbcl7z2iwk",
+        "lectureTitle": "4.Axillary a.branches axillary & lymph nodes",
+        "blockIndex": 13,
+        "excerpt": "3 -Anterior circumflex humeral arteryBRANCHES OF 3rd PART: (3 branches). 1-Subscapular artery: descends along the lateral border of the scapula in company with the thoracodorsal nerve (n. to latissimus dorsi). Shortly below its origin it gives off the circumflex scapular branch which winds round the lateral border of the scapula deep to the teres minor. It passes through the triangular space to reach the infraspinous fossa. The continuation of the artery is called the thoracodorsal artery.2-Posterior circumflex humeral artery:"
+      }
+    ]
+  },
+  {
+    "id": "must101_10ef65696bb6372a3b49",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "One of following are true regarding the trunks of the brachial plexus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The superior trunk formed by C5 and C6 nerves."
+      },
+      {
+        "id": "B",
+        "text": "The middle trunk formed by C7 and C8 nerve."
+      },
+      {
+        "id": "C",
+        "text": "The inferior and middle trunk formed by C8 and Tl nerves."
+      },
+      {
+        "id": "D",
+        "text": "The inferior trunk formed by C7, C8 and Tl nerves."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "C5 and C6 form the superior trunk, C7 forms the middle trunk, and C8 and T1 form the inferior trunk.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 15,
+        "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
+      }
+    ]
+  },
+  {
+    "id": "must101_54553ae43dd406cdbe2b",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of following muscles forms a part of superficial muscle layer of back:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Levator scapulae."
+      },
+      {
+        "id": "B",
+        "text": "Trapezius."
+      },
+      {
+        "id": "C",
+        "text": "Rhomboids."
+      },
+      {
+        "id": "D",
+        "text": "Supraspinatus."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The lecture identifies trapezius and latissimus dorsi as the superficial layer in this back muscle classification.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "10",
+        "question": "21",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc",
+        "lectureTitle": "UPPER LIMP SUMMARY",
+        "blockIndex": 179,
+        "excerpt": "Superficial 1- Trapezius 2- Latissimus Dorsi Origin - External occipital protuberance. 1- Lower six thoracic spines with their"
+      }
+    ]
+  },
+  {
+    "id": "must101_243ea1421c4b89c3c907",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which nerve supplies serratus anterior?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Axillary nerve (C5, C6)."
+      },
+      {
+        "id": "B",
+        "text": "Long thoracic nerve (CS, C6, C7)."
+      },
+      {
+        "id": "C",
+        "text": "Musculocutaneous nerve (CS. C6)."
+      },
+      {
+        "id": "D",
+        "text": "Thoracodorsal nerve (C6, C7, C8)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The long thoracic nerve arises from C5, C6 and C7 and supplies serratus anterior.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "9",
+        "question": "16",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 13,
+        "excerpt": "3. C5,6,7 give branches to form the long thoracic nerve (nerve to serratus anterior)"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 14,
+        "excerpt": "to supply serratus anterior muscle.2.Trunks of the brachial plexus Position :present in the lower part of the posterior triangle of the neck. Formation : - There are 3 trunks:"
+      }
+    ]
+  },
+  {
+    "id": "must101_5bc156074d30e6ab224e",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The medial cord (C8 & T1) of the brachial plexus gives all except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial pectoral nerve."
+      },
+      {
+        "id": "B",
+        "text": "Medial cutaneous nerve of arm."
+      },
+      {
+        "id": "C",
+        "text": "Medial cutaneous nerve of forearm."
+      },
+      {
+        "id": "D",
+        "text": "Radial nerve."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The radial nerve is a posterior cord branch. The medial pectoral and medial cutaneous nerves of the arm and forearm arise from the medial cord.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "5",
+        "question": "29",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 24,
+        "excerpt": "1. The medial pectoral nerve to supply pectoralis major and pectoralis minor muscles. 2. The medial cutaneous nerve of the arm. 3. The medial cutaneous nerve of the forearm."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 28,
+        "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
+      }
+    ]
+  },
+  {
+    "id": "must101_5021658dc6a83a42254b",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "All of the following structures perforate the clavipectoral fascia except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lymphatic vessels."
+      },
+      {
+        "id": "B",
+        "text": "Lateral pectoral nerve."
+      },
+      {
+        "id": "C",
+        "text": "Long thoracic nerve."
+      },
+      {
+        "id": "D",
+        "text": "Cephalic vein."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The lecture lists lymphatics, lateral pectoral nerve, cephalic vein and thoracoacromial artery as structures piercing the fascia.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "11",
+        "question": "26",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 25,
+        "excerpt": "* This fascia is pierced by the following 4 structures:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 26,
+        "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
+      }
+    ]
+  },
+  {
+    "id": "must101_5d1f0e147d4152671096",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which one of the following muscles lies posterior to the 3rd part of axillary artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major."
+      },
+      {
+        "id": "B",
+        "text": "Supraspinatus muscle."
+      },
+      {
+        "id": "C",
+        "text": "Latissimus dorsi."
+      },
+      {
+        "id": "D",
+        "text": "Teres minor."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Latissimus dorsi contributes to the posterior wall of the axilla and is listed behind the third part of the axillary artery.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "5",
+        "question": "26",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+        "lectureTitle": "7 AAxillary Artery",
+        "blockIndex": 11,
+        "excerpt": "* Anteriorly: • Medial root of median nerve crossing from medial to lateral. • Pectoralis major muscle covers the upper half only * Posteriorly: • Radial and axillary nerves • The posterior wall of axilla: subscapularis, teres major and latissimus dorsi"
+      }
+    ]
+  },
+  {
+    "id": "must101_f194d771132c53cbc152",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The axillary artery begins at, which one of the following areas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial end of the clavicle."
+      },
+      {
+        "id": "B",
+        "text": "Outer border of second rib."
+      },
+      {
+        "id": "C",
+        "text": "Outer border of first rib."
+      },
+      {
+        "id": "D",
+        "text": "Lower border of pectoralis minor."
+      },
+      {
+        "id": "E",
+        "text": "Lateral border of the scapula"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The axillary artery starts at the outer border of the first rib.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "4",
+        "question": "23",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
+        "lectureTitle": "5. Axilla, Axillary artery, vein, lymph",
+        "blockIndex": 16,
+        "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
+      }
+    ]
+  },
+  {
+    "id": "must101_ef1fc2254985cc7e27e2",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The medial rotation of the arm is produced by, which one of the following muscles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subscapularis"
+      },
+      {
+        "id": "B",
+        "text": "Pectoralis minor."
+      },
+      {
+        "id": "C",
+        "text": "Coracobrachialis"
+      },
+      {
+        "id": "D",
+        "text": "Teres minor"
+      },
+      {
+        "id": "E",
+        "text": "Infraspinatus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Subscapularis medially rotates the arm. Teres minor and infraspinatus rotate it laterally.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "12",
+        "question": "33",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 30,
+        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
+      }
+    ]
+  },
+  {
+    "id": "must101_c7e08bc7ea11b29a7195",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The medial rotation of the arm is produced by the following muscles Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subscapularis"
+      },
+      {
+        "id": "B",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "C",
+        "text": "Teres major"
+      },
+      {
+        "id": "D",
+        "text": "Teres minor"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Teres minor laterally rotates the arm. Subscapularis, pectoralis major and teres major all medially rotate it.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "11",
+        "question": "28",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 30,
+        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
+      }
+    ]
+  },
+  {
+    "id": "must101_ac2ee3896b06deffea06",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which one of the following is true about the deltoid muscle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is inserted into the deltoid tuberosity of the humerus."
+      },
+      {
+        "id": "B",
+        "text": "Its nerve supply is a branch of lateral cord of brachial plexus."
+      },
+      {
+        "id": "C",
+        "text": "Its middle fibers adduct the arm."
+      },
+      {
+        "id": "D",
+        "text": "Its anterior fibers extend the arm."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The deltoid inserts at the deltoid tuberosity. Its anterior fibers flex the arm, and its middle fibers abduct it.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "9",
+        "question": "17",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 43,
+        "excerpt": "It is bounded: i- medially :lower part of lateral border of the trapezius. ii- Laterally: lower part of medial border of the scapula. iii-below: upper free border of the latissimus dorsi Floor: rhomboideus major only. {breath sounds inside the lung are clearly auscultated in the triangular of auscultation}Deltoid Origin: 1- Anterior border of the lateral 1/3 of the clavicle. 2- Lateral border of the acromion process. 3-Lower lip of the crest of the spine of the scapulainsertion: The deltoid tuberosity Nerve supply: Axillary nerve (a branch of posterior cord of brachial plexus ). Action: 1- Anterior fibers: Flexion and medial rotation of the arm."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 45,
+        "excerpt": "3- Middle fibers: Abduction of the arm from 15-90.* Relations of deltoid muscle:"
+      }
+    ]
+  },
+  {
+    "id": "must101_ccdc333acda386db3a71",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following muscle abduct the shoulder joint:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supraspinatus."
+      },
+      {
+        "id": "B",
+        "text": "Teres major."
+      },
+      {
+        "id": "C",
+        "text": "Teres minor."
+      },
+      {
+        "id": "D",
+        "text": "Subscapularis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Supraspinatus is a shoulder abductor and initiates abduction.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "11",
+        "question": "27",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 30,
+        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
+      }
+    ]
+  },
+  {
+    "id": "must101_c6537cbee3ad967ab91b",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Divisions of the brachial plexus pass:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Above the middle ⅓ of the clavicle."
+      },
+      {
+        "id": "B",
+        "text": "Below the middle ⅓ of the clavicle."
+      },
+      {
+        "id": "C",
+        "text": "Behind the middle ⅓ of the clavicle."
+      },
+      {
+        "id": "D",
+        "text": "Infront of the middle ⅓ of the clavicle."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The divisions of the brachial plexus pass behind the middle third of the clavicle.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 16,
+        "excerpt": "N.B: No branches arise from the middle and lower trunks.3.Divisions of the brachial plexus: Position: The divisions pass behind the middle 1/3 of the clavicle. Formation: Each trunk divides into anterior and posterior divisions. N.B: No branches arise from the divisions.4. Cords of the brachial plexus Position: present in the axilla. Termination: end at the lower border of pectoralis minor muscle. Formation and number:"
+      }
+    ]
+  },
+  {
+    "id": "must101_d9de68d491f1303a5197",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Changes due to the injury of the lower trunk is characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyper extension of the metacarpo-phalangeal joints."
+      },
+      {
+        "id": "B",
+        "text": "Extension of the interphalangeal joints of all fingers."
+      },
+      {
+        "id": "C",
+        "text": "Loss of sensation of the skin on the lateral side of the arm, forearm."
+      },
+      {
+        "id": "D",
+        "text": "Loss of sensation of the skin on medial 3 fingers."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The claw posture from lower trunk injury includes hyperextension at the metacarpophalangeal joints and flexion at the interphalangeal joints.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 54,
+        "excerpt": "due to paralysis of all muscles supplied by the median and ulnar nerves: 1. The flexors of the wrist and fingers. 2. All the intrinsic muscles of the hand.(remember writing position)"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 56,
+        "excerpt": "1. Hyperextension of the metacarpo-phalangealjoints"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 57,
+        "excerpt": "2. Flexion of the interphalangeal joints of all the fingers."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 59,
+        "excerpt": "Loss of sensation of the skin on the medial side of the arm, forearm,hand and the medial 11/2 fingers."
+      }
+    ]
+  },
+  {
+    "id": "must101_b6ecbfea275b3e720201",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which one of the following statement is correct about the ist part of axillary artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Related to the trunk of the brachial plexus."
+      },
+      {
+        "id": "B",
+        "text": "Lies beneath clavicular head of pectoralis major and clavipectoral fascia."
+      },
+      {
+        "id": "C",
+        "text": "Is gives lateral thoracie artery."
+      },
+      {
+        "id": "D",
+        "text": "Lies superficial to clavicular head of pectoralis major and clavipectoral fascia."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The clavicular head of pectoralis major and the clavipectoral fascia are anterior to the first part of the axillary artery.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "4",
+        "question": "20",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+        "lectureTitle": "7 AAxillary Artery",
+        "blockIndex": 8,
+        "excerpt": "* Medially: axillary vein * Laterally: the lateral and posterior cords of brachial plexus. * Anteriorly: • Clavicular part of pectoralis major muscle • Subclavius muscle • Clavipectoral fascia * Posteriorly: • First intercostal space • First digitations of serratus anterior • Nerve to serratus anterior (long thoracic nerve) • Medial cord of brachial plexus"
+      }
+    ]
+  },
+  {
+    "id": "must101_6181f268e497c41155ef",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "One of the following muscles connecting the scapula to the humerus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Teres major."
+      },
+      {
+        "id": "B",
+        "text": "Trapezius."
+      },
+      {
+        "id": "C",
+        "text": "Rhomboids."
+      },
+      {
+        "id": "D",
+        "text": "Levator scapulae."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Teres major connects the lateral border of the scapula to the medial lip of the intertubercular groove of the humerus.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "10",
+        "question": "22",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 59,
+        "excerpt": "2–They also assist in bracing the shoulder backwards (l column).SHOULDER REGION AND THE BACK MUSCLES A• Muscles connecting the scapula to the trunk: Serratus anterior: to the front of the medial margin of the scapula. Trapezius: to the acromion and spine of the scapula. Rhomboids: to the back of the medial margin of the scapula. Levator scapulae: to the back of the medial margin of the scapula. Pectoralis minor: to the coracoid process. B • Muscles connecting the scapula to the humerus: Deltoid: from the acromion and spine of the scapula. Supraspinatus: from the supraspinous fossa. Infraspinatus: from the infraspinous fossa. Subscapularis: from the subscapular fossa. Teres major: from the back of the lateral margin of the scapula. Teres minor: from the back of the lateral margin of the scapula. Coracobrachialis: from the coracoid process. C• Muscles connecting the humerus to the trunk:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 53,
+        "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
+      }
+    ]
+  },
+  {
+    "id": "must101_305b4815adc2ee9cc8a1",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Concerning the brachial plexus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The roots lie in the axilla."
+      },
+      {
+        "id": "B",
+        "text": "Lower trunk is formed by 5th& 6th cervical nerves."
+      },
+      {
+        "id": "C",
+        "text": "The lateral cord gives off 3 branches."
+      },
+      {
+        "id": "D",
+        "text": "The cords lie in the neck."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The lateral cord gives three branches. The roots are in the neck and the cords are in the axilla.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 19,
+        "excerpt": "trunks. (gives 5 branches)(I) The lateral cord (C5,6,7) gives: (3 branches)"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 15,
+        "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 16,
+        "excerpt": "N.B: No branches arise from the middle and lower trunks.3.Divisions of the brachial plexus: Position: The divisions pass behind the middle 1/3 of the clavicle. Formation: Each trunk divides into anterior and posterior divisions. N.B: No branches arise from the divisions.4. Cords of the brachial plexus Position: present in the axilla. Termination: end at the lower border of pectoralis minor muscle. Formation and number:"
+      }
+    ]
+  },
+  {
+    "id": "must101_2776ec3443d9a2b7f30e",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The muscle pair which assists in abduction of shoulder joint more than 90º:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rhomboid major and minor."
+      },
+      {
+        "id": "B",
+        "text": "Trapezius and serratus anterior."
+      },
+      {
+        "id": "C",
+        "text": "Trapezius and pectoralis minor."
+      },
+      {
+        "id": "D",
+        "text": "Levator scapulae and serratus anterior."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Trapezius and serratus anterior rotate the scapula upward to raise the arm beyond 90 degrees.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "7",
+        "question": "4",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 33,
+        "excerpt": "Raising the arm above the head from 90-180 degrees, the scapula rotates over"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
+        "lectureTitle": "16 Shoulder joint",
+        "blockIndex": 33,
+        "excerpt": "the chest wall so that the glenoid cavity becomes directed upwards, i.e., it is a movement of the shoulder girdle. This is done by upper and lower fibers of trapezius and lower5 digitations serratus anterior muscles."
+      }
+    ]
+  },
+  {
+    "id": "must101_763ecb46bebcf29a5009",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which one of the following is a branch of the 3rd part of the axillary artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superior thoracic."
+      },
+      {
+        "id": "B",
+        "text": "Thoraco-acromion."
+      },
+      {
+        "id": "C",
+        "text": "Subscapular."
+      },
+      {
+        "id": "D",
+        "text": "Lateral thoracic."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The subscapular artery arises from the third part of the axillary artery.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "5",
+        "question": "27",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 52,
+        "excerpt": "Posterior 3rd PART BRANCHES OF 3rd PART: (3 branches). -Subscapular artery -Posterior circumflex humeral artery -Anterior circumflex humeral artery3 rd 2 nd 1sti-046"
+      }
+    ]
+  },
+  {
+    "id": "must101_17a3d9d16450028814a3",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Trunks of the brachial plexus present in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The upper part of the posterior triangle of the neck."
+      },
+      {
+        "id": "B",
+        "text": "The lower part of the anterior triangle of the neck."
+      },
+      {
+        "id": "C",
+        "text": "The lower part of the posterior triangle of the neck."
+      },
+      {
+        "id": "D",
+        "text": "The upper part of the posterior triangle of the axilla."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The trunks are in the lower part of the posterior triangle of the neck.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 14,
+        "excerpt": "to supply serratus anterior muscle.2.Trunks of the brachial plexus Position :present in the lower part of the posterior triangle of the neck. Formation : - There are 3 trunks:"
+      }
+    ]
+  },
+  {
+    "id": "must101_1980846918e2e1894ce7",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Relations of the brachial plexus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lateral cord is lateral to the lst part of axillary artery."
+      },
+      {
+        "id": "B",
+        "text": "The medial cord is posterior to the 2nd part of axillary artery."
+      },
+      {
+        "id": "C",
+        "text": "The branches of the medial cord are medial to axillary nerve."
+      },
+      {
+        "id": "D",
+        "text": "The branches of the posterior cord are posterior to 2nd part of axillary artery."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The lateral cord lies lateral to the first part of the axillary artery.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "3",
+        "question": "14",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 37,
+        "excerpt": "1. The lateral and posterior cords are lateral to the axillary artery. 2. The medial cord is posterior to the axillary artery."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 39,
+        "excerpt": "1. The lateral cord is lateral to the axillary artery. 2. The medial cord is medial to the axillary artery. 3. The posterior cord is posterior to the axillary artery."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 41,
+        "excerpt": "1. The branches of the lateral cord are lateral to the axillary artery. 2. The branches of the medial cord are medial to the axillary artery. 3. The branches of the posterior cord are posterior to the axillary artery Injury of the brachial plexus"
+      }
+    ]
+  },
+  {
+    "id": "must101_45858a04e0469ad6dedc",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Concerning the nerve supply of the muscles:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Teres minor supplied by lower subscapular nerve."
+      },
+      {
+        "id": "B",
+        "text": "Teres major supplied by axillary nerve."
+      },
+      {
+        "id": "C",
+        "text": "Suprascapular nerve supplies the infraspinatus."
+      },
+      {
+        "id": "D",
+        "text": "Subscapularis supplied by suprascapular nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The suprascapular nerve supplies infraspinatus and supraspinatus.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "7",
+        "question": "2",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 15,
+        "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 28,
+        "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
+      }
+    ]
+  },
+  {
+    "id": "must101_4036e37938c7ce951c59",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Motor changes due to injury of the upper trunk of the brachial plexus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The arm is abducted and medially rotated."
+      },
+      {
+        "id": "B",
+        "text": "The forearm is pronated."
+      },
+      {
+        "id": "C",
+        "text": "The foreram is supinated"
+      },
+      {
+        "id": "D",
+        "text": "The elbow is flexed."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "In the upper trunk lesion described here, the forearm is pronated and the elbow is extended.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 50,
+        "excerpt": "nerve to subclavius, suprascapular (supraspinatus and infraspinatus) musculo-cutaneous (muscles of front of arm) axillary (teres minor and deltoid) nerves. The upper limb takes the position of policeman's tip hand. 1. The arm is adducted and medially rotated. 2. The forearm is pronated. 3. The elbow is extended. 4. The wrist is flexed."
+      }
+    ]
+  },
+  {
+    "id": "must101_8ccca0ecb2e8db204b1b",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which one of the following muscles connects the scapula to the humerus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Teres major."
+      },
+      {
+        "id": "B",
+        "text": "Trapezius."
+      },
+      {
+        "id": "C",
+        "text": "Rhomboids minor."
+      },
+      {
+        "id": "D",
+        "text": "Levator scapulae."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Teres major connects the lateral border of the scapula to the medial lip of the intertubercular groove of the humerus.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "8",
+        "question": "11",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 59,
+        "excerpt": "2–They also assist in bracing the shoulder backwards (l column).SHOULDER REGION AND THE BACK MUSCLES A• Muscles connecting the scapula to the trunk: Serratus anterior: to the front of the medial margin of the scapula. Trapezius: to the acromion and spine of the scapula. Rhomboids: to the back of the medial margin of the scapula. Levator scapulae: to the back of the medial margin of the scapula. Pectoralis minor: to the coracoid process. B • Muscles connecting the scapula to the humerus: Deltoid: from the acromion and spine of the scapula. Supraspinatus: from the supraspinous fossa. Infraspinatus: from the infraspinous fossa. Subscapularis: from the subscapular fossa. Teres major: from the back of the lateral margin of the scapula. Teres minor: from the back of the lateral margin of the scapula. Coracobrachialis: from the coracoid process. C• Muscles connecting the humerus to the trunk:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 53,
+        "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
+      }
+    ]
+  },
+  {
+    "id": "must101_aaed8e571097bcfe0178",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Clavipectoral fascia is pierced by one of the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Axillary vein."
+      },
+      {
+        "id": "B",
+        "text": "Medial pectoral nerve."
+      },
+      {
+        "id": "C",
+        "text": "Lymph vessels."
+      },
+      {
+        "id": "D",
+        "text": "Lateral thoracic artery."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lymphatics from the infraclavicular nodes pass through the clavipectoral fascia.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "10",
+        "question": "20",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 25,
+        "excerpt": "* This fascia is pierced by the following 4 structures:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 26,
+        "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
+      }
+    ]
+  },
+  {
+    "id": "must101_5aa98c9b94f918d12f0b",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "One of the following statements is false as regard the relation to the 2nd part of axillary artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lateral cord of the brachial plexus is lateral."
+      },
+      {
+        "id": "B",
+        "text": "The medial cord of the brachial plexus is medial."
+      },
+      {
+        "id": "C",
+        "text": "The posterior cord of the brachial plexus is posterior."
+      },
+      {
+        "id": "D",
+        "text": "The axillary vein is lateral."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The axillary vein lies medial to the second part of the artery. The three cords are arranged around the artery according to their names.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "4",
+        "question": "22",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+        "lectureTitle": "7 AAxillary Artery",
+        "blockIndex": 10,
+        "excerpt": "* Anteriorly: Pectoralis major and minor muscles. * Posteriorly: • Posterior cord of brachial plexus • Subscapularis muscle * Medially: • Medial cord of brachial plexus • Axillary vein * Laterally: • Lateral cord • Coraco-brachialis muscle❖ Relations of the third part: its lower part is superficial and its pulsations can be felt at"
+      }
+    ]
+  },
+  {
+    "id": "must101_4e85f41dfce9675f5d1b",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Concerning the origin of long thoracie nerve, one answer is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Roots of brachial plexus."
+      },
+      {
+        "id": "B",
+        "text": "Medial cord of brachial plexus."
+      },
+      {
+        "id": "C",
+        "text": "Upper trunk of brachial plexus."
+      },
+      {
+        "id": "D",
+        "text": "Posterior cord of brachial plexus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The long thoracic nerve arises from the C5, C6 and C7 roots of the brachial plexus.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 12,
+        "excerpt": "Formed by the ventral rami of C5-8 and T1 nerves. Also, C4 and T2 nerves send branches to C5 and T1 respectively.a. Branches from the roots: 1. C5 gives a branch to the phrenic nerve to the diaphragm. 2. C5 gives a branch to form the dorsal scapular nerve (nerve to rhomboids) to"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 13,
+        "excerpt": "3. C5,6,7 give branches to form the long thoracic nerve (nerve to serratus anterior)"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 14,
+        "excerpt": "to supply serratus anterior muscle.2.Trunks of the brachial plexus Position :present in the lower part of the posterior triangle of the neck. Formation : - There are 3 trunks:"
+      }
+    ]
+  },
+  {
+    "id": "must101_daa3dd0e11b756c1ed3c",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which one of the following muscles is inserted into the scapula?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Latissimus dorsi."
+      },
+      {
+        "id": "B",
+        "text": "Pectoralis minor."
+      },
+      {
+        "id": "C",
+        "text": "Biceps brachii."
+      },
+      {
+        "id": "D",
+        "text": "Pectoralis major."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Pectoralis minor inserts on the coracoid process of the scapula.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "8",
+        "question": "10",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      }
+    ]
+  },
+  {
+    "id": "must101_a39f180f08cd13ccd778",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The calvicular head of pectoralis major muscle originated from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial ½ of the anterior surface of the clavicle."
+      },
+      {
+        "id": "B",
+        "text": "Half of the anterior surface of the sternum."
+      },
+      {
+        "id": "C",
+        "text": "Medial ½ of the posterior surface of the clavicle."
+      },
+      {
+        "id": "D",
+        "text": "Lateral ½ of the anterior surface of the clavicle."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The clavicular head attaches to the medial half of the anterior surface of the clavicle.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "7",
+        "question": "3",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 6,
+        "excerpt": "Origin: 1. Clavicular head: from the medial 1/2 of the anterior surface of the clavicle"
+      }
+    ]
+  },
+  {
+    "id": "must101_fcfa3558d61e18a6e904",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Pectoralis minor muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arises from 3,4,5, costal cartilages."
+      },
+      {
+        "id": "B",
+        "text": "Inserts into acromion."
+      },
+      {
+        "id": "C",
+        "text": "Invested (surrounded) by clavipectoral fascia."
+      },
+      {
+        "id": "D",
+        "text": "Supplied by long thoracic nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The clavipectoral fascia splits into two layers that enclose pectoralis minor.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "8",
+        "question": "8",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 18,
+        "excerpt": "Superiorly: divides into 2 layers which surround the subclavius muscle and attaches to the lips of the groove for subclavius on the inferior surface of the clavicle. In the middle: divided into 2 layers to surround pectoralis minor muscle. In the lower part: attached to the fascial floor of the axilla and called suspensory ligament of the axilla. Medially: attached to the 1st and 2nd costal cartilages and the anterior intercostal membrane between them. Laterally: attached to coracoid process and coraco-clavicular ligament. NB: Just below the subclavius the fascia is especially thickened to form the costo-coracoid ligament which extends along the lower border of the subclavius, from the 1st rib medially to the coracoid process laterally.The clavipectoral fascia is pierced by (CaLL) 1-- Cephalic vein 2- Thoracoacromial artery."
+      }
+    ]
+  },
+  {
+    "id": "must101_fb4f7ebed49543350c59",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1i1yjlp0-an1zamjudsqbe6-rhdkop1fg"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Posterior wall",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "B",
+        "text": "Subclavius"
+      },
+      {
+        "id": "C",
+        "text": "Serratus anterior"
+      },
+      {
+        "id": "D",
+        "text": "Coracobrachialis"
+      },
+      {
+        "id": "E",
+        "text": "Intercostal muscles"
+      },
+      {
+        "id": "F",
+        "text": "Teres major"
+      }
+    ],
+    "correctOptionId": "F",
+    "explanation": "Among recovered choices, teres major is the posterior-wall muscle; the other posterior-wall muscles listed by the Library are not answer choices.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "5",
+        "question": "26",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1i1yjlp0-an1zamjudsqbe6-rhdkop1fg",
+        "lectureTitle": "❗Handout Lectures Anatomy MSK101 Part One",
+        "blockIndex": 92,
+        "excerpt": "Posterior wall: 3 muscles; subscapularis, teres major and latissimus dorsi."
+      }
+    ]
+  },
+  {
+    "id": "must101_2d97b6fa5c548ef0185e",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1i1yjlp0-an1zamjudsqbe6-rhdkop1fg"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Lateral wall",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "B",
+        "text": "Subclavius"
+      },
+      {
+        "id": "C",
+        "text": "Serratus anterior"
+      },
+      {
+        "id": "D",
+        "text": "Coracobrachialis"
+      },
+      {
+        "id": "E",
+        "text": "Intercostal muscles"
+      },
+      {
+        "id": "F",
+        "text": "Teres major"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Among recovered choices, coracobrachialis is a lateral-wall muscle; biceps is also listed there but is not an answer choice.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "5",
+        "question": "28",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1i1yjlp0-an1zamjudsqbe6-rhdkop1fg",
+        "lectureTitle": "❗Handout Lectures Anatomy MSK101 Part One",
+        "blockIndex": 92,
+        "excerpt": "Lateral wall: bone and 2 muscles; upper⅟4 of the humerus, coracobrachialis and\nbiceps muscles"
+      }
+    ]
+  },
+  {
+    "id": "must101_58ae264105c7e6cbc955",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Upper trunk of brachial plexus",
+    "options": [
+      {
+        "id": "A",
+        "text": "Winging of scapula"
+      },
+      {
+        "id": "B",
+        "text": "Flat shoulder"
+      },
+      {
+        "id": "C",
+        "text": "Klumpeks paralysis"
+      },
+      {
+        "id": "D",
+        "text": "Erbs paralysis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The upper trunk lesion (C5–C6) is identified as Erb-Duchenne paralysis in the brachial-plexus lecture.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "9",
+        "question": "57",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 47,
+        "excerpt": "Injury of the upper trunk ( C5,6) (Erb-Duchenne's paralysis):"
+      }
+    ]
+  },
+  {
+    "id": "must101_2d5e42268ace5a58fc2c",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Lower trunk of brachial plexus",
+    "options": [
+      {
+        "id": "A",
+        "text": "Winging of scapula"
+      },
+      {
+        "id": "B",
+        "text": "Flat shoulder"
+      },
+      {
+        "id": "C",
+        "text": "Klumpeks paralysis"
+      },
+      {
+        "id": "D",
+        "text": "Erbs paralysis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The lower trunk lesion (C8–T1) is identified as Klumpke paralysis in the brachial-plexus lecture.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "9",
+        "question": "58",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 53,
+        "excerpt": "Injury of the lower trunk (C8, T1) (Klumpke's paralysis):"
+      }
+    ]
+  },
+  {
+    "id": "must101_d194d4aa8f200fd01122",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Long thoracic nerve",
+    "options": [
+      {
+        "id": "A",
+        "text": "Winging of scapula"
+      },
+      {
+        "id": "B",
+        "text": "Flat shoulder"
+      },
+      {
+        "id": "C",
+        "text": "Klumpeks paralysis"
+      },
+      {
+        "id": "D",
+        "text": "Erbs paralysis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The long thoracic nerve supplies serratus anterior; its injury is stated to cause winged scapula.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "9",
+        "question": "59",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 28,
+        "excerpt": "-The nerve is subcutaneous in the medial wall of the axilla and is exposed to injury leading to\n\"winged-scapula\".\n-In this deformity, the medial border of the scapula projects away from the chest."
+      }
+    ]
+  },
+  {
+    "id": "must101_49a915b745e97ad01158",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ofrpgtnd5iy8ux9v1pls8tgylvd6dbmf"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Axillary nerve",
+    "options": [
+      {
+        "id": "A",
+        "text": "Winging of scapula"
+      },
+      {
+        "id": "B",
+        "text": "Flat shoulder"
+      },
+      {
+        "id": "C",
+        "text": "Klumpeks paralysis"
+      },
+      {
+        "id": "D",
+        "text": "Erbs paralysis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The axillary-nerve lecture states deltoid atrophy causes flattening of the shoulder contour, matching the recovered flat-shoulder option.",
+    "sources": [
+      {
+        "file": "4_5953808116687577059.pdf",
+        "page": "9",
+        "question": "60",
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1ofrpgtnd5iy8ux9v1pls8tgylvd6dbmf",
+        "lectureTitle": "6 axillary nerve ,",
+        "blockIndex": 9,
+        "excerpt": "-Deformity: flattening shoulder = due to atrophy of deltoid\n -Paralysis of teres minor."
+      }
+    ]
+  },
+  {
+    "id": "must101_a509aab09e948def6710",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "46-The parasympathetic nerves:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are important in emergency conditions e.g. fight & flight reactions ."
+      },
+      {
+        "id": "B",
+        "text": "Play important functions in skin and skeletal muscles."
+      },
+      {
+        "id": "C",
+        "text": "Tend to have longer postganglionic fibers than preganglionic Fibres."
+      },
+      {
+        "id": "D",
+        "text": "Mostly exert effects opposite to those done by the sympathetic Nerves"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The ANS lecture says sympathetic and parasympathetic effects on organs are usually antagonistic while noting exceptions, supporting 'mostly' opposite.",
+    "sources": [
+      {
+        "file": "MSK Physiology midterm 1.pdf",
+        "page": "7",
+        "question": "46",
+        "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e",
+        "lectureTitle": "3. ANS 3 Lec 3 [PDF]",
+        "blockIndex": 27,
+        "excerpt": "e. Sympathetic & parasympathetic supply to the organs are usually\nantagonistic i.e., one is excitatory and the other is inhibitory. However, there\nare exceptions in which the actions of the two systems are complementary"
+      }
+    ]
+  },
+  {
+    "id": "must101_7d8d182b32e193e2ae28",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "53-The efferent impulses that stimulate salivary secretion proceed along all the following nerves except the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chorda tympani."
+      },
+      {
+        "id": "B",
+        "text": "Sympathetic nerves."
+      },
+      {
+        "id": "C",
+        "text": "Occulomotor nerve."
+      },
+      {
+        "id": "D",
+        "text": "Glossopharyngeal nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The autonomic summary maps the oculomotor nerve to ocular miosis/accommodation and chorda tympani plus glossopharyngeal to salivary glands; a separate sympathetic summary also lists a salivary-gland effect.",
+    "sources": [
+      {
+        "file": "MSK Physiology midterm 1.pdf",
+        "page": "8",
+        "question": "53",
+        "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
+        "lectureTitle": "Autonomic Summary",
+        "blockIndex": 20,
+        "excerpt": "Third nerve nucleus , Relay: ciliary ganglion"
+      },
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
+        "lectureTitle": "Autonomic Summary",
+        "blockIndex": 20,
+        "excerpt": "Motor constrictor pupillae muscle “miosis”."
+      },
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
+        "lectureTitle": "Autonomic Summary",
+        "blockIndex": 18,
+        "excerpt": "➤Salivary glands → Trophic secretion = small in volume, viscid, rich in enzymes)"
+      }
+    ]
+  },
+  {
+    "id": "must101_3cb9ca238e56c8b8d6f6",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k"
+    ],
+    "topic": "Unresolved topic",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "57-The vagus nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "When stimulated has little direct effect on the strength of ventricular contraction."
+      },
+      {
+        "id": "B",
+        "text": "Contains afferent nerve fibres only."
+      },
+      {
+        "id": "C",
+        "text": "Contains parasympathetic postganglionic fibers."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "The autonomic lecture says vagal supply to ventricular muscles is very little and not functionally significant, supporting little direct effect on ventricular contraction. This corrects source-marked C; the source key remains in metadata.",
+    "sources": [
+      {
+        "file": "MSK Physiology midterm 1.pdf",
+        "page": "9",
+        "question": "57",
+        "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k",
+        "lectureTitle": "1. Physiology Autonomic",
+        "blockIndex": 52,
+        "excerpt": "very little vagal supply to the ventricular muscles"
+      }
+    ]
+  },
+  {
+    "id": "must101_230978aa088ac7aec812",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Cords of the brachial plexus end at the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The upper border of teres major muscle."
+      },
+      {
+        "id": "B",
+        "text": "The lower border of pectoralis major muscle."
+      },
+      {
+        "id": "C",
+        "text": "The lower border of pectoralis minor muscle."
+      },
+      {
+        "id": "D",
+        "text": "The lower border of teres major muscle."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The cords end at the lower border of pectoralis minor.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 16,
+        "excerpt": "N.B: No branches arise from the middle and lower trunks.3.Divisions of the brachial plexus: Position: The divisions pass behind the middle 1/3 of the clavicle. Formation: Each trunk divides into anterior and posterior divisions. N.B: No branches arise from the divisions.4. Cords of the brachial plexus Position: present in the axilla. Termination: end at the lower border of pectoralis minor muscle. Formation and number:"
+      }
+    ]
+  },
+  {
+    "id": "must101_c9f4b1d817c5ee6c8bfa",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Injury of upper trunk of brachial plexus leads to loss of sensation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The skin over the posterior part of the deltoid."
+      },
+      {
+        "id": "B",
+        "text": "The skin over the upper part of the deltoid."
+      },
+      {
+        "id": "C",
+        "text": "The lateral side of the arm."
+      },
+      {
+        "id": "D",
+        "text": "The lateral side of the forearm."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The lecture lists sensory loss over the lateral side of the arm and the lower deltoid in upper trunk injury.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "2",
+        "question": "7",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 52,
+        "excerpt": "1. The skin over the lower part of deltoid. 2. The lateral side of the arm."
+      }
+    ]
+  },
+  {
+    "id": "must101_32a01fcdc869de5bc90b",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The posterior cord of the brachial plexus gives:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upper subscapular nerve to supply teres major muscle."
+      },
+      {
+        "id": "B",
+        "text": "Thoraco-dorsal nerve to supply the lattissimus dorsi muscle."
+      },
+      {
+        "id": "C",
+        "text": "Axillary nerve to supply deltoid & teres major muscle."
+      },
+      {
+        "id": "D",
+        "text": "The radial nerve C6,7,8."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The posterior cord gives the thoracodorsal nerve to latissimus dorsi.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "3",
+        "question": "13",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 35,
+        "excerpt": "1. The upper subscapular nerve (C5,6) to supply subscapularis muscle. 2. The lower subscapular nerve (C5,6) to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (C6,7,8 ; nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The axillary nerve (C5,6; circumflex) (to supply deltoid and teres minor muscles). 5. The radial nerve (C5,6,7,8&T1).Relations of the brachial plexus to the axillary artery"
+      }
+    ]
+  },
+  {
+    "id": "must101_d263f0f62636d07843f0",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Regarding the brachial plexus, which is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dorsal scapular nerve is the only branch from the trunks."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve is the largest branch of the whole plexus."
+      },
+      {
+        "id": "C",
+        "text": "Axillary nerve passes below teres major."
+      },
+      {
+        "id": "D",
+        "text": "Thoracodorsal nerve supplies latissimus dorsi."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The thoracodorsal nerve supplies latissimus dorsi.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "4",
+        "question": "19",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 28,
+        "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
+      }
+    ]
+  },
+  {
+    "id": "must101_9eb23f24d1a746e02c83",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which one of the following is true about boundaries of the apex of axilla?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anterior: upper border of the scapula."
+      },
+      {
+        "id": "B",
+        "text": "Posterior: the clavicle."
+      },
+      {
+        "id": "C",
+        "text": "Medial: outer border of the Ist rib."
+      },
+      {
+        "id": "D",
+        "text": "Lateral: neck of the humerus."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The outer border of the first rib forms the medial boundary of the axillary apex.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 21,
+        "excerpt": "Anteriorly: the clavicle. Posteriorly: upper border of the scapula. Medially: outer border of the 1st rib.CONTENTS OF THE AXILLA -Axillary artery and its branches. -Axillary vein and its tributaries. ( the vein medial to the artery all through). -Cords of the brachial plexus and their branches. -Long thoracic nerve (nerve to serratus anterior) Intercostobrachial nerve. -Lateral cutaneous branches of the 3 rd to the 6th intercostal nerves. -Terminal part of cephalic vein. -Axillary lymph nodes: arranged in groups. -Fat: fills the whole space of the axilla and envelops its contents.Contents of the axillaAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor The axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor."
+      }
+    ]
+  },
+  {
+    "id": "must101_adab7dee780ab057a0c9",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following is a branch of the ist part of the axillary artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thoraco-acromion."
+      },
+      {
+        "id": "B",
+        "text": "Subscapular."
+      },
+      {
+        "id": "C",
+        "text": "Superior thoracic."
+      },
+      {
+        "id": "D",
+        "text": "Lateral thoracic."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The superior thoracic artery is the branch of the first part of the axillary artery.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "5",
+        "question": "25",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
+        "lectureTitle": "7 AAxillary Artery",
+        "blockIndex": 14,
+        "excerpt": "First part, gives one branch: The superior thoracic artery: arises at the lower border of subclavius muscle to supply it And upper part of the thoracic wall. Second part gives two branches:"
+      }
+    ]
+  },
+  {
+    "id": "must101_df1c02c9720d6c1db2ac",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following is a branch of the 2nd part of the axillary artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superior thoracic."
+      },
+      {
+        "id": "B",
+        "text": "Thoraco-acromion."
+      },
+      {
+        "id": "C",
+        "text": "Subscapular."
+      },
+      {
+        "id": "D",
+        "text": "Long thoracic."
+      },
+      {
+        "id": "E",
+        "text": "Suprascapular."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "The thoracoacromial artery arises from the second part of the axillary artery.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "5",
+        "question": "30",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
+        "lectureTitle": "3.Axilla",
+        "blockIndex": 43,
+        "excerpt": "PosteriorPosterior:-posterior cord, separating the artery from the subscapularis muscle.. Medial: The medial cord, separating the artery from the axillary vein. Medial pectoral nerve. Lateral: The lateral cord, separating the artery from the coracobrachialis. The arrangement of the 3 cords around the 2nd part of the artery according to their names, i.e. the lateral cord is lateral, the medial cord is medial and the posterior cord is posterior to the artery. Branches: 1. Thoracoacromial artery."
+      }
+    ]
+  },
+  {
+    "id": "must101_24f529cd2aea57c2c54f",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which of the following nerve is a branch of lateral cord?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "B",
+        "text": "Radial nerve."
+      },
+      {
+        "id": "C",
+        "text": "Musculocutaneous nerve."
+      },
+      {
+        "id": "D",
+        "text": "Medial pectoral nerve."
+      },
+      {
+        "id": "E",
+        "text": "Axillary nerve"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "The musculocutaneous nerve arises from the lateral cord.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "6",
+        "question": "31",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 20,
+        "excerpt": "1. The lateral pectoral nerve to supply pectoralis major muscle. 2. The musculo-cutaneous nerve to supply muscles of front of forearm"
+      }
+    ]
+  },
+  {
+    "id": "must101_911f3ad2bdb4b64914e1",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The pectoralis major muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is inserted into the floor of the bicipital groove."
+      },
+      {
+        "id": "B",
+        "text": "Is supplied by branches of roots of the brachial plexus."
+      },
+      {
+        "id": "C",
+        "text": "Is a lateral rotator of the arm."
+      },
+      {
+        "id": "D",
+        "text": "Can adduct the arm."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Both heads of pectoralis major contribute to adduction and medial rotation of the arm.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "7",
+        "question": "5",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 10,
+        "excerpt": "into the lateral lip of bicipital groove. By bilaminar tendonNB: 2 heads of origin, 2 (bilaminar) tendon of insertion and 2 nerve supply Nerve supply: medial and lateral pectoral nerves. Action:1- The clavicular head, flexes the arm at the shoulder joint. 2- The sternocostal head, bring the flexed arm to the resting position. In climbing ,pulls the body upward 3- The 2 heads produce adduction , flextion and medial rotation of the arm.RELATIONS OF PECTORALIS MAJOR The pectoralis major lies over the 1-pectoralis minor 2-the clavipectoral fascia 3-separated from the deltoid by the delto-pectoral groove which lodges the cephalic vein 4-deltoid branch of thoraco-acromial artery 5-delto-pectoral lymph nodes.Pectoralis minor muscle"
+      }
+    ]
+  },
+  {
+    "id": "must101_35a51ff51c244f224185",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1efpi7b4qvzgwcrjswakakh1r56wspueu"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "As regard the teres major muscle, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It receives its nerve supply from the lateral cord of the brachial plexus."
+      },
+      {
+        "id": "B",
+        "text": "It is a part of the medial wall of the axilla."
+      },
+      {
+        "id": "C",
+        "text": "Its action is adduction and medial rotation of the arm."
+      },
+      {
+        "id": "D",
+        "text": "Has the same nerve supply as teres minor."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Teres major adducts and medially rotates the arm. It is supplied by the lower subscapular nerve.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "8",
+        "question": "7",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1efpi7b4qvzgwcrjswakakh1r56wspueu",
+        "lectureTitle": "4. Shoulder region and back muscles",
+        "blockIndex": 21,
+        "excerpt": "glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.• Muscles of the backTrapezius"
+      }
+    ]
+  },
+  {
+    "id": "must101_6a16d945418c045ae08a",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "Which one of the following muscles inserted into the lesser tubercle of the humerus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Levator scapulae."
+      },
+      {
+        "id": "B",
+        "text": "Teres minor."
+      },
+      {
+        "id": "C",
+        "text": "Subscapularis."
+      },
+      {
+        "id": "D",
+        "text": "Supraspinatus."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Subscapularis attaches to the lesser tubercle of the humerus.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "8",
+        "question": "12",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 47,
+        "excerpt": "-Cephalic vein. -Deltoid branch of thoraco-acromial artery. -Delto-pectoral lymph nodes (1-2 nodes).B) Deep relations: *Bony parts: lesser tubercle, greater tubercle, coracoid process and surgical neck of the humerus. *Muscles: -One muscle attached to the lesser tubercle: subscapularis. -3 muscles attached to the greater tubercle: supraspinatus, infraspinatus and teres minor. -3 muscles attached to the coracoid process: coracobrachialis, short head of biceps and pectoralis minor. *Vessels: Posterior circumflex humeral vessels"
+      }
+    ]
+  },
+  {
+    "id": "must101_70f3810fe641694017fc",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "A 45-year-old man is unable to intiate abduction of the arm, damage of which nerve is most likely responsible for this condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suprascapular nerve."
+      },
+      {
+        "id": "B",
+        "text": "The long thoracic nerve."
+      },
+      {
+        "id": "C",
+        "text": "The radial nerve."
+      },
+      {
+        "id": "D",
+        "text": "The axillary nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Supraspinatus initiates abduction and receives its nerve supply from the suprascapular nerve.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "9",
+        "question": "13",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 49,
+        "excerpt": "Bursa: subacromial bursa: lies under cover of the acromion and extends deep to the deltoid. *Ligament: Coraco-acromial ligament. *Lymph node *Capsule of shoulder Joint and the related 2 long heads: long head of biceps and long head of triceps. Bahega makes very nice biscutes love ly cake) bone muscles vessels nerve bursa ligament lymph capsuleSupraspinatus Origin: Medial 2/3 of supraspinous fossa. insertion: The top of the greater tubercle of the humerus. Nerve supply: suprascapular nerve Action: 1- Starts abduction of the arm from 0 -15."
+      }
+    ]
+  },
+  {
+    "id": "must101_48a25176d9edb37b8825",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "What structure pierces the clavipectoral fascia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lateral thoracic artery."
+      },
+      {
+        "id": "B",
+        "text": "Medial pectoral nerve."
+      },
+      {
+        "id": "C",
+        "text": "Superior thoracic artery."
+      },
+      {
+        "id": "D",
+        "text": "Cephalic vein"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The cephalic vein pierces the clavipectoral fascia.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "9",
+        "question": "18",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 25,
+        "excerpt": "* This fascia is pierced by the following 4 structures:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 26,
+        "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
+      }
+    ]
+  },
+  {
+    "id": "must101_ecce5385090bd7b02ce3",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "One of the following museles have origin from outer surfaces of upper 8 ribs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lattissimus dorsi."
+      },
+      {
+        "id": "B",
+        "text": "Pectoralis minor."
+      },
+      {
+        "id": "C",
+        "text": "Serratus anterior."
+      },
+      {
+        "id": "D",
+        "text": "Subclavius."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Serratus anterior takes origin from the outer surfaces of the upper eight ribs.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "10",
+        "question": "24",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 19,
+        "excerpt": "-Prevents excessive movements of clavicle Serratus anterior 8 digitations from outer surfaces of upper 8 ribs midway between the angle and their costal cartilage."
+      }
+    ]
+  },
+  {
+    "id": "must101_f5415f79942688f8708b",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+      "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "All of the following muscles arise from the ribs except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis minor."
+      },
+      {
+        "id": "B",
+        "text": "Levator scapulae."
+      },
+      {
+        "id": "C",
+        "text": "Serratus anterior."
+      },
+      {
+        "id": "D",
+        "text": "Subclavius."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Levator scapulae originates from the upper four cervical vertebrae.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "11",
+        "question": "25",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 55,
+        "excerpt": "glenoid cavity during abduction of the shoulder.Levator scapulae Origin: Back of the transverse process of the upper 4 cervical vertebrae. insertion: into the back of the medial border of the scapula from the superior angle to the root of the spine. Nerve supply: nerve to rhomboids (dorsal scapular nerve). Action: 1- if the muscle act alone: it rotates the scapula downwards. 2- acting with upper fibers of trapezius: it elevates the scapula without rotation.Rhomboideus minor Origin: Lower part of the ligamentum nuchae spines of the 7 th cervical and 1st thoracic vertebrae. insertion: the back of the medial border of the scapula opposite the root of the spine of the scapula. Nerve supply: dorsal scapular nerve. Action:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 12,
+        "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1khrs6zbjxrmkarcho9giizv4j2f9hwuf",
+        "lectureTitle": "2.1 Muscles of pectoral region",
+        "blockIndex": 17,
+        "excerpt": "shoulder is fixed.Relation of pectoralis minor -lies underneath pectoralis major. -It bridges over the axillary artery and related cords of brachial plexus. -lateral pectoral nerve passing above the muscle. -medial pectoral nerve piercing the muscle. -lateral thoracic artery and pectoral group of axillary lymph nodes, along the lower border of the muscle.Subclavius M.- It is a small muscle that lies directly underneath the clavicle. Origin: from the junction of the first rib and its costal cartilages. Insertion: into the groove on the inferior surface of the middle 1/3 of the clavicle. Nerve supply: nerve to subclavius (from upper trunk of brachial plexus) Action: depresses the clavicle and steadies it during movement of the shoulder girdle.Pectoral Fascia: is a strong sheet of connective tissue that lies deep to pectoralis major muscle. 1-Axillary fascia: forms the floor of the axilla 2-Clavipectoral fascia : lies deep to the clavicular head of pectoralis major muscle. -Clavipectoral fascia is attached to"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 26,
+        "excerpt": "Muscle of shoulderSerratus anterior Origin: from the upper 8 ribs by 8 digitations insertion: Into the inner surface of the medial border of the scapula. -1st digitation: arises from both the 1st and 2nd ribs and passes horizontally to be inserted into the superior angle of the scapula. -2nd and 3rd digitations: spread in a fan-like manner to be inserted into the whole length of the medial border of the scapula. -Lower 5 digitations: converge on the inferior angle. (Note that more than 1/2 of the digitations is inserted into the inferior angle, and this is the part which rotates the scapula upwards.)Nerve supply: long thoracic nerve"
+      }
+    ]
+  },
+  {
+    "id": "must101_e8ff13b768c50e8cb365",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The following musele inserts into the greater tuberosity of the humerus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectoralis major"
+      },
+      {
+        "id": "B",
+        "text": "Teres major"
+      },
+      {
+        "id": "C",
+        "text": "Subscapularis"
+      },
+      {
+        "id": "D",
+        "text": "Teres minor."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Teres minor inserts onto the lower facet of the greater tubercle of the humerus.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "12",
+        "question": "31",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
+        "lectureTitle": "7.Muscles of backand shoulder region",
+        "blockIndex": 53,
+        "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
+      }
+    ]
+  },
+  {
+    "id": "must101_e7c700c5a0b8800c16d5",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "examStages": [],
+    "showInExamPractice": true,
+    "question": "The vein which pierces the clavipectoral fascia is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lateral pectoral"
+      },
+      {
+        "id": "B",
+        "text": "Internal thoracic"
+      },
+      {
+        "id": "C",
+        "text": "Basilic"
+      },
+      {
+        "id": "D",
+        "text": "Cephalic"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "The cephalic vein pierces the clavipectoral fascia.",
+    "sources": [
+      {
+        "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
+        "page": "12",
+        "question": "32",
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 25,
+        "excerpt": "* This fascia is pierced by the following 4 structures:"
+      },
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals",
+        "lectureTitle": "2 Pectoral region",
+        "blockIndex": 26,
+        "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
+      }
+    ]
   }
 ];
