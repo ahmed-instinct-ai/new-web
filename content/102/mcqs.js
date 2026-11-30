@@ -11823,6 +11823,170 @@ window.practiceQuestions = [
         "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
       }
     ]
+  },
+  {
+    "id": "msk1022_patho03lec_032",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Brodie's abscess is NOT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A chronic type of osteomyelitis"
+      },
+      {
+        "id": "B",
+        "text": "A small intra-osseous abscess"
+      },
+      {
+        "id": "C",
+        "text": "Located within the diaphysis"
+      },
+      {
+        "id": "D",
+        "text": "Located within the metaphysis"
+      },
+      {
+        "id": "E",
+        "text": "Transopaque"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Brodie's abscess is a small localized abscess in the metaphysis. Note: Option E ('Transopaque') is hard to read and not covered by the lecture. C fits the lecture.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1297",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_033",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Osteoporosis means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defective bone formation"
+      },
+      {
+        "id": "B",
+        "text": "Decrease in total mass of bone without other structural abnormalities"
+      },
+      {
+        "id": "C",
+        "text": "Decrease in total mass of bone together with other structural abnormalities"
+      },
+      {
+        "id": "D",
+        "text": "Deficient mineralisation of bone"
+      },
+      {
+        "id": "E",
+        "text": "Disturbance of the architecture of bone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Lecture: bone density and quality reduced, matrix normally mineralized. It does not say anything about 'other structural abnormalities'. Note: B is the usual textbook wording, but the lecture does not state it exactly.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1298",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_034",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Thin cortex of long bones with loss of cancellous bone is a characteristic feature of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "D",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "E",
+        "text": "Paget's disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Lecture describes osteoporosis as porous, reduced bone density. 'Thin cortex' is not stated. Note: Fits osteoporosis, but exact wording is not in the lecture.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1306",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_035",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "In acute osteomyelitis the nearby joint may be affected if:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The causative organism is virulent"
+      },
+      {
+        "id": "B",
+        "text": "The patient's resistance is weak"
+      },
+      {
+        "id": "C",
+        "text": "The metaphysis is intra-articular"
+      },
+      {
+        "id": "D",
+        "text": "Infection becomes chronic"
+      },
+      {
+        "id": "E",
+        "text": "There is delay in diagnosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Lecture ties joint involvement to the epiphysis being inside the joint (hip), not to virulence or delay. Note: Letters on the scan are garbled. Lecture gives epiphysis inside joint, not 'metaphysis intra-articular'.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1296",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
   }
 ];
 
