@@ -36658,6 +36658,566 @@ window.practiceQuestions = [
         "driveId": "16Eyue1Jbc83n9sUQ20GUK5orfDMfXNUs"
       }
     ]
+  },
+  {
+    "id": "msk1022_microprac01b_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A 45-year-old farmer presents with a rapidly spreading cellulitis on his hand following a cat bite. The causative organism is identified as a Gram-negative bipolar staining short bacillus that is capsulated. What is the most appropriate treatment for this infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "B",
+        "text": "Penicillin G"
+      },
+      {
+        "id": "C",
+        "text": "Tetracycline"
+      },
+      {
+        "id": "D",
+        "text": "Ciprofloxacin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Pasteurella multocida (bite, short encapsulated bipolar-staining rod): penicillin G is the drug of choice. Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B1",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A patient presents with a painless ulcer on his arm with a central necrosis covered by a black crust and surrounding edema. He is a veterinarian and often comes into contact with sheep. What is the likely organism causing this infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clostridium perfringens"
+      },
+      {
+        "id": "B",
+        "text": "Bacillus anthracis"
+      },
+      {
+        "id": "C",
+        "text": "Nocardia asteroides"
+      },
+      {
+        "id": "D",
+        "text": "Pasteurella multocida"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Cutaneous anthrax: painless ulcer with central necrosis and black crust; veterinarians and farmers; Bacillus anthracis. Source lecture: Bacterial Skin Infections: Gram-Positive Bacilli, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B2",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A 30-year-old woman develops a red, circular lesion with a clear center at the site of a recent tick bite. She also has flu-like symptoms, including fever and muscle pain. What is the most appropriate initial treatment for this condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin G"
+      },
+      {
+        "id": "B",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "C",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "D",
+        "text": "Clindamycin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Lyme disease treatment: doxycycline and amoxicillin; amoxicillin is the one offered. Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B3",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A child presents with severe pain and swelling in the leg after falling into a muddy ditch. The leg has developed crepitation and a foul odor. Gram-positive bacilli with subterminal spores are isolated from the wound. What is the initial management for this condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral antibiotics and observation"
+      },
+      {
+        "id": "B",
+        "text": "Surgical debridement and high doses of penicillin G"
+      },
+      {
+        "id": "C",
+        "text": "Topical antifungal treatment"
+      },
+      {
+        "id": "D",
+        "text": "Steroid therapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Gas gangrene treatment: surgical debridement plus penicillin (and clindamycin). Source lecture: Bacterial Skin Infections: Gram-Positive Bacilli, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B4",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A 25-year-old man develops multiple abscesses with draining sinus tracts containing yellow granules after dental surgery. Gram-positive branching bacilli are found in the specimen. What is the causative organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nocardia asteroides"
+      },
+      {
+        "id": "B",
+        "text": "Actinomyces israelii"
+      },
+      {
+        "id": "C",
+        "text": "Clostridium perfringens"
+      },
+      {
+        "id": "D",
+        "text": "Bacillus anthracis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Actinomyces israelii: oral flora, abscesses with sinus tracts containing sulphur granules, Gram-positive branching bacilli. Source lecture: Bacterial Skin Infections: Gram-Positive Bacilli, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B5",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A 60-year-old diabetic patient presents with a severe urinary tract infection. The causative organism is a Gram- negative bacillus that produces a bright green pigment and a grape-like odor. What is the likely pathogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Pseudomonas aeruginosa"
+      },
+      {
+        "id": "D",
+        "text": "Proteus mirabilis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Pseudomonas aeruginosa: strict aerobe, oxidase positive, produces exopigments. The other options are Enterobacteriaceae, which are oxidase negative. Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B6",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A patient with a history of tick exposure presents with erythema chronicum migrans and flu-like symptoms. What laboratory test is most appropriate for confirming the diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blood culture"
+      },
+      {
+        "id": "B",
+        "text": "ELISA for antibodies"
+      },
+      {
+        "id": "C",
+        "text": "Gram stain of the skin lesion"
+      },
+      {
+        "id": "D",
+        "text": "Culture on blood agar"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Lyme disease diagnosis: serology (ELISA / IF) for antibodies; culture is rarely positive. Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B7",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A patient presents with a chronic granulomatous infection of the foot with discharging sinuses but no sulfur granules. Gram-positive, weak acid-fast bacilli are isolated from the pus. What is the most likely causative agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actinomyces israelii"
+      },
+      {
+        "id": "B",
+        "text": "Clostridium perfringens"
+      },
+      {
+        "id": "C",
+        "text": "Nocardia asteroides"
+      },
+      {
+        "id": "D",
+        "text": "Bacillus anthracis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Nocardia: weak acid-fast; chronic granulomatous foot infection (madura foot) with sinuses and no sulfur granules. Source lecture: Bacterial Skin Infections: Gram-Positive Bacilli, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B9",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A 35-year-old woman develops fever, malaise, and lymphadenopathy after being bitten by a dog. The wound shows signs of rapidly spreading cellulitis. The Gram stain reveals Gram-negative bipolar staining short bacilli. What is the recommended treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "B",
+        "text": "Tetracycline"
+      },
+      {
+        "id": "C",
+        "text": "Penicillin G"
+      },
+      {
+        "id": "D",
+        "text": "Metronidazole"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Pasteurella multocida from animal bite: penicillin G is the drug of choice. Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B10",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A patient with a history of swimming in inadequately chlorinated pools presents with a severe folliculitis. The Gram-negative bacilli isolated are motile and oxidase-positive. What is the causative organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Pseudomonas aeruginosa"
+      },
+      {
+        "id": "D",
+        "text": "Proteus mirabilis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Pseudomonas aeruginosa: strict aerobe, oxidase positive, motile. Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B11",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A 40-year-old woman presents with flu-like symptoms and a characteristic red, circular skin lesion after a recent hike in a tick-infested area. Which organism is responsible for her condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treponema pallidum"
+      },
+      {
+        "id": "B",
+        "text": "Borrelia burgdorferi"
+      },
+      {
+        "id": "C",
+        "text": "Leptospira interrogans"
+      },
+      {
+        "id": "D",
+        "text": "Actinomyces israelii"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Borrelia burgdorferi causes Lyme disease (erythema chronicum migrans after tick bite). Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B12",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A 70-year-old man with a history of lung disease presents with pneumonia. The sputum culture grows Gram- negative bacilli that produce a green pigment. Which of the following is the most appropriate antibiotic therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "B",
+        "text": "Piperacillin/tazobactam and gentamicin"
+      },
+      {
+        "id": "C",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "D",
+        "text": "Vancomycin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Pseudomonas: antipseudomonal penicillin (piperacillin/tazobactam) plus an aminoglycoside (gentamicin). Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B13",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A patient presents with severe cellulitis after being scratched by a cat. The isolated organism is a Gram-negative, bipolar staining short bacillus. Which virulence factor is most important for this organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exotoxin production"
+      },
+      {
+        "id": "B",
+        "text": "Capsule"
+      },
+      {
+        "id": "C",
+        "text": "Spore formation"
+      },
+      {
+        "id": "D",
+        "text": "Fimbriae"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Pasteurella multocida virulence: the capsule and endotoxin; no exotoxins. Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B15",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A patient with a recent tick bite develops erythema chronicum migrans and arthritis. What is the causative organism, and what test confirms the diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treponema pallidum; Dark-field microscopy"
+      },
+      {
+        "id": "B",
+        "text": "Borrelia burgdorferi; ELISA for antibodies"
+      },
+      {
+        "id": "C",
+        "text": "Leptospira interrogans; Serology"
+      },
+      {
+        "id": "D",
+        "text": "Actinomyces israelii; Gram stain"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Borrelia burgdorferi; Lyme disease is confirmed by serology (ELISA). Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B16",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A construction worker presents with a deep, necrotic wound on his foot. The wound is foul-smelling and has significant edema and crepitus. Gram-positive bacilli with subterminal spores are identified. What is the appropriate initial treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "B",
+        "text": "Surgical debridement and high doses of penicillin G"
+      },
+      {
+        "id": "C",
+        "text": "Oral antifungals"
+      },
+      {
+        "id": "D",
+        "text": "Ciprofloxacin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Gas gangrene: surgical debridement plus penicillin. Source lecture: Bacterial Skin Infections: Gram-Positive Bacilli, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B17",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01b_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bacterial skin and soft tissue infections",
+    "showInExamPractice": true,
+    "question": "A 25-year-old man develops pneumonia following a lumbar puncture. The isolated organism is a Gram-negative bacillus that produces a green pigment and has a grape-like odor. What is the likely pathogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Pseudomonas aeruginosa"
+      },
+      {
+        "id": "D",
+        "text": "Proteus mirabilis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key for this section). Pseudomonas aeruginosa: pigment-producing Gram-negative rod. Source lecture: Gram-Negative Bacterial Skin Infections / Lyme Disease, MSK102-2.",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "B19",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
   }
 ];
 
