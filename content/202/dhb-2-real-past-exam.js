@@ -9,8 +9,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A heavy smoker male patient, 44 years, presented to surgical clinic with parotid swelling. Surgical excision was done and microscopic examination revealed double layer of epithelial cells: palisading oncocytic columnar cells with underlying discontinuous basal cells resting on dense lymphoid stroma. No myoepithelial component was noticed. Which of the following is the most correct pathologic diagnosis?",
     "options": [
@@ -78,8 +78,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 45 male patient with history of GERD complaining of dyspepsia and heart burn. By endoscopic examination, multiple finger like protrusions of columnar mucosa above the squamo-columnar junction were seen. Which one of the following statements correctly explains the pathology in this patient?",
     "options": [
@@ -125,8 +125,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Which of the following is correct as regards the predisposing factors of peptic ulcer?",
     "options": [
@@ -188,8 +188,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Which of the following statements is best describing the microscopic picture of peptic ulcer?",
     "options": [
@@ -251,8 +251,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 55 years female patient with progressive weight loss, attacks of hematemesis, jaundice, ascites and bilateral ovarian enlargement. Endoscopic examination showed fungating mass at pylorus of stomach. Which of the following diagnosis is the most appropriate explanation of this case?",
     "options": [
@@ -320,8 +320,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 38 years old female patient with chronic hepatitis diagnosed as having autoimmune liver disease leads to destruction of the small bile ducts of the liver and cholestasis. Which one of the following causes is the correct answer?",
     "options": [
@@ -383,8 +383,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A male patient previously diagnosed as chronic hepatitis B. On ultrasound examination one week ago he reported as having small nodular fibrotic liver. Which of the following is true as regards the clinical findings on examination?",
     "options": [
@@ -446,8 +446,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Which of the following pathologic explanation best describe Emperipolesis?",
     "options": [
@@ -493,8 +493,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "On sonar examination Ahmed was told that he has multiple liver nodules with central umbilication. Ahmed was diagnosed 6 months ago as having carcinoma of the colon. Which of the following is correct as a cause of these hepatic nodules?",
     "options": [
@@ -556,8 +556,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 17 years old male patient diagnosed as having chronic relapsing inflammatory disorder of unknown origin that affects many portion of the GIT specially the ileum. Microscopic examination showed transmural inflammation and non caseating granuloma. Which one of the following statements explains the diagnosis of this case?",
     "options": [
@@ -625,8 +625,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Which form of Trichinella spiralis is infective to humans?",
     "options": [
@@ -672,8 +672,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "25-year-old man presents to the dermatology clinic with intense itching and serpiginous skin lesions on the soles of his feet and buttocks. He returned recently from a beach vacation in Thailand, where he often walked barefoot on wet sand and lay on the beach without a towel. What is the most probable parasitic cause of this lesion?",
     "options": [
@@ -735,8 +735,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A middle aged farmer that is used to walk barefoot, complains of easy fatigability and palpitations. Examination revealed severe pallor, tachycardia, dyspnea and anasarca. Which type of anemia is most likely to be detected on the CBC of this patient?",
     "options": [
@@ -782,8 +782,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A patient presents with diarrhea, protein-losing enteropathy, and hypokalemia. Stool microscopy shows barrel-shaped eggs with bipolar plugs. What is the most likely route of infection?",
     "options": [
@@ -829,8 +829,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "What is the drug of choice of Ascariasis?",
     "options": [
@@ -876,8 +876,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "In humans, why are Toxocara eggs not found in stool in cases of visceral larva migrans?",
     "options": [
@@ -923,8 +923,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A patient presents with chronic diarrhea, abdominal cramps, and urticaria. He is immunosuppressed due to long-term corticosteroid therapy. Stool examination shows numerous rhabditiform larvae. Which complication is most concerning in this patient?",
     "options": [
@@ -970,8 +970,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "What is the main cause of anemia in heavy infection with Hymenolepis nana?",
     "options": [
@@ -1023,8 +1023,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A patient presents with seizures and headache. He reports eating undercooked pork meat. Brain imaging shows cystic lesions. Which condition is most likely?",
     "options": [
@@ -1076,8 +1076,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "What is the infective stage for humans in Diphyllobothrium latum infection?",
     "options": [
@@ -1123,8 +1123,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 42-year-old man presents to the outpatient clinic complaining of recurrent burning epigastric pain for the past 6 months. The pain improves after meals but returns 2-3 hours later. He reports occasional nausea but no vomiting. Upper GI endoscopy reveals a duodenal ulcer. A biopsy specimen from the gastric antrum is taken and examined. Histological staining demonstrates small curved Gram-negative motile bacteria located beneath the mucus layer adjacent to gastric epithelial cells. Which of the following is the most important virulence factor for the causative organism?",
     "options": [
@@ -1170,8 +1170,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 26-year-old traveler presents with a sustained fever, abdominal pain, headache and constipation. He is currently in his second week of illness. On physical examination, the physician noted that his temperature was 39.5°C, tender abdomen, enlarged spleen, rose spots (macules) on the abdomen. A Complete Blood Count (CBC) showed relative leukopenia and anemia. Which of the following is the most important diagnostic test for the infection in this stage?",
     "options": [
@@ -1217,8 +1217,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 30-year-old man presents with profuse \"rice-water\" stools, vomiting, severe dehydration, hypotension, and muscle cramps. Stool microscopy reveals curved, comma-shaped Gram-negative rods. Laboratory testing confirms infection with Vibrio cholerae O1 serogroup. Which of the following best describes the most appropriate vaccine used for travelers to areas where cholera is endemic?",
     "options": [
@@ -1264,8 +1264,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 4-year-old boy is brought to the emergency department with a 2-day history of severe abdominal cramps and bloody diarrhea. His mother notes he has had no fever but has been increasingly lethargic. Three days prior, the family attended a barbecue where he ate a medium-rare hamburger. Physical examination reveals mild dehydration and pallor. Laboratory results show a decreased platelet count and elevated serum creatinine. Which of the following is the most likely primary mechanism of action for the pathogen responsible for this patient's condition?",
     "options": [
@@ -1311,8 +1311,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 5-year-old boy is brought to the emergency department with a 3-day history of high fever, abdominal cramps, and frequent small-volume stools mixed with blood and mucus. Stool culture grows non-lactose fermenting Gram-negative rods on MacConkey agar. The organism is non-motile and does not produce hydrogen sulfide on triple sugar iron agar. Which of the following virulence factors is primarily responsible for the severe dysentery and epithelial cell damage seen in this patient?",
     "options": [
@@ -1358,8 +1358,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Which of the following is a side effect of bismuth salts that alarm patients but is harmless?",
     "options": [
@@ -1405,8 +1405,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Which of the following is the primary mechanism of action of antacids in peptic ulcer treatment?",
     "options": [
@@ -1452,8 +1452,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Why is tolerance and rebound acid hypersecretion a concern with long-term H2 blocker use?",
     "options": [
@@ -1499,8 +1499,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Which statement best explains the increased risk of infections with long-term proton pump inhibitors therapy?",
     "options": [
@@ -1546,8 +1546,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Which combination of adverse effects is associated with misoprostol?",
     "options": [
@@ -1593,8 +1593,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "What explains the potential for omeprazole to increase serum concentrations of drugs like diazepam or warfarin?",
     "options": [
@@ -1640,8 +1640,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "A 68-year-old man with Parkinson's disease is started on metoclopramide for gastroparesis. Within a week, he develops worsening tremors and rigidity. What is the most likely mechanism behind these new symptoms?",
     "options": [
@@ -1687,8 +1687,8 @@ window.separateExamQuestions = [
     ],
     "priority": "high",
     "examBadge": {
-      "text": "Real Past Exam 👑👑👑",
-      "label": "Real Past Exam"
+      "text": "DHB202-2 Midterm · 29/3/2026 👑👑👑",
+      "label": "DHB202-2 Midterm, Spring 2026, Modal A, exam date 29/3/2026"
     },
     "question": "Which of the following explain the mechanism of metoclopramide in GERD?",
     "options": [
