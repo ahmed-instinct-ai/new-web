@@ -19349,6 +19349,88 @@ window.practiceQuestions = [
       }
     ],
     "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_063",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Diphtheria is treated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin"
+      },
+      {
+        "id": "B",
+        "text": "Toxoids"
+      },
+      {
+        "id": "C",
+        "text": "Anti-toxin serum"
+      },
+      {
+        "id": "D",
+        "text": "a,c"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: a,c",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 1",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      },
+      {
+        "file": "Training - 09 - Microbiology - Bacteria Slide MCQs.pdf",
+        "question": "page 1 (unmarked copy)",
+        "driveId": "1OJzFnodyFltvVYxH4E_zs6x2yswLjaZa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_064",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Spreading factors produced by Strept. Pyogenes are the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptokinase."
+      },
+      {
+        "id": "B",
+        "text": "Erythrogenic toxin."
+      },
+      {
+        "id": "C",
+        "text": "Streptodornase."
+      },
+      {
+        "id": "D",
+        "text": "Hyaluronidase."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Erythrogenic toxin.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 43",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      },
+      {
+        "file": "Training - 09 - Microbiology - Bacteria Slide MCQs.pdf",
+        "question": "page 43 (unmarked copy)",
+        "driveId": "1OJzFnodyFltvVYxH4E_zs6x2yswLjaZa"
+      }
+    ],
+    "importance": 1
   }
 ];
 
