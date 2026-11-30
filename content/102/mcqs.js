@@ -19431,6 +19431,710 @@ window.practiceQuestions = [
       }
     ],
     "importance": 1
+  },
+  {
+    "id": "msk1021_gluteal02_002",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "Which of the following nerves has been damaged in a patient whose pelvis tilts too far toward the right when walking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Right superior gluteal"
+      },
+      {
+        "id": "B",
+        "text": "Right inferior gluteal"
+      },
+      {
+        "id": "C",
+        "text": "Left superior gluteal"
+      },
+      {
+        "id": "D",
+        "text": "Left inferior gluteal"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the highlighted option in the source file: Left superior gluteal",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "2",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_003",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "A patient had to receive an antibiotic by intramuscular injection. Which of the following quadrant is the best site for intramuscular injection in the gluteal region?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upper lateral"
+      },
+      {
+        "id": "B",
+        "text": "Lower medial"
+      },
+      {
+        "id": "C",
+        "text": "Upper medial"
+      },
+      {
+        "id": "D",
+        "text": "Lower lateral"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the highlighted option in the source file: Upper lateral",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "3",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_004",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "During an operation in the gluteal region, the surgeon must ligate the inferior gluteal artery. Where is the proper site to find this artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lower part of the greater sciatic foramen"
+      },
+      {
+        "id": "B",
+        "text": "Upper part of the greater sciatic foramen"
+      },
+      {
+        "id": "C",
+        "text": "Lower part of the lesser sciatic foramen"
+      },
+      {
+        "id": "D",
+        "text": "Upper part of the lesser sciatic foramen"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the highlighted option in the source file: Lower part of the greater sciatic foramen",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "4",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_005",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "Which of the following muscles contributes to the sciatic nerve bed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Piriformis"
+      },
+      {
+        "id": "B",
+        "text": "Gluteus maximus"
+      },
+      {
+        "id": "C",
+        "text": "Inferior gemellus"
+      },
+      {
+        "id": "D",
+        "text": "Biceps femoris"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the highlighted option in the source file: Inferior gemellus",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "5",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_006",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "In the floor of the femoral triangle one of the following muscles is seen:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adductor magnus"
+      },
+      {
+        "id": "B",
+        "text": "Iliacus"
+      },
+      {
+        "id": "C",
+        "text": "Vastus medialis"
+      },
+      {
+        "id": "D",
+        "text": "Tensor fascialata"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the highlighted option in the source file: Iliacus",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "6",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_007",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "The boundaries of the femoral triangle is by the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adductor longus, pectineus and sartorius."
+      },
+      {
+        "id": "B",
+        "text": "Inguinal ligament, sartorius and adductor longus."
+      },
+      {
+        "id": "C",
+        "text": "Inguinal ligament, sartorius and adductor brevis."
+      },
+      {
+        "id": "D",
+        "text": "Inguinal ligament, sartorius and adductor magnus."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the highlighted option in the source file: Inguinal ligament, sartorius and adductor longus.",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "7",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_008",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "The cribriform fascia is pierced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Great saphenous vein"
+      },
+      {
+        "id": "B",
+        "text": "Superior epigastric artery"
+      },
+      {
+        "id": "C",
+        "text": "Deep circumflex iliac artery"
+      },
+      {
+        "id": "D",
+        "text": "Obturator"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the highlighted option in the source file: Great saphenous vein",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "8",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_009",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "The femoral sheath:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its medial compartment is occupied by the femoral artery."
+      },
+      {
+        "id": "B",
+        "text": "Its lateral compartment is occupied by the femoral nerve."
+      },
+      {
+        "id": "C",
+        "text": "The intermediate compartment is occupied by the femoral vein."
+      },
+      {
+        "id": "D",
+        "text": "The anterior wall is formed by fascia iliaca."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the highlighted option in the source file: The intermediate compartment is occupied by the femoral vein.",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "9",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_010",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "The femoral ring is bounded medially by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lacunar ligament"
+      },
+      {
+        "id": "B",
+        "text": "Inguinal ligament"
+      },
+      {
+        "id": "C",
+        "text": "Pubic ramus"
+      },
+      {
+        "id": "D",
+        "text": "Femoral artery"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the highlighted option in the source file: Lacunar ligament",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "10",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_011",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "Medial to femoral vein in femoral triangle is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Femoral nerve"
+      },
+      {
+        "id": "B",
+        "text": "Femoral canal"
+      },
+      {
+        "id": "C",
+        "text": "Femoral vein"
+      },
+      {
+        "id": "D",
+        "text": "Genitofemoral nerve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the highlighted option in the source file: Femoral canal",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "11",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_012",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "Which of the following nerve pass through greater and lesser sciatic foramen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superior gluteal nerve"
+      },
+      {
+        "id": "B",
+        "text": "Inferior gluteal nerve"
+      },
+      {
+        "id": "C",
+        "text": "Pudendal nerve"
+      },
+      {
+        "id": "D",
+        "text": "Obturator nerve"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the highlighted option in the source file: Pudendal nerve",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "12",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_013",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "Which of these statements about the adductor canal is incorrect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the communication between the femoral triangle and popliteal fossa."
+      },
+      {
+        "id": "B",
+        "text": "It is bordered posteriorly by adductor longus and magnus."
+      },
+      {
+        "id": "C",
+        "text": "It contains the nerve to vastus medialis."
+      },
+      {
+        "id": "D",
+        "text": "The femoral artery exits through a hiatus in adductor longus."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the highlighted option in the source file: The femoral artery exits through a hiatus in adductor longus.",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "13",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_014",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "Which of the following muscles is not innervated by the obturator nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "pectineus"
+      },
+      {
+        "id": "B",
+        "text": "adductor brevis"
+      },
+      {
+        "id": "C",
+        "text": "adductor longus"
+      },
+      {
+        "id": "D",
+        "text": "rectus femoris"
+      },
+      {
+        "id": "E",
+        "text": "gracilis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the highlighted option in the source file: rectus femoris",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "14",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_015",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "The adductor canal is not:",
+    "options": [
+      {
+        "id": "A",
+        "text": "roofed by fascia containing the subsartorial plexus"
+      },
+      {
+        "id": "B",
+        "text": "occupied by the sciatic nerve"
+      },
+      {
+        "id": "C",
+        "text": "also known as Hunter's canal"
+      },
+      {
+        "id": "D",
+        "text": "occupied by the femoral artery"
+      },
+      {
+        "id": "E",
+        "text": "a gutter shaped groove between vastus medialis and the front of the adductor muscles"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the highlighted option in the source file: occupied by the sciatic nerve",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "15",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_016",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "The obturator nerve is derived from the anterior rami of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "T12, L1 and L2"
+      },
+      {
+        "id": "B",
+        "text": "L1, L2 and L3"
+      },
+      {
+        "id": "C",
+        "text": "L2, L3 and L4"
+      },
+      {
+        "id": "D",
+        "text": "L3, L4 and S1"
+      },
+      {
+        "id": "E",
+        "text": "none of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the highlighted option in the source file: L2, L3 and L4",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "16",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_017",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "The sciatic nerve in the gluteal region:",
+    "options": [
+      {
+        "id": "A",
+        "text": "rests directly on ischium"
+      },
+      {
+        "id": "B",
+        "text": "is accompanied by posterior cutaneous nerve of thigh"
+      },
+      {
+        "id": "C",
+        "text": "supplies obturator internus"
+      },
+      {
+        "id": "D",
+        "text": "supplies quadratus femoris"
+      },
+      {
+        "id": "E",
+        "text": "none of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the highlighted option in the source file: is accompanied by posterior cutaneous nerve of thigh",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "17",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_019",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "Muscles responsible for abduction and medial rotation:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Piriformis"
+      },
+      {
+        "id": "B",
+        "text": "Obturator internus"
+      },
+      {
+        "id": "C",
+        "text": "Quadratus femoris"
+      },
+      {
+        "id": "D",
+        "text": "Gluteus minimus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the highlighted option in the source file: Gluteus minimus",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "19",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_020",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "A 67-year-old patient has been given a course of antibiotics by gluteal intramuscular injections after a major abdominal surgery. To avoid damaging the sciatic nerve during an injection, the needle should be inserted into which of the following areas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Over the sacrospinous ligament"
+      },
+      {
+        "id": "B",
+        "text": "Midway between the ischial tuberosity and the lesser trochanter"
+      },
+      {
+        "id": "C",
+        "text": "Upper lateral quadrant of the gluteal region"
+      },
+      {
+        "id": "D",
+        "text": "Lower medial quadrant of the gluteal region"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the highlighted option in the source file: Upper lateral quadrant of the gluteal region",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "20",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
+  },
+  {
+    "id": "msk1021_gluteal02_021",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Gluteal region and thigh",
+    "showInExamPractice": true,
+    "question": "Your patient is having difficulty walking and you suspect weakness in his gluteus medius and minimus. To test these muscles in the right limb, what would you do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Have the patient laterally rotate his right thigh against resistance"
+      },
+      {
+        "id": "B",
+        "text": "Have the patient lay supine and flex his right thigh against resistance"
+      },
+      {
+        "id": "C",
+        "text": "Have the patient lay on his left side and abduct his right limb against resistance"
+      },
+      {
+        "id": "D",
+        "text": "Have the patient lay on his right side and abduct his left limb against resistance"
+      },
+      {
+        "id": "E",
+        "text": "Have the patient lay prone and extend his right thigh against resistance"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the highlighted option in the source file: Have the patient lay on his left side and abduct his right limb against resistance",
+    "sources": [
+      {
+        "file": "⭐️⭐️ - Training - 02 - Anatomy - Gluteal Region and Thigh - Highlighted Answers MCQs.pdf",
+        "question": "21",
+        "driveId": "1LVawmES_K111La8-trLMgGFY8q0CVlQB"
+      }
+    ],
+    "importance": 2
   }
 ];
 
