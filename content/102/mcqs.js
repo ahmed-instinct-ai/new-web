@@ -1,1 +1,10652 @@
-window.lectureMcqs = {};
+window.practiceQuestions = [
+  {
+    "id": "msk1022_bone05_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The commonest site of hematogenous osteomyelitis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epiphyseal of long bones"
+      },
+      {
+        "id": "B",
+        "text": "Metaphysis of long bones"
+      },
+      {
+        "id": "C",
+        "text": "Short bones"
+      },
+      {
+        "id": "D",
+        "text": "Epiphysis of long bones"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Metaphysis of long bones",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "1",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Sequestrum is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Newly formed bone"
+      },
+      {
+        "id": "B",
+        "text": "Dead bone"
+      },
+      {
+        "id": "C",
+        "text": "Dead soft tissue"
+      },
+      {
+        "id": "D",
+        "text": "Granulation tissue"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Dead bone",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "2",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Involucrum is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Newly formed bone"
+      },
+      {
+        "id": "B",
+        "text": "Dead bone"
+      },
+      {
+        "id": "C",
+        "text": "Dead soft tissue"
+      },
+      {
+        "id": "D",
+        "text": "Granulation tissue"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Newly formed bone",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "3",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Rickets is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inflammatory disease"
+      },
+      {
+        "id": "B",
+        "text": "Metabolic disorder"
+      },
+      {
+        "id": "C",
+        "text": "Inherited disorder"
+      },
+      {
+        "id": "D",
+        "text": "Neoplastic disorder"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Metabolic disorder",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "4",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "In acute osteomyelitis, the nearby joint may be affected if:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The causative organism is virulent"
+      },
+      {
+        "id": "B",
+        "text": "The patient resistance is weak"
+      },
+      {
+        "id": "C",
+        "text": "The metaphysis is intra-articular"
+      },
+      {
+        "id": "D",
+        "text": "Infection becomes chronic"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: The metaphysis is intra-articular",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "5",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The complications of acute osteomyelitis include all of the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Septicemia"
+      },
+      {
+        "id": "B",
+        "text": "Acute toxemia"
+      },
+      {
+        "id": "C",
+        "text": "Osteoarthritis"
+      },
+      {
+        "id": "D",
+        "text": "Chronic osteomyelitis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Osteoarthritis",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "7",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Mode of infection of acute osteomyelitis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direct extension of the soft tissue"
+      },
+      {
+        "id": "B",
+        "text": "Following bacteremia"
+      },
+      {
+        "id": "C",
+        "text": "Open fracture"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "8",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "An involucrum of osteomyelitis consists of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bone formation in periosteum around sequestrum"
+      },
+      {
+        "id": "B",
+        "text": "Necrotic bone"
+      },
+      {
+        "id": "C",
+        "text": "Sinus from infection area to the skin surface"
+      },
+      {
+        "id": "D",
+        "text": "Osseous metaplasia of adjacent skeletal muscle"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Bone formation in periosteum around sequestrum",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "9",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Features of rickets include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteosclerosis"
+      },
+      {
+        "id": "B",
+        "text": "Hypervitaminosis D"
+      },
+      {
+        "id": "C",
+        "text": "Bowing of long bone"
+      },
+      {
+        "id": "D",
+        "text": "Normal growth zone in metaphysis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Bowing of long bone",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "10",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The following is not a cause of osteoporosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Malnutrition"
+      },
+      {
+        "id": "B",
+        "text": "Old age"
+      },
+      {
+        "id": "C",
+        "text": "Chronic osteomyelitis"
+      },
+      {
+        "id": "D",
+        "text": "Hyperthyroidism"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Chronic osteomyelitis",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "11",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The term involucrum refers to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dead bone due to endosteal and subperiosteal vessels occlusion by suppuration"
+      },
+      {
+        "id": "B",
+        "text": "Disorganized newly formed subperiosteal bone in acute hematogenous osteomyelitis"
+      },
+      {
+        "id": "C",
+        "text": "Sinus tract allowing pus to discharge through the skin"
+      },
+      {
+        "id": "D",
+        "text": "Cavity within the cortex developing because of detachment of dead bone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Disorganized newly formed subperiosteal bone in acute hematogenous osteomyelitis",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "12",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The term Brodie's abscess refers to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collection of caseous necrosis in retropharyngeal space as a complication of local spread of TB of cervical spines"
+      },
+      {
+        "id": "B",
+        "text": "Collection of pus in joint space due to septic arthritis"
+      },
+      {
+        "id": "C",
+        "text": "Collection of pus in subcutaneous space as a complication of local spread of suppurative osteomyelitis"
+      },
+      {
+        "id": "D",
+        "text": "Collection of pus intraosseously in the cortex (in the bone)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Collection of pus intraosseously in the cortex (in the bone)",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "13",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Septic arthritis may complicate acute suppurative osteomyelitis in nearby bone in which of these joints?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Knee"
+      },
+      {
+        "id": "B",
+        "text": "Ankle"
+      },
+      {
+        "id": "C",
+        "text": "Hip"
+      },
+      {
+        "id": "D",
+        "text": "Wrist"
+      },
+      {
+        "id": "E",
+        "text": "Elbow"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Hip",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "14",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Mosaic pattern of bones is characteristic of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rickets"
+      },
+      {
+        "id": "B",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "C",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "D",
+        "text": "Paget's disease"
+      },
+      {
+        "id": "E",
+        "text": "Ivory osteoma"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Paget's disease",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "15",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Paget's disease may be complicated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Renal failure"
+      },
+      {
+        "id": "B",
+        "text": "Cerebral infarction"
+      },
+      {
+        "id": "C",
+        "text": "Heart failure"
+      },
+      {
+        "id": "D",
+        "text": "Liver cell failure"
+      },
+      {
+        "id": "E",
+        "text": "Fe deficiency anemia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Heart failure",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "16",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The commonest tumor complicating Paget's disease of bone is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plasma cell myeloma"
+      },
+      {
+        "id": "B",
+        "text": "Osteochondroma"
+      },
+      {
+        "id": "C",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "D",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "E",
+        "text": "Giant cell tumor"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "17",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Hematogenous osteomyelitis in children most commonly starts in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epiphysis of long bones"
+      },
+      {
+        "id": "B",
+        "text": "Metaphysis of long bones"
+      },
+      {
+        "id": "C",
+        "text": "Diaphysis of long bones"
+      },
+      {
+        "id": "D",
+        "text": "Vertebral bones"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Metaphysis of long bones",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "18",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Which of the following is the most common organism causing hematogenous osteomyelitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus hemolyticus"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "C",
+        "text": "Salmonella"
+      },
+      {
+        "id": "D",
+        "text": "E coli"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Staphylococcus aureus",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "19",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Which of the following could be a complication of chronic suppurative osteomyelitis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Squamous cell carcinoma arising from epithelialized sinuses"
+      },
+      {
+        "id": "B",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Ewing sarcoma"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      },
+      {
+        "id": "E",
+        "text": "Both a & b"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Both a & b",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "20",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "In acute osteomyelitis, the nearby joint may be affected if:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The causative organism is virulent"
+      },
+      {
+        "id": "B",
+        "text": "The patient's resistance is weak"
+      },
+      {
+        "id": "C",
+        "text": "The metaphysis is intra-articular"
+      },
+      {
+        "id": "D",
+        "text": "Infection becomes chronic"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: The metaphysis is intra-articular",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "21",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Brodie's abscess is NOT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chronic type of osteomyelitis"
+      },
+      {
+        "id": "B",
+        "text": "Small intra-osseous abscess"
+      },
+      {
+        "id": "C",
+        "text": "Located within the diaphysis"
+      },
+      {
+        "id": "D",
+        "text": "Walled off by reactive bone"
+      },
+      {
+        "id": "E",
+        "text": "There is delay in diagnosis"
+      },
+      {
+        "id": "F",
+        "text": "Transopaque"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Located within the diaphysis",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "22",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The mode of infection spread in tuberculosis of bones and joints is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary infection"
+      },
+      {
+        "id": "B",
+        "text": "Hematogenous infections"
+      },
+      {
+        "id": "C",
+        "text": "Lymphatic spread"
+      },
+      {
+        "id": "D",
+        "text": "Direct spread"
+      },
+      {
+        "id": "E",
+        "text": "All the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: All the above",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "23",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The commonest site of tuberculosis of the vertebrae is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lower cervical and upper thoracic"
+      },
+      {
+        "id": "B",
+        "text": "Lower dorsal and upper lumbar"
+      },
+      {
+        "id": "C",
+        "text": "Lower lumbar and upper sacral"
+      },
+      {
+        "id": "D",
+        "text": "Sacrococcygeal region"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Lower dorsal and upper lumbar",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "24",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Rickets is a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Congenital disease"
+      },
+      {
+        "id": "B",
+        "text": "Inflammatory disease"
+      },
+      {
+        "id": "C",
+        "text": "Metabolic disorder"
+      },
+      {
+        "id": "D",
+        "text": "Inherited disorder"
+      },
+      {
+        "id": "E",
+        "text": "Neoplastic disorder"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Metabolic disorder",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "25",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Rickets is characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defective bone formation"
+      },
+      {
+        "id": "B",
+        "text": "Decrease in the total mass of bone without other structural abnormalities"
+      },
+      {
+        "id": "C",
+        "text": "Disturbance of the architecture of bone"
+      },
+      {
+        "id": "D",
+        "text": "Deficient mineralisation of bone"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Deficient mineralisation of bone",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "26",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The cause of rickets is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immobilization of bones"
+      },
+      {
+        "id": "B",
+        "text": "Endocrine disorders"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin D deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Primary biliary cirrhosis"
+      },
+      {
+        "id": "E",
+        "text": "Hyperparathyroidism"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Vitamin D deficiency",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "27",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Osteomalacia is NOT characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occurs in adults"
+      },
+      {
+        "id": "B",
+        "text": "Usually due to vitamin D deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Defective mineralisation of bones"
+      },
+      {
+        "id": "D",
+        "text": "Widened uncalcified osteoid tissue"
+      },
+      {
+        "id": "E",
+        "text": "Marked skeletal deformities"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Marked skeletal deformities",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "28",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Osteitis fibrosa cystica occurs in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperthyroidism"
+      },
+      {
+        "id": "B",
+        "text": "Hypothyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Hyperparathyroidism"
+      },
+      {
+        "id": "D",
+        "text": "Hypoparathyroidism"
+      },
+      {
+        "id": "E",
+        "text": "Chronic osteomyelitis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Hyperparathyroidism",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "29",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_030",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Pott's disease is due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tuberculous infection"
+      },
+      {
+        "id": "B",
+        "text": "Hypoparathyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Hyperparathyroidism"
+      },
+      {
+        "id": "D",
+        "text": "Virus infection"
+      },
+      {
+        "id": "E",
+        "text": "Metabolic error"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Tuberculous infection",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "30",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_031",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Craniotabes is a characteristic feature of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "D",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "E",
+        "text": "Paget's disease"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Rickets",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "31",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_032",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Weak soft bones are characteristic of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "D",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "E",
+        "text": "Paget's disease"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Rickets",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "32",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_033",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Bone pain with no gross skeletal deformities occurs in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "D",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "E",
+        "text": "Paget's disease"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Osteomalacia",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "33",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_034",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Paget's disease is characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease in the total mass of bone"
+      },
+      {
+        "id": "B",
+        "text": "Deficient mineralisation of bone"
+      },
+      {
+        "id": "C",
+        "text": "Decreased bone density"
+      },
+      {
+        "id": "D",
+        "text": "Marked thickening of bone"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Marked thickening of bone",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "34",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_035",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Mosaic pattern of bone trabeculae is characteristic of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "D",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "E",
+        "text": "Osteitis deformans (Paget's disease)"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Osteitis deformans (Paget's disease)",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "35",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_036",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The following bone disease may predispose to osteosarcoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "D",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "E",
+        "text": "Osteitis deformans"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Osteitis deformans",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "36",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_037",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Paget's disease of bone is a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Congenital disease"
+      },
+      {
+        "id": "B",
+        "text": "Autoimmune disease"
+      },
+      {
+        "id": "C",
+        "text": "Metabolic disorder"
+      },
+      {
+        "id": "D",
+        "text": "Bacterial infection"
+      },
+      {
+        "id": "E",
+        "text": "Disease of unknown aetiology"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Metabolic disorder",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "37",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_038",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Paget's disease is characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased osteoclastic activity only"
+      },
+      {
+        "id": "B",
+        "text": "Increased osteoblastic activity only"
+      },
+      {
+        "id": "C",
+        "text": "Increased osteoclastic followed by increased osteoblastic activity"
+      },
+      {
+        "id": "D",
+        "text": "Increased osteoblastic followed by increased osteoclastic activity"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Increased osteoclastic followed by increased osteoblastic activity",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "38",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_039",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "In Paget's disease may predispose to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteomyelitis"
+      },
+      {
+        "id": "B",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Chondroblastoma"
+      },
+      {
+        "id": "D",
+        "text": "Ewing sarcoma"
+      },
+      {
+        "id": "E",
+        "text": "Chondrosarcoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "39",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_040",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Osteoporosis means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defective bone formation"
+      },
+      {
+        "id": "B",
+        "text": "Decrease in the total mass of bone without other structural abnormalities"
+      },
+      {
+        "id": "C",
+        "text": "Decrease in the total mass of bone together with other structural abnormalities"
+      },
+      {
+        "id": "D",
+        "text": "Deficient mineralisation of bone"
+      },
+      {
+        "id": "E",
+        "text": "Disturbance of the architecture of bone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Decrease in the total mass of bone without other structural abnormalities",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "40",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_041",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The following is NOT a cause of osteoporosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Old age"
+      },
+      {
+        "id": "B",
+        "text": "Chronic osteomyelitis"
+      },
+      {
+        "id": "C",
+        "text": "Cushing's syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Hyperthyroidism"
+      },
+      {
+        "id": "E",
+        "text": "Malnutrition"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Chronic osteomyelitis",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "41",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_042",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Osteoporosis is a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Congenital disease"
+      },
+      {
+        "id": "B",
+        "text": "Inflammatory disease"
+      },
+      {
+        "id": "C",
+        "text": "Metabolic disorder"
+      },
+      {
+        "id": "D",
+        "text": "Inherited disorder"
+      },
+      {
+        "id": "E",
+        "text": "Neoplastic disorder"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Metabolic disorder",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "42",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_043",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Thin cortex of long bones with loss of cancellous bone is a characteristic feature of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "D",
+        "text": "Paget's disease"
+      },
+      {
+        "id": "E",
+        "text": "Osteitis fibrosa cystica"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Osteoporosis",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "43",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_044",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "A 70 years old lady suffered from fracture of femur without history of trauma. X ray showed thin cortex with loss of cancellous bone. Blood calcium level is normal. The most possible diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "B",
+        "text": "Osteomyelitis"
+      },
+      {
+        "id": "C",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "D",
+        "text": "Hyperparathyroidism"
+      },
+      {
+        "id": "E",
+        "text": "Paget's disease of bone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Osteoporosis",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "44",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_045",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "What are the key lab features in osteomalacia:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal serum calcium, normal serum phosphate, normal PTH, normal alkaline phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "Increase serum calcium, decrease serum phosphate, Increase PTH, Increase alkaline phosphatase"
+      },
+      {
+        "id": "C",
+        "text": "Decrease serum calcium, decrease serum phosphate, Increase PTH, Increase alkaline phosphatase"
+      },
+      {
+        "id": "D",
+        "text": "Decrease serum calcium, Increase serum phosphate, Increase PTH, Increase alkaline phosphatase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Decrease serum calcium, decrease serum phosphate, Increase PTH, Increase alkaline phosphatase",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "45",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_046",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "On biopsy, a mosaic pattern of lamellar bone is revealed. What disease is associated with these results?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Sickle cell disease"
+      },
+      {
+        "id": "C",
+        "text": "Paget disease of bone"
+      },
+      {
+        "id": "D",
+        "text": "Osteopetrosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Paget disease of bone",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "46",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_047",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "All of the following are complications of osteomyelitis except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Myositis"
+      },
+      {
+        "id": "B",
+        "text": "Amyloidosis"
+      },
+      {
+        "id": "C",
+        "text": "Squamous cell carcinoma"
+      },
+      {
+        "id": "D",
+        "text": "Leukemia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Leukemia",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "47",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_048",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Pathological features of osteomyelitis include all of the followings except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lesion starts in the metaphysis as a focus of suppuration"
+      },
+      {
+        "id": "B",
+        "text": "Bacteria & inflammation reach the periosteum causing subperiosteal abscess"
+      },
+      {
+        "id": "C",
+        "text": "Area of bone necrosis separated is called involucrum"
+      },
+      {
+        "id": "D",
+        "text": "Cloacae appear as thick walled holes in the chronic phase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Area of bone necrosis separated is called involucrum",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "48",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_050",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Metaphysis of long bones is the commonest site of osteomyelitis because it is the weakest part of the bone.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: False",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "50",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_052",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "The nearby joint in acute osteomyelitis is usually spared because the diaphysis forms a barrier.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: False",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "52",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_054",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "TB of bones and joints can be of the primary type.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: False",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "54",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_055",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Cystic degeneration is a characteristic feature of osteoporosis.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: False",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "55",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_057",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Tuberculosis of bones and joints is mostly hematogenous.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: True",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "57",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_bone05_060",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Osteomalacia is characterized by weak soft bones.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: False",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "60",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Commonest side effect of Dapsone is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemolytic anemia"
+      },
+      {
+        "id": "B",
+        "text": "Thrombocytopenia"
+      },
+      {
+        "id": "C",
+        "text": "Cyanosis"
+      },
+      {
+        "id": "D",
+        "text": "Bone marrow depression"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Hemolytic anemia",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "1",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which of the following antitubercular drugs is safe in hepatitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isoniazid"
+      },
+      {
+        "id": "B",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "C",
+        "text": "Pyrazinamide"
+      },
+      {
+        "id": "D",
+        "text": "Ethambutol"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Ethambutol",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "2",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Most common drug used in leprosy is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dapsone"
+      },
+      {
+        "id": "B",
+        "text": "Clofazimine"
+      },
+      {
+        "id": "C",
+        "text": "Ethionamide"
+      },
+      {
+        "id": "D",
+        "text": "Ofloxacin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Dapsone",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "3",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Antifungal used as cancer chemotherapeutic agent is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flucytosine"
+      },
+      {
+        "id": "B",
+        "text": "Nystatin"
+      },
+      {
+        "id": "C",
+        "text": "Voriconazole"
+      },
+      {
+        "id": "D",
+        "text": "Terbinafine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Flucytosine",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "4",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A middle-aged man with chronic renal failure is diagnosed to have sputum-positive pulmonary tuberculosis. His creatinine clearance is 25 ml/min. All of the following drugs need dose modification EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isoniazid"
+      },
+      {
+        "id": "B",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "C",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "D",
+        "text": "Ethambutol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Rifampicin",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "5",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which of the following first-line drugs used to treat tuberculosis must be given by injection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethambutol"
+      },
+      {
+        "id": "B",
+        "text": "Isoniazid"
+      },
+      {
+        "id": "C",
+        "text": "Rifampin"
+      },
+      {
+        "id": "D",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "E",
+        "text": "Ethambutol"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Streptomycin",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "7",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A person taking a diuretic and rifampin together should be aware of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased risk of renal bleeding"
+      },
+      {
+        "id": "B",
+        "text": "Excreting orange-red urine"
+      },
+      {
+        "id": "C",
+        "text": "Potential oliguria"
+      },
+      {
+        "id": "D",
+        "text": "Extreme diuresis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Excreting orange-red urine",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "8",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Slow acetylators of isoniazid are more prone to develop:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Failure of therapy"
+      },
+      {
+        "id": "B",
+        "text": "Peripheral neuropathy"
+      },
+      {
+        "id": "C",
+        "text": "Hepatotoxicity"
+      },
+      {
+        "id": "D",
+        "text": "Allergic reactions"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Peripheral neuropathy",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "9",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Prolonged treatment with INH leads to deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pyridoxine"
+      },
+      {
+        "id": "B",
+        "text": "Thiamine"
+      },
+      {
+        "id": "C",
+        "text": "Pantothenic acid"
+      },
+      {
+        "id": "D",
+        "text": "Niacin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Pyridoxine",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "10",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ethambutol causes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Retrobulbar neuritis"
+      },
+      {
+        "id": "B",
+        "text": "Deafness"
+      },
+      {
+        "id": "C",
+        "text": "Red urine"
+      },
+      {
+        "id": "D",
+        "text": "Peripheral neuritis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Retrobulbar neuritis",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "11",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Primary reason for using drug combinations in TB is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ensure patient compliance with the drug regimen"
+      },
+      {
+        "id": "B",
+        "text": "Enhance activity against metabolically inactive mycobacteria"
+      },
+      {
+        "id": "C",
+        "text": "Delay or prevent the emergence of resistance"
+      },
+      {
+        "id": "D",
+        "text": "Provide prophylaxis against other infections"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Delay or prevent the emergence of resistance",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "12",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Antituberculosis drug most implicated in causing peripheral neuropathy is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "B",
+        "text": "Pyrazinamide"
+      },
+      {
+        "id": "C",
+        "text": "INH"
+      },
+      {
+        "id": "D",
+        "text": "Ethambutol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: INH",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "13",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Arthralgia is commonly caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "INH"
+      },
+      {
+        "id": "B",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "C",
+        "text": "Pyrazinamide"
+      },
+      {
+        "id": "D",
+        "text": "Ethambutol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Pyrazinamide",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "14",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A patient of multidrug resistant tuberculosis is on antitubercular drugs. After a few months he develops an inability to distinguish between red and green color. Most likely drug causing these symptoms is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "B",
+        "text": "Ethambutol"
+      },
+      {
+        "id": "C",
+        "text": "Cycloserine"
+      },
+      {
+        "id": "D",
+        "text": "Ethionamide"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Ethambutol",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "15",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Amphotericin B causes deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sodium"
+      },
+      {
+        "id": "B",
+        "text": "Calcium"
+      },
+      {
+        "id": "C",
+        "text": "Potassium"
+      },
+      {
+        "id": "D",
+        "text": "Chloride"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Potassium",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "16",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which of the following is caused by amphotericin B?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypokalemia"
+      },
+      {
+        "id": "B",
+        "text": "Hyperkalemia"
+      },
+      {
+        "id": "C",
+        "text": "Hypermagnesemia"
+      },
+      {
+        "id": "D",
+        "text": "Hyponatremia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Hypokalemia",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "17",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which of the following is a broad-spectrum antibiotic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythromycin"
+      },
+      {
+        "id": "B",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "C",
+        "text": "Tetracycline"
+      },
+      {
+        "id": "D",
+        "text": "Penicillin G"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Tetracycline",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "18",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Superinfection is common in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Narrow spectrum antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Immunocompromised host"
+      },
+      {
+        "id": "C",
+        "text": "Low spectrum antibiotics"
+      },
+      {
+        "id": "D",
+        "text": "Nutritional deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Immunocompromised host",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "19",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Mechanism of tetracycline:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binding of a component of the 50S ribosomal subunits"
+      },
+      {
+        "id": "B",
+        "text": "Inhibit translocase activity"
+      },
+      {
+        "id": "C",
+        "text": "Blockade of binding of aminoacyl-tRNA to bacterial ribosomes"
+      },
+      {
+        "id": "D",
+        "text": "Selective inhibition of ribosomal peptidyl transferase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Blockade of binding of aminoacyl-tRNA to bacterial ribosomes",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "20",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Regarding the antibacterial action of gentamicin, which of the following statements is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Efficacy is directly proportional to the time that the plasma level of the drug is greater than the minimal inhibitory concentration"
+      },
+      {
+        "id": "B",
+        "text": "Gentamicin continues to exert antibacterial effects even after plasma levels decrease below detectable range"
+      },
+      {
+        "id": "C",
+        "text": "Antibacterial activity is often reduced by the presence of an inhibitor of cell wall synthesis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Gentamicin continues to exert antibacterial effects even after plasma levels decrease below detectable range",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "21",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which of the following is not true regarding tetracycline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Not teratogenic"
+      },
+      {
+        "id": "B",
+        "text": "Causes tooth discoloration"
+      },
+      {
+        "id": "C",
+        "text": "Causes superinfection"
+      },
+      {
+        "id": "D",
+        "text": "Leads to pseudomembranous colitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Not teratogenic",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "22",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "True about aminoglycosides EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacteriostatic"
+      },
+      {
+        "id": "B",
+        "text": "Extracellular only"
+      },
+      {
+        "id": "C",
+        "text": "Excreted unchanged"
+      },
+      {
+        "id": "D",
+        "text": "Teratogenic"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Bacteriostatic",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "23",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Erythromycin is used in intestinal hypomotility because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases bacterial count"
+      },
+      {
+        "id": "B",
+        "text": "Decreases bacterial count"
+      },
+      {
+        "id": "C",
+        "text": "Binds adenylyl cyclase"
+      },
+      {
+        "id": "D",
+        "text": "Binds motilin receptors"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Binds motilin receptors",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "24",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A bactericidal drug would be preferred over a bacteriostatic drug in a patient with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neutropenia"
+      },
+      {
+        "id": "B",
+        "text": "Cirrhosis"
+      },
+      {
+        "id": "C",
+        "text": "Pneumonia"
+      },
+      {
+        "id": "D",
+        "text": "Heart disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Neutropenia",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "25",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The persistent suppression of bacterial growth that may occur after limited exposure to some antimicrobial drug is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Time-dependent killing"
+      },
+      {
+        "id": "B",
+        "text": "Post-antibiotic effect"
+      },
+      {
+        "id": "C",
+        "text": "Concentration-dependent killing"
+      },
+      {
+        "id": "D",
+        "text": "Sequential blockade"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Post-antibiotic effect",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "26",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "All the following drugs act on cell membrane EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nystatin"
+      },
+      {
+        "id": "B",
+        "text": "Griseofulvin"
+      },
+      {
+        "id": "C",
+        "text": "Amphotericin B"
+      },
+      {
+        "id": "D",
+        "text": "Polymyxin B"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Griseofulvin",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "27",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which antibiotic acts by inhibiting protein synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefotetan"
+      },
+      {
+        "id": "B",
+        "text": "Doxycycline"
+      },
+      {
+        "id": "C",
+        "text": "Ciprofloxacin"
+      },
+      {
+        "id": "D",
+        "text": "Oxacillin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Doxycycline",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "28",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Antifungal drug used for systemic fungal infection is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Griseofulvin"
+      },
+      {
+        "id": "B",
+        "text": "Clotrimazole"
+      },
+      {
+        "id": "C",
+        "text": "Amphotericin B"
+      },
+      {
+        "id": "D",
+        "text": "Econazole"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Amphotericin B",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "29",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_031",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which of the following antimetabolites acts as an antifungal agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paclitaxel"
+      },
+      {
+        "id": "B",
+        "text": "5-Flucytosine"
+      },
+      {
+        "id": "C",
+        "text": "Chlorambucil"
+      },
+      {
+        "id": "D",
+        "text": "Decarbazine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: 5-Flucytosine",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "31",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_032",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The antimicrobial agent which inhibits the ergosterol biosynthesis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ketoconazole"
+      },
+      {
+        "id": "B",
+        "text": "Amphotericin B"
+      },
+      {
+        "id": "C",
+        "text": "5-Flucytosine"
+      },
+      {
+        "id": "D",
+        "text": "Griseofulvin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Ketoconazole",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "32",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_033",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A pregnant woman was hospitalized and catheterized with a Foley catheter. She developed a urinary tract infection caused by Pseudomonas aeruginosa and was treated with gentamicin. Which of the following adverse effects was a risk to the fetus when the woman was on gentamicin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skeletal deformity"
+      },
+      {
+        "id": "B",
+        "text": "Hearing loss"
+      },
+      {
+        "id": "C",
+        "text": "Teratogenicity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Hearing loss",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "33",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_034",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A patient with a gunshot wound to the abdomen, which has resulted in spillage of intestinal contents. Which antibiotic would you select to effectively treat an infection due to Bacteroides fragilis (anaerobic)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aztreonam"
+      },
+      {
+        "id": "B",
+        "text": "Clindamycin"
+      },
+      {
+        "id": "C",
+        "text": "Gentamicin"
+      },
+      {
+        "id": "D",
+        "text": "Azithromycin"
+      },
+      {
+        "id": "E",
+        "text": "Doxycycline"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Clindamycin",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "34",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_035",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A 26-year-old young man presents with the symptoms of gonorrhea. Because this condition is often associated with an infection due to Chlamydia trachomatis, which of the following quinolones would be the best choice for treating him?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ciprofloxacin"
+      },
+      {
+        "id": "B",
+        "text": "Nalidixic acid"
+      },
+      {
+        "id": "C",
+        "text": "Norfloxacin"
+      },
+      {
+        "id": "D",
+        "text": "Levofloxacin"
+      },
+      {
+        "id": "E",
+        "text": "Moxifloxacin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Levofloxacin",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "35",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_036",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Children younger than 8 years of age should not receive tetracyclines because these agents:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cause rupture of tendons"
+      },
+      {
+        "id": "B",
+        "text": "Do not cross into the cerebrospinal fluid"
+      },
+      {
+        "id": "C",
+        "text": "Are not bactericidal"
+      },
+      {
+        "id": "D",
+        "text": "Deposit in tissues undergoing calcification"
+      },
+      {
+        "id": "E",
+        "text": "Cause aplastic anemia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Deposit in tissues undergoing calcification",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "36",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_037",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A 4-year-old child is brought to the hospital after ingesting pills that a parent had used for bacterial dysentery when traveling outside. The child has been vomiting and has had diarrhea with green stools. She is now lethargic with an ashen color, hypothermia, hypotension, and abdominal distension. The drug most likely to be the cause of this problem is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ampicillin"
+      },
+      {
+        "id": "B",
+        "text": "Azithromycin"
+      },
+      {
+        "id": "C",
+        "text": "Chloramphenicol"
+      },
+      {
+        "id": "D",
+        "text": "Doxycycline"
+      },
+      {
+        "id": "E",
+        "text": "Erythromycin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Chloramphenicol",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "37",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_038",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Clarithromycin and erythromycin have very similar spectra of antimicrobial activity. The major advantage of clarithromycin is that it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Does not inhibit hepatic drug-metabolizing enzymes"
+      },
+      {
+        "id": "B",
+        "text": "Eradicates mycoplasma infections in a single dose"
+      },
+      {
+        "id": "C",
+        "text": "Has greater activity against H pylori"
+      },
+      {
+        "id": "D",
+        "text": "Is active against methicillin-resistant strains of staphylococci"
+      },
+      {
+        "id": "E",
+        "text": "Is active against strains of streptococci that are resistant to erythromycin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Has greater activity against H pylori",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "38",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_039",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The mechanism of antibacterial action of tetracycline involves:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antagonism of bacterial translocase activity"
+      },
+      {
+        "id": "B",
+        "text": "Binding to a component of the 50S ribosomal subunit"
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of DNA-dependent RNA polymerase"
+      },
+      {
+        "id": "D",
+        "text": "Interference with binding of aminoacyl-tRNA to bacterial ribosomes"
+      },
+      {
+        "id": "E",
+        "text": "Selective inhibition of ribosomal peptidyl transferase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Interference with binding of aminoacyl-tRNA to bacterial ribosomes",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "39",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_040",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Sulfonamides cause kernicterus because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diminish the production of plasma albumin"
+      },
+      {
+        "id": "B",
+        "text": "Increase the turnover of red blood cells"
+      },
+      {
+        "id": "C",
+        "text": "Inhibit the metabolism of bilirubin"
+      },
+      {
+        "id": "D",
+        "text": "Compete for bilirubin-binding sites on plasma albumin"
+      },
+      {
+        "id": "E",
+        "text": "Depress the bone marrow"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Compete for bilirubin-binding sites on plasma albumin",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "40",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_041",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A 5-day course of treatment for community-acquired pneumonia would be effective in this patient with little risk of drug interactions if the drug prescribed were:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Azithromycin"
+      },
+      {
+        "id": "B",
+        "text": "Clindamycin"
+      },
+      {
+        "id": "C",
+        "text": "Doxycycline"
+      },
+      {
+        "id": "D",
+        "text": "Erythromycin"
+      },
+      {
+        "id": "E",
+        "text": "Vancomycin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Azithromycin",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "41",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_042",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Regarding the mechanism of action of aminoglycosides, these drugs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are bacteriostatic"
+      },
+      {
+        "id": "B",
+        "text": "Bind to the 50S ribosomal subunit"
+      },
+      {
+        "id": "C",
+        "text": "Cause misreading of the code on the mRNA template"
+      },
+      {
+        "id": "D",
+        "text": "Inhibit peptidyl transferase"
+      },
+      {
+        "id": "E",
+        "text": "Stabilize polysomes"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Cause misreading of the code on the mRNA template",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "42",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_043",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "All the following statements about the clinical uses of the aminoglycosides are accurate EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Effective in the treatment of infections caused by anaerobes such as Bacteroides fragilis"
+      },
+      {
+        "id": "B",
+        "text": "Gentamicin is used with ampicillin for synergistic effects in the treatment of enterococcal endocarditis"
+      },
+      {
+        "id": "C",
+        "text": "In the treatment of a hospital-acquired infection caused by Serratia marcescens, netilmicin is more effective than streptomycin"
+      },
+      {
+        "id": "D",
+        "text": "Often used with cephalosporins in the empiric treatment of life-threatening bacterial infections"
+      },
+      {
+        "id": "E",
+        "text": "Owing to their polar nature, aminoglycosides are not absorbed after oral administration"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Effective in the treatment of infections caused by anaerobes such as Bacteroides fragilis",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "43",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_044",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which statement is accurate regarding the antibacterial action of the aminoglycoside amikacin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antibacterial activity is often reduced by the presence of an inhibitor of cell wall synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Antibacterial action is not concentration-dependent"
+      },
+      {
+        "id": "C",
+        "text": "Antibacterial action is time-dependent"
+      },
+      {
+        "id": "D",
+        "text": "Efficacy is directly proportional to the duration of time that the plasma level is greater than the minimal inhibitory concentration"
+      },
+      {
+        "id": "E",
+        "text": "The drug continues to exert antibacterial effects even after plasma levels decrease below detectable levels"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: The drug continues to exert antibacterial effects even after plasma levels decrease below detectable levels",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "44",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_045",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which statement about \"once-daily\" dosing with aminoglycosides is NOT accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dose adjustment is less important in renal dysfunction"
+      },
+      {
+        "id": "B",
+        "text": "It is convenient for outpatient treatment"
+      },
+      {
+        "id": "C",
+        "text": "Less nursing time is required for drug administration"
+      },
+      {
+        "id": "D",
+        "text": "Often less side effects than multiple (conventional) dosing regimens"
+      },
+      {
+        "id": "E",
+        "text": "Underdosing is less of a problem"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Dose adjustment is less important in renal dysfunction",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "45",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_047",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Supplementary folinic acid may prevent anemia in folate-deficient persons who use this drug; it is a weak base achieving tissue levels similar to those in plasma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ciprofloxacin"
+      },
+      {
+        "id": "B",
+        "text": "Levofloxacin"
+      },
+      {
+        "id": "C",
+        "text": "Linezolid"
+      },
+      {
+        "id": "D",
+        "text": "Sulfamethoxazole"
+      },
+      {
+        "id": "E",
+        "text": "Trimethoprim"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Trimethoprim",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "47",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_anti06_048",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Which statement about ciprofloxacin is accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antagonism occurs if used with dihydrofolate reductase inhibitors"
+      },
+      {
+        "id": "B",
+        "text": "Ciprofloxacin is active against MRSA strains"
+      },
+      {
+        "id": "C",
+        "text": "Most \"first-time\" urinary tract infections are resistant to ciprofloxacin"
+      },
+      {
+        "id": "D",
+        "text": "Organisms that commonly cause ear infections are highly resistant"
+      },
+      {
+        "id": "E",
+        "text": "Tendinitis may occur during treatment"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Tendinitis may occur during treatment",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "48",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following eicosanoid is generated through the lipoxygenase pathway:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostaglandin E2"
+      },
+      {
+        "id": "B",
+        "text": "Thromboxane A2"
+      },
+      {
+        "id": "C",
+        "text": "Leukotriene C4"
+      },
+      {
+        "id": "D",
+        "text": "Prostacyclin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Leukotriene C4",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "1",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The cyclooxygenase isoenzymes COX-1 and COX-2 differ from each other in that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They catalyse different pathways in prostanoid biosynthesis"
+      },
+      {
+        "id": "B",
+        "text": "COX-1 is inhibited by aspirin but not COX-2"
+      },
+      {
+        "id": "C",
+        "text": "COX-2 is inhibited by ibuprofen but not COX-1"
+      },
+      {
+        "id": "D",
+        "text": "COX-1 is constitutive while COX-2 is largely inducible"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: COX-1 is constitutive while COX-2 is largely inducible",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "2",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The prostanoid that consistently constricts blood vessels is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostaglandin E2"
+      },
+      {
+        "id": "B",
+        "text": "Prostaglandin F2α"
+      },
+      {
+        "id": "C",
+        "text": "Thromboxane A2"
+      },
+      {
+        "id": "D",
+        "text": "Prostacyclin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Thromboxane A2",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "3",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Dysmenorrhoea is often associated with excess production of the following autacoid by the endometrium:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bradykinin"
+      },
+      {
+        "id": "B",
+        "text": "Prostaglandin"
+      },
+      {
+        "id": "C",
+        "text": "Platelet activating factor"
+      },
+      {
+        "id": "D",
+        "text": "5-Hydroxytryptamine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Prostaglandin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "4",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following prostanoid is a potent inducer of platelet aggregation:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "B",
+        "text": "Prostaglandin E2"
+      },
+      {
+        "id": "C",
+        "text": "Prostaglandin D2"
+      },
+      {
+        "id": "D",
+        "text": "Thromboxane A2"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Thromboxane A2",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "5",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Aspirin produces analgesia by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preventing sensitization of peripheral pain receptors"
+      },
+      {
+        "id": "B",
+        "text": "Affecting gating of pain impulses at spinal level"
+      },
+      {
+        "id": "C",
+        "text": "Raising pain threshold at subcortical level"
+      },
+      {
+        "id": "D",
+        "text": "Both 'A' and 'C' are correct"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Both 'A' and 'C' are correct",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "6",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Selective COX-2 inhibitors differ from nonselective COX-1/COX-2 inhibitors in that they:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are antiinflammatory but not analgesic"
+      },
+      {
+        "id": "B",
+        "text": "Do not bring down fever"
+      },
+      {
+        "id": "C",
+        "text": "Have no renal effects"
+      },
+      {
+        "id": "D",
+        "text": "Do not inhibit platelet aggregation"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Do not inhibit platelet aggregation",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "7",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Metabolic effects that generally attend antiinflammatory doses of aspirin include the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased CO2 production"
+      },
+      {
+        "id": "B",
+        "text": "Hepatic glycogen depletion"
+      },
+      {
+        "id": "C",
+        "text": "Metabolic acidosis"
+      },
+      {
+        "id": "D",
+        "text": "Compensated respiratory alkalosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Metabolic acidosis",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "8",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following is seen at low (analgesic) doses of aspirin:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Respiratory stimulation"
+      },
+      {
+        "id": "B",
+        "text": "Increased occult blood loss in stools"
+      },
+      {
+        "id": "C",
+        "text": "Increased cardiac output"
+      },
+      {
+        "id": "D",
+        "text": "Hyperglycaemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Increased occult blood loss in stools",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "9",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Aspirin reduces fever by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreasing heat production in the body"
+      },
+      {
+        "id": "B",
+        "text": "Enhancing cutaneous blood flow"
+      },
+      {
+        "id": "C",
+        "text": "Inducing sweating"
+      },
+      {
+        "id": "D",
+        "text": "Both 'B' and 'C' are correct"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Both 'B' and 'C' are correct",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "10",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The isoenzyme cyclooxygenase-2 (COX-2) is expressed constitutively at the following site:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gastric mucosa"
+      },
+      {
+        "id": "B",
+        "text": "Neutrophils"
+      },
+      {
+        "id": "C",
+        "text": "Blood platelets"
+      },
+      {
+        "id": "D",
+        "text": "Juxtaglomerular apparatus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Juxtaglomerular apparatus",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "11",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Antiinflammatory dose of aspirin given to diabetics is prone to cause:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperglycaemia"
+      },
+      {
+        "id": "B",
+        "text": "Hypoglycaemia"
+      },
+      {
+        "id": "C",
+        "text": "Ketoacidosis"
+      },
+      {
+        "id": "D",
+        "text": "Alkalosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Hypoglycaemia",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "12",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The plasma half life of aspirin (along with salicylic acid released from it):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remains constant irrespective of dose"
+      },
+      {
+        "id": "B",
+        "text": "Is longer for antiinflammatory doses compared to that for analgesic dose"
+      },
+      {
+        "id": "C",
+        "text": "Is shorter for antiinflammatory doses compared to that for analgesic dose"
+      },
+      {
+        "id": "D",
+        "text": "Can be shortened by acidifying urine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Is longer for antiinflammatory doses compared to that for analgesic dose",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "13",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "In the treatment of chronic inflammatory diseases, the most important limitation of aspirin is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acid-base and electrolyte disturbances"
+      },
+      {
+        "id": "B",
+        "text": "Hypersensitivity and idiosyncratic reactions"
+      },
+      {
+        "id": "C",
+        "text": "Gastric mucosal damage"
+      },
+      {
+        "id": "D",
+        "text": "Salicylism"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Gastric mucosal damage",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "14",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Generally the earliest manifestation of salicylism is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Visual disturbance"
+      },
+      {
+        "id": "B",
+        "text": "Excitement"
+      },
+      {
+        "id": "C",
+        "text": "Hyperventilation"
+      },
+      {
+        "id": "D",
+        "text": "Tinnitus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Tinnitus",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "15",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Concurrent administration of aspirin interacts unfavourably with the following drugs except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Furosemide"
+      },
+      {
+        "id": "B",
+        "text": "Spironolactone"
+      },
+      {
+        "id": "C",
+        "text": "Codeine"
+      },
+      {
+        "id": "D",
+        "text": "Methotrexate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Codeine",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "16",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Choose the correct statement about aspirin:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In an afebrile patient acute overdose of aspirin produces hypothermia."
+      },
+      {
+        "id": "B",
+        "text": "Aspirin suppresses flushing attending large dose of nicotinic acid"
+      },
+      {
+        "id": "C",
+        "text": "Aspirin therapy prevents granulomatous lesions and cardiac complications of acute rheumatic fever"
+      },
+      {
+        "id": "D",
+        "text": "Long term aspirin therapy increases the risk of developing colon cancer"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Aspirin suppresses flushing attending large dose of nicotinic acid",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "17",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Selective inhibition of thromboxane A2 synthesis by low dose aspirin therapy might retard the progression of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pregnancy induced hypertension"
+      },
+      {
+        "id": "B",
+        "text": "Steroid induced hypertension"
+      },
+      {
+        "id": "C",
+        "text": "Renal hypertension"
+      },
+      {
+        "id": "D",
+        "text": "Malignant hypertension"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Pregnancy induced hypertension",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "18",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following analgesics itself frequently causes headache as a side effect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "B",
+        "text": "Mephenamic acid"
+      },
+      {
+        "id": "C",
+        "text": "Piroxicam"
+      },
+      {
+        "id": "D",
+        "text": "Metamizol"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Indomethacin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "19",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The patient taking the following non-steroidal antiinflammatory drug should be cautioned not to drive motor vehicle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Celecoxib"
+      },
+      {
+        "id": "B",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "C",
+        "text": "Naproxen"
+      },
+      {
+        "id": "D",
+        "text": "Diclofenac sodium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Indomethacin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "20",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The constellation of adverse effects associated with nonsteroidal antiinflammatory drugs include the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sedation"
+      },
+      {
+        "id": "B",
+        "text": "Gastric irritation"
+      },
+      {
+        "id": "C",
+        "text": "Fluid retention"
+      },
+      {
+        "id": "D",
+        "text": "Rashes"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Sedation",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "21",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which analgesic-antiinflammatory drug is more appropriate in musculo-skeletal disorder where pain is more prominent than inflammation:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ibuprofen"
+      },
+      {
+        "id": "B",
+        "text": "Piroxicam"
+      },
+      {
+        "id": "C",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "D",
+        "text": "Nimesulide"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Ibuprofen",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "22",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following nonsteroidal antiinflammatory drug is a preferential cyclooxygenase-2 (COX-2) inhibitor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tenoxicam"
+      },
+      {
+        "id": "B",
+        "text": "Meloxicam"
+      },
+      {
+        "id": "C",
+        "text": "Diclofenac sod."
+      },
+      {
+        "id": "D",
+        "text": "Ketoprofen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Meloxicam",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "23",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Among the following, choose the NSAID with the highest COX-2 selectivity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nimesulide"
+      },
+      {
+        "id": "B",
+        "text": "Nabumetone"
+      },
+      {
+        "id": "C",
+        "text": "Rofecoxib"
+      },
+      {
+        "id": "D",
+        "text": "Celecoxib"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Rofecoxib",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "24",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The selective COX-2 inhibitors have the following advantage(s) over the nonselective NSAIDs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are less likely to cause gastric ulcers and their complications"
+      },
+      {
+        "id": "B",
+        "text": "They are likely to be more effective in rheumatoid arthritis."
+      },
+      {
+        "id": "C",
+        "text": "They are not likely to produce renal complications"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: They are less likely to cause gastric ulcers and their complications",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "25",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Choose the correct statement about paracetamol:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases uric acid excretion"
+      },
+      {
+        "id": "B",
+        "text": "It is the most common drug implicated in causing analgesic nephropathy"
+      },
+      {
+        "id": "C",
+        "text": "In equianalgesic doses it is safer than aspirin"
+      },
+      {
+        "id": "D",
+        "text": "It stimulates cellular metabolism"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: In equianalgesic doses it is safer than aspirin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "26",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "N-acetyl cysteine is beneficial in acute paracetamol poisoning because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It reacts with paracetamol to form a nontoxic complex"
+      },
+      {
+        "id": "B",
+        "text": "It inhibits generation of the toxic metabolite of paracetamol"
+      },
+      {
+        "id": "C",
+        "text": "It is a free radical scavenger"
+      },
+      {
+        "id": "D",
+        "text": "It replenishes hepatic glutathione which in turn binds the toxic metabolite of paracetamol"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It replenishes hepatic glutathione which in turn binds the toxic metabolite of paracetamol",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "27",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Paracetamol has the following advantage(s) over NSAIDs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the first choice analgesic for majority of osteoarthritis patients"
+      },
+      {
+        "id": "B",
+        "text": "It can be given safely to all age groups from infants to elderly"
+      },
+      {
+        "id": "C",
+        "text": "It is not contraindicated in pregnant or breast feeding women"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "28",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "For a patient of peptic ulcer, the safest nonopioid analgesic is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Celecoxib"
+      },
+      {
+        "id": "B",
+        "text": "Diclofenac sodium"
+      },
+      {
+        "id": "C",
+        "text": "Paracetamol"
+      },
+      {
+        "id": "D",
+        "text": "Ibuprofen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Paracetamol",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "29",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_030",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following antiinflammatory analgesic has been cleared for pediatric use:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "B",
+        "text": "Ibuprofen"
+      },
+      {
+        "id": "C",
+        "text": "Ketorolac"
+      },
+      {
+        "id": "D",
+        "text": "Piroxicam"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Ibuprofen",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "30",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_031",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Choose the correct statement about topical NSAID preparations:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They produce high drug levels in the blood by avoiding hepatic first pass metabolism"
+      },
+      {
+        "id": "B",
+        "text": "They produce high drug levels in the subjacent muscle and joint tissues upto a depth/distance of 10 cm from the site of application"
+      },
+      {
+        "id": "C",
+        "text": "They elicit symptomatic relief in soft tissue rheumatism mainly by a strong placebo effect"
+      },
+      {
+        "id": "D",
+        "text": "Interindividual variability in clinical response to these preparations is minimal"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: They elicit symptomatic relief in soft tissue rheumatism mainly by a strong placebo effect",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "31",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_032",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Irreversible inhibitor of cyclooxygenase is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "aspirin"
+      },
+      {
+        "id": "B",
+        "text": "Phenylbutazone"
+      },
+      {
+        "id": "C",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "D",
+        "text": "Piroxicam"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: aspirin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "32",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_033",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Antipyretic lacking anti-inflammatory action is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paracetamol"
+      },
+      {
+        "id": "B",
+        "text": "Ibuprofen"
+      },
+      {
+        "id": "C",
+        "text": "Diclofenac sodium"
+      },
+      {
+        "id": "D",
+        "text": "Celecoxib"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Paracetamol",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "33",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_034",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Prostaglandin inhibiting action of aspirin is useful in the treatment of all of the following conditions, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesia and antipyresis"
+      },
+      {
+        "id": "B",
+        "text": "Closure of ductus arteriosus"
+      },
+      {
+        "id": "C",
+        "text": "Uricosuria"
+      },
+      {
+        "id": "D",
+        "text": "Antiinflammatory and anti platelet aggregation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Uricosuria",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "34",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_035",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following drugs inhibit an enzyme in the prostaglandin synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "aminocaproic acid"
+      },
+      {
+        "id": "B",
+        "text": "aspirin"
+      },
+      {
+        "id": "C",
+        "text": "aprotinin"
+      },
+      {
+        "id": "D",
+        "text": "alteplase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: aspirin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "35",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_036",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which one of the following is aspirin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methyl salicylate"
+      },
+      {
+        "id": "B",
+        "text": "Para-aminobenzoic acid"
+      },
+      {
+        "id": "C",
+        "text": "Para-aminosalicylic acid"
+      },
+      {
+        "id": "D",
+        "text": "acetyl salicylic acid"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: acetyl salicylic acid",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "36",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_037",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "All are true about Reye's Syndrome Except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hepatic encephalopathy"
+      },
+      {
+        "id": "B",
+        "text": "Seen with ampicillin therapy"
+      },
+      {
+        "id": "C",
+        "text": "Fever and rash"
+      },
+      {
+        "id": "D",
+        "text": "Viral associated"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Seen with ampicillin therapy",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "37",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_038",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Cyclooxygenase enzyme is not inhibited by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "aspirin"
+      },
+      {
+        "id": "B",
+        "text": "Warfarin"
+      },
+      {
+        "id": "C",
+        "text": "Phenylbutazone"
+      },
+      {
+        "id": "D",
+        "text": "Diclofenac"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Warfarin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "38",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_039",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Irreversible inhibition of COX is done by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspirin"
+      },
+      {
+        "id": "B",
+        "text": "Nimesulide"
+      },
+      {
+        "id": "C",
+        "text": "Celecoxib"
+      },
+      {
+        "id": "D",
+        "text": "Naproxen"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Aspirin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "39",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_040",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "NSAID with least anti-inflammatory action is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "B",
+        "text": "Paracetamol"
+      },
+      {
+        "id": "C",
+        "text": "Ketorolac"
+      },
+      {
+        "id": "D",
+        "text": "Ibuprofen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Paracetamol",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "40",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_041",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "All of the following drugs are reversible inhibitors of cyclo-oxygenase except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diclofenac"
+      },
+      {
+        "id": "B",
+        "text": "Ibuprofen"
+      },
+      {
+        "id": "C",
+        "text": "Aspirin"
+      },
+      {
+        "id": "D",
+        "text": "Indomethacin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Aspirin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "41",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_042",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following drug causes irreversible inhibition of cyclooxygenase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Naproxen"
+      },
+      {
+        "id": "B",
+        "text": "aspirin"
+      },
+      {
+        "id": "C",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "D",
+        "text": "acetaminophen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: aspirin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "42",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_043",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The preferred antidote for paracetamol (acetaminophen) poisoning is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activated charcoal"
+      },
+      {
+        "id": "B",
+        "text": "N-acetyl cysteine"
+      },
+      {
+        "id": "C",
+        "text": "Adrenaline"
+      },
+      {
+        "id": "D",
+        "text": "Magnesium hydroxide gel"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: N-acetyl cysteine",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "43",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_044",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following is not a NSAID?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspirin"
+      },
+      {
+        "id": "B",
+        "text": "Paracetamol"
+      },
+      {
+        "id": "C",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "D",
+        "text": "Ibuprofen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Paracetamol",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "44",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_045",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which one of the following statements regarding NSAIDs is FALSE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nephrotoxicity may occur on chronic use of high doses"
+      },
+      {
+        "id": "B",
+        "text": "Respiratory depression seen with opioid analgesics does not occur with therapeutic doses of NSAIDs"
+      },
+      {
+        "id": "C",
+        "text": "Their use does not result in drug dependence seen with opioid analgesics"
+      },
+      {
+        "id": "D",
+        "text": "Aspirin is a good choice for use as analgesic antipyretic for children"
+      },
+      {
+        "id": "E",
+        "text": "They may cause gastric mucosal irritation and bleeding"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Aspirin is a good choice for use as analgesic antipyretic for children",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "45",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_046",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "NSAIDs are best avoided in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Asthmatic patients"
+      },
+      {
+        "id": "B",
+        "text": "Patients with a history of gastric bleeding"
+      },
+      {
+        "id": "C",
+        "text": "Hypersensitivity to aspirin"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "46",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_047",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "All the following uses are shared by both aspirin and celecoxib EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anti-inflammatory in chronic inflammatory musculoskeletal disorders."
+      },
+      {
+        "id": "B",
+        "text": "Prophylaxis against myocardial infarction."
+      },
+      {
+        "id": "C",
+        "text": "Acute pain."
+      },
+      {
+        "id": "D",
+        "text": "Primary dysmenorrhea."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Prophylaxis against myocardial infarction.",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "47",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_049",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following is FALSE concerning selective COX 2 inhibitors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are associated with low risk of gastric ulceration"
+      },
+      {
+        "id": "B",
+        "text": "Have a low risk of cardiotoxicity and stroke"
+      },
+      {
+        "id": "C",
+        "text": "Nephrotoxicity is a serious adverse effect"
+      },
+      {
+        "id": "D",
+        "text": "Celecoxib should not be given to patients with sulfonamide allergy"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Have a low risk of cardiotoxicity and stroke",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "49",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_050",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following drug is NOT correctly matched to its side effects",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indomethacin/ severe headache due to cerebral VD."
+      },
+      {
+        "id": "B",
+        "text": "Paracetamol/ bleeding."
+      },
+      {
+        "id": "C",
+        "text": "Celecoxib/ rash since it is structurally related to sulfonamides."
+      },
+      {
+        "id": "D",
+        "text": "Ibuprofen/Reye's syndrome."
+      },
+      {
+        "id": "E",
+        "text": "B and D"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: B and D",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "50",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_051",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following statements about aspirin is INCORRECT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is mainly used today as a cardiovascular drug."
+      },
+      {
+        "id": "B",
+        "text": "It reversibly inhibits COX enzyme."
+      },
+      {
+        "id": "C",
+        "text": "Hyperuricemia occurs with low dose."
+      },
+      {
+        "id": "D",
+        "text": "Inhibits platelet aggregation in low dose."
+      },
+      {
+        "id": "E",
+        "text": "Tinnitus may occur with high dose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: It reversibly inhibits COX enzyme.",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "51",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_052",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which one of the following statements regarding paracetamol is TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is excreted unchanged by the kidney"
+      },
+      {
+        "id": "B",
+        "text": "The maximum recommended daily dose in adults is 4 gm."
+      },
+      {
+        "id": "C",
+        "text": "Exhibits strong anti-inflammatory activity"
+      },
+      {
+        "id": "D",
+        "text": "It should not be given in patient allergic to aspirin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: The maximum recommended daily dose in adults is 4 gm.",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "52",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_053",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Concerning paracetamol, all are true Except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preferred to aspirin in peptic ulcer."
+      },
+      {
+        "id": "B",
+        "text": "Acute paracetamol poisoning causes hepatic damage."
+      },
+      {
+        "id": "C",
+        "text": "Interferes with excretion of uric acid."
+      },
+      {
+        "id": "D",
+        "text": "May be used intravenously in acute fever of infectious origin."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Interferes with excretion of uric acid.",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "53",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_055",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following reversibly inhibits COX-1 and COX-2 enzymes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspirin"
+      },
+      {
+        "id": "B",
+        "text": "Ibuprofen"
+      },
+      {
+        "id": "C",
+        "text": "Allopurinol"
+      },
+      {
+        "id": "D",
+        "text": "Celecoxib"
+      },
+      {
+        "id": "E",
+        "text": "Sulphinpyrazone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Ibuprofen",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "55",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_056",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following is NOT true:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver failure following paracetamol toxicity is due to glutathione depletion"
+      },
+      {
+        "id": "B",
+        "text": "Piroxicam is given 3 times daily"
+      },
+      {
+        "id": "C",
+        "text": "Diclofenac exhibits higher efficacy than ibuprofen & less side effects than indomethacin"
+      },
+      {
+        "id": "D",
+        "text": "Sulfinpyrazone may induce peptic ulcer"
+      },
+      {
+        "id": "E",
+        "text": "Probenecid & sulfinpyrazone may induce acute attack of gout"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Piroxicam is given 3 times daily",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "56",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_057",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "This adverse effect is less with celecoxib compared to indomethacin",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nephrotoxicity"
+      },
+      {
+        "id": "B",
+        "text": "Myocardial infarction"
+      },
+      {
+        "id": "C",
+        "text": "Stroke"
+      },
+      {
+        "id": "D",
+        "text": "Skin rash"
+      },
+      {
+        "id": "E",
+        "text": "Peptic ulcer"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Peptic ulcer",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "57",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_nsaid04_059",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following poses the least risk of adverse cardiovascular events",
+    "options": [
+      {
+        "id": "A",
+        "text": "Naproxen"
+      },
+      {
+        "id": "B",
+        "text": "Diclofenac"
+      },
+      {
+        "id": "C",
+        "text": "Piroxicam"
+      },
+      {
+        "id": "D",
+        "text": "Indomethacin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Naproxen",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "59",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The following is best to describe a giant cell tumor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is formed of malignant osteoblasts with hyperchromatic nuclei"
+      },
+      {
+        "id": "B",
+        "text": "Paget disease of bone is a common risk factor"
+      },
+      {
+        "id": "C",
+        "text": "Benign local aggressive and malignant form are present"
+      },
+      {
+        "id": "D",
+        "text": "Malignant tumor that produces osteoid matrix"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Benign local aggressive and malignant form are present",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "1",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "All of following are true about osteosarcoma except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is formed of malignant osteoblasts with hyperchromatic nuclei"
+      },
+      {
+        "id": "B",
+        "text": "Paget disease of bone is a common risk factor"
+      },
+      {
+        "id": "C",
+        "text": "Benign local aggressive and malignant form are present"
+      },
+      {
+        "id": "D",
+        "text": "Malignant tumor that produces osteoid matrix"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Benign local aggressive and malignant form are present",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "2",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Enchondroma is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-capsulated reddish soft mass"
+      },
+      {
+        "id": "B",
+        "text": "Benign tumor of cartilage that grows to outside"
+      },
+      {
+        "id": "C",
+        "text": "Long bones are the commonest site"
+      },
+      {
+        "id": "D",
+        "text": "Lobulated bluish tumor that grows inwards"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Lobulated bluish tumor that grows inwards",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "3",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Ecchondroma is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-capsulated reddish soft mass"
+      },
+      {
+        "id": "B",
+        "text": "Benign tumor of cartilage that grows to outside"
+      },
+      {
+        "id": "C",
+        "text": "Long bones are the commonest site"
+      },
+      {
+        "id": "D",
+        "text": "Lobulated bluish tumor that grows inwards"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Benign tumor of cartilage that grows to outside",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "4",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A young man, 23 years old, presented with a large bony swelling at the lower end of the femur. The mass was soft to gritty, and on X-ray examination, it gives a sun rays appearance. Biopsy revealed malignant osteoid and bizarre tumor giant cells. The most likely pathogenesis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regular distribution of giant and stromal cells"
+      },
+      {
+        "id": "B",
+        "text": "Early blood spread and lung metastasis"
+      },
+      {
+        "id": "C",
+        "text": "The cells are vacuolated by glycogen and lipid"
+      },
+      {
+        "id": "D",
+        "text": "Eggshell crackling sensation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Early blood spread and lung metastasis",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "5",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A 17-year-old male presented with persistent pain in the right upper tibia. Initially misdiagnosed and treated as rheumatic pain, the symptoms did not resolve with analgesics. One week ago, he noticed abnormal swelling at the same site. CT scan revealed a malignant neoplasm infiltrating the soft tissue around the bone. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "B",
+        "text": "Ewing's sarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Osteomyelitis"
+      },
+      {
+        "id": "D",
+        "text": "Chondrosarcoma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "6",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Osteoid osteoma is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "More common in old age males"
+      },
+      {
+        "id": "B",
+        "text": "Formed of a central nidus of osteoid and fibrous tissue"
+      },
+      {
+        "id": "C",
+        "text": "Mostly present as a bony mass in fingers and toes"
+      },
+      {
+        "id": "D",
+        "text": "Non-painful benign tumor of long bones"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Formed of a central nidus of osteoid and fibrous tissue",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "7",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Soap bubble or honeycomb appearance is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "X-ray finding in osteoclastoma"
+      },
+      {
+        "id": "B",
+        "text": "X-ray finding in osteosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "X-ray finding in chondrosarcoma"
+      },
+      {
+        "id": "D",
+        "text": "Microscopic finding in osteosarcoma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: X-ray finding in osteoclastoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "8",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The most common non-solid bone tumor is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoma"
+      },
+      {
+        "id": "B",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Plasma myeloma"
+      },
+      {
+        "id": "D",
+        "text": "Chondrosarcoma"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Plasma myeloma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "9",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The most common solid bone tumor is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoma"
+      },
+      {
+        "id": "B",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Plasma myeloma"
+      },
+      {
+        "id": "D",
+        "text": "Chondrosarcoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "10",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Microscopic description of chondrosarcoma includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Crowded nuclei with double nucleation"
+      },
+      {
+        "id": "B",
+        "text": "Giant cells of osteoclastic type"
+      },
+      {
+        "id": "C",
+        "text": "Central nidus of osteoid tissue"
+      },
+      {
+        "id": "D",
+        "text": "Lace-like pink matrix"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Crowded nuclei with double nucleation",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "11",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Rheumatoid arthritis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suppurative arthritis leading to the destruction of cartilage"
+      },
+      {
+        "id": "B",
+        "text": "Metaphysis of long bones are most commonly affected"
+      },
+      {
+        "id": "C",
+        "text": "Initiated by urate crystals and neutrophils"
+      },
+      {
+        "id": "D",
+        "text": "Long-term progressive autoimmune disease"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Long-term progressive autoimmune disease",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "13",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Gout is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suppurative arthritis leading to the destruction of cartilage"
+      },
+      {
+        "id": "B",
+        "text": "Metaphysis of long bones are most commonly affected"
+      },
+      {
+        "id": "C",
+        "text": "Initiated by urate crystals and neutrophils"
+      },
+      {
+        "id": "D",
+        "text": "Long-term progressive autoimmune disease"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Initiated by urate crystals and neutrophils",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "14",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Chondroma is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "More common in old age males"
+      },
+      {
+        "id": "B",
+        "text": "Formed of a central nidus of osteoid and fibrous tissue"
+      },
+      {
+        "id": "C",
+        "text": "Mostly present as a bony mass in fingers and toes"
+      },
+      {
+        "id": "D",
+        "text": "Non-painful benign tumor of long bones"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Mostly present as a bony mass in fingers and toes",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "15",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Most common site of osteosarcoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epiphysis"
+      },
+      {
+        "id": "B",
+        "text": "Metaphysis"
+      },
+      {
+        "id": "C",
+        "text": "Diaphysis"
+      },
+      {
+        "id": "D",
+        "text": "Any of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Metaphysis",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "16",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Most common site of osteoclastoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epiphysis"
+      },
+      {
+        "id": "B",
+        "text": "Metaphysis"
+      },
+      {
+        "id": "C",
+        "text": "Diaphysis"
+      },
+      {
+        "id": "D",
+        "text": "Any of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Epiphysis",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "17",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The following is correct as regards osteoid Osteoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "More common in old age"
+      },
+      {
+        "id": "B",
+        "text": "The commonest site is short bones of hand and feet"
+      },
+      {
+        "id": "C",
+        "text": "It is formed of central nidus of osteoid tissue"
+      },
+      {
+        "id": "D",
+        "text": "It can send metastasis to lungs"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: It is formed of central nidus of osteoid tissue",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "18",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The following is correct as regards osteosarcoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "More common in old age"
+      },
+      {
+        "id": "B",
+        "text": "The commonest site is short bones of hand and feet"
+      },
+      {
+        "id": "C",
+        "text": "It is formed of central nidus of osteoid tissue"
+      },
+      {
+        "id": "D",
+        "text": "It can send metastasis to lungs"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It can send metastasis to lungs",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "19",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "What is Ecchondroma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benign tumor of cartilage that grows to outside"
+      },
+      {
+        "id": "B",
+        "text": "Malignant tumor of cartilage forming osteoid matrix"
+      },
+      {
+        "id": "C",
+        "text": "Benign tumor of cartilage that grows within bone"
+      },
+      {
+        "id": "D",
+        "text": "Malignant tumor of flat bone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Benign tumor of cartilage that grows to outside",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "20",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The bone is destroyed, and the cortex is reduced to a weak thin shell leading to pathological fracture with the sensation of egg-shell crackling. This statement best describes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chondroma"
+      },
+      {
+        "id": "B",
+        "text": "Osteoclastoma"
+      },
+      {
+        "id": "C",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "D",
+        "text": "Chondrosarcoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Osteoclastoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "21",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A type of Giant cell tumor constitutes a small number of cases in which there are numerous mitoses. The number of giant cells is small. It is a locally aggressive type and may send metastasis to the lung. This type is most probably:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Grade I"
+      },
+      {
+        "id": "B",
+        "text": "Grade II"
+      },
+      {
+        "id": "C",
+        "text": "Grade III"
+      },
+      {
+        "id": "D",
+        "text": "Grade IV"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Grade III",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "22",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Lace-like pink matrix is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The cartilage matrix of Chondrosarcoma"
+      },
+      {
+        "id": "B",
+        "text": "The primitive matrix of osteoclastoma"
+      },
+      {
+        "id": "C",
+        "text": "The osteoid matrix of osteoma"
+      },
+      {
+        "id": "D",
+        "text": "The osteoid matrix of osteosarcoma"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: The osteoid matrix of osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "23",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Popcorn pattern of calcification (Salt & Peper) in X-ray film belongs to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "B",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Chondroma"
+      },
+      {
+        "id": "D",
+        "text": "Giant cell tumor"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Chondrosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "24",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Pannus is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A type of granulomatous inflammation"
+      },
+      {
+        "id": "B",
+        "text": "Osteoid tissue formed by malignant tumor"
+      },
+      {
+        "id": "C",
+        "text": "Granulation tissue which attacks the cartilage"
+      },
+      {
+        "id": "D",
+        "text": "A characteristic finding in gout"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Granulation tissue which attacks the cartilage",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "25",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Which of the following best describes the pathogenesis of gout:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Circulatory immune complex"
+      },
+      {
+        "id": "B",
+        "text": "T-helper cell cytokines"
+      },
+      {
+        "id": "C",
+        "text": "Urate crystals and neutrophil enzymes"
+      },
+      {
+        "id": "D",
+        "text": "Pannus formation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Urate crystals and neutrophil enzymes",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "26",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Sun rays and Codman's triangle are radiologic findings in osteolytic osteosarcoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: False",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "28",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Sun-ray appearance is a radiologic feature of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoma"
+      },
+      {
+        "id": "B",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Osteoblastoma"
+      },
+      {
+        "id": "D",
+        "text": "Chondrosarcoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "29",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_030",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The following is NOT a characteristic of osteosarcoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Common in the second decade of life"
+      },
+      {
+        "id": "B",
+        "text": "Arises in the medulla of metaphysis"
+      },
+      {
+        "id": "C",
+        "text": "Always appears as an osteolytic lesion"
+      },
+      {
+        "id": "D",
+        "text": "Spreads only by blood"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Always appears as an osteolytic lesion",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "30",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_031",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The following does NOT predispose to osteosarcoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Irradiation"
+      },
+      {
+        "id": "B",
+        "text": "Chronic osteomyelitis"
+      },
+      {
+        "id": "C",
+        "text": "Paget's disease"
+      },
+      {
+        "id": "D",
+        "text": "Bone infarcts"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Chronic osteomyelitis",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "31",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_032",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Osteosarcoma is classified as grade I-III according to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Histologic tumor type"
+      },
+      {
+        "id": "B",
+        "text": "Tumor size"
+      },
+      {
+        "id": "C",
+        "text": "Degree of osteolytic activity"
+      },
+      {
+        "id": "D",
+        "text": "Degree of cytologic atypia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Degree of cytologic atypia",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "32",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_033",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Giant cell tumor (Osteoclastoma) may spread:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only by lymphatics"
+      },
+      {
+        "id": "B",
+        "text": "Only locally"
+      },
+      {
+        "id": "C",
+        "text": "Only by blood"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Only locally",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "33",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_034",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Giant cell tumor arises from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medulla of metaphysis"
+      },
+      {
+        "id": "B",
+        "text": "Cortex of metaphysis"
+      },
+      {
+        "id": "C",
+        "text": "Diaphysis"
+      },
+      {
+        "id": "D",
+        "text": "Epiphysis or epiphyseal line"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Epiphysis or epiphyseal line",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "34",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_035",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A boy, 12 years old, presented with a fractured femur. X-ray showed an osteolytic lesion. Bone biopsy showed malignant cells within osteoid matrix. The most possible diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "B",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Giant cell tumor"
+      },
+      {
+        "id": "D",
+        "text": "Ewing's sarcoma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "35",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_036",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The following is NOT a feature of osteoid osteoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benign osteoblastic lesion"
+      },
+      {
+        "id": "B",
+        "text": "Arises in the cortex of metaphysis"
+      },
+      {
+        "id": "C",
+        "text": "Painless"
+      },
+      {
+        "id": "D",
+        "text": "Consists of a nidus of interlacing osteoid trabeculae surrounded by osteoblasts"
+      },
+      {
+        "id": "E",
+        "text": "Affects any bone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Painless",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "36",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_037",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The commonest site of chondrosarcoma is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long bones"
+      },
+      {
+        "id": "B",
+        "text": "Short bones"
+      },
+      {
+        "id": "C",
+        "text": "Skull bones"
+      },
+      {
+        "id": "D",
+        "text": "Pelvic bones"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Pelvic bones",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "37",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_038",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Osteosarcoma is classified as grades I-III according to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Histologic tumor type"
+      },
+      {
+        "id": "B",
+        "text": "Tumor size"
+      },
+      {
+        "id": "C",
+        "text": "Degree of osteolytic activity"
+      },
+      {
+        "id": "D",
+        "text": "Degree of infiltration"
+      },
+      {
+        "id": "E",
+        "text": "Degree of cytologic atypia"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Degree of cytologic atypia",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "38",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_039",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Myeloma is a tumor of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lymphocytes"
+      },
+      {
+        "id": "B",
+        "text": "Plasma cells"
+      },
+      {
+        "id": "C",
+        "text": "Mast cells"
+      },
+      {
+        "id": "D",
+        "text": "Promyelocytes"
+      },
+      {
+        "id": "E",
+        "text": "Neuroectodermal cells of bone marrow"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Plasma cells",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "39",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_040",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The following bone tumor gives egg shell-crackling sensation on gross examination:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "B",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Ewing's sarcoma"
+      },
+      {
+        "id": "D",
+        "text": "Myeloma"
+      },
+      {
+        "id": "E",
+        "text": "Giant cell tumor of bone"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Giant cell tumor of bone",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "40",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_041",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The neoplastic cells in the giant cell tumor are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoblasts"
+      },
+      {
+        "id": "B",
+        "text": "Stromal cells"
+      },
+      {
+        "id": "C",
+        "text": "Osteoclasts"
+      },
+      {
+        "id": "D",
+        "text": "Chondroblasts"
+      },
+      {
+        "id": "E",
+        "text": "Neuroectodermal cells"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Stromal cells",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "41",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_043",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Giant cell tumor should be considered as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benign tumor"
+      },
+      {
+        "id": "B",
+        "text": "Potentially malignant tumor"
+      },
+      {
+        "id": "C",
+        "text": "Locally malignant tumor"
+      },
+      {
+        "id": "D",
+        "text": "Highly malignant tumor"
+      },
+      {
+        "id": "E",
+        "text": "Precancerous lesion"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Locally malignant tumor",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "43",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_044",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Grading of the giant cell tumor depends on the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Degree of cytologic atypia"
+      },
+      {
+        "id": "B",
+        "text": "Degree of mitotic activity"
+      },
+      {
+        "id": "C",
+        "text": "Ratio between stromal and giant cells"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "44",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_045",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A 15-year-old boy suffered from a painful mass 1 cm in diameter at the upper part of the tibia. X-ray showed a radiolucent area surrounded by dense sclerotic bone. The mass was removed and examined microscopically. It consisted of interlacing networks of osteoid trabeculae rimmed by osteoblasts. The most possible diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoid osteoma"
+      },
+      {
+        "id": "B",
+        "text": "Osteoblastoma"
+      },
+      {
+        "id": "C",
+        "text": "Osteochondroma"
+      },
+      {
+        "id": "D",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "E",
+        "text": "Compact osteoma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Osteoid osteoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "45",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_047",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Rice bodies in the case of rheumatoid arthritis consist of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lymphoid follicles"
+      },
+      {
+        "id": "B",
+        "text": "Organizing fibrin"
+      },
+      {
+        "id": "C",
+        "text": "Hemosiderin deposits"
+      },
+      {
+        "id": "D",
+        "text": "Aggregates of giant cells"
+      },
+      {
+        "id": "E",
+        "text": "Calcification"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Organizing fibrin",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "47",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_048",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Pannus in the case of rheumatoid arthritis consists of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcification"
+      },
+      {
+        "id": "B",
+        "text": "Hyalinised fibrous tissue"
+      },
+      {
+        "id": "C",
+        "text": "Inflamed granulation tissue"
+      },
+      {
+        "id": "D",
+        "text": "Proliferating synovial cells"
+      },
+      {
+        "id": "E",
+        "text": "Lymphoid follicles"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Inflamed granulation tissue",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "48",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_049",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The aetiology of gout is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inflammation"
+      },
+      {
+        "id": "B",
+        "text": "Abnormal uric acid metabolism"
+      },
+      {
+        "id": "C",
+        "text": "Abnormal oxalic acid metabolism"
+      },
+      {
+        "id": "D",
+        "text": "Abnormal cholesterol metabolism"
+      },
+      {
+        "id": "E",
+        "text": "Unknown"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Abnormal uric acid metabolism",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "49",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_050",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Gouty tophi consist of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Organizing fibrin"
+      },
+      {
+        "id": "B",
+        "text": "Granulation tissue"
+      },
+      {
+        "id": "C",
+        "text": "Foreign body granuloma"
+      },
+      {
+        "id": "D",
+        "text": "Calcification"
+      },
+      {
+        "id": "E",
+        "text": "Epithelioid granulomas"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Foreign body granuloma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "50",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_051",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The commonest bone tumor is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoma"
+      },
+      {
+        "id": "B",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Chondroma"
+      },
+      {
+        "id": "D",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "E",
+        "text": "Metastatic tumors"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Metastatic tumors",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "51",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_052",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "All of the following are features of osteosarcoma EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peak incidence between 10 and 20 years of age"
+      },
+      {
+        "id": "B",
+        "text": "Arises in the metaphysis of long bones"
+      },
+      {
+        "id": "C",
+        "text": "Most common site is around knee joint"
+      },
+      {
+        "id": "D",
+        "text": "X-ray typically shows onion-skin pattern of reactive new bone"
+      },
+      {
+        "id": "E",
+        "text": "Metastases to the lung is common"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: X-ray typically shows onion-skin pattern of reactive new bone",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "52",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_053",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Which of the following statements is true about giant cell tumor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Infants are most often affected"
+      },
+      {
+        "id": "B",
+        "text": "The giant cells in this tumor are osteoblasts"
+      },
+      {
+        "id": "C",
+        "text": "Lesions typically appear osteoblastic on radiographs"
+      },
+      {
+        "id": "D",
+        "text": "The bones about the knee are involved most commonly"
+      },
+      {
+        "id": "E",
+        "text": "Metastasis to the lung are common"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: The bones about the knee are involved most commonly",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "53",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_054",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "In giant cell tumor of bone, the tumor cells are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoclastic giant cells"
+      },
+      {
+        "id": "B",
+        "text": "Mononuclear stromal cells"
+      },
+      {
+        "id": "C",
+        "text": "Fibroblastic cells"
+      },
+      {
+        "id": "D",
+        "text": "Sinusoidal lining cells"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Mononuclear stromal cells",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "54",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_055",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Chondroma is a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benign tumor"
+      },
+      {
+        "id": "B",
+        "text": "Locally recurrent tumor"
+      },
+      {
+        "id": "C",
+        "text": "Intermediate grade tumor"
+      },
+      {
+        "id": "D",
+        "text": "Malignant tumor"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Benign tumor",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "55",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_056",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Most frequently and severely involved joints in rheumatoid arthritis are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Knees"
+      },
+      {
+        "id": "B",
+        "text": "Elbows"
+      },
+      {
+        "id": "C",
+        "text": "Interphalangeal"
+      },
+      {
+        "id": "D",
+        "text": "Sacroiliac"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Interphalangeal",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "56",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_057",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Most frequently affected joint in acute gouty arthritis in the beginning is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Knee"
+      },
+      {
+        "id": "B",
+        "text": "Elbow"
+      },
+      {
+        "id": "C",
+        "text": "Shoulder"
+      },
+      {
+        "id": "D",
+        "text": "Great toe"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Great toe",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "57",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_058",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Giant cell tumor (osteoclastoma) usually arises in the diaphysis of long bones:",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: False",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "58",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_059",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Most frequently involved joints in Gout are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Knees"
+      },
+      {
+        "id": "B",
+        "text": "Elbows"
+      },
+      {
+        "id": "C",
+        "text": "Metatarsophalangeal"
+      },
+      {
+        "id": "D",
+        "text": "Sacroiliac"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Metatarsophalangeal",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "59",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_060",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Which of the following statements is true about osteosarcoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "60% of cases arise in short bones."
+      },
+      {
+        "id": "B",
+        "text": "It may occur in elderly persons on top of Paget's disease."
+      },
+      {
+        "id": "C",
+        "text": "The tumor spreads early by lymphatics and late by blood."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: It may occur in elderly persons on top of Paget's disease.",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "60",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_061",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The commonest primary malignant solid tumor in bones is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "B",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Plasma cell myeloma"
+      },
+      {
+        "id": "D",
+        "text": "Non-Hodgkin's lymphoma"
+      },
+      {
+        "id": "E",
+        "text": "Ewing sarcoma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "61",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_062",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "All of the following statements about giant cell tumors of bone are true EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Children are rarely affected."
+      },
+      {
+        "id": "B",
+        "text": "The lesions almost always arise in the epiphysis."
+      },
+      {
+        "id": "C",
+        "text": "The bones about the knee are most commonly involved."
+      },
+      {
+        "id": "D",
+        "text": "The giant cells are not the neoplastic element."
+      },
+      {
+        "id": "E",
+        "text": "Most lesions is highly aggressive clinical behavior."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Most lesions is highly aggressive clinical behavior.",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "62",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_064",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Giant cell tumor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occurs in the diaphysis"
+      },
+      {
+        "id": "B",
+        "text": "Occurs in the epiphysis"
+      },
+      {
+        "id": "C",
+        "text": "May be associated with hyperparathyroidism"
+      },
+      {
+        "id": "D",
+        "text": "X-ray gives the sun-rays appearance"
+      },
+      {
+        "id": "E",
+        "text": "The osteoblast is the cell of origin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Occurs in the epiphysis",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "64",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_065",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "All are osteoblastic bone tumors EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoma"
+      },
+      {
+        "id": "B",
+        "text": "Osteoblastoma"
+      },
+      {
+        "id": "C",
+        "text": "Giant cell tumor"
+      },
+      {
+        "id": "D",
+        "text": "Osteosarcoma"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Giant cell tumor",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "65",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_066",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Characters of malignant chondroblasts include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Crowded nuclei"
+      },
+      {
+        "id": "B",
+        "text": "Hyperchromatic nuclei"
+      },
+      {
+        "id": "C",
+        "text": "Multiple nucleoli"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "66",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_067",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Multiple myeloma is the tumor of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Muscle cells"
+      },
+      {
+        "id": "B",
+        "text": "Lymphocytes"
+      },
+      {
+        "id": "C",
+        "text": "Plasma cells"
+      },
+      {
+        "id": "D",
+        "text": "Germ cells"
+      },
+      {
+        "id": "E",
+        "text": "Histiocytes"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Plasma cells",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "67",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_068",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Rheumatoid arthritis is characterized by all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Affection of small joints of hands and feet"
+      },
+      {
+        "id": "B",
+        "text": "More common in men"
+      },
+      {
+        "id": "C",
+        "text": "Autoimmune disease"
+      },
+      {
+        "id": "D",
+        "text": "Remission and exacerbation"
+      },
+      {
+        "id": "E",
+        "text": "Permanent deformity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: More common in men",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "68",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_069",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Multinucleated giant cells in giant cell tumor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contain up to 30 nuclei"
+      },
+      {
+        "id": "B",
+        "text": "Contain 4-10 nuclei"
+      },
+      {
+        "id": "C",
+        "text": "Contain up to 100 nuclei"
+      },
+      {
+        "id": "D",
+        "text": "Contain up to 200 nuclei"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Contain up to 100 nuclei",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "69",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_070",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Pannus is best associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Systemic lupus erythematosus"
+      },
+      {
+        "id": "B",
+        "text": "Diabetes mellitus"
+      },
+      {
+        "id": "C",
+        "text": "Scleroderma"
+      },
+      {
+        "id": "D",
+        "text": "Sarcoidosis"
+      },
+      {
+        "id": "E",
+        "text": "Rheumatoid arthritis"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Rheumatoid arthritis",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "70",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_072",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Which of the following are not true regarding gouty arthritis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Affects men much more frequently than women"
+      },
+      {
+        "id": "B",
+        "text": "Increased serum urate levels"
+      },
+      {
+        "id": "C",
+        "text": "Tophi around the joints"
+      },
+      {
+        "id": "D",
+        "text": "Pathognomonic lesion is the pannus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Pathognomonic lesion is the pannus",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "72",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_073",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Which of the following tumors commonly occurs in the epiphysis of long bone after closure:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoid osteoma"
+      },
+      {
+        "id": "B",
+        "text": "Ewing's sarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "D",
+        "text": "Giant cell tumor"
+      },
+      {
+        "id": "E",
+        "text": "Chondrosarcoma"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Giant cell tumor",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "73",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_074",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A painful lesion in a long bone that on x-ray has a central osteolytic area surrounded by sclerosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoblastoma"
+      },
+      {
+        "id": "B",
+        "text": "Ewing's sarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Enchondroma"
+      },
+      {
+        "id": "D",
+        "text": "Fibrosarcoma"
+      },
+      {
+        "id": "E",
+        "text": "Osteoid osteoma"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Osteoid osteoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "74",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_075",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "The most common primary malignant neoplasm of bone in patients under the age of 30 is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ewing's sarcoma"
+      },
+      {
+        "id": "B",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "D",
+        "text": "Malignant lymphoma"
+      },
+      {
+        "id": "E",
+        "text": "Plasma cell myeloma"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "75",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_077",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A 21-year-old woman has a destructive lesion of the distal radius. It involves the epiphysis, and the only symptom has been pain. CBC is within normal limits and serum calcium, phosphorus, and alkaline phosphatase are normal. The circumstances are most typical for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giant cell tumor"
+      },
+      {
+        "id": "B",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Hyperparathyroidism"
+      },
+      {
+        "id": "D",
+        "text": "Osteomyelitis"
+      },
+      {
+        "id": "E",
+        "text": "Multiple myeloma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Giant cell tumor",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "77",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_078",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A 17-year-old high school football player developed pain in his right leg. An X-ray showed a 1cm sharply demarcated radiolucent lesion in the cortex of the metaphysis of the tibia surrounded by dense sclerotic bone. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giant cell tumor of bone"
+      },
+      {
+        "id": "B",
+        "text": "Osteoid osteoma"
+      },
+      {
+        "id": "C",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "D",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "E",
+        "text": "Ewing's sarcoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Osteoid osteoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "78",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_079",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Most likely site of osteogenic sarcoma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epiphyseal location"
+      },
+      {
+        "id": "B",
+        "text": "Diaphyseal location"
+      },
+      {
+        "id": "C",
+        "text": "Metaphyseal location"
+      },
+      {
+        "id": "D",
+        "text": "Epiphyseal plate"
+      },
+      {
+        "id": "E",
+        "text": "Vertebral body"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Metaphyseal location",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "79",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_080",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A boy 12 years old presented with a fracture of the femur. X-ray shows an osteolytic lesion. Bone biopsy showed malignant cells within the osteoid matrix. The most possible diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "B",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Fibrosarcoma"
+      },
+      {
+        "id": "D",
+        "text": "Giant cell tumor"
+      },
+      {
+        "id": "E",
+        "text": "Ewing's sarcoma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Osteosarcoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "80",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_081",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A 15-year-old boy suffered from a painful mass 1cm in diameter at the upper part of the tibia. X-ray showed a radiolucent area surrounded by dense sclerotic bone. The mass was removed and examined microscopically. It consists of an interlacing network of osteoid trabeculae rimmed by osteoblasts. The most possible diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoid osteoma"
+      },
+      {
+        "id": "B",
+        "text": "Osteoblastoma"
+      },
+      {
+        "id": "C",
+        "text": "Osteochondroma"
+      },
+      {
+        "id": "D",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "E",
+        "text": "Compact osteoma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Osteoid osteoma",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "81",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_path10_082",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A 50-year-old woman suffered from stiffness of the joints of the hands with formation of subcutaneous nodules near the elbow joint. Biopsy from these nodules showed:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoarthritis"
+      },
+      {
+        "id": "B",
+        "text": "Septic arthritis"
+      },
+      {
+        "id": "C",
+        "text": "Rheumatoid arthritis"
+      },
+      {
+        "id": "D",
+        "text": "Tuberculous arthritis"
+      },
+      {
+        "id": "E",
+        "text": "Gout"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Rheumatoid arthritis",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "82",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1021_mahran05_001",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The great saphenous vein:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Runs in front of the lateral malleolus."
+      },
+      {
+        "id": "B",
+        "text": "Accompanied by the sural nerve."
+      },
+      {
+        "id": "C",
+        "text": "Accompanied by the saphenous nerve."
+      },
+      {
+        "id": "D",
+        "text": "Has no valves."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Accompanied by the saphenous nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "1",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_004",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Semitendinosus muscle is supplied by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sciatic nerve."
+      },
+      {
+        "id": "B",
+        "text": "Obturator nerve."
+      },
+      {
+        "id": "C",
+        "text": "Femoral nerve."
+      },
+      {
+        "id": "D",
+        "text": "Posterior tibial nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Sciatic nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "4",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_006",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral sheath contains the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Femoral nerve."
+      },
+      {
+        "id": "B",
+        "text": "Femoral vein."
+      },
+      {
+        "id": "C",
+        "text": "Obturator nerve."
+      },
+      {
+        "id": "D",
+        "text": "Lateral cutaneous nerve of the thigh"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Femoral vein.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "6",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_007",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "One of the following passes through the lesser sciatic foramen:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nerve to quadratus femoris."
+      },
+      {
+        "id": "B",
+        "text": "Inferior gluteal nerve."
+      },
+      {
+        "id": "C",
+        "text": "Sciatic nerve."
+      },
+      {
+        "id": "D",
+        "text": "Internal pudendal artery."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Internal pudendal artery.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "7",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_008",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The adductor magnus muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is flexor to the hip joint."
+      },
+      {
+        "id": "B",
+        "text": "Has double nerve supply."
+      },
+      {
+        "id": "C",
+        "text": "Forms the medial boundary of the femoral triangle."
+      },
+      {
+        "id": "D",
+        "text": "Is extensor to the knee joint."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Has double nerve supply.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "8",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_009",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "One of the following arteries passes through the adductor magnus to enter the popliteal fossa:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trunk of profunda femoris artery."
+      },
+      {
+        "id": "B",
+        "text": "Femoral artery."
+      },
+      {
+        "id": "C",
+        "text": "Obturator artery."
+      },
+      {
+        "id": "D",
+        "text": "Peroneal artery."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Femoral artery.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "9",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_010",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The Profunda femoris artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Runs in the adductor canal."
+      },
+      {
+        "id": "B",
+        "text": "Accompanied by the femoral nerve."
+      },
+      {
+        "id": "C",
+        "text": "Gives medial and lateral circumflex."
+      },
+      {
+        "id": "D",
+        "text": "Arises from the femoral artery at the apex of the femoral triangle."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Gives medial and lateral circumflex.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "10",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_011",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "One of the following muscles is attached to the iliotibial tract:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gluteus medius."
+      },
+      {
+        "id": "B",
+        "text": "Gluteus minimus."
+      },
+      {
+        "id": "C",
+        "text": "Gluteus maximus."
+      },
+      {
+        "id": "D",
+        "text": "Sartorius."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Gluteus maximus.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "11",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_012",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "One of the following muscles is not attached to the greater trochanter:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obturator internus."
+      },
+      {
+        "id": "B",
+        "text": "Piriformis."
+      },
+      {
+        "id": "C",
+        "text": "Obturator externus."
+      },
+      {
+        "id": "D",
+        "text": "Tensor fascia lata."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Tensor fascia lata.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "12",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_013",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The obturator nerve supplies the following muscles except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectineus."
+      },
+      {
+        "id": "B",
+        "text": "Adductor longus."
+      },
+      {
+        "id": "C",
+        "text": "Adductor brevis."
+      },
+      {
+        "id": "D",
+        "text": "Rectus femoris."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Rectus femoris.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "13",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_014",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "One of the following muscles is not part of the floor of the femoral triangle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iliacus."
+      },
+      {
+        "id": "B",
+        "text": "Psoas major."
+      },
+      {
+        "id": "C",
+        "text": "Pectineus."
+      },
+      {
+        "id": "D",
+        "text": "Adductor brevis."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Adductor brevis.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "14",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_015",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral nerve, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It enters the thigh deep to the inguinal ligament."
+      },
+      {
+        "id": "B",
+        "text": "Its longest branch is the nerve to the vastus medialis."
+      },
+      {
+        "id": "C",
+        "text": "The femoral nerve lies outside the femoral sheath."
+      },
+      {
+        "id": "D",
+        "text": "Its injury leads to loss of extension of the knee joint."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Its longest branch is the nerve to the vastus medialis.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "15",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_016",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral artery, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lies within middle compartment of the femoral sheath."
+      },
+      {
+        "id": "B",
+        "text": "It is crossed by the saphenous nerve."
+      },
+      {
+        "id": "C",
+        "text": "It is related medially to femoral vein."
+      },
+      {
+        "id": "D",
+        "text": "It begins at the midinguinal point."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: It lies within middle compartment of the femoral sheath.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "16",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_017",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The branches of the femoral artery, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its superficial branches pierce the cribriform fascia."
+      },
+      {
+        "id": "B",
+        "text": "The superficial and deep external pudendal arteries supply the genital organs."
+      },
+      {
+        "id": "C",
+        "text": "It gives off the perforating arteries that supply the back of the thigh."
+      },
+      {
+        "id": "D",
+        "text": "Profunda femoris branch shares in the cruciate anastomosis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: It gives off the perforating arteries that supply the back of the thigh.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "17",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_018",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral sheath, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It surrounds the upper 4 cm of the femoral vessels."
+      },
+      {
+        "id": "B",
+        "text": "Its medial compartment contains the femoral vein."
+      },
+      {
+        "id": "C",
+        "text": "It lies within the uppermost part of the femoral triangle."
+      },
+      {
+        "id": "D",
+        "text": "Its posterior wall is formed by fascia iliaca."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Its medial compartment contains the femoral vein.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "18",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_019",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The quadriceps muscle, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The quadriceps as a whole is the only extensor muscle of the knee joint."
+      },
+      {
+        "id": "B",
+        "text": "The rectus femoris assists in flexion of the hip joint."
+      },
+      {
+        "id": "C",
+        "text": "It is inserted into the tibial tuberosity through the ligamentum patellae."
+      },
+      {
+        "id": "D",
+        "text": "Straight head of rectus femoris is attached to the anterior superior iliac spine."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Straight head of rectus femoris is attached to the anterior superior iliac spine.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "19",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_020",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The muscles of the medial side of the thigh, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The pectineus muscle is supplied by the femoral nerve and obturator nerve."
+      },
+      {
+        "id": "B",
+        "text": "The adductor longus is the most superficial muscle of the adductor group."
+      },
+      {
+        "id": "C",
+        "text": "The obturator externus is pierced by the anterior division of the obturator nerve."
+      },
+      {
+        "id": "D",
+        "text": "The profunda femoris artery is the main artery of the medial side of the thigh."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: The obturator externus is pierced by the anterior division of the obturator nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "20",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_021",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The adductor magnus muscle, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is supplied by the obturator nerve and femoral nerve."
+      },
+      {
+        "id": "B",
+        "text": "It is perforated by branches from the profunda femoris artery."
+      },
+      {
+        "id": "C",
+        "text": "It has two parts pubic and ischial parts."
+      },
+      {
+        "id": "D",
+        "text": "It has an adductor canal opening."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: It is supplied by the obturator nerve and femoral nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "21",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_022",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The obturator nerve, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises from the lumbar nerves."
+      },
+      {
+        "id": "B",
+        "text": "It runs in company with the obturator artery."
+      },
+      {
+        "id": "C",
+        "text": "Its posterior branch supplies obturator externus muscle."
+      },
+      {
+        "id": "D",
+        "text": "It supplies the ischial part of adductor magnus muscle."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It supplies the ischial part of adductor magnus muscle.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "22",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_023",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The gluteus maximus muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is supplied by the superior gluteal nerve."
+      },
+      {
+        "id": "B",
+        "text": "Its superficial 3/4 is inserted into the gluteal tuberosity."
+      },
+      {
+        "id": "C",
+        "text": "Sciatic nerve lies deep to it."
+      },
+      {
+        "id": "D",
+        "text": "It is the main flexor of the hip joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Sciatic nerve lies deep to it.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "23",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_024",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The muscles of the gluteal region, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The piriformis muscle passes through greater sciatic foramen."
+      },
+      {
+        "id": "B",
+        "text": "The superior gluteal nerve supplies gluteus medius and gluteus minimus muscles."
+      },
+      {
+        "id": "C",
+        "text": "The tendon of obturator internus passes through lesser sciatic foramen."
+      },
+      {
+        "id": "D",
+        "text": "The tensor fasciae latae muscle is supplied by inferior gluteal nerve."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: The tensor fasciae latae muscle is supplied by inferior gluteal nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "24",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_025",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The nerve supply of the gluteal muscles, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The superior gluteal nerve is branch of the lumbar plexus."
+      },
+      {
+        "id": "B",
+        "text": "Pudendal nerve enters the lesser sciatic foramen."
+      },
+      {
+        "id": "C",
+        "text": "The nerve to obturator internus arises from sacral plexus."
+      },
+      {
+        "id": "D",
+        "text": "Posterior cutaneous nerve of thigh supplies the middle of the back of thigh."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: The superior gluteal nerve is branch of the lumbar plexus.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "25",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_027",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The profunda femoris, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It gives 2 circumflex femoral branches."
+      },
+      {
+        "id": "B",
+        "text": "Its branch to supply the hip joint is the acetabular branch."
+      },
+      {
+        "id": "C",
+        "text": "It ends by becoming the 4th perforating artery."
+      },
+      {
+        "id": "D",
+        "text": "Its perforating branches penetrate the adductor magnus muscle."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Its branch to supply the hip joint is the acetabular branch.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "27",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_029",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral canal, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its upper opening is called the femoral ring."
+      },
+      {
+        "id": "B",
+        "text": "The femoral ring is related medially to the lacunar ligament."
+      },
+      {
+        "id": "C",
+        "text": "It is wider in the male more than in the female."
+      },
+      {
+        "id": "D",
+        "text": "It lies on the pectineus muscle."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: It is wider in the male more than in the female.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "29",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_030",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The adductor canal:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the canal the femoral vein crosses anteromedial to the femoral artery."
+      },
+      {
+        "id": "B",
+        "text": "Its anterior wall is formed by the adductor longus and adductor magnus muscle."
+      },
+      {
+        "id": "C",
+        "text": "It lies in the middle 1/3 of the thigh."
+      },
+      {
+        "id": "D",
+        "text": "It joins the femoral triangle with the popliteal fossa."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It joins the femoral triangle with the popliteal fossa.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "30",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_031",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The muscles of the front of the thigh, the following is correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The quadriceps is supplied by the femoral nerve."
+      },
+      {
+        "id": "B",
+        "text": "The rectus femoris helps in extension of the hip joint."
+      },
+      {
+        "id": "C",
+        "text": "Sartorius arises from anterior superior iliac spine."
+      },
+      {
+        "id": "D",
+        "text": "Vastus intermedius arises from the anterior and lateral surfaces of the femur."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: The rectus femoris helps in extension of the hip joint.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "31",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_033",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral sheath:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It surrounds the upper 4 cm of the femoral vessels."
+      },
+      {
+        "id": "B",
+        "text": "Its medial compartment contains the femoral vein."
+      },
+      {
+        "id": "C",
+        "text": "It lies within the lowermost part of the femoral triangle."
+      },
+      {
+        "id": "D",
+        "text": "Its posterior wall is formed by fascia transversalis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: It surrounds the upper 4 cm of the femoral vessels.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "33",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_034",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral canal:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its upper opening is called the inguinal ring."
+      },
+      {
+        "id": "B",
+        "text": "Its ring is related medially to the femoral vein."
+      },
+      {
+        "id": "C",
+        "text": "It is wider in the male more than in the female."
+      },
+      {
+        "id": "D",
+        "text": "It lies on the pectineus muscle."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It lies on the pectineus muscle.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "34",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_035",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It enters the thigh deep to the inguinal ligament."
+      },
+      {
+        "id": "B",
+        "text": "Its longest branch is the nerve to the vastus medialis."
+      },
+      {
+        "id": "C",
+        "text": "The femoral nerve lies inside the femoral sheath."
+      },
+      {
+        "id": "D",
+        "text": "Its injury leads to loss of flexion of the knee joint."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: It enters the thigh deep to the inguinal ligament.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "35",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_036",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lies within middle compartment of the femoral sheath."
+      },
+      {
+        "id": "B",
+        "text": "It is crossed by the saphenous nerve."
+      },
+      {
+        "id": "C",
+        "text": "It is related laterally to femoral vein."
+      },
+      {
+        "id": "D",
+        "text": "It ends by dividing into anterior and posterior tibial arteries."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: It is crossed by the saphenous nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "36",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_037",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The branches of the femoral artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its superficial branches pierce the cribriform fascia."
+      },
+      {
+        "id": "B",
+        "text": "The superficial & deep external pudendal arteries supply the genital organs."
+      },
+      {
+        "id": "C",
+        "text": "It gives off the perforating arteries that supply the back of the thigh."
+      },
+      {
+        "id": "D",
+        "text": "Its profunda femoris branch arises in the adductor canal."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: The superficial & deep external pudendal arteries supply the genital organs.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "37",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_038",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The muscles of the medial side of the thigh:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The pectineus muscle is supplied by the femoral nerve & obturator nerve."
+      },
+      {
+        "id": "B",
+        "text": "The adductor brevis is the most superficial muscle of the adductor group."
+      },
+      {
+        "id": "C",
+        "text": "The adductor magnus is supplied by the anterior division of the obturator nerve."
+      },
+      {
+        "id": "D",
+        "text": "The popliteal artery is the main artery of the medial side of the thigh."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: The pectineus muscle is supplied by the femoral nerve & obturator nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "38",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_039",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The adductor magnus muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is supplied by the obturator nerve & femoral nerve."
+      },
+      {
+        "id": "B",
+        "text": "It is perforated by branches from the popliteal artery."
+      },
+      {
+        "id": "C",
+        "text": "It has two parts pubic & ischial parts."
+      },
+      {
+        "id": "D",
+        "text": "It has an adductor canal opening."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It has an adductor canal opening.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "39",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_040",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "One of these muscles is inserted into the head of the fibula:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Semimembranosus."
+      },
+      {
+        "id": "B",
+        "text": "Semitendinosus."
+      },
+      {
+        "id": "C",
+        "text": "Biceps femoris."
+      },
+      {
+        "id": "D",
+        "text": "Gracilis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Biceps femoris.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "40",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_041",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Which statement concerning the great saphenous vein is false:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It possesses many valves."
+      },
+      {
+        "id": "B",
+        "text": "It passes anterior to the medial malleolus."
+      },
+      {
+        "id": "C",
+        "text": "It pierces the cribriform fascia."
+      },
+      {
+        "id": "D",
+        "text": "It is accompanied by the sural nerve in the leg."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It is accompanied by the sural nerve in the leg.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "41",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_042",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The deep fascia of the thigh is characterized by all of the followings EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is thickened on its lateral side to form the iliotibial tract."
+      },
+      {
+        "id": "B",
+        "text": "Has an oval opening (saphenous opening)."
+      },
+      {
+        "id": "C",
+        "text": "Is attached to the inguinal ligament."
+      },
+      {
+        "id": "D",
+        "text": "Great saphenous vein lies deep to the fascia."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Great saphenous vein lies deep to the fascia.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "42",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_043",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The muscle which can both flex the hip and extend the knee is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sartorius."
+      },
+      {
+        "id": "B",
+        "text": "Rectus femoris."
+      },
+      {
+        "id": "C",
+        "text": "Semimembranosus."
+      },
+      {
+        "id": "D",
+        "text": "Biceps femoris."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Rectus femoris.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "43",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_044",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Difficulty extending the knee can result from damage to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Femoral nerve."
+      },
+      {
+        "id": "B",
+        "text": "Inferior gluteal nerve."
+      },
+      {
+        "id": "C",
+        "text": "Common peroneal nerve."
+      },
+      {
+        "id": "D",
+        "text": "Tibial nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Femoral nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "44",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_045",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "In paralyzed sciatic nerve, all of following muscles affected except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sartorius."
+      },
+      {
+        "id": "B",
+        "text": "Semitendinosus."
+      },
+      {
+        "id": "C",
+        "text": "Semimembranosus."
+      },
+      {
+        "id": "D",
+        "text": "Short head of biceps femoris."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Sartorius.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "45",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_046",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The muscle that is not a medial rotator of the leg is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Semitendinosus."
+      },
+      {
+        "id": "B",
+        "text": "Biceps femoris."
+      },
+      {
+        "id": "C",
+        "text": "Gracilis."
+      },
+      {
+        "id": "D",
+        "text": "Sartorius."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Biceps femoris.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "46",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_047",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "After passing through the obturator canal, the posterior division of the obturator nerve pierces which ONE of the following muscles:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pectineus."
+      },
+      {
+        "id": "B",
+        "text": "Adductor brevis."
+      },
+      {
+        "id": "C",
+        "text": "Obturator externus."
+      },
+      {
+        "id": "D",
+        "text": "Adductor magnus."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Obturator externus.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "47",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_048",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The neck of a femoral hernia lies medial to the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pubic tubercle."
+      },
+      {
+        "id": "B",
+        "text": "Femoral vein."
+      },
+      {
+        "id": "C",
+        "text": "Femoral artery."
+      },
+      {
+        "id": "D",
+        "text": "Femoral nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Femoral vein.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "48",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_049",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "This is the only gluteal muscle which originates from the sacrum:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quadratus femoris."
+      },
+      {
+        "id": "B",
+        "text": "Gluteus maximus."
+      },
+      {
+        "id": "C",
+        "text": "Gluteus medius."
+      },
+      {
+        "id": "D",
+        "text": "Piriformis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Gluteus maximus.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "49",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_050",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "All of the following structures pass through greater sciatic foramen EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sciatic nerve."
+      },
+      {
+        "id": "B",
+        "text": "Superior gluteal vessels."
+      },
+      {
+        "id": "C",
+        "text": "Inferior gluteal vessels."
+      },
+      {
+        "id": "D",
+        "text": "Obturator nerve."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Obturator nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "50",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_051",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "A patient with the hip dislocation is also exhibiting weakness of extension of thigh at the hip. This would indicate possible damage to which of following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Femoral nerve."
+      },
+      {
+        "id": "B",
+        "text": "Obturator nerve."
+      },
+      {
+        "id": "C",
+        "text": "Tibial portion of the sciatic nerve."
+      },
+      {
+        "id": "D",
+        "text": "Saphenous nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Tibial portion of the sciatic nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "51",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_052",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "A patient with a waddling gait that is characterized by the pelvis falling toward one side at each step, which of the following nerves is damaged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obturator nerve."
+      },
+      {
+        "id": "B",
+        "text": "Nerve to obturator internus."
+      },
+      {
+        "id": "C",
+        "text": "Superior gluteal nerve."
+      },
+      {
+        "id": "D",
+        "text": "Inferior gluteal nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Superior gluteal nerve.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "52",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_054",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "A patient presents with extreme pain due to arterial insufficiency in the posterior femoral compartment. This compartment of the thigh receives its blood supply mainly from the perforating arteries. An arteriogram confirms partial occlusion of the artery that gives rise to these perforating arteries. What artery is occluded in the arteriogram?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Femoral artery."
+      },
+      {
+        "id": "B",
+        "text": "Profunda femoris artery."
+      },
+      {
+        "id": "C",
+        "text": "Obturator artery."
+      },
+      {
+        "id": "D",
+        "text": "Popliteal artery."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Profunda femoris artery.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "54",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_055",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Inferior gluteal artery is a branch from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal pudendal artery."
+      },
+      {
+        "id": "B",
+        "text": "External iliac artery."
+      },
+      {
+        "id": "C",
+        "text": "Internal iliac artery."
+      },
+      {
+        "id": "D",
+        "text": "Common iliac artery."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Internal iliac artery.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "55",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_056",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Superior gluteal artery is a branch from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal pudendal artery."
+      },
+      {
+        "id": "B",
+        "text": "External iliac artery."
+      },
+      {
+        "id": "C",
+        "text": "Internal iliac artery."
+      },
+      {
+        "id": "D",
+        "text": "Common iliac artery."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Internal iliac artery.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "56",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_057",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The following muscles have common insertion except one:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Semitendinosus."
+      },
+      {
+        "id": "B",
+        "text": "Semimembranosus."
+      },
+      {
+        "id": "C",
+        "text": "Sartorius."
+      },
+      {
+        "id": "D",
+        "text": "Gracilis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Semimembranosus.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "57",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_058",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Which of the following statements concerning the profunda femoris artery is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the largest branch of the femoral artery."
+      },
+      {
+        "id": "B",
+        "text": "It ends by becoming first perforating."
+      },
+      {
+        "id": "C",
+        "text": "It gives rise to the deep circumflex iliac branch."
+      },
+      {
+        "id": "D",
+        "text": "It passes to lateral side of thigh."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: It is the largest branch of the femoral artery.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "58",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_059",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Femoral artery inside the femoral sheath is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial to femoral canal"
+      },
+      {
+        "id": "B",
+        "text": "Lateral to femoral vein."
+      },
+      {
+        "id": "C",
+        "text": "Medial to femoral vein."
+      },
+      {
+        "id": "D",
+        "text": "Superficial to great saphenous vein."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Lateral to femoral vein.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "59",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_061",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The adductor tubercle is located on which of the following bones:",
+    "options": [
+      {
+        "id": "A",
+        "text": "femur."
+      },
+      {
+        "id": "B",
+        "text": "tibia."
+      },
+      {
+        "id": "C",
+        "text": "fibula."
+      },
+      {
+        "id": "D",
+        "text": "ischium."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: femur.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "61",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_062",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The deep fascia of the thigh is known as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scarpa's fascia."
+      },
+      {
+        "id": "B",
+        "text": "Colles' fascia."
+      },
+      {
+        "id": "C",
+        "text": "Crural fascia."
+      },
+      {
+        "id": "D",
+        "text": "Fascia lata."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Fascia lata.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "62",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_063",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The structure that is stretched over the saphenous opening is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lateral intermuscular septum."
+      },
+      {
+        "id": "B",
+        "text": "Medial intermuscular septum."
+      },
+      {
+        "id": "C",
+        "text": "Crural fascia."
+      },
+      {
+        "id": "D",
+        "text": "Cribriform fascia."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Cribriform fascia.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "63",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_064",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Which of the following structures passes through the saphenous opening?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Femoral vein."
+      },
+      {
+        "id": "B",
+        "text": "Femoral nerve."
+      },
+      {
+        "id": "C",
+        "text": "Obturator nerve."
+      },
+      {
+        "id": "D",
+        "text": "Great saphenous vein."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Great saphenous vein.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "64",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_065",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The small saphenous vein drains into one of the following veins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Femoral."
+      },
+      {
+        "id": "B",
+        "text": "Tibial."
+      },
+      {
+        "id": "C",
+        "text": "Peroneal."
+      },
+      {
+        "id": "D",
+        "text": "Popliteal."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Popliteal.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "65",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_066",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Which of the following muscles is located in the posterior compartment of the thigh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Semitendinosus."
+      },
+      {
+        "id": "B",
+        "text": "gluteus maximus."
+      },
+      {
+        "id": "C",
+        "text": "piriformis."
+      },
+      {
+        "id": "D",
+        "text": "obturator internus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Semitendinosus.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "66",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_067",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The nerve supply of the short head of biceps is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obturator."
+      },
+      {
+        "id": "B",
+        "text": "Femoral."
+      },
+      {
+        "id": "C",
+        "text": "Tibial division of the sciatic."
+      },
+      {
+        "id": "D",
+        "text": "Common peroneal division of the sciatic."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Common peroneal division of the sciatic.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "67",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_069",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The quadriceps femoris (except):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only extensor muscle of knee joint."
+      },
+      {
+        "id": "B",
+        "text": "Rectus femoris assists in extension of hip joint."
+      },
+      {
+        "id": "C",
+        "text": "It inserts into the tibia."
+      },
+      {
+        "id": "D",
+        "text": "It forms the main bulk of the anterior thigh muscles."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Rectus femoris assists in extension of hip joint.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "69",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_070",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The adductor magnus (all correct except one wrong):",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the largest muscle in the adductor group."
+      },
+      {
+        "id": "B",
+        "text": "It is located in the anterior compartment of the thigh."
+      },
+      {
+        "id": "C",
+        "text": "It has adductor and hamstring parts."
+      },
+      {
+        "id": "D",
+        "text": "It has two parts that differ in nerve supply."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: It is located in the anterior compartment of the thigh.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "70",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_mahran05_071",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The femoral triangle (except):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its superior border is the inguinal ligament."
+      },
+      {
+        "id": "B",
+        "text": "Its lateral border is the sartorius."
+      },
+      {
+        "id": "C",
+        "text": "It is bisected by the femoral artery and vein."
+      },
+      {
+        "id": "D",
+        "text": "Its medial border is the adductor magnus."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Its medial border is the adductor magnus.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "71",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  }
+];
