@@ -11987,6 +11987,4154 @@ window.practiceQuestions = [
         "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
       }
     ]
+  },
+  {
+    "id": "msk1022_microb_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following is NOT a chemical component of a bacterial cell wall?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peptidoglycan"
+      },
+      {
+        "id": "B",
+        "text": "N-acetylmuramic acid"
+      },
+      {
+        "id": "C",
+        "text": "Cellulose"
+      },
+      {
+        "id": "D",
+        "text": "Teichoic acids"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Cellulose",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "1",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "a bilayer structure composed of an inner leaflet and outer leaflet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipopolysaccharide"
+      },
+      {
+        "id": "B",
+        "text": "Lipoprotein"
+      },
+      {
+        "id": "C",
+        "text": "Polysaccharides"
+      },
+      {
+        "id": "D",
+        "text": "Outer membrane"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Outer membrane",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "2",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Lipid A is a cell wall component of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gram-positive bacteria."
+      },
+      {
+        "id": "B",
+        "text": "Gram-negative bacteria."
+      },
+      {
+        "id": "C",
+        "text": "Fungi."
+      },
+      {
+        "id": "D",
+        "text": "Virus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Gram-negative bacteria.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "3",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Cell wall of gram-negative bacteria contains the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Teichoic acid."
+      },
+      {
+        "id": "B",
+        "text": "Peptidoglycan."
+      },
+      {
+        "id": "C",
+        "text": "Periplasmic space."
+      },
+      {
+        "id": "D",
+        "text": "Outer membrane."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Teichoic acid.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "4",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Contain porin that allow passage of small hydrophilic molecules:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Outer membrane of cell wall of Gram -ve bacteria."
+      },
+      {
+        "id": "B",
+        "text": "Cell wall of Gram-Positive bacteria."
+      },
+      {
+        "id": "C",
+        "text": "Spores."
+      },
+      {
+        "id": "D",
+        "text": "Cytoplasmic membrane."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Outer membrane of cell wall of Gram -ve bacteria.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "5",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Cell wall of Gram-positive bacteria contains the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipid A"
+      },
+      {
+        "id": "B",
+        "text": "Teichoic acid."
+      },
+      {
+        "id": "C",
+        "text": "Peptidoglycan."
+      },
+      {
+        "id": "D",
+        "text": "Lipoprotein."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Lipid A",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "6",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which is the following present in the cell wall of Gram-negative bacteria but not in Gram positive bacteria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Teichoic acid."
+      },
+      {
+        "id": "B",
+        "text": "Peptidoglycan."
+      },
+      {
+        "id": "C",
+        "text": "Lipid A."
+      },
+      {
+        "id": "D",
+        "text": "Phospholipid."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Lipid A.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "7",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Phospholipid bilayer & protein is a component of bacterial:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell wall."
+      },
+      {
+        "id": "B",
+        "text": "Cytoplasmic membrane."
+      },
+      {
+        "id": "C",
+        "text": "Capsule."
+      },
+      {
+        "id": "D",
+        "text": "Spore."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Cytoplasmic membrane.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "8",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The cell wall of all bacteria contains:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peptidoglycan."
+      },
+      {
+        "id": "B",
+        "text": "Lipopolysaccharide layer."
+      },
+      {
+        "id": "C",
+        "text": "Periplasmic space."
+      },
+      {
+        "id": "D",
+        "text": "Teichoic acid."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Peptidoglycan.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "9",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Each of the following statements concerning the surface structure of bacteria is correct EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pili mediate bacteria adherence to mucosal epithelium."
+      },
+      {
+        "id": "B",
+        "text": "Capsules retard phagocytosis."
+      },
+      {
+        "id": "C",
+        "text": "Bacterial flagella are antigenic."
+      },
+      {
+        "id": "D",
+        "text": "Both Gram-negative bacilli and Gram-positive cocci have endotoxin in their cell wall."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Both Gram-negative bacilli and Gram-positive cocci have endotoxin in their cell wall.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "10",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Polymers of N-acetyl muramic acid and N acetyl glucosamine present in the following bacterial structure;",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell wall."
+      },
+      {
+        "id": "B",
+        "text": "Cytoplasmic membrane."
+      },
+      {
+        "id": "C",
+        "text": "Capsule."
+      },
+      {
+        "id": "D",
+        "text": "Spore."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Cell wall.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "11",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following statements refer to peptidoglycan of bacterial cell wall EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is responsible for passive diffusion of fluid and nutrients."
+      },
+      {
+        "id": "B",
+        "text": "It is thinner in Gram -ve bacteria than Gram +ve bacteria."
+      },
+      {
+        "id": "C",
+        "text": "It is responsible for maintenance of the cell shape."
+      },
+      {
+        "id": "D",
+        "text": "Responsible for the Gram staining reaction."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: It is responsible for passive diffusion of fluid and nutrients.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "12",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Bacterial structure responsible for difference in staining reaction of Gram's stain.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pili."
+      },
+      {
+        "id": "B",
+        "text": "Capsule."
+      },
+      {
+        "id": "C",
+        "text": "Cell membrane."
+      },
+      {
+        "id": "D",
+        "text": "Peptidoglycan."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Peptidoglycan.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "13",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The rigidity and shape of the bacterial cell is due to the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell membrane."
+      },
+      {
+        "id": "B",
+        "text": "Peptidoglycan layer."
+      },
+      {
+        "id": "C",
+        "text": "The lipopolysaccharide."
+      },
+      {
+        "id": "D",
+        "text": "The teichoic acid layer."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Peptidoglycan layer.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "14",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The cell wall of Gram-negative bacteria formed of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thick peptidoglycan."
+      },
+      {
+        "id": "B",
+        "text": "Lipopolysaccharide"
+      },
+      {
+        "id": "C",
+        "text": "Periplasmic space."
+      },
+      {
+        "id": "D",
+        "text": "Outer phospholipids membrane."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Thick peptidoglycan.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "15",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following components are found in the cell walls of Gram +ve bacteria, but not Gram -ve bacteria:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipopolysaccharides."
+      },
+      {
+        "id": "B",
+        "text": "Peptidoglycan."
+      },
+      {
+        "id": "C",
+        "text": "Teichoic acid."
+      },
+      {
+        "id": "D",
+        "text": "Outer membrane."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Teichoic acid.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "16",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The main structure of the cell wall of Gram +ve bacteria:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peptidoglycan."
+      },
+      {
+        "id": "B",
+        "text": "Lipopolysaccharides."
+      },
+      {
+        "id": "C",
+        "text": "Fatty acids."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Peptidoglycan.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "17",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The teichoic acid of Gram +ve bacteria are characterized by the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They protrude on the surface."
+      },
+      {
+        "id": "B",
+        "text": "They provide much of the wall's antigenic specificity."
+      },
+      {
+        "id": "C",
+        "text": "They play role in cell morphogenesis."
+      },
+      {
+        "id": "D",
+        "text": "Responsible for selective permeability."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Responsible for selective permeability.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "18",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Endotoxin of bacteria is a component of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell wall of Gram -ve bacteria."
+      },
+      {
+        "id": "B",
+        "text": "Capsule."
+      },
+      {
+        "id": "C",
+        "text": "Cell membrane of bacteria."
+      },
+      {
+        "id": "D",
+        "text": "Cell wall of Gram +ve bacteria."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Cell wall of Gram -ve bacteria.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "19",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The endotoxin of Gram-negative bacteria is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peptidoglycan layer."
+      },
+      {
+        "id": "B",
+        "text": "Lipid A."
+      },
+      {
+        "id": "C",
+        "text": "Somatic O antigen."
+      },
+      {
+        "id": "D",
+        "text": "Teichoic acid."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Lipid A.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "20",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "What will happen if a bacterial cell is placed in distilled water with lysozyme?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Water will leave the cell."
+      },
+      {
+        "id": "B",
+        "text": "The cell will undergo osmotic lysis."
+      },
+      {
+        "id": "C",
+        "text": "No change will result; the solution is isotonic."
+      },
+      {
+        "id": "D",
+        "text": "The cell will plasmolyze."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: The cell will undergo osmotic lysis.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "21",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "from the functions of the cell wall",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can stand high internal pressure"
+      },
+      {
+        "id": "B",
+        "text": "Secrets hydrolytic enzymes"
+      },
+      {
+        "id": "C",
+        "text": "Responsible for the shape of the bacterial cell"
+      },
+      {
+        "id": "D",
+        "text": "A and C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: A and C",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "22",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following have a cell wall?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mycoplasmas"
+      },
+      {
+        "id": "B",
+        "text": "Protoplasts"
+      },
+      {
+        "id": "C",
+        "text": "L forms"
+      },
+      {
+        "id": "D",
+        "text": "Fungi"
+      },
+      {
+        "id": "E",
+        "text": "Animal cells"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Fungi",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "23",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Mesosomes are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytoplasmic membrane invaginations."
+      },
+      {
+        "id": "B",
+        "text": "Cell wall structure."
+      },
+      {
+        "id": "C",
+        "text": "Intra-nuclear structure."
+      },
+      {
+        "id": "D",
+        "text": "Site of action of antibiotics."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Cytoplasmic membrane invaginations.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "24",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The only prokaryotic that have sterol in cell membrane is :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mycoplasma."
+      },
+      {
+        "id": "B",
+        "text": "Gram +ve bacteria."
+      },
+      {
+        "id": "C",
+        "text": "Rickettsia."
+      },
+      {
+        "id": "D",
+        "text": "Chlamydia."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Mycoplasma.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "25",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following statements are true regarding cytoplasmic membrane, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Present underneath the cell wall."
+      },
+      {
+        "id": "B",
+        "text": "Polysaccharide in nature."
+      },
+      {
+        "id": "C",
+        "text": "Osmotically sensitive."
+      },
+      {
+        "id": "D",
+        "text": "Play a role in toxins excretion."
+      },
+      {
+        "id": "E",
+        "text": "Play a role in respiration."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Polysaccharide in nature.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "26",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Functions of mesosomes are the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Play a role in cell division."
+      },
+      {
+        "id": "B",
+        "text": "Site of respiratory enzymes."
+      },
+      {
+        "id": "C",
+        "text": "Play a role in protein synthesis."
+      },
+      {
+        "id": "D",
+        "text": "Increase efficiency of cytoplasmic membrane permeability and active transport."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Play a role in protein synthesis.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "27",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following acts as a receptor site for attractants and repellents:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sex pili."
+      },
+      {
+        "id": "B",
+        "text": "Cell membrane."
+      },
+      {
+        "id": "C",
+        "text": "Flagella."
+      },
+      {
+        "id": "D",
+        "text": "Cell wall."
+      },
+      {
+        "id": "E",
+        "text": "Capsule."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Cell membrane.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "28",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following is site of excretion of enzymes that destroy antibiotics.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capsule."
+      },
+      {
+        "id": "B",
+        "text": "Cell wall."
+      },
+      {
+        "id": "C",
+        "text": "Spores."
+      },
+      {
+        "id": "D",
+        "text": "Cytoplasmic membrane."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Cytoplasmic membrane.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "29",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_030",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Selective permeability is the function of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell wall."
+      },
+      {
+        "id": "B",
+        "text": "Cytoplasmic membrane."
+      },
+      {
+        "id": "C",
+        "text": "Capsule."
+      },
+      {
+        "id": "D",
+        "text": "Spores."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Cytoplasmic membrane.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "30",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_031",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following is not characteristic of the cell membrane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a phospholipid bilayer."
+      },
+      {
+        "id": "B",
+        "text": "Responsible for bacterial cell shape."
+      },
+      {
+        "id": "C",
+        "text": "a highly selective permeability barrier"
+      },
+      {
+        "id": "D",
+        "text": "Contains respiratory enzymes."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Responsible for bacterial cell shape.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "31",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_032",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Site of protein synthesis in bacteria is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ribosomes."
+      },
+      {
+        "id": "B",
+        "text": "Mesosomes."
+      },
+      {
+        "id": "C",
+        "text": "Inclusion granules."
+      },
+      {
+        "id": "D",
+        "text": "Cytoplasmic membrane."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Ribosomes.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "32",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_033",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which one of the following bacterial components does not containing specific antigens used in the identification of bacteria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capsule."
+      },
+      {
+        "id": "B",
+        "text": "Flagella."
+      },
+      {
+        "id": "C",
+        "text": "Cell wall."
+      },
+      {
+        "id": "D",
+        "text": "Ribosomes."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Ribosomes.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "33",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_034",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Bacteria ribosomes are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Found in the cell membrane of bacteria."
+      },
+      {
+        "id": "B",
+        "text": "Containing respiratory enzymes"
+      },
+      {
+        "id": "C",
+        "text": "Intranuclear in position."
+      },
+      {
+        "id": "D",
+        "text": "They differ from eukaryotic ribosomes in size and chemical composition."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: They differ from eukaryotic ribosomes in size and chemical composition.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "34",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_035",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements about the glycocalyx is false?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is used to adhere to surfaces."
+      },
+      {
+        "id": "B",
+        "text": "It may be composed of polysaccharide."
+      },
+      {
+        "id": "C",
+        "text": "It may be composed of polypeptide."
+      },
+      {
+        "id": "D",
+        "text": "It protects from osmotic lysis."
+      },
+      {
+        "id": "E",
+        "text": "It may be responsible for virulence."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: It may be composed of polypeptide.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "35",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_036",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Protect the organism from phagocytosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capsule."
+      },
+      {
+        "id": "B",
+        "text": "Spore."
+      },
+      {
+        "id": "C",
+        "text": "Flagella."
+      },
+      {
+        "id": "D",
+        "text": "Cell wall."
+      },
+      {
+        "id": "E",
+        "text": "Cytoplasmic membrane."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Capsule.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "36",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_037",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "It is true for bacteria that",
+    "options": [
+      {
+        "id": "A",
+        "text": "Have true nucleus."
+      },
+      {
+        "id": "B",
+        "text": "Flagella are responsible for adhesion."
+      },
+      {
+        "id": "C",
+        "text": "Capsule is associated with virulence."
+      },
+      {
+        "id": "D",
+        "text": "Have no cell wall."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Capsule is associated with virulence.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "37",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_038",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Function of bacterial capsule is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protection of bacterial cell from phagocytosis."
+      },
+      {
+        "id": "B",
+        "text": "Giving shape and rigidity to bacterial cell."
+      },
+      {
+        "id": "C",
+        "text": "Selective permeability."
+      },
+      {
+        "id": "D",
+        "text": "Secretion of hydrolytic enzymes."
+      },
+      {
+        "id": "E",
+        "text": "Contains enzymes responsible for respiration."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Protection of bacterial cell from phagocytosis.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "38",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_039",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Microbial capsule:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Produced mainly outside host."
+      },
+      {
+        "id": "B",
+        "text": "Helps in typing certain bacterial species."
+      },
+      {
+        "id": "C",
+        "text": "Protects from unfavorable environmental conditions."
+      },
+      {
+        "id": "D",
+        "text": "Lipid in nature."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Helps in typing certain bacterial species.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "39",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_040",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The identification of bacteria by serologic tests is based on the presence of specific antigens. Which one of the following components is most likely to contain useful antigens?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capsule"
+      },
+      {
+        "id": "B",
+        "text": "Sex pili."
+      },
+      {
+        "id": "C",
+        "text": "Cytoplasmic membrane."
+      },
+      {
+        "id": "D",
+        "text": "Ribosomes."
+      },
+      {
+        "id": "E",
+        "text": "Spores."
+      }
+    ],
+    "explanation": "No answer is marked on the source scan.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "40",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_041",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Bacterial capsule is formed in the following condition;",
+    "options": [
+      {
+        "id": "A",
+        "text": "In ordinary media."
+      },
+      {
+        "id": "B",
+        "text": "In enriched media."
+      },
+      {
+        "id": "C",
+        "text": "Inside the host tissue."
+      },
+      {
+        "id": "D",
+        "text": "Outside host tissue."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Inside the host tissue.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "41",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_042",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Pili have two functions:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nutrients uptake and storage."
+      },
+      {
+        "id": "B",
+        "text": "Locomotion and nutrient uptake."
+      },
+      {
+        "id": "C",
+        "text": "Conjugation and adherence to various kinds of cells."
+      },
+      {
+        "id": "D",
+        "text": "Helps in typing bacteria and nutrient uptake."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Conjugation and adherence to various kinds of cells.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "42",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_043",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements is true regarding flagellum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Short, rigid structure."
+      },
+      {
+        "id": "B",
+        "text": "Lipopolysaccharide in nature."
+      },
+      {
+        "id": "C",
+        "text": "Protein in nature."
+      },
+      {
+        "id": "D",
+        "text": "Helps in bacterial adherence to host cells."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Protein in nature.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "43",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_044",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Bacteria with flagella around the cell is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monotrichate,"
+      },
+      {
+        "id": "B",
+        "text": "Lophotichate,"
+      },
+      {
+        "id": "C",
+        "text": "Peritichate."
+      },
+      {
+        "id": "D",
+        "text": "Amphiticate."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Peritichate.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "44",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_045",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A bacterium with one flagellum at each end is grouped under:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monotrichate,"
+      },
+      {
+        "id": "B",
+        "text": "Lophotrichate,"
+      },
+      {
+        "id": "C",
+        "text": "Amphitricate,"
+      },
+      {
+        "id": "D",
+        "text": "Peritrichate."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Monotrichate,",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "45",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_046",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Fimbriae contribute to the pathogenicity of bacteria by helping in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Locomotion."
+      },
+      {
+        "id": "B",
+        "text": "Adhesion."
+      },
+      {
+        "id": "C",
+        "text": "Release of enzymes."
+      },
+      {
+        "id": "D",
+        "text": "Antiphagocytic activity."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Adhesion.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "46",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_047",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Protect the bacteria from unfavorable environmental conditions:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell wall."
+      },
+      {
+        "id": "B",
+        "text": "Capsule."
+      },
+      {
+        "id": "C",
+        "text": "Spore."
+      },
+      {
+        "id": "D",
+        "text": "Flagella."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Spore.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "47",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_048",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Resistance of spores to drying and heat is due to the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "High water content."
+      },
+      {
+        "id": "B",
+        "text": "Presence of cortex and coat."
+      },
+      {
+        "id": "C",
+        "text": "High metabolic activity."
+      },
+      {
+        "id": "D",
+        "text": "Ability to multiply."
+      },
+      {
+        "id": "E",
+        "text": "Low content of calcium dipicolinate."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Presence of cortex and coat.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "48",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_049",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Calcium dipicolinate is an important component of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacterial flagella."
+      },
+      {
+        "id": "B",
+        "text": "Nucleus."
+      },
+      {
+        "id": "C",
+        "text": "Pili."
+      },
+      {
+        "id": "D",
+        "text": "Spore."
+      },
+      {
+        "id": "E",
+        "text": "Capsule."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Spore.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "49",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_050",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following statement regarding bacterial spore is FALSE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are metabolically inactive."
+      },
+      {
+        "id": "B",
+        "text": "They don't multiply."
+      },
+      {
+        "id": "C",
+        "text": "They are unable to vegetate again."
+      },
+      {
+        "id": "D",
+        "text": "They are resistant to disinfectants & boiling."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: They are unable to vegetate again.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "50",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_051",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "spores may be situated",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the center"
+      },
+      {
+        "id": "B",
+        "text": "Subterminal"
+      },
+      {
+        "id": "C",
+        "text": "Terminal"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "51",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_052",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "thickest layer of spore",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spore wall"
+      },
+      {
+        "id": "B",
+        "text": "Spore cortex"
+      },
+      {
+        "id": "C",
+        "text": "Spore coat"
+      },
+      {
+        "id": "D",
+        "text": "Exosporium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Spore cortex",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "52",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_053",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "composed of keratin like protein",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spore wall"
+      },
+      {
+        "id": "B",
+        "text": "Spore cortex"
+      },
+      {
+        "id": "C",
+        "text": "Spore coat"
+      },
+      {
+        "id": "D",
+        "text": "Exosporium"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Spore coat",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "53",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_054",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endospores are for reproduction."
+      },
+      {
+        "id": "B",
+        "text": "A cell can produce many endospores."
+      },
+      {
+        "id": "C",
+        "text": "Endospores allow a cell to survive environmental changes."
+      },
+      {
+        "id": "D",
+        "text": "Endospores are easily stained in a Gram stain."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Endospores allow a cell to survive environmental changes.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "54",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_055",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Volutin granules are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbohydrates."
+      },
+      {
+        "id": "B",
+        "text": "Protein."
+      },
+      {
+        "id": "C",
+        "text": "Polyphosphate."
+      },
+      {
+        "id": "D",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Polyphosphate.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "55",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_056",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Inclusion granules:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are permanent bacterial structure."
+      },
+      {
+        "id": "B",
+        "text": "Present only in Gram negative bacilli."
+      },
+      {
+        "id": "C",
+        "text": "Are reserved nutrients."
+      },
+      {
+        "id": "D",
+        "text": "Protein in nature"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Are reserved nutrients.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "56",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_057",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "All of the following about exotoxins are true:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diffusible."
+      },
+      {
+        "id": "B",
+        "text": "Have specific action."
+      },
+      {
+        "id": "C",
+        "text": "Protein in nature."
+      },
+      {
+        "id": "D",
+        "text": "Highly toxic."
+      },
+      {
+        "id": "E",
+        "text": "unstable at high temp."
+      }
+    ],
+    "explanation": "No answer is marked on the source scan.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "59",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_058",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "All of the following concern endotoxins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are weakly antigenic."
+      },
+      {
+        "id": "B",
+        "text": "Aren't converted to toxoid by formalin."
+      },
+      {
+        "id": "C",
+        "text": "Have non-specific action (fever and shock)."
+      },
+      {
+        "id": "D",
+        "text": "Are encoded by gene on the chromosome."
+      },
+      {
+        "id": "E",
+        "text": "Are heat stable."
+      }
+    ],
+    "explanation": "No answer is marked on the source scan.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "60",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_059",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The power of bacteria to invade tissues is due to the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyaluronidase"
+      },
+      {
+        "id": "B",
+        "text": "Hemolysin"
+      },
+      {
+        "id": "C",
+        "text": "Leucocidin"
+      },
+      {
+        "id": "D",
+        "text": "Flagella"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Hemolysin",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "62",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_060",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Bacteria in a bacterial biofilm are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protected from host immune mechanisms."
+      },
+      {
+        "id": "B",
+        "text": "Out of reach of antibiotic."
+      }
+    ],
+    "explanation": "No answer is marked on the source scan.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "63",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_061",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following are considered bacterial virulence factors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capsule"
+      },
+      {
+        "id": "B",
+        "text": "Bacterial biofilm"
+      },
+      {
+        "id": "C",
+        "text": "Pili"
+      },
+      {
+        "id": "D",
+        "text": "a & c"
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "64",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_062",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following statement is incorrect about the power by which the bacteria can invade tissues",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyaluronidase"
+      },
+      {
+        "id": "B",
+        "text": "Collagenase"
+      },
+      {
+        "id": "C",
+        "text": "Lecithenase"
+      },
+      {
+        "id": "D",
+        "text": "Pili"
+      },
+      {
+        "id": "E",
+        "text": "Phospholipase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Pili",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "65",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_063",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Bacteria cannot adhere to cell tissue by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fimbria"
+      },
+      {
+        "id": "B",
+        "text": "Adhesins"
+      },
+      {
+        "id": "C",
+        "text": "Glycocalyx"
+      },
+      {
+        "id": "D",
+        "text": "Spore"
+      },
+      {
+        "id": "E",
+        "text": "Capsule"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Spore",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "66",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_064",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following statements is not true about exotoxins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proteins in nature"
+      },
+      {
+        "id": "B",
+        "text": "Produced by gram positive bacteria"
+      },
+      {
+        "id": "C",
+        "text": "Inactivated by heat"
+      },
+      {
+        "id": "D",
+        "text": "Less toxic than the same amount of endotoxins"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Less toxic than the same amount of endotoxins",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "67",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_065",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following is incorrect about endotoxins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are produced by Gram negative bacilli"
+      },
+      {
+        "id": "B",
+        "text": "Produce fever"
+      },
+      {
+        "id": "C",
+        "text": "Chromosomal in origin"
+      },
+      {
+        "id": "D",
+        "text": "Can be converted to toxoid"
+      },
+      {
+        "id": "E",
+        "text": "Lipopolysaccharides"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Can be converted to toxoid",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "68",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_066",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following is not true for exotoxins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Produced by Gram positive bacteria"
+      },
+      {
+        "id": "B",
+        "text": "Diffusible"
+      },
+      {
+        "id": "C",
+        "text": "Antigenic"
+      },
+      {
+        "id": "D",
+        "text": "Heat stable"
+      },
+      {
+        "id": "E",
+        "text": "Specific in action"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Heat stable",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "69",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_067",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "One fact is FALSE about exotoxins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Usually produced by Gram+ve bacteria."
+      },
+      {
+        "id": "B",
+        "text": "Diffusible."
+      },
+      {
+        "id": "C",
+        "text": "Immunogenic."
+      },
+      {
+        "id": "D",
+        "text": "Heat stable."
+      },
+      {
+        "id": "E",
+        "text": "Specific in action."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Heat stable.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "70",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_068",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "One fact is TRUE about endotoxins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Usually produced by Gram-ve bacteria."
+      },
+      {
+        "id": "B",
+        "text": "Strong immunogenic"
+      },
+      {
+        "id": "C",
+        "text": "Heat labile."
+      },
+      {
+        "id": "D",
+        "text": "Specific in action."
+      },
+      {
+        "id": "E",
+        "text": "Protein in nature."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Usually produced by Gram-ve bacteria.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "71",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_069",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "One fact is FALSE about endotoxins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Usually produced by Gram -ve bacteria,"
+      },
+      {
+        "id": "B",
+        "text": "Produce fever."
+      },
+      {
+        "id": "C",
+        "text": "Can be converted to toxoid."
+      },
+      {
+        "id": "D",
+        "text": "Of chromosomal origin."
+      },
+      {
+        "id": "E",
+        "text": "Polysaccharide in nature."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Can be converted to toxoid.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "72",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_070",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The best descriptive term of the resident flora is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Commensals."
+      },
+      {
+        "id": "B",
+        "text": "Pathogens"
+      },
+      {
+        "id": "C",
+        "text": "Parasites."
+      },
+      {
+        "id": "D",
+        "text": "Saprophytic."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Commensals.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "73",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_071",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Toxoid is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Toxin lost its antigenicity but not toxicity."
+      },
+      {
+        "id": "B",
+        "text": "Toxin lost its toxicity but still antigenic."
+      },
+      {
+        "id": "C",
+        "text": "Toxin lost toxicity and antigenicity."
+      },
+      {
+        "id": "D",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Toxin lost its toxicity but still antigenic.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "74",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_072",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Endotoxins belong to a class of biological molecules called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mucopolysaccharides."
+      },
+      {
+        "id": "B",
+        "text": "Lipopolysaccharides."
+      },
+      {
+        "id": "C",
+        "text": "Nucleic acid."
+      },
+      {
+        "id": "D",
+        "text": "Proteins."
+      },
+      {
+        "id": "E",
+        "text": "Peptidoglycan."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Lipopolysaccharides.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "75",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_073",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Carriers are dangerous source of infection than cases because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have no clinical symptoms."
+      },
+      {
+        "id": "B",
+        "text": "They never shed the organism outside their bodies."
+      },
+      {
+        "id": "C",
+        "text": "The isolated organism is more virulent."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "76",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_074",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Exotoxins belong to a biological class of molecules called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipoprotein."
+      },
+      {
+        "id": "B",
+        "text": "Lipopolysaccharides."
+      },
+      {
+        "id": "C",
+        "text": "Nucleic acid."
+      },
+      {
+        "id": "D",
+        "text": "Proteins."
+      },
+      {
+        "id": "E",
+        "text": "Peptidoglycan."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Proteins.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "77",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_075",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Contagious infectious disease:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is the transmission of infection from person to another."
+      },
+      {
+        "id": "B",
+        "text": "Is the process of microbial invasion of the body."
+      },
+      {
+        "id": "C",
+        "text": "Caused by saprophytic organisms."
+      },
+      {
+        "id": "D",
+        "text": "It is infectious disease with no man to man transmission."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Is the transmission of infection from person to another.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "78",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_076",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Mode of transmission of infection by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Droplets."
+      },
+      {
+        "id": "B",
+        "text": "Blood."
+      },
+      {
+        "id": "C",
+        "text": "Skin."
+      },
+      {
+        "id": "D",
+        "text": "Animals."
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "79",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_077",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Each of the following statements concerning the normal flora is correct EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Organisms of the normal flora are permanent residents of the body surface."
+      },
+      {
+        "id": "B",
+        "text": "The presence of normal flora prevents colonization of certain pathogens."
+      },
+      {
+        "id": "C",
+        "text": "Normal flora never cause infection."
+      },
+      {
+        "id": "D",
+        "text": "Normal flora can provide some important nutrients e.g Vitamin K."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Normal flora never cause infection.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "80",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_078",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The power of bacteria to invade tissues is due to the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyaluronidase."
+      },
+      {
+        "id": "B",
+        "text": "Collagenase."
+      },
+      {
+        "id": "C",
+        "text": "Lecithinase."
+      },
+      {
+        "id": "D",
+        "text": "Pili."
+      },
+      {
+        "id": "E",
+        "text": "Fibrinolysin."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Pili.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "81",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_079",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Bacteria adhere to host cells by the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pili."
+      },
+      {
+        "id": "B",
+        "text": "Invasins."
+      },
+      {
+        "id": "C",
+        "text": "Capsule"
+      },
+      {
+        "id": "D",
+        "text": "Adhesins."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Invasins.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "82",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_080",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which one of the following BEST describes the mode of action of endotoxin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Degrades lecithin in cell membranes."
+      },
+      {
+        "id": "B",
+        "text": "Hypertension."
+      },
+      {
+        "id": "C",
+        "text": "Blocks release of acetyl choline."
+      },
+      {
+        "id": "D",
+        "text": "Causes the release of tumor necrosis factor."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Causes the release of tumor necrosis factor.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "83",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_081",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The effects of endotoxin include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "T cell activation."
+      },
+      {
+        "id": "B",
+        "text": "Fever."
+      },
+      {
+        "id": "C",
+        "text": "Activation of coagulation cascade."
+      },
+      {
+        "id": "D",
+        "text": "Hypotension."
+      },
+      {
+        "id": "E",
+        "text": "Macrophage activation."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: T cell activation.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "84",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_082",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Each of the following statements concerning exotoxins is correct EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "When treated chemically, exotoxins lose their toxicity and can be used as immunogens in vaccines."
+      },
+      {
+        "id": "B",
+        "text": "Exotoxins are capable of causing disease."
+      },
+      {
+        "id": "C",
+        "text": "Some exotoxins act in the gastrointestinal tract to cause diarrhea."
+      },
+      {
+        "id": "D",
+        "text": "Some exotoxins contain lipopolysaccharides as the toxic component."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Some exotoxins contain lipopolysaccharides as the toxic component.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "85",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_083",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Each of the following statements concerning endotoxins is correct EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The toxicity of endotoxins is due to the lipid portion of the molecule."
+      },
+      {
+        "id": "B",
+        "text": "Endotoxins are found in most Gram-positive bacteria."
+      },
+      {
+        "id": "C",
+        "text": "Endotoxins are located in the cell wall."
+      },
+      {
+        "id": "D",
+        "text": "It is week antigenic."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Endotoxins are found in most Gram-positive bacteria.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "86",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_084",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Each of the following statements concerning exotoxins is correct EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exotoxins are polypeptides."
+      },
+      {
+        "id": "B",
+        "text": "Exotoxins are more easily inactivated by heat than are endotoxins."
+      },
+      {
+        "id": "C",
+        "text": "Exotoxins are less toxic than the same amount of endotoxins."
+      },
+      {
+        "id": "D",
+        "text": "Exotoxins can be converted to toxoids."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Exotoxins are less toxic than the same amount of endotoxins.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "87",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_085",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The effects of exotoxins include one of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Degrades lecithin in cell membranes."
+      },
+      {
+        "id": "B",
+        "text": "activation of the coagulation cascade"
+      },
+      {
+        "id": "C",
+        "text": "Create pores in cell membrane."
+      },
+      {
+        "id": "D",
+        "text": "Non-specific activation of T lymphocytes."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: activation of the coagulation cascade",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "88",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_086",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "diseases that occur naturally in animals and accidentally in humans.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nosocomial infections"
+      },
+      {
+        "id": "B",
+        "text": "Zoonoses"
+      },
+      {
+        "id": "C",
+        "text": "Vector infections"
+      },
+      {
+        "id": "D",
+        "text": "Opportunistic diseases."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Zoonoses",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "89",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microb_087",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A-B subunit structure as it relates to bacterial pathogenesis refers to the structure of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacterial exotoxins."
+      },
+      {
+        "id": "B",
+        "text": "Lipid A of Gram negative bacteria endotoxin."
+      },
+      {
+        "id": "C",
+        "text": "A-subunit that binds to specific host cell receptors."
+      },
+      {
+        "id": "D",
+        "text": "Penicillin binding protein."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Bacterial exotoxins.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "90",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Viruses are characterized by the followings EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Having either DNA or RNA."
+      },
+      {
+        "id": "B",
+        "text": "Non-susceptible to antibiotics."
+      },
+      {
+        "id": "C",
+        "text": "Obligate intracellular parasites."
+      },
+      {
+        "id": "D",
+        "text": "Destroyed by phenol."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Destroyed by phenol.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 1",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "The viral capsid subunits are",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formed of capsomeres."
+      },
+      {
+        "id": "B",
+        "text": "Formed of lipoproteins."
+      },
+      {
+        "id": "C",
+        "text": "Susceptible to ether."
+      },
+      {
+        "id": "D",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Formed of capsomeres.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 2",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Viral envelope is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipoprotein in nature."
+      },
+      {
+        "id": "B",
+        "text": "Destroyed by ether."
+      },
+      {
+        "id": "C",
+        "text": "Destroyed by detergents."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 3",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Viral envelope is composed of :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycoprotein"
+      },
+      {
+        "id": "B",
+        "text": "Lipoprotein"
+      },
+      {
+        "id": "C",
+        "text": "Nucleoprotein"
+      },
+      {
+        "id": "D",
+        "text": "Protein"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Lipoprotein",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 4",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Viruses are characterized by the following criteria EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measured in nm."
+      },
+      {
+        "id": "B",
+        "text": "The smallest known infective agent."
+      },
+      {
+        "id": "C",
+        "text": "Have either DNA or RNA."
+      },
+      {
+        "id": "D",
+        "text": "Have active metabolism."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Have active metabolism.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 5",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "The viral capsid is characterized by the followings EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It protects viral genetic material."
+      },
+      {
+        "id": "B",
+        "text": "It mediates attachment to the host cell."
+      },
+      {
+        "id": "C",
+        "text": "It contains important antigens."
+      },
+      {
+        "id": "D",
+        "text": "It is acquired from host cell membrane."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It is acquired from host cell membrane.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 6",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Viral envelope is formed of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proteins"
+      },
+      {
+        "id": "B",
+        "text": "Nucleoproteins"
+      },
+      {
+        "id": "C",
+        "text": "Lipoproteins"
+      },
+      {
+        "id": "D",
+        "text": "Lipopolysaccharides"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Lipoproteins",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 7",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "A viral core is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Responsible for antigenicity."
+      },
+      {
+        "id": "B",
+        "text": "Responsible for viral infectivity."
+      },
+      {
+        "id": "C",
+        "text": "Formed of both DNA and RNA."
+      },
+      {
+        "id": "D",
+        "text": "Participates in viral attachment to host cell."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Responsible for viral infectivity.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 8",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "The viral capsid is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipoprotein in nature."
+      },
+      {
+        "id": "B",
+        "text": "Protein in nature."
+      },
+      {
+        "id": "C",
+        "text": "Destroyed by ether."
+      },
+      {
+        "id": "D",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Protein in nature.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 9",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Viral capsid has the following functions EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Attachment of the virus to the host cell receptors"
+      },
+      {
+        "id": "B",
+        "text": "Protection of viral genome"
+      },
+      {
+        "id": "C",
+        "text": "Antigenicity of the virus"
+      },
+      {
+        "id": "D",
+        "text": "Sensitivity of the virus to ether and detergents"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Sensitivity of the virus to ether and detergents",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 10",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "All the following criteria are correct for a negative stranded RNA virus EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is directly translated by host cell ribosomes into viral protein"
+      },
+      {
+        "id": "B",
+        "text": "It must be transcribed by a viral enzyme called RNA dependent RNA polymerase enzyme"
+      },
+      {
+        "id": "C",
+        "text": "It cannot act as mRNA"
+      },
+      {
+        "id": "D",
+        "text": "The isolated strand is non-infectious."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: It is directly translated by host cell ribosomes into viral protein",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 11",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "All the following criteria are correct for a positive stranded RNA virus EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts directly as mRNA"
+      },
+      {
+        "id": "B",
+        "text": "It is translated by host cell ribosomes into viral proteins"
+      },
+      {
+        "id": "C",
+        "text": "The isolated strand is infectious"
+      },
+      {
+        "id": "D",
+        "text": "It must be transcribed by a viral polymerase enzyme"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It must be transcribed by a viral polymerase enzyme",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 12",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Viral envelope has the following criteria EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is lipoprotein in nature"
+      },
+      {
+        "id": "B",
+        "text": "It is acquired from host cell nuclear or cytoplasmic membrane"
+      },
+      {
+        "id": "C",
+        "text": "It is acquired during budding of the virus from the host cell"
+      },
+      {
+        "id": "D",
+        "text": "It is resistant to ether and detergents"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It is resistant to ether and detergents",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 13",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "All the following criteria are correct for a virus EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is small in size being measured in nm"
+      },
+      {
+        "id": "B",
+        "text": "It is an infectious agent to animals, plants, insects or bacteria"
+      },
+      {
+        "id": "C",
+        "text": "It is able to produce its own required energy"
+      },
+      {
+        "id": "D",
+        "text": "It is an obligate intracellular parasite"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: It is able to produce its own required energy",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 14",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "All the following criteria are correct for a virus EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is cubic, icosahedral or complex in shape"
+      },
+      {
+        "id": "B",
+        "text": "It consists of a core, a capsid and some have envelope"
+      },
+      {
+        "id": "C",
+        "text": "It is metabolically inert"
+      },
+      {
+        "id": "D",
+        "text": "It has both DNA and RNA"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It has both DNA and RNA",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 15",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "A bacteriophage is",
+    "options": [
+      {
+        "id": "A",
+        "text": "A virus infecting the bacterial cell only"
+      },
+      {
+        "id": "B",
+        "text": "A virus that cannot replicate due to lack of some genetic parts"
+      },
+      {
+        "id": "C",
+        "text": "An infectious agent formed of protein without nucleic acid"
+      },
+      {
+        "id": "D",
+        "text": "Naked nucleic acid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: A virus infecting the bacterial cell only",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 16",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "The most important non-specific immune response to viral infection is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Complement activation"
+      },
+      {
+        "id": "B",
+        "text": "Monokines release"
+      },
+      {
+        "id": "C",
+        "text": "Interferons"
+      },
+      {
+        "id": "D",
+        "text": "Natural killer cell activity"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Interferons",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 17",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "The individual protein units that make up a viral protein coat are called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spikes"
+      },
+      {
+        "id": "B",
+        "text": "Envelope protein"
+      },
+      {
+        "id": "C",
+        "text": "Capsomeres"
+      },
+      {
+        "id": "D",
+        "text": "Virions"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Capsomeres",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 18",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Production of new viral particles requires",
+    "options": [
+      {
+        "id": "A",
+        "text": "Viral nucleic acid information"
+      },
+      {
+        "id": "B",
+        "text": "Energy supplied by the infected host cell"
+      },
+      {
+        "id": "C",
+        "text": "Programming of infected host cell to synthesis viral particles"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 27",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Penetration of the virus across host cell membrane requires",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interaction between the virus and specific host cell receptors"
+      },
+      {
+        "id": "B",
+        "text": "Endocytosis or fusion of the virus envelope with host cell receptors"
+      },
+      {
+        "id": "C",
+        "text": "Budding"
+      },
+      {
+        "id": "D",
+        "text": "Exocytosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Endocytosis or fusion of the virus envelope with host cell receptors",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 28",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "When a virus infects a host cell it causes its death by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lysis of the host cell"
+      },
+      {
+        "id": "B",
+        "text": "Attack of the host cell by cytotoxic T cells"
+      },
+      {
+        "id": "C",
+        "text": "Any of them"
+      },
+      {
+        "id": "D",
+        "text": "None of them"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Any of them",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 29",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "The effect of the virus on the host cell may be",
+    "options": [
+      {
+        "id": "A",
+        "text": "Death"
+      },
+      {
+        "id": "B",
+        "text": "Transformation"
+      },
+      {
+        "id": "C",
+        "text": "Latent infection"
+      },
+      {
+        "id": "D",
+        "text": "Any of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Any of the above",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 30",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Latent infection of a host cell by a virus means",
+    "options": [
+      {
+        "id": "A",
+        "text": "Host cell destruction"
+      },
+      {
+        "id": "B",
+        "text": "Uncontrolled host cell growth"
+      },
+      {
+        "id": "C",
+        "text": "The virus survives inside the host cell non-replicating without clinically overt disease"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: The virus survives inside the host cell non-replicating without clinically overt disease",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 31",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Carrier state in viral infection means",
+    "options": [
+      {
+        "id": "A",
+        "text": "The virus is hidden in the cell and is not detected"
+      },
+      {
+        "id": "B",
+        "text": "The virus is secreted by the host after clinical recovery"
+      },
+      {
+        "id": "C",
+        "text": "Complete resolution of the host"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: The virus is secreted by the host after clinical recovery",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 32",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Viral proteins is always synthesized in the cytoplasm of the host cell on polyribosomes composed of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Viral messenger RNA"
+      },
+      {
+        "id": "B",
+        "text": "Host cell ribosomes"
+      },
+      {
+        "id": "C",
+        "text": "Host cell transfer RNA"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 33",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_microv_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (viruses)",
+    "showInExamPractice": true,
+    "question": "Viruses can grow on",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nutrient agar."
+      },
+      {
+        "id": "B",
+        "text": "Blood agar."
+      },
+      {
+        "id": "C",
+        "text": "Tissue culture."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Tissue culture.",
+    "sources": [
+      {
+        "file": "⭐️ - m.shaker.pdf",
+        "question": "virology 34",
+        "driveId": "1o6AvH0iTJE24S-MX3CfhB1SiE8-sWHp-"
+      }
+    ],
+    "importance": 1
   }
 ];
 
