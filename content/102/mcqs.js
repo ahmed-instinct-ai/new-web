@@ -42714,6 +42714,1410 @@ window.practiceQuestions = [
       }
     ],
     "importance": 1
+  },
+  {
+    "id": "msk1021_nsaid03_001",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "All of the following are NSAIDs EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ibuprofen"
+      },
+      {
+        "id": "B",
+        "text": "Naproxen"
+      },
+      {
+        "id": "C",
+        "text": "Butorphanol"
+      },
+      {
+        "id": "D",
+        "text": "Piroxicam"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Butorphanol",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 1",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_002",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Side effects shared by NSAIDs include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Addiction"
+      },
+      {
+        "id": "B",
+        "text": "Gastrointestinal ulceration"
+      },
+      {
+        "id": "C",
+        "text": "Nephropathy"
+      },
+      {
+        "id": "D",
+        "text": "Hepatotoxicity"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Addiction",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 2",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_003",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Pharmacologic actions of acetylsalicylic acid include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesic"
+      },
+      {
+        "id": "B",
+        "text": "Antipyretic"
+      },
+      {
+        "id": "C",
+        "text": "Promotion of platelet aggregation"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of synthesis of prostaglandins"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Promotion of platelet aggregation",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 3",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_004",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Aspirin is used in treatment of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vertigo"
+      },
+      {
+        "id": "B",
+        "text": "Peptic ulcer"
+      },
+      {
+        "id": "C",
+        "text": "Acute bronchial asthma"
+      },
+      {
+        "id": "D",
+        "text": "Acute rheumatic fever"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Acute rheumatic fever",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 4",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_005",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Manifestations of acute salicylate intoxication include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperpyrexia"
+      },
+      {
+        "id": "B",
+        "text": "Hyperpnoea"
+      },
+      {
+        "id": "C",
+        "text": "Pinpoint pupils"
+      },
+      {
+        "id": "D",
+        "text": "Metabolic acidosis in children"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Pinpoint pupils",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 5",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_006",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Aspirin could be used prophylactically for which one of the following conditions:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchial asthma"
+      },
+      {
+        "id": "B",
+        "text": "Thrombo-embolic diseases"
+      },
+      {
+        "id": "C",
+        "text": "Paroxysmal atrial tachycardia"
+      },
+      {
+        "id": "D",
+        "text": "Peptic ulcer"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Thrombo-embolic diseases",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 6",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_007",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The common mechanism of action of NSAIDs is inhibition of the following enzyme:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholinesterase"
+      },
+      {
+        "id": "B",
+        "text": "Cyclo-oxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Lipo-oxygenase"
+      },
+      {
+        "id": "D",
+        "text": "Phosphodiesterase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Cyclo-oxygenase",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 7",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_008",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following is a selective COX-2 enzyme inhibitor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspirin"
+      },
+      {
+        "id": "B",
+        "text": "Diclofenac"
+      },
+      {
+        "id": "C",
+        "text": "Celecoxib"
+      },
+      {
+        "id": "D",
+        "text": "Paracetamol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Celecoxib",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 8",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_009",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Aspirin is useful in treatment of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchial asthma"
+      },
+      {
+        "id": "B",
+        "text": "Peptic ulcer"
+      },
+      {
+        "id": "C",
+        "text": "Simple headache"
+      },
+      {
+        "id": "D",
+        "text": "Viral infection in children"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Simple headache",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 9",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_010",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Acetylsalicylic acid (aspirin) produces all of the following actions EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesic antipyretic"
+      },
+      {
+        "id": "B",
+        "text": "Anti-inflammatory anti-rheumatic"
+      },
+      {
+        "id": "C",
+        "text": "Uricosuric in small dose"
+      },
+      {
+        "id": "D",
+        "text": "Anti-platelet in small dose"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Uricosuric in small dose",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 10",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_011",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following NSAID is concentrated in synovial fluid 4 times more than plasma:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diclofenac"
+      },
+      {
+        "id": "B",
+        "text": "Aspirin"
+      },
+      {
+        "id": "C",
+        "text": "Codeine"
+      },
+      {
+        "id": "D",
+        "text": "Acetaminophen"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Diclofenac",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 11",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_012",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Celecoxib produces:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of COX-1 enzyme"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of COX-2 enzyme"
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of lipoxygenase enzyme"
+      },
+      {
+        "id": "D",
+        "text": "Antiarrhythmic action"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Inhibition of COX-2 enzyme",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 12",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_013",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "All of the following are therapeutic indications for aspirin EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rheumatoid arthritis"
+      },
+      {
+        "id": "B",
+        "text": "Fevers"
+      },
+      {
+        "id": "C",
+        "text": "Viral infection in children"
+      },
+      {
+        "id": "D",
+        "text": "Unstable angina"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Viral infection in children",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 13",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_014",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Salicylates are maximally absorbed in stomach because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are weakly basic and so highly ionized in stomach"
+      },
+      {
+        "id": "B",
+        "text": "They are highly basic and so less ionized in stomach"
+      },
+      {
+        "id": "C",
+        "text": "They are weakly acidic and do not ionize in stomach"
+      },
+      {
+        "id": "D",
+        "text": "They are highly acidic and are highly ionized in stomach"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: They are weakly acidic and do not ionize in stomach",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 14",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_016",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Aspirin in low doses produces long-lasting inhibition of platelet cyclooxygenase because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Platelets contain low quantity of COX"
+      },
+      {
+        "id": "B",
+        "text": "Platelets cannot synthesize fresh COX molecules"
+      },
+      {
+        "id": "C",
+        "text": "Platelets bind aspirin with high affinity"
+      },
+      {
+        "id": "D",
+        "text": "Platelet COX is inducible"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Platelets cannot synthesize fresh COX molecules",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 16",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_018",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following actions of aspirin is manifested at the lowest dose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesic"
+      },
+      {
+        "id": "B",
+        "text": "Antipyretic"
+      },
+      {
+        "id": "C",
+        "text": "Anti-inflammatory"
+      },
+      {
+        "id": "D",
+        "text": "Antiplatelet aggregatory"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Antiplatelet aggregatory",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 18",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_019",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "True statement about cyclooxygenase-2 is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is not inhibited by indomethacin"
+      },
+      {
+        "id": "B",
+        "text": "It is inducible"
+      },
+      {
+        "id": "C",
+        "text": "It generates cytoprotective prostaglandins in gastric mucosa"
+      },
+      {
+        "id": "D",
+        "text": "It is found only in fetal tissues"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: It is inducible",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 19",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_020",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "All of the following actions of aspirin are mediated by inhibition of prostaglandin synthesis EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesia"
+      },
+      {
+        "id": "B",
+        "text": "Closure of patent ductus arteriosus"
+      },
+      {
+        "id": "C",
+        "text": "Hyperventilation"
+      },
+      {
+        "id": "D",
+        "text": "Bleeding tendency"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Hyperventilation",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 20",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_021",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Rofecoxib as compared to indomethacin is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Less likely to cause gastric ulcer and their complications"
+      },
+      {
+        "id": "B",
+        "text": "Likely to be more effective in rheumatoid arthritis"
+      },
+      {
+        "id": "C",
+        "text": "Not likely to produce renal complications"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Less likely to cause gastric ulcer and their complications",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 21",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_022",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following NSAIDs has been approved for use in children?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "B",
+        "text": "Ibuprofen"
+      },
+      {
+        "id": "C",
+        "text": "Ketorolac"
+      },
+      {
+        "id": "D",
+        "text": "Piroxicam"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Ibuprofen",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 22",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_023",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Among NSAIDs aspirin is unique because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Irreversibly inhibits its target enzyme"
+      },
+      {
+        "id": "B",
+        "text": "Reduces the risk of colon cancer"
+      },
+      {
+        "id": "C",
+        "text": "Reduces fever"
+      },
+      {
+        "id": "D",
+        "text": "Selectively inhibits COX-2 enzyme"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Irreversibly inhibits its target enzyme",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 23",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_024",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "A patient comes to you complaining that whenever he takes aspirin for headache, he develops severe shortness of breath. Which of the following may be partly responsible for this effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Leukotrienes"
+      },
+      {
+        "id": "B",
+        "text": "Prostaglandin E"
+      },
+      {
+        "id": "C",
+        "text": "Thromboxane A2"
+      },
+      {
+        "id": "D",
+        "text": "Prostacyclin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Leukotrienes",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 24",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_025",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "A 3-year-old child presented to OPD with the symptoms of influenza. Aspirin is contraindicated in this patient because of increased risk of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gastric bleeding"
+      },
+      {
+        "id": "B",
+        "text": "Thrombocytopenia"
+      },
+      {
+        "id": "C",
+        "text": "Fanconi syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Reye’s syndrome"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Reye’s syndrome",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 25",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_026",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The antidote of choice in paracetamol poisoning is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flumazenil"
+      },
+      {
+        "id": "B",
+        "text": "Sodium bicarbonate"
+      },
+      {
+        "id": "C",
+        "text": "N-acetylcysteine"
+      },
+      {
+        "id": "D",
+        "text": "Methylene Blue"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: N-acetylcysteine",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 26",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_031",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Use of aspirin in children with viral disease is associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metabolic acidosis"
+      },
+      {
+        "id": "B",
+        "text": "Reye’s syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Renal tubular acidosis"
+      },
+      {
+        "id": "D",
+        "text": "Fixed drug eruption"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Reye’s syndrome",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 31",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_032",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which enzyme is irreversibly inhibited by aspirin:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipooxygenase"
+      },
+      {
+        "id": "B",
+        "text": "Cyclooxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Thromboxane synthase"
+      },
+      {
+        "id": "D",
+        "text": "Phospholipase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Cyclooxygenase",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 32",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_036",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "A 64-year-old man presents with mild to moderate musculoskeletal back pain. He states that he has tried acetaminophen without relief. His medical history includes diabetes, hypertension, hyperlipidemia, gastric ulcer (resolved), and coronary artery disease. Which is the most appropriate NSAID regimen to treat this patient’s pain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Celecoxib"
+      },
+      {
+        "id": "B",
+        "text": "Indomethacin and omeprazole"
+      },
+      {
+        "id": "C",
+        "text": "Naproxen and omeprazole"
+      },
+      {
+        "id": "D",
+        "text": "Naproxen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Naproxen and omeprazole",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 36",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_037",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which statement is correct regarding the difference between acetaminophen and naproxen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetaminophen has more anti-inflammatory effects compared with naproxen."
+      },
+      {
+        "id": "B",
+        "text": "Acetaminophen has more GI side effects but less effects on bleeding compared with naproxen."
+      },
+      {
+        "id": "C",
+        "text": "Acetaminophen has less risk for CV events compared with naproxen."
+      },
+      {
+        "id": "D",
+        "text": "Acetaminophen has fewer antipyretic effects than naproxen."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Acetaminophen has less risk for CV events compared with naproxen.",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 37",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_038",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which statement correctly describes the proposed mechanism of cardioprotection from low-dose aspirin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspirin preferentially inhibits COX-2 to lead to a relative reduction in thromboxane A2 levels."
+      },
+      {
+        "id": "B",
+        "text": "Aspirin preferentially inhibits COX-1 to lead to a relative reduction in thromboxane A2 levels."
+      },
+      {
+        "id": "C",
+        "text": "Aspirin preferentially inhibits COX-2 to lead to a relative reduction in prostacyclin levels."
+      },
+      {
+        "id": "D",
+        "text": "Aspirin preferentially inhibits COX-1 to lead to a relative reduction in prostacyclin levels."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Aspirin preferentially inhibits COX-1 to lead to a relative reduction in thromboxane A2 levels.",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 38",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_039",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "All of the following effects are produced by inhibitors of prostaglandin synthesis EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prolongation of bleeding time"
+      },
+      {
+        "id": "B",
+        "text": "Prolongation of prothrombin time"
+      },
+      {
+        "id": "C",
+        "text": "Prolongation of labour"
+      },
+      {
+        "id": "D",
+        "text": "Gastric mucosal damage"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Prolongation of prothrombin time",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 39",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_040",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which drug is proposed to be acting via inhibition of COX-3:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "B",
+        "text": "Paracetamol"
+      },
+      {
+        "id": "C",
+        "text": "Ketorolac"
+      },
+      {
+        "id": "D",
+        "text": "Rofecoxib"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Paracetamol",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 40",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_042",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Long term use of aspirin in rheumatoid arthritis is limited by its propensity to cause:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metabolic acidosis"
+      },
+      {
+        "id": "B",
+        "text": "Hypersensitivity reactions"
+      },
+      {
+        "id": "C",
+        "text": "Gastric mucosal damage"
+      },
+      {
+        "id": "D",
+        "text": "Salicylism"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Gastric mucosal damage",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 42",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_043",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Aspirin should be used with caution in the following groups of patients because of the following reason:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In diabetics because it can cause hyperglycemia"
+      },
+      {
+        "id": "B",
+        "text": "In children with viral disease, because of the risk of acute renal failure"
+      },
+      {
+        "id": "C",
+        "text": "In gout, because it can increase serum uric acid"
+      },
+      {
+        "id": "D",
+        "text": "In pregnancy, because of high risk of teratogenicity"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: In gout, because it can increase serum uric acid",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 43",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_044",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "A 20-year-old female weighing 55kg is admitted to the emergency department having consumed 10 g of paracetamol together with alcohol 6 hrs earlier. A serum paracetamol level is reported as 400 micrograms/ml. Which of the following is correct with respect to this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gastric lavage is mandatory"
+      },
+      {
+        "id": "B",
+        "text": "Administration of activated charcoal"
+      },
+      {
+        "id": "C",
+        "text": "Abnormalities of the kidney function are likely to be present"
+      },
+      {
+        "id": "D",
+        "text": "Hepatotoxicity is likely to occur"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Hepatotoxicity is likely to occur",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 44",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_045",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "True statements regarding aspirin toxicity are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tinnitus is an early symptom"
+      },
+      {
+        "id": "B",
+        "text": "10-30 g causes poisoning"
+      },
+      {
+        "id": "C",
+        "text": "Hyperthermia, tachypnea are early complications"
+      },
+      {
+        "id": "D",
+        "text": "Cause thrombocytopenic purpura"
+      },
+      {
+        "id": "E",
+        "text": "Children can tolerate much higher dose than adults"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Tinnitus is an early symptom",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 45",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_046",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following patient characteristics is a possible reason for the use of celecoxib in the treatment of arthritis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "History of severe rash after treatment with a sulfonamide antibiotic"
+      },
+      {
+        "id": "B",
+        "text": "History of gout"
+      },
+      {
+        "id": "C",
+        "text": "History of peptic ulcer disease"
+      },
+      {
+        "id": "D",
+        "text": "History of type 2 DM"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: History of peptic ulcer disease",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 46",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_047",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Aspirin is used in the prophylaxis of myocardial infarction because it results in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of thromboxane synthetase"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of cyclooxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Decreased serum lipids"
+      },
+      {
+        "id": "D",
+        "text": "Coronary steal phenomenon"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Inhibition of cyclooxygenase",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 47",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_048",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Mechanism of action of aspirin in MI is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of thromboxane synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of cyclooxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Decreased serum lipids"
+      },
+      {
+        "id": "D",
+        "text": "Thrombolytic action"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Inhibition of thromboxane synthesis",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 48",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_049",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "A college student is brought to emergency after taking an overdose of a non-prescription drug. The patient is confused and lethargic. He has been hyperventilating and dehydrated. Arterial blood gas analysis demonstrates metabolic acidosis. In the management of this patient, which is NOT likely to be of any therapeutic value?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkalinization of urine"
+      },
+      {
+        "id": "B",
+        "text": "Correction of metabolic acidosis"
+      },
+      {
+        "id": "C",
+        "text": "Gastric lavage"
+      },
+      {
+        "id": "D",
+        "text": "Treatment with acetyl cysteine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Treatment with acetyl cysteine",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 49",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_nsaid03_050",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "What is the associated risk with prolonged usage of Celecoxib?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bleeding"
+      },
+      {
+        "id": "B",
+        "text": "Gout"
+      },
+      {
+        "id": "C",
+        "text": "Peptic ulcer"
+      },
+      {
+        "id": "D",
+        "text": "Stroke"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Stroke",
+    "sources": [
+      {
+        "file": "Training - 03 - Pharmacology - NSAIDs - Midterm MCQs.pdf",
+        "question": "question 50",
+        "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
+      }
+    ]
   }
 ];
 
