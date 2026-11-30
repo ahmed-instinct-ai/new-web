@@ -37218,6 +37218,2298 @@ window.practiceQuestions = [
         "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
       }
     ]
+  },
+  {
+    "id": "msk1022_paras_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Sarcoptes scabiei is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hard tick"
+      },
+      {
+        "id": "B",
+        "text": "Fly"
+      },
+      {
+        "id": "C",
+        "text": "Mite"
+      },
+      {
+        "id": "D",
+        "text": "Mosquito"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Mite",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 1",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The most important finding of scabies is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cutaneous volcano-like ulcer"
+      },
+      {
+        "id": "B",
+        "text": "Interdigital itching and minute vesicles"
+      },
+      {
+        "id": "C",
+        "text": "Fever and spots over the abdomen"
+      },
+      {
+        "id": "D",
+        "text": "Enlarged spleen and liver"
+      },
+      {
+        "id": "E",
+        "text": "Lymph nodes enlarged and painful"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Interdigital itching and minute vesicles",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 2",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "All of the following have a complete metamorphosis life cycle except ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chrysops"
+      },
+      {
+        "id": "B",
+        "text": "Simulium"
+      },
+      {
+        "id": "C",
+        "text": "Anopheles"
+      },
+      {
+        "id": "D",
+        "text": "Sarcoptes scabiei"
+      },
+      {
+        "id": "E",
+        "text": "Sand fly"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Sarcoptes scabiei",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 3",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Elongated body or cigar-shaped body is a characteristic of ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dermatophagoides species"
+      },
+      {
+        "id": "B",
+        "text": "Demodex species"
+      },
+      {
+        "id": "C",
+        "text": "Trombicula autumnalis"
+      },
+      {
+        "id": "D",
+        "text": "Sarcoptes scabiei"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Demodex species",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 4",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "What is the local acaricide therapy of choice to aid in the underlying mite's infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1% permethrin cream"
+      },
+      {
+        "id": "B",
+        "text": "5% permethrin cream"
+      },
+      {
+        "id": "C",
+        "text": "Tetramethrin 0.6% lotion"
+      },
+      {
+        "id": "D",
+        "text": "Lindane 1% lotion"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: 1% permethrin cream",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 5",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "All of the following are about crusted scabies except ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occurs in immunocompromised patients"
+      },
+      {
+        "id": "B",
+        "text": "The mite can build a very large population, more than 1000 mites/person"
+      },
+      {
+        "id": "C",
+        "text": "Produces very small skin lesions"
+      },
+      {
+        "id": "D",
+        "text": "Occurs in immunocompromised patients"
+      },
+      {
+        "id": "E",
+        "text": "Also known as Norwegian scabies"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Produces very small skin lesions",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 6",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "What is the diagnostic stage responsible for Chiggers dermatitis and trombiculid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Larva"
+      },
+      {
+        "id": "B",
+        "text": "Nymph"
+      },
+      {
+        "id": "C",
+        "text": "Adult female"
+      },
+      {
+        "id": "D",
+        "text": "Early"
+      },
+      {
+        "id": "E",
+        "text": "Lymph"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Larva",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 7",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "IgE is increased in blood in the infection with ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dermatophagoides species"
+      },
+      {
+        "id": "B",
+        "text": "Demodex species"
+      },
+      {
+        "id": "C",
+        "text": "Trombicula autumnalis"
+      },
+      {
+        "id": "D",
+        "text": "Sarcoptes scabiei"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Dermatophagoides species",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 8",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "What is the underlying mite infection found in microscopic examination of secretions found around hair follicles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dermatophagoides species"
+      },
+      {
+        "id": "B",
+        "text": "Demodex species"
+      },
+      {
+        "id": "C",
+        "text": "Trombicula autumnalis"
+      },
+      {
+        "id": "D",
+        "text": "Sarcoptes scabiei"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Demodex species",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 9",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Dermatophagoides is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scabies mite"
+      },
+      {
+        "id": "B",
+        "text": "Chigger mite"
+      },
+      {
+        "id": "C",
+        "text": "Hair follicle mite"
+      },
+      {
+        "id": "D",
+        "text": "House dust mite"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: House dust mite",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 10",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The mode of transmission of Tsutsugamushi fever by Trombicula is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propagative"
+      },
+      {
+        "id": "B",
+        "text": "Transovarian"
+      },
+      {
+        "id": "C",
+        "text": "Cyclo-propagative"
+      },
+      {
+        "id": "D",
+        "text": "Cyclo-developmental"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Cyclo-propagative",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 11",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The vector of scrub typhus is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Demodex brevis"
+      },
+      {
+        "id": "B",
+        "text": "Sarcoptes scabiei"
+      },
+      {
+        "id": "C",
+        "text": "Dermatophagoides species"
+      },
+      {
+        "id": "D",
+        "text": "Trombicula akamushi"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Trombicula akamushi",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 12",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "What is the oral acaricide therapy added to the conventional therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ivermectin"
+      },
+      {
+        "id": "B",
+        "text": "Permethrin"
+      },
+      {
+        "id": "C",
+        "text": "Lindane"
+      },
+      {
+        "id": "D",
+        "text": "Tetramethrin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Ivermectin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 13",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The mite of acne is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dermatophagoides species"
+      },
+      {
+        "id": "B",
+        "text": "Demodex species"
+      },
+      {
+        "id": "C",
+        "text": "Trombicula autumnalis"
+      },
+      {
+        "id": "D",
+        "text": "Sarcoptes scabiei"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Demodex species",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 14",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Which of the following is false about Sarcoptes scabiei?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the cause of a parasitic infestation"
+      },
+      {
+        "id": "B",
+        "text": "The female burrows in the interdigital spaces and flexors of the forearm"
+      },
+      {
+        "id": "C",
+        "text": "Itching is exaggerated at night"
+      },
+      {
+        "id": "D",
+        "text": "It is a temporary ectoparasite"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It is a temporary ectoparasite",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 15",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Which of the following is the treatment of choice for scabies in adults?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Permethrin cream 1%"
+      },
+      {
+        "id": "B",
+        "text": "Permethrin cream 5%"
+      },
+      {
+        "id": "C",
+        "text": "Crotamiton lotion 10%"
+      },
+      {
+        "id": "D",
+        "text": "Lindane cream"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Permethrin cream 5%",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 16",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Choose the false statement about Norwegian scabies:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It can affect immunocompetent patients"
+      },
+      {
+        "id": "B",
+        "text": "It is also called crusted scabies"
+      },
+      {
+        "id": "C",
+        "text": "The patient hasn't itching or scratching"
+      },
+      {
+        "id": "D",
+        "text": "The body is infested by more than 1000 mites"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: The patient hasn't itching or scratching",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 17",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Choose the correct statement about infantile scabies:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can affect only palms and soles"
+      },
+      {
+        "id": "B",
+        "text": "Can affect only head and neck"
+      },
+      {
+        "id": "C",
+        "text": "The patient is complicated by secondary infection"
+      },
+      {
+        "id": "D",
+        "text": "All of them"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: The patient is complicated by secondary infection",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 18",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Dermatophagoides can cause all of the following except ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchial asthma"
+      },
+      {
+        "id": "B",
+        "text": "Skin acne"
+      },
+      {
+        "id": "C",
+        "text": "Atopic dermatitis"
+      },
+      {
+        "id": "D",
+        "text": "Nasal allergy and rhinitis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Skin acne",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 19",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The mite that causes blepharitis is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dermatophagoides species"
+      },
+      {
+        "id": "B",
+        "text": "Demodex species"
+      },
+      {
+        "id": "C",
+        "text": "Trombicula autumnalis"
+      },
+      {
+        "id": "D",
+        "text": "Sarcoptes scabiei"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Demodex species",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 20",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The causative agent of mange is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dermatophagoides species"
+      },
+      {
+        "id": "B",
+        "text": "Demodex species"
+      },
+      {
+        "id": "C",
+        "text": "Trombicula autumnalis"
+      },
+      {
+        "id": "D",
+        "text": "Sarcoptes scabiei"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Sarcoptes scabiei",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 21",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Which of the following mites can be sexually transmitted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sarcoptes scabiei"
+      },
+      {
+        "id": "B",
+        "text": "Demodex folliculorum"
+      },
+      {
+        "id": "C",
+        "text": "Dermatophagoides"
+      },
+      {
+        "id": "D",
+        "text": "Trombicula"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Sarcoptes scabiei",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 22",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "What is the most important site for Dermatophagoides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "House dust"
+      },
+      {
+        "id": "B",
+        "text": "Floors"
+      },
+      {
+        "id": "C",
+        "text": "Carpets"
+      },
+      {
+        "id": "D",
+        "text": "Beds"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Beds",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 23",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Which of the following mites can cause bronchial asthma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sarcoptes scabiei"
+      },
+      {
+        "id": "B",
+        "text": "Demodex folliculorum"
+      },
+      {
+        "id": "C",
+        "text": "Dermatophagoides"
+      },
+      {
+        "id": "D",
+        "text": "Trombicula"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Dermatophagoides",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 24",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Discussion: Cleaning of beds and sheets is used in the prevention of ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sarcoptes scabiei"
+      },
+      {
+        "id": "B",
+        "text": "Demodex folliculorum"
+      },
+      {
+        "id": "C",
+        "text": "Dermatophagoides"
+      },
+      {
+        "id": "D",
+        "text": "Trombicula"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Dermatophagoides",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 25",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Desensitization therapy can be beneficial in the treatment of ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sarcoptes scabiei"
+      },
+      {
+        "id": "B",
+        "text": "Demodex folliculorum"
+      },
+      {
+        "id": "C",
+        "text": "Dermatophagoides"
+      },
+      {
+        "id": "D",
+        "text": "Trombicula"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Dermatophagoides",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 26",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Which of the following mites can cause blepharitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sarcoptes scabiei"
+      },
+      {
+        "id": "B",
+        "text": "Demodex folliculorum"
+      },
+      {
+        "id": "C",
+        "text": "Dermatophagoides"
+      },
+      {
+        "id": "D",
+        "text": "Trombicula"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Demodex folliculorum",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 27",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "For the treatment of acne caused by Demodex, we can use ...... in chronic resistant cases of blepharitis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral ivermectin"
+      },
+      {
+        "id": "B",
+        "text": "Topical permethrin 5%"
+      },
+      {
+        "id": "C",
+        "text": "Crotamiton 1%"
+      },
+      {
+        "id": "D",
+        "text": "Mercury oxide 1% and pilocarpine 4%"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Oral ivermectin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 28",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Punched-out ulcer covered by eschar is a common manifestation transmitted by ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sarcoptes scabiei"
+      },
+      {
+        "id": "B",
+        "text": "Demodex folliculorum"
+      },
+      {
+        "id": "C",
+        "text": "Dermatophagoides"
+      },
+      {
+        "id": "D",
+        "text": "Trombicula"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Trombicula",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 29",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_030",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "All of the following about Chrysops are true except ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a large fly"
+      },
+      {
+        "id": "B",
+        "text": "It has delicate wings"
+      },
+      {
+        "id": "C",
+        "text": "It has brightly colored compound eyes"
+      },
+      {
+        "id": "D",
+        "text": "It is the vector of Loa loa"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: It has delicate wings",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 30",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_031",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "What is the microfilaricidal drug used in the treatment of loiasis and onchocerciasis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Permethrin"
+      },
+      {
+        "id": "B",
+        "text": "Ivermectin"
+      },
+      {
+        "id": "C",
+        "text": "Albendazole"
+      },
+      {
+        "id": "D",
+        "text": "Suramin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Ivermectin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 31",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_032",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Non-flowing water (such as lakes and ponds) is not suitable for the development of ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chrysops"
+      },
+      {
+        "id": "B",
+        "text": "Simulium"
+      },
+      {
+        "id": "C",
+        "text": "Sand fly"
+      },
+      {
+        "id": "D",
+        "text": "Demodex"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Simulium",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 32",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_033",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The diagnostic stage of Calabar swelling is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Filariform"
+      },
+      {
+        "id": "B",
+        "text": "Microfilaria"
+      },
+      {
+        "id": "C",
+        "text": "Rhabditiform larva"
+      },
+      {
+        "id": "D",
+        "text": "None of them"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Microfilaria",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 33",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_034",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Vectors that have aquatic stages in fast-running water are ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phlebotomus"
+      },
+      {
+        "id": "B",
+        "text": "Chrysops"
+      },
+      {
+        "id": "C",
+        "text": "Anopheles"
+      },
+      {
+        "id": "D",
+        "text": "Simulium"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Simulium",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 34",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_035",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Microfilaria may be found in blood in ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fugitive swelling"
+      },
+      {
+        "id": "B",
+        "text": "Sudanese blindness"
+      },
+      {
+        "id": "C",
+        "text": "Scabies"
+      },
+      {
+        "id": "D",
+        "text": "Scrub typhus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Fugitive swelling",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 35",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_036",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The vector that has its aquatic stages in fast-running water is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lutzomyia"
+      },
+      {
+        "id": "B",
+        "text": "Chrysops"
+      },
+      {
+        "id": "C",
+        "text": "Anopheles"
+      },
+      {
+        "id": "D",
+        "text": "Simulium"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Simulium",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 36",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_037",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Which skin condition is treated by nodulectomy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Onchocercoma"
+      },
+      {
+        "id": "B",
+        "text": "Hard tick dermatosis"
+      },
+      {
+        "id": "C",
+        "text": "Tungiasis nodule"
+      },
+      {
+        "id": "D",
+        "text": "Fugitive swelling"
+      },
+      {
+        "id": "E",
+        "text": "Calabar swelling"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Onchocercoma",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 37",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_038",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "What is the microfilaricidal drug used in the treatment of loiasis and onchocerciasis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Permethrin"
+      },
+      {
+        "id": "B",
+        "text": "Ivermectin"
+      },
+      {
+        "id": "C",
+        "text": "Albendazole"
+      },
+      {
+        "id": "D",
+        "text": "Suramin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Ivermectin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 38",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_039",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "What is the most accessible method for protection from female Simulium bites?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Window and bed nets"
+      },
+      {
+        "id": "B",
+        "text": "Bacillus thuringiensis biological control"
+      },
+      {
+        "id": "C",
+        "text": "Insecticide spray by airplanes"
+      },
+      {
+        "id": "D",
+        "text": "Sterilizing males"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Window and bed nets",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 39",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_040",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Which vector is the most difficult to combat?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anopheles"
+      },
+      {
+        "id": "B",
+        "text": "Chrysops"
+      },
+      {
+        "id": "C",
+        "text": "Simulium"
+      },
+      {
+        "id": "D",
+        "text": "Phlebotomus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Simulium",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 40",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_041",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Premature senility is a characteristic of ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Demodicosis"
+      },
+      {
+        "id": "B",
+        "text": "Loiasis"
+      },
+      {
+        "id": "C",
+        "text": "Onchocerciasis"
+      },
+      {
+        "id": "D",
+        "text": "Scrub typhus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Onchocerciasis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 41",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_042",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "In onchocerciasis, blindness is due to ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adult"
+      },
+      {
+        "id": "B",
+        "text": "3rd filariform larva"
+      },
+      {
+        "id": "C",
+        "text": "Microfilaria"
+      },
+      {
+        "id": "D",
+        "text": "All of them"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Microfilaria",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 42",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_043",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Calabar (fugitive) swelling is the disease of ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loa loa"
+      },
+      {
+        "id": "B",
+        "text": "Onchocerca volvulus"
+      },
+      {
+        "id": "C",
+        "text": "Dracunculus medinensis"
+      },
+      {
+        "id": "D",
+        "text": "Wuchereria bancrofti"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Loa loa",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 43",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_044",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Sudanese blindness is the disease of ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loa loa"
+      },
+      {
+        "id": "B",
+        "text": "Onchocerca volvulus"
+      },
+      {
+        "id": "C",
+        "text": "Dracunculus medinensis"
+      },
+      {
+        "id": "D",
+        "text": "Wuchereria bancrofti"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Onchocerca volvulus",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 44",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_045",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Which worm has diurnal periodicity in its life cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loa loa"
+      },
+      {
+        "id": "B",
+        "text": "Onchocerca volvulus"
+      },
+      {
+        "id": "C",
+        "text": "Dracunculus medinensis"
+      },
+      {
+        "id": "D",
+        "text": "Wuchereria bancrofti"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Loa loa",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 45",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_046",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Hanging groin is a characteristic of ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Demodicosis"
+      },
+      {
+        "id": "B",
+        "text": "Loiasis"
+      },
+      {
+        "id": "C",
+        "text": "Onchocerciasis"
+      },
+      {
+        "id": "D",
+        "text": "Scrub typhus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Onchocerciasis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 46",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_047",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "In loiasis, which drug is used in gradual doses for hypersensitive people?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ivermectin"
+      },
+      {
+        "id": "B",
+        "text": "Diethylcarbamazine"
+      },
+      {
+        "id": "C",
+        "text": "Albendazole"
+      },
+      {
+        "id": "D",
+        "text": "Mebendazole"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Diethylcarbamazine",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "MCQ question 47",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_048",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "An 18-year-old Sudanese came with fever, facial pain, and a nearby local swelling that disappeared after 2 days. Lab examination revealed 250 µm long parasitic stages with nuclei reaching the tip of the tail. What is the diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Demodicosis"
+      },
+      {
+        "id": "B",
+        "text": "Loiasis"
+      },
+      {
+        "id": "C",
+        "text": "Onchocerciasis"
+      },
+      {
+        "id": "D",
+        "text": "Scrub typhus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Loiasis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 1",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_049",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The vector of the disease is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simulium"
+      },
+      {
+        "id": "B",
+        "text": "Chrysops"
+      },
+      {
+        "id": "C",
+        "text": "Phlebotomus"
+      },
+      {
+        "id": "D",
+        "text": "Culex"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Chrysops",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 2",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_050",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The infective stage of the disease is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st rhabditiform larva"
+      },
+      {
+        "id": "B",
+        "text": "2nd rhabditiform larva"
+      },
+      {
+        "id": "C",
+        "text": "3rd filariform larva"
+      },
+      {
+        "id": "D",
+        "text": "Adult and microfilaria"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: 3rd filariform larva",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 3",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_051",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The diagnostic stage of the disease is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st rhabditiform larva"
+      },
+      {
+        "id": "B",
+        "text": "2nd rhabditiform larva"
+      },
+      {
+        "id": "C",
+        "text": "3rd filariform larva"
+      },
+      {
+        "id": "D",
+        "text": "Microfilaria in blood"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Microfilaria in blood",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 4",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_052",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The mode of infection is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ingestion of contaminated food"
+      },
+      {
+        "id": "B",
+        "text": "Drinking of contaminated water"
+      },
+      {
+        "id": "C",
+        "text": "Bite of Chrysops"
+      },
+      {
+        "id": "D",
+        "text": "Blood transfusion"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Bite of Chrysops",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 5",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_053",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The mode of transmission is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propagative"
+      },
+      {
+        "id": "B",
+        "text": "Cyclo-propagative"
+      },
+      {
+        "id": "C",
+        "text": "Cyclo-developmental"
+      },
+      {
+        "id": "D",
+        "text": "Transovarian"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Cyclo-developmental",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 6",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_054",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "A Yemeni student is complaining of progressive visual deterioration and corneal opacity. Physical examination revealed circumscribed painless firm nodules on the scalp of few cm in diameter. What is the vector responsible for transmission of the causative parasite?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simulium"
+      },
+      {
+        "id": "B",
+        "text": "Chrysops"
+      },
+      {
+        "id": "C",
+        "text": "Phlebotomus"
+      },
+      {
+        "id": "D",
+        "text": "Culex"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Simulium",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 7",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_055",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The infective stage of the disease is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rhabditiform larva"
+      },
+      {
+        "id": "B",
+        "text": "3rd filariform larva"
+      },
+      {
+        "id": "C",
+        "text": "3rd filariform larva"
+      },
+      {
+        "id": "D",
+        "text": "Adult and microfilaria"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: 3rd filariform larva",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 8",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_056",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The diagnostic stage of the disease is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adult female and microfilaria in skin"
+      },
+      {
+        "id": "B",
+        "text": "2nd rhabditiform larva"
+      },
+      {
+        "id": "C",
+        "text": "3rd filariform larva"
+      },
+      {
+        "id": "D",
+        "text": "Adult male, female, and microfilaria in skin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Adult female and microfilaria in skin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 9",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_057",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The mode of infection is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ingestion of contaminated food"
+      },
+      {
+        "id": "B",
+        "text": "Drinking of contaminated water"
+      },
+      {
+        "id": "C",
+        "text": "Bite of Simulium"
+      },
+      {
+        "id": "D",
+        "text": "Blood transfusion"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Bite of Simulium",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 10",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_058",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "The mode of transmission is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propagative"
+      },
+      {
+        "id": "B",
+        "text": "Cyclo-propagative"
+      },
+      {
+        "id": "C",
+        "text": "Cyclo-developmental"
+      },
+      {
+        "id": "D",
+        "text": "Transovarian"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Cyclo-developmental",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 11",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_059",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "A 6-year-old child was given a local FDA-approved scabicide as a single application for 8-12 hours followed by a bath to be repeated after a week. Which topical preparation was prescribed to this case?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tetramethrin 0.6%"
+      },
+      {
+        "id": "B",
+        "text": "Benzyl benzoate 25% lotion"
+      },
+      {
+        "id": "C",
+        "text": "5% Permethrin cream"
+      },
+      {
+        "id": "D",
+        "text": "Sulfur ointment 5%"
+      },
+      {
+        "id": "E",
+        "text": "Crotamiton 10% lotion"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: 5% Permethrin cream",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 12",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_060",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Firm non-tender well-circumscribed scalp nodule in a Yemeni. It is accompanied by premature senility and leopard skin. No abnormality detected in his blood film. Nodulectomy is indicated. The causative organism is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Onchocerca volvulus"
+      },
+      {
+        "id": "B",
+        "text": "Hard tick"
+      },
+      {
+        "id": "C",
+        "text": "Loa loa"
+      },
+      {
+        "id": "D",
+        "text": "Flea"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Onchocerca volvulus",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 13",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_061",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Temporary swelling in the vicinity of the orbit that disappeared after 2 days and reappeared near the wrist joint in a Sudanese. Also, a worm is seen in the subcutaneous tissue, transiting the bridge of the nose. Diurnal blood film revealed a sheathed diagnostic. The causative organism is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Onchocerca volvulus"
+      },
+      {
+        "id": "B",
+        "text": "Hard tick"
+      },
+      {
+        "id": "C",
+        "text": "Loa loa"
+      },
+      {
+        "id": "D",
+        "text": "Dracunculus medinensis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Loa loa",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 14",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_062",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "Interdigital tortuous reddish streaks with minute vesicles and severe itching, especially at night, in a girl from a refugee camp. Similar lesions were seen in the axilla, over the abdomen, and in the groin.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sarcoptes scabiei"
+      },
+      {
+        "id": "B",
+        "text": "Demodex folliculorum"
+      },
+      {
+        "id": "C",
+        "text": "Loa loa"
+      },
+      {
+        "id": "D",
+        "text": "Dracunculus medinensis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Sarcoptes scabiei",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 15",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
+  },
+  {
+    "id": "msk1022_paras_063",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Parasitology (mites, filariae and vectors)",
+    "showInExamPractice": true,
+    "question": "In blood examination from a person in the daytime, we found a microfilaria with a tight sheath and S-shaped posterior end filled with nuclei to the tip. What is the diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Demodicosis"
+      },
+      {
+        "id": "B",
+        "text": "Loiasis"
+      },
+      {
+        "id": "C",
+        "text": "Onchocerciasis"
+      },
+      {
+        "id": "D",
+        "text": "Scrub typhus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Loiasis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Parasitology - Must MSK and Midterm MCQs.pdf",
+        "question": "Case question 16",
+        "driveId": "1Fqiz3mk-VDdhiGSoStoll1PpRbdVWWCE"
+      }
+    ],
+    "pastExam": true
   }
 ];
 
