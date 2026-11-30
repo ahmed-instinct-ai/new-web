@@ -16135,6 +16135,900 @@ window.practiceQuestions = [
       }
     ],
     "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_bone05_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "All of the following are signs of rickets except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Harrison sulcus"
+      },
+      {
+        "id": "B",
+        "text": "Egg-shell crackling"
+      },
+      {
+        "id": "C",
+        "text": "Pigeon chest"
+      },
+      {
+        "id": "D",
+        "text": "Rickety rosary"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer. The printed key on the scan is D (rickety rosary), which conflicts with the lecture. Lecture: Bone Disorders I lists rickety rosary, craniotabes, Harrison sulcus and pigeon chest as signs of rickets. Egg-shell crackling belongs to giant cell tumor (Bone Disorders II), so B is the sign that is NOT of rickets.",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "6",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_bone05_051",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Necrosis of the diaphysis (sequestrum) in acute osteomyelitis is due to severe inflammation.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: True",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "51",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_bone05_053",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Brodie's abscess is NOT a true abscess.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer. The printed key on the scan is True, which conflicts with the lecture. Lecture: Bone Disorders I describes Brodie's abscess as a localized sub-acute abscess, so the statement \"NOT a true abscess\" is False.",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "53",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_bone05_056",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Craniotabes means tuberculosis of the cranial bones.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer. The printed key on the scan is True, which conflicts with the lecture. Lecture: Bone Disorders I lists craniotabes (softening or thinning of the skull bone) as a sign of rickets, not tuberculosis of the cranial bones.",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "56",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_bone05_058",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "TB of vertebra starts in its body because it is the weakest area.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: False",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "58",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_bone05_059",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Intervertebral disc NOT destroyed in tuberculosis of vertebrae.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: False. Consistent with Bone Disorders I: TB of the vertebra causes destruction of the bone and of the intervertebral discs.",
+    "sources": [
+      {
+        "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "59",
+        "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_anti06_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Corticosteroids are absolutely contraindicated in the following type of tuberculosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Miliary"
+      },
+      {
+        "id": "B",
+        "text": "Meningeal"
+      },
+      {
+        "id": "C",
+        "text": "Intestinal"
+      },
+      {
+        "id": "D",
+        "text": "Renal"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Intestinal",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "6",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_anti06_046",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "A 55-year-old patient with a prosthetic heart valve is to undergo a periodontal procedure. Several years ago, the patient had a severe allergic reaction to procaine penicillin G. Regarding prophylaxis against bacterial endocarditis, which one of the following drugs taken orally is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin 10 min before the procedure"
+      },
+      {
+        "id": "B",
+        "text": "Clindamycin 1 h before the procedure"
+      },
+      {
+        "id": "C",
+        "text": "Erythromycin 1 h before the procedure and 4 h after the procedure"
+      },
+      {
+        "id": "D",
+        "text": "Vancomycin 15 min before the procedure"
+      },
+      {
+        "id": "E",
+        "text": "No prophylaxis is needed because this patient is in the negligible risk category"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Clindamycin 1 h before the procedure",
+    "sources": [
+      {
+        "file": "⭐️ - 06 - Pharmacology - Antimicrobials - Scanned MCQs.pdf",
+        "question": "46",
+        "driveId": "1Kctsn5IDbEkB6JxyTiaXOkBrWjEitpBd"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_nsaid04_048",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Which of the following analgesic agents poses a risk in a 60-year-old patient with a history of transient ischemic attacks",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paracetamol"
+      },
+      {
+        "id": "B",
+        "text": "Celecoxib."
+      },
+      {
+        "id": "C",
+        "text": "Aspirin."
+      },
+      {
+        "id": "D",
+        "text": "A and B"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Celecoxib.",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "48",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_nsaid04_054",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "The following agent/s is/are used in transient ischemic attacks",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low dose aspirin"
+      },
+      {
+        "id": "B",
+        "text": "Warfarin"
+      },
+      {
+        "id": "C",
+        "text": "Heparin"
+      },
+      {
+        "id": "D",
+        "text": "A and B"
+      },
+      {
+        "id": "E",
+        "text": "A and C"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Low dose aspirin",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "54",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_nsaid04_058",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "NSAIDs",
+    "showInExamPractice": true,
+    "question": "Indomethacin is least likely to be prescribed in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute gouty arthritis."
+      },
+      {
+        "id": "B",
+        "text": "Osteoarthritis."
+      },
+      {
+        "id": "C",
+        "text": "Patent ductus arteriosus."
+      },
+      {
+        "id": "D",
+        "text": "Rheumatoid arthritis."
+      },
+      {
+        "id": "E",
+        "text": "Ankylosing spondylolitis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Osteoarthritis.",
+    "sources": [
+      {
+        "file": "⭐️ - 04 - Pharmacology - NSAIDs - MSK Questions - MCQs.pdf",
+        "question": "58",
+        "driveId": "1mfTVKip1RGlXbUbySf5qau-AkUGbYu5r"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_path10_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-ii-e1a47040"
+    ],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Microscopic description of osteosarcoma includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Crowded nuclei with double nucleation"
+      },
+      {
+        "id": "B",
+        "text": "bluish lobulated mass"
+      },
+      {
+        "id": "C",
+        "text": "Central nidus of osteoid tissue"
+      },
+      {
+        "id": "D",
+        "text": "Lace-like pink matrix"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Lecture-derived answer. The printed key on the scan is A (the same key as the question before it), which conflicts with the lecture. Lecture: Bone Disorders II says the malignant osteoid matrix of osteosarcoma appears as fine lace-like pink matrix.",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "12",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_path10_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A young adult male patient, 13 years old, presenting with very painful small swelling in the tibia. X-ray suggested a benign neoplasm. The possible microscopic finding is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Numerous small oval or spindle-shaped cells"
+      },
+      {
+        "id": "B",
+        "text": "Cartilage cells are arranged singly or in groups"
+      },
+      {
+        "id": "C",
+        "text": "Central nidus of osteoid tissue"
+      },
+      {
+        "id": "D",
+        "text": "Large multinucleated giant cells of the osteoclastic type"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Central nidus of osteoid tissue. A glare spot on the scan hides a few letters of option D; they were read from context.",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "27",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_path10_042",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-ii-e1a47040"
+    ],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "Eggshell crackling in the giant cell tumor is due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Marked necrosis"
+      },
+      {
+        "id": "B",
+        "text": "Marked bone destruction"
+      },
+      {
+        "id": "C",
+        "text": "Marked cyst formation"
+      },
+      {
+        "id": "D",
+        "text": "Marked fibrosis"
+      },
+      {
+        "id": "E",
+        "text": "Weak newly formed bone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer. The printed key on the scan is E (weak newly formed bone), which conflicts with the lecture. Lecture: Bone Disorders II says in giant cell tumor the bone is destroyed and the cortex is reduced to a weak thin shell, giving egg-shell crackling.",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "42",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_path10_063",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A 18-year-old male was admitted to hospital with a mass at the lower third of right femur at the knee. X-ray showed infiltration of the tumor into the adjacent soft tissues. Biopsy revealed abnormal bone forming cells with great variation in size and shape. Which one of the following diagnosis would you suspect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ewing's sarcoma"
+      },
+      {
+        "id": "B",
+        "text": "Osteogenic sarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Osteoid osteoma"
+      },
+      {
+        "id": "D",
+        "text": "Giant cell tumor"
+      },
+      {
+        "id": "E",
+        "text": "Fibrosarcoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Osteogenic sarcoma. A glare spot on the scan hides a few letters of the stem (\"bone\"); they were read from context.",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "63",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_path10_071",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A 35 year-old female presents with a skin rash on her face and pain and stiffness of the fingers. She states that her symptoms have been present for 4 months. On physical examination, she is found to have subcutaneous nodules along her elbows and deformities of the thumbs. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rheumatic fever"
+      },
+      {
+        "id": "B",
+        "text": "Scleroderma"
+      },
+      {
+        "id": "C",
+        "text": "Rheumatoid arthritis"
+      },
+      {
+        "id": "D",
+        "text": "Systemic lupus erythematosus"
+      },
+      {
+        "id": "E",
+        "text": "Osteitis fibrosa cystica"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Rheumatoid arthritis",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "71",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_flagfix_path10_076",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Bone tumors and arthritis",
+    "showInExamPractice": true,
+    "question": "A 60 year-old male had a slowly expanding well-circumscribed lesion at the iliac bone showing marked bone destruction, multiple speckled calcifications, and extension into the adjacent soft tissues. Clinicopathological description is more likely to be associated with which of the following lesions of the skeletal system:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metastatic carcinoma from prostate"
+      },
+      {
+        "id": "B",
+        "text": "Tuberculous osteomyelitis"
+      },
+      {
+        "id": "C",
+        "text": "Chondrosarcoma"
+      },
+      {
+        "id": "D",
+        "text": "Osteogenic sarcoma"
+      },
+      {
+        "id": "E",
+        "text": "Paget's disease of bone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Chondrosarcoma. A glare spot on the scan hides a few letters of the stem (\"expanding\"); they were read from context.",
+    "sources": [
+      {
+        "file": "⭐️ - 10 - Pathology - MSK-2 Final MCQs - Scanned.pdf",
+        "question": "76",
+        "driveId": "1jiAHUMRQQsDIinw3m4RONOv8pTqE6ma3"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1021_flagfix_mahran05_002",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The sciatic nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contains fibers from lumbar nerves."
+      },
+      {
+        "id": "B",
+        "text": "Ends in the popliteal fossa."
+      },
+      {
+        "id": "C",
+        "text": "Is crossed by the semitendinosus muscle."
+      },
+      {
+        "id": "D",
+        "text": "Passes through the lesser sciatic foramen."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Contains fibers from lumbar nerves. (options are shown as printed, before the handwritten corrections on the scan)",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "2",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_flagfix_mahran05_003",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The quadriceps muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its vastus intermedius head forms lateral boundary of the adductor canal."
+      },
+      {
+        "id": "B",
+        "text": "Its vastus lateralis head is covered by the iliotibial tract."
+      },
+      {
+        "id": "C",
+        "text": "Its rectus femoris head arises from the anterior superior iliac spine."
+      },
+      {
+        "id": "D",
+        "text": "It is supplied by the obturator nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Its vastus lateralis head is covered by the iliotibial tract. (options are shown as printed, before the handwritten corrections on the scan)",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "3",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_flagfix_mahran05_005",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The Sartorius muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supplied by the obturator nerve."
+      },
+      {
+        "id": "B",
+        "text": "Is extensor of the leg."
+      },
+      {
+        "id": "C",
+        "text": "Forms the roof of the adductor canal."
+      },
+      {
+        "id": "D",
+        "text": "Arises from the anterior inferior iliac spine."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Forms the roof of the adductor canal. (options are shown as printed, before the handwritten corrections on the scan)",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "5",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_flagfix_mahran05_026",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The muscles of the adductor group:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The adductor brevis lies between the adductor longus and adductor magnus."
+      },
+      {
+        "id": "B",
+        "text": "The adductor longus is the largest adductor and most posterior in position."
+      },
+      {
+        "id": "C",
+        "text": "Ischial part of adductor magnus is supplied by obturator nerve."
+      },
+      {
+        "id": "D",
+        "text": "The sciatic nerve runs on the posterior surface of adductor longus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: The adductor brevis lies between the adductor longus and adductor magnus. (options are shown as printed, before the handwritten corrections on the scan)",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "26",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_flagfix_mahran05_028",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The sciatic nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises from the lumbar plexus."
+      },
+      {
+        "id": "B",
+        "text": "It is exposed to injury in anterior dislocation of the hip joint."
+      },
+      {
+        "id": "C",
+        "text": "It ends in the middle of the leg."
+      },
+      {
+        "id": "D",
+        "text": "In the gluteal region it is covered by the gluteus maximus muscle."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: In the gluteal region it is covered by the gluteus maximus muscle. (options are shown as printed, before the handwritten corrections on the scan)",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "28",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_flagfix_mahran05_032",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "The quadriceps muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The quadriceps is the flexor muscle of the knee joint."
+      },
+      {
+        "id": "B",
+        "text": "The rectus femoris assists in extension of the hip joint."
+      },
+      {
+        "id": "C",
+        "text": "It is inserted into the tibial tuberosity through the ligamentum patellae."
+      },
+      {
+        "id": "D",
+        "text": "Straight head of rectus femoris is attached to the anterior superior iliac spine."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: It is inserted into the tibial tuberosity through the ligamentum patellae. (options are shown as printed, before the handwritten corrections on the scan)",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "32",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_flagfix_mahran05_060",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "Which one of the following statements concerning the femoral artery is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It enters the femoral canal."
+      },
+      {
+        "id": "B",
+        "text": "It enters the adductor canal."
+      },
+      {
+        "id": "C",
+        "text": "It gives ascending genicular artery."
+      },
+      {
+        "id": "D",
+        "text": "It gives rise to the inferior epigastric artery."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: It enters the adductor canal. (options are shown as printed, before the handwritten corrections on the scan)",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "60",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
+  },
+  {
+    "id": "msk1021_flagfix_mahran05_068",
+    "moduleId": "msk102-1",
+    "lectureIds": [],
+    "topic": "Thigh and femoral triangle / gluteal region",
+    "showInExamPractice": true,
+    "question": "All the following statements are correct except one wrong: The adductor canal:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lies in the medial side of thigh."
+      },
+      {
+        "id": "B",
+        "text": "It extends from the apex of the femoral triangle to the popliteal fossa."
+      },
+      {
+        "id": "C",
+        "text": "It contains the saphenous nerve."
+      },
+      {
+        "id": "D",
+        "text": "It is bounded posteriorly by the sartorius muscle."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Standard-anatomy answer, not a lecture and not a clear mark on the scan. The scan has a box on C and an arrow pointing to D. C (contains the saphenous nerve) is true; the sartorius forms the roof of the adductor canal, not its posterior wall, so D is the wrong statement.",
+    "sources": [
+      {
+        "file": "05 - Anatomy - Thigh and Femoral Triangle - Solved by Mahran - MCQs.pdf",
+        "question": "68",
+        "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
+      }
+    ]
   }
 ];
 
