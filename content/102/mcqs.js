@@ -44118,6 +44118,36 @@ window.practiceQuestions = [
         "driveId": "1JPiv617uuS594srEe28bxPaKisdkIbM7"
       }
     ]
+  },
+  {
+    "id": "msk1022_patho08_1375",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone diseases and osteomyelitis",
+    "showInExamPractice": true,
+    "question": "Mosaic bone trabeculae is a characteristic feature of Paget's disease.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Lecture-derived answer (no key on the source scan). Lecture: Bone Disorders I, Paget's disease section: 'immature irregular woven bone leads to mosaic pattern or jigsaw (puzzle) appearance.'",
+    "sources": [
+      {
+        "file": "⭐️ - 08 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
+        "question": "1375",
+        "driveId": "1duLTQGtsrYPZifl_SS2N2w3_oBdnLUeo"
+      }
+    ],
+    "importance": 1
   }
 ];
 
