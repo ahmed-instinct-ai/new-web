@@ -4022,26 +4022,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-fhb101-physiology-2-blood-ae5af8f7",
-      "title": "2. Blood",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 3,
-      "file": "101-fhb101-physiology-2-blood-ae5af8f7.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb101",
-        "title": "FHB101 — Foundations of Human Biology",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 5
-      }
-    },
-    {
       "id": "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k",
       "title": "1. Physiology Autonomic",
       "subjectId": "physiology",
@@ -4059,26 +4039,6 @@ window.libraryCatalog = {
         "id": "physiology",
         "title": "Physiology",
         "order": 1
-      }
-    },
-    {
-      "id": "101-fhb101-physiology-3-l3-plasma-8fbcff75",
-      "title": "3-L3 Plasma",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 4,
-      "file": "101-fhb101-physiology-3-l3-plasma-8fbcff75.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb101",
-        "title": "FHB101 — Foundations of Human Biology",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 5
       }
     },
     {
@@ -4119,26 +4079,6 @@ window.libraryCatalog = {
         "id": "physiology",
         "title": "Physiology",
         "order": 1
-      }
-    },
-    {
-      "id": "101-fhb101-physiology-3-hemoglobin-d6015f3e",
-      "title": "3. Hemoglobin",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 5,
-      "file": "101-fhb101-physiology-3-hemoglobin-d6015f3e.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb101",
-        "title": "FHB101 — Foundations of Human Biology",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 5
       }
     },
     {
@@ -4262,26 +4202,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-fhb101-physiology-5-l5-erythropoiesis-0f444346",
-      "title": "5-L5 Erythropoiesis",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 9,
-      "file": "101-fhb101-physiology-5-l5-erythropoiesis-0f444346.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb101",
-        "title": "FHB101 — Foundations of Human Biology",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 5
-      }
-    },
-    {
       "id": "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e",
       "title": "3. ANS 3 Lec 3 [PDF]",
       "subjectId": "physiology",
@@ -4362,26 +4282,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-fhb101-physiology-7-l7-anemia-fcc300bb",
-      "title": "7-L7 Anemia",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 11,
-      "file": "101-fhb101-physiology-7-l7-anemia-fcc300bb.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb101",
-        "title": "FHB101 — Foundations of Human Biology",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 5
-      }
-    },
-    {
       "id": "101-msk101-2-physiology-drive-1f5f4d-goxwyihtxg7ou4pidrd5piti",
       "title": "3. Physiology NERVE",
       "subjectId": "physiology",
@@ -4439,26 +4339,6 @@ window.libraryCatalog = {
         "id": "physiology",
         "title": "Physiology",
         "order": 1
-      }
-    },
-    {
-      "id": "101-fhb101-physiology-9-l9-coagulation-d63372ad",
-      "title": "9-L9 Coagulation",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 13,
-      "file": "101-fhb101-physiology-9-l9-coagulation-d63372ad.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb101",
-        "title": "FHB101 — Foundations of Human Biology",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 5
       }
     },
     {
@@ -4599,26 +4479,6 @@ window.libraryCatalog = {
         "id": "physiology",
         "title": "Physiology",
         "order": 1
-      }
-    },
-    {
-      "id": "101-fhb101-physiology-white-blood-cells-leucocytes-53823d6d",
-      "title": "White Blood Cells (Leucocytes)",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 17,
-      "file": "101-fhb101-physiology-white-blood-cells-leucocytes-53823d6d.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb101",
-        "title": "FHB101 — Foundations of Human Biology",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 5
       }
     },
     {
@@ -5201,5 +5061,14 @@ window.libraryCatalog = {
         "order": 1
       }
     }
-  ]
+  ],
+  "aliases": {
+    "101-fhb101-physiology-2-blood-ae5af8f7": "101-fhb101-blood-physiology-department-book-d007157b72",
+    "101-fhb101-physiology-3-l3-plasma-8fbcff75": "101-fhb101-blood-physiology-department-book-d007157b72",
+    "101-fhb101-physiology-3-hemoglobin-d6015f3e": "101-fhb101-blood-physiology-department-book-d007157b72",
+    "101-fhb101-physiology-5-l5-erythropoiesis-0f444346": "101-fhb101-blood-physiology-department-book-d007157b72",
+    "101-fhb101-physiology-7-l7-anemia-fcc300bb": "101-fhb101-blood-physiology-department-book-d007157b72",
+    "101-fhb101-physiology-9-l9-coagulation-d63372ad": "101-fhb101-blood-physiology-department-book-d007157b72",
+    "101-fhb101-physiology-white-blood-cells-leucocytes-53823d6d": "101-fhb101-blood-physiology-department-book-d007157b72"
+  }
 };

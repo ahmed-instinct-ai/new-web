@@ -14956,7 +14956,7 @@ window.practiceQuestions = [
     "id": "must101_7b9804f1a4f235f2801f",
     "moduleId": "fhb101",
     "lectureIds": [
-      "101-fhb101-physiology-3-hemoglobin-d6015f3e"
+      "101-fhb101-blood-physiology-department-book-d007157b72"
     ],
     "topic": "Hemoglobin concentration",
     "examStages": [
