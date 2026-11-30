@@ -17029,6 +17029,2326 @@ window.practiceQuestions = [
         "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
       }
     ]
+  },
+  {
+    "id": "msk1022_ansari_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "An organism abundant in the soil and tends to grow in branching filaments when cultivated under strict aerobic condition. It is Gram positive. It is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actinomyces"
+      },
+      {
+        "id": "B",
+        "text": "Fungi"
+      },
+      {
+        "id": "C",
+        "text": "Nocardia"
+      },
+      {
+        "id": "D",
+        "text": "Corynebacterium"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Nocardia",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 2",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Complications of diphtheria are",
+    "options": [
+      {
+        "id": "A",
+        "text": "Myocarditis"
+      },
+      {
+        "id": "B",
+        "text": "Neuritis"
+      },
+      {
+        "id": "C",
+        "text": "Airway obstruction"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 3",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Propionibacterium acnes can cause",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acne vulgaris"
+      },
+      {
+        "id": "B",
+        "text": "Gas gangrene."
+      },
+      {
+        "id": "C",
+        "text": "Malignant pastule"
+      },
+      {
+        "id": "D",
+        "text": "Actinomycosis"
+      },
+      {
+        "id": "E",
+        "text": "Actinomycetoma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Acne vulgaris",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 4",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following infections IS SPECIFIC to Staphylococcus aureus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skin and wound infections."
+      },
+      {
+        "id": "B",
+        "text": "Toxic shock syndrome."
+      },
+      {
+        "id": "C",
+        "text": "Osteomyelitis."
+      },
+      {
+        "id": "D",
+        "text": "Food poisoning."
+      },
+      {
+        "id": "E",
+        "text": "Scalded skin syndrome"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Scalded skin syndrome",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 5",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Most important virulence factor of Streptococcus pyogenes is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "M-antigen."
+      },
+      {
+        "id": "B",
+        "text": "Protein A."
+      },
+      {
+        "id": "C",
+        "text": "Coagulase."
+      },
+      {
+        "id": "D",
+        "text": "Endotoxin."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: M-antigen.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 7",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Non invasive disease caused by Streptococcus pyogenes is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Postoperative wound infection."
+      },
+      {
+        "id": "B",
+        "text": "Lobar pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Non bullos impitigo"
+      },
+      {
+        "id": "D",
+        "text": "Scarlet fever"
+      },
+      {
+        "id": "E",
+        "text": "Both C,&D"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Both C,&D",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 8",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Invasive disease caused by Streptococcus pyogenes is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erysipelas"
+      },
+      {
+        "id": "B",
+        "text": "Cellulitis"
+      },
+      {
+        "id": "C",
+        "text": "Necrotizing fasciitis"
+      },
+      {
+        "id": "D",
+        "text": "Toxic shock syndrome"
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 9",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which is primarily responsible for the signs and symptoms of scarlet fever?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythrogenic toxin."
+      },
+      {
+        "id": "B",
+        "text": "M-protein."
+      },
+      {
+        "id": "C",
+        "text": "Streptokinase."
+      },
+      {
+        "id": "D",
+        "text": "Exfoliative toxin."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Erythrogenic toxin.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 10",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which disease is not caused by Streptococcus pyogenes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Toxic shock syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Scarlet fever."
+      },
+      {
+        "id": "C",
+        "text": "Erysipelas."
+      },
+      {
+        "id": "D",
+        "text": "Impetigo."
+      },
+      {
+        "id": "E",
+        "text": "Scalded skin syndrome."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Scalded skin syndrome.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 12",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Spreading factors produced by Strept. pyogenes are the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptokinase."
+      },
+      {
+        "id": "B",
+        "text": "Streptolysin O toxin."
+      },
+      {
+        "id": "C",
+        "text": "Hyaluronidase."
+      },
+      {
+        "id": "D",
+        "text": "DNAse."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Streptolysin O toxin.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 13",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Specific disease caused by Staph. aureus is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Postoperative wound infection."
+      },
+      {
+        "id": "B",
+        "text": "Lobar pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Scalded skin syndrome."
+      },
+      {
+        "id": "D",
+        "text": "Osteomylitis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Scalded skin syndrome.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 17",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The following can be used to identify Staph. aureus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "identification of Lancefield groups through serology"
+      },
+      {
+        "id": "B",
+        "text": "Catalase negative"
+      },
+      {
+        "id": "C",
+        "text": "coagulase positivity"
+      },
+      {
+        "id": "D",
+        "text": "White appearance of colonies"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: coagulase positivity",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 18",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A man was diagnosed to be suffering from food poisoning caused by Staph. aureus. It is due to toxin defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A hemolysin"
+      },
+      {
+        "id": "B",
+        "text": "A lethal toxin"
+      },
+      {
+        "id": "C",
+        "text": "An enterotoxin"
+      },
+      {
+        "id": "D",
+        "text": "An endotoxin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: An enterotoxin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 19",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A man was diagnosed to be suffering from scalded skin syndrome caused by Staph. aureus. It is due to toxin defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Expholiative toxin"
+      },
+      {
+        "id": "B",
+        "text": "A lethal toxin"
+      },
+      {
+        "id": "C",
+        "text": "An enterotoxin"
+      },
+      {
+        "id": "D",
+        "text": "An endotoxin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Expholiative toxin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 20",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which one of the following criteria would identify Staph. Aureus, rather than Strept. Pyogenes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Growth on blood agar"
+      },
+      {
+        "id": "B",
+        "text": "Production of catalase"
+      },
+      {
+        "id": "C",
+        "text": "Gram-positive cocci"
+      },
+      {
+        "id": "D",
+        "text": "Growth under aerobic condition"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Production of catalase",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 21",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 14-year-old girl has a rapidly spreading painful erythematous rash on her leg. The rash is warm and tender. Gram-positive cocci in groups were seen in an aspirate from lesion. Culture of the aspirate on blood agar grew colonies surrounded by clear (β) hemolysis. The organism was inhibited by bacteracin is catalase positive, coagulase positive. The patient described most likely has infection by the following organism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staph. saprophyticus"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyognes"
+      },
+      {
+        "id": "C",
+        "text": "Klebsiella"
+      },
+      {
+        "id": "D",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "E",
+        "text": "Staph. Aureus"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Staph. Aureus",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 22",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A man was diagnosed to be suffering from Necrotizing fasciitis caused by Staph. aureus. It is due to toxin defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adhesion"
+      },
+      {
+        "id": "B",
+        "text": "Coagulase"
+      },
+      {
+        "id": "C",
+        "text": "Phospholipase"
+      },
+      {
+        "id": "D",
+        "text": "Pyrogenic toxin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Pyrogenic toxin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 23",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which organism other than staph. aureus is often the cause of BULLOUS impetigo?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staph. saprophyticus"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "C",
+        "text": "Klebsiella"
+      },
+      {
+        "id": "D",
+        "text": "Staph. Epidermidis."
+      },
+      {
+        "id": "E",
+        "text": "Both a, & b"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Streptococcus pyogenes",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 24",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following infections IS SPECIFIC to Staphylococcus aureus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skin and wound infections."
+      },
+      {
+        "id": "B",
+        "text": "Toxic shock syndrome."
+      },
+      {
+        "id": "C",
+        "text": "Osteomyelitis."
+      },
+      {
+        "id": "D",
+        "text": "Food poisoning."
+      },
+      {
+        "id": "E",
+        "text": "Scalded skin"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: Scalded skin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 25",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 19-year-old girl has a rapidly spreading painful erythematous rash on her leg. The rash is warm and tender. Gram-positive cocci in groups were seen in an aspirate from lesion. Culture of the aspirate on blood agar grew colonies surrounded by NO hemolysis. The organism was inhibited by bacteracin is catalase positive, coagulase negative. The patient described most likely has infection by the following organism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staph. epidermedis"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyognes"
+      },
+      {
+        "id": "C",
+        "text": "Klebsiella"
+      },
+      {
+        "id": "D",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "E",
+        "text": "Staph. Aureus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Staph. epidermedis",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 27",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The drug of choice in treatment of vancomycin resistant staph. aureus is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linezolid"
+      },
+      {
+        "id": "B",
+        "text": "aminoglycosides"
+      },
+      {
+        "id": "C",
+        "text": "Vancomycin."
+      },
+      {
+        "id": "D",
+        "text": "Tetracycline."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Linezolid",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 29",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The ability of Staph aureus to cause localized pyogenic infection is associated with the presence of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coagulase"
+      },
+      {
+        "id": "B",
+        "text": "Collagenase"
+      },
+      {
+        "id": "C",
+        "text": "Hylourindase"
+      },
+      {
+        "id": "D",
+        "text": "Fibrynolysin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Coagulase",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 30",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following infections can be attributed to Staphylococcus aureus ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skin and wound infections."
+      },
+      {
+        "id": "B",
+        "text": "Toxic shock syndrome."
+      },
+      {
+        "id": "C",
+        "text": "Osteomyelitis."
+      },
+      {
+        "id": "D",
+        "text": "Food poisoning."
+      },
+      {
+        "id": "E",
+        "text": "All the above."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: All the above.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 31",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 6 year old child is complaining from localized, superficial, spreading crust skin lesion on his face. Culture of the skin lesions aerobically showed numerous bacterial colonies surrounded by a zone of beta hemolysis on a blood agar plate. A Gram stained smear showed Gram-positive cocci. If you found the catalase test to be negative and the organism is sensitive to bacitracin; which of the following organisms Most probably is responsible for this infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus epidermidis"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pneumonia"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pyogenes"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Streptococcus pyogenes",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 49",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 50-year-old man has a rapidly spreading painful erythematous rash on her leg. The rash is warm and tender. Gram-positive cocci in chains were seen in an aspirate from lesion. Culture of the aspirate on blood agar grew colonies surrounded by clear (β) hemolysis. The organism was inhibited by bacteracin. it is catalase negative, and coagulase negative. The patient described most likely has infection by the following organism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staph. saprophyticus"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyognes"
+      },
+      {
+        "id": "C",
+        "text": "Klebsiella"
+      },
+      {
+        "id": "D",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "E",
+        "text": "Staph. Aureus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Streptococcus pyognes",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 50",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 4-year-old boy developed an erythematous rash around his face and arms with skin color turning red, during the physical examination swollen lymph nodes around the infection were reported but no other symptoms were seen. The specimen was collected from the infected area, and the pathogen was identified as a gram-positive coccus. What could be the possible diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glomerulonephritis"
+      },
+      {
+        "id": "B",
+        "text": "Erysipelas"
+      },
+      {
+        "id": "C",
+        "text": "Impetigo"
+      },
+      {
+        "id": "D",
+        "text": "Cellulitis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Erysipelas",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 51",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 14-year-old girl developed an erythematous rash around her arms with sharp demarcated edges with skin color turning red, during the physical examination swollen lymph nodes around the infection were seen but no other symptoms were seen. The specimen was collected from the infected area, and the pathogen was identified as a gram-positive coccus. What could be the possible diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glomerulonephritis"
+      },
+      {
+        "id": "B",
+        "text": "Erysipelas"
+      },
+      {
+        "id": "C",
+        "text": "Impetigo"
+      },
+      {
+        "id": "D",
+        "text": "Cellulitis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Erysipelas",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 52",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 15-year-old girl developed an erythematous rash around her face and cheeks with skin color turning red, during the physical examination a red tongue appers like the strwbarry and inflamed tonsils with swollen lymph nodes around the infection were reported but no other symptoms were seen. The specimen was collected from the infected area, and the pathogen was identified as a gram-positive coccus. What could be the possible diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scarlet fever"
+      },
+      {
+        "id": "B",
+        "text": "Erysipelas"
+      },
+      {
+        "id": "C",
+        "text": "Impetigo"
+      },
+      {
+        "id": "D",
+        "text": "Cellulitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Scarlet fever",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 53",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 6-year-old child from a low-income community with poor vaccination records presents with a chronic, non-healing skin ulcer on her leg. The ulcer has a grayish membrane covering the base and is surrounded by erythema. The child also has enlarged cervical lymph nodes. A throat swab is negative for Corynebacterium diphtheriae. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staphylococcal skin infection"
+      },
+      {
+        "id": "B",
+        "text": "Cutaneous diphtheria"
+      },
+      {
+        "id": "C",
+        "text": "Fungal skin infection"
+      },
+      {
+        "id": "D",
+        "text": "Allergic contact dermatitis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Cutaneous diphtheria",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 54",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_030",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The mechanism of action of diphtheria toxin is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disrupt the cell membrane."
+      },
+      {
+        "id": "B",
+        "text": "Block nucleic acid synthesis."
+      },
+      {
+        "id": "C",
+        "text": "Block protein synthesis."
+      },
+      {
+        "id": "D",
+        "text": "Interfere with neurotransmission."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Block protein synthesis.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 55",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_031",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "18 years old male patient presents to the dermatology clinic complaining of multiple small elevated scattered lesion over face, neck, & back a lots of pores on the check area. the bacteria are responsible for this manifestation are facilitative anerobic gram positive bacilli. Which is the most common organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staph aureus"
+      },
+      {
+        "id": "B",
+        "text": "Propionibacterium acne"
+      },
+      {
+        "id": "C",
+        "text": "Serratia marcescens"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "E",
+        "text": "Acne is not caused by bacterial infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Propionibacterium acne",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 56",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_032",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Corynebacterium diphtheria causes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ulcer with a hard rolled border covered by a gray membrane."
+      },
+      {
+        "id": "B",
+        "text": "Gas gangrene."
+      },
+      {
+        "id": "C",
+        "text": "Actinomycetoma"
+      },
+      {
+        "id": "D",
+        "text": "Actinomycosis"
+      },
+      {
+        "id": "E",
+        "text": "Cutaneous anthrax"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Ulcer with a hard rolled border covered by a gray membrane.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 57",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_033",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following is the mechanism of action of diphtheria toxin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blocking nucleic acid synthesis causes cell death"
+      },
+      {
+        "id": "B",
+        "text": "Disruption of the cell membrane"
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of protein synthesis in human cell"
+      },
+      {
+        "id": "D",
+        "text": "Interference with neurotransmission lead to paralysis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Inhibition of protein synthesis in human cell",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 58",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_034",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following is correct regarding virulence of diphtheria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blocking immune system"
+      },
+      {
+        "id": "B",
+        "text": "Secretion of powerful exotoxin"
+      },
+      {
+        "id": "C",
+        "text": "Invasion of the host tissue"
+      },
+      {
+        "id": "D",
+        "text": "Interference with neurotransmission lead to paralysis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Secretion of powerful exotoxin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 59",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_035",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 15-year-old girl developed an ulcer on her leg. 2 days later this ulcer is covered with gray membrane. The specimen was collected from the infected area, and the pathogen was identified as a gram-positive bacilli arranged in Chinese letter appearance. What could be the possible diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scarlet fever"
+      },
+      {
+        "id": "B",
+        "text": "Erysipelas"
+      },
+      {
+        "id": "C",
+        "text": "Cutaneous diphtheria"
+      },
+      {
+        "id": "D",
+        "text": "Cellulitis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Cutaneous diphtheria",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 60",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_036",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Corynebacterium diphtheria are",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gram-positive aerobic, non-spore-forming bacilli, Chinese letters like arrangement"
+      },
+      {
+        "id": "B",
+        "text": "Diphtheria toxin can Inhibits protein synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Treatment include Antitoxin and erythromycin or penicillin"
+      },
+      {
+        "id": "D",
+        "text": "Both a, & c"
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer: All of the above",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 61",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_037",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Active immunization against diphtheria includes the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formol toxoid"
+      },
+      {
+        "id": "B",
+        "text": "Alum - precipitated toxoid"
+      },
+      {
+        "id": "C",
+        "text": "Heat killed vaccine"
+      },
+      {
+        "id": "D",
+        "text": "Anti-toxic serum"
+      },
+      {
+        "id": "E",
+        "text": "DPT vaccine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Anti-toxic serum",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 62",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_038",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following is a key characteristic that differentiates Nocardia from Actinomyces?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gram stain reaction"
+      },
+      {
+        "id": "B",
+        "text": "Branching filamentous morphology"
+      },
+      {
+        "id": "C",
+        "text": "Acid-fast staining"
+      },
+      {
+        "id": "D",
+        "text": "Anaerobic growth"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Acid-fast staining",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 63",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_039",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "\"Sulfur granules\" are characteristically associated with infections caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nocardia species"
+      },
+      {
+        "id": "B",
+        "text": "Actinomyces species"
+      },
+      {
+        "id": "C",
+        "text": "Bacillus species"
+      },
+      {
+        "id": "D",
+        "text": "Clostridium species"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Actinomyces species",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 65",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_040",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Each of the following statements concerning Clostridium perfringens is correct EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It causes gas gangrene."
+      },
+      {
+        "id": "B",
+        "text": "It produces Saccharolytic & Proteolytic enzymes"
+      },
+      {
+        "id": "C",
+        "text": "It produces an exotoxin that degrades lecithin and causes necrosis and hemolysis."
+      },
+      {
+        "id": "D",
+        "text": "It is a gram-negative rod that does not ferment lactose"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: It is a gram-negative rod that does not ferment lactose",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 66",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_041",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The bacteria that multiply in blocked skin pores, metabolize sebum, and can lead to the development of acne are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pseudomonas aeruginosa"
+      },
+      {
+        "id": "B",
+        "text": "Propionibacterium spp."
+      },
+      {
+        "id": "C",
+        "text": "Serratia marcescens"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "E",
+        "text": "Acne is not caused by bacterial infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Propionibacterium spp.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 67",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_042",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 17-year-old male presents with numerous papules, pustules, and comedones on his face, particularly on the forehead and cheeks. He reports that the acne has been present for several years and has worsened recently. He also mentions that he has oily skin. The primary bacterial species implicated in this condition is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "C",
+        "text": "Cutibacterium acnes (formerly Propionibacterium acnes)"
+      },
+      {
+        "id": "D",
+        "text": "Pseudomonas aeruginosa"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Cutibacterium acnes (formerly Propionibacterium acnes)",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 68",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_043",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "29 years old female is infected by aerobic spore forming, Gram positive large bacillus, arranged in chains, capsulated, and non-motile influenza like symptoms, especially fever, a dry cough and chest discomfort. This rapidly progresses to hemorrhagic mediastinitis, bloody pleural effusions. What's the name of this organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacillus Anthrax"
+      },
+      {
+        "id": "B",
+        "text": "P. Acne"
+      },
+      {
+        "id": "C",
+        "text": "Staph.aurus"
+      },
+      {
+        "id": "D",
+        "text": "Strept pyogens."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Bacillus Anthrax",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 69",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_044",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following organism can produce the characteristic skin lesion called malignant pustule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacillus anthracis"
+      },
+      {
+        "id": "B",
+        "text": "Clostridium welchi"
+      },
+      {
+        "id": "C",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pyogenes"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Bacillus anthracis",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 70",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_045",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Bacillus anthracis is a medically important spore-forming rod that may cause the disease \"anthrax\" in animals and humans. What are the two important virulence factors of the bacteria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capsule and enterotoxins"
+      },
+      {
+        "id": "B",
+        "text": "Exotoxins and enterotoxins"
+      },
+      {
+        "id": "C",
+        "text": "Endotoxins and capsule"
+      },
+      {
+        "id": "D",
+        "text": "Capsule and exotoxins"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Capsule and exotoxins",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 71",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_046",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "All of the following statements about Bacillus anthracis are true, EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Form hemolytic colonies on blood agar"
+      },
+      {
+        "id": "B",
+        "text": "Causes severe infections in animals"
+      },
+      {
+        "id": "C",
+        "text": "A non-motile gram-positive rod"
+      },
+      {
+        "id": "D",
+        "text": "It consists of the capsule"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Form hemolytic colonies on blood agar",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 72",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_047",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 27 y old man has a gun shot in his left thigh. He has recently developed severe pain with swelling of his left thigh. On examination his thigh is swollen and red. Also, painless ulcer with central necrosis covered by a black crust, and marked edema. Gram stained film of deep wound exudate showed Gram positive bacilli. Anaerobic culture on blood agar showed no bacterial growth. Which of the following is virulence factor produced by the organism that is responsible for this manifestation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coagulase"
+      },
+      {
+        "id": "B",
+        "text": "Lethal and edema factor"
+      },
+      {
+        "id": "C",
+        "text": "Capsule"
+      },
+      {
+        "id": "D",
+        "text": "Lecithinase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Lecithinase",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 73",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_048",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "An organism considered as normal commensal of mouth and female genital system in the soil and tends to grow in branching filaments when cultivated under strict anerobic condition. It is Gram positive. It is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actinomyces"
+      },
+      {
+        "id": "B",
+        "text": "Fungi"
+      },
+      {
+        "id": "C",
+        "text": "Nocardia"
+      },
+      {
+        "id": "D",
+        "text": "Corynebacterium"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Actinomyces",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 74",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_049",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "An 18-year-old girl has a rapidly spreading painful erythematous rash with a sinus on her jaw. The sinus is discharging pus, and yellow microcolonies (Sulphur granules). Her jaw is warm and tender. The causative organism is commensal in the mouth and female genital tract. Gram- positive branching filaments were seen in an aspirate from lesion. Culture under anerobic conditions showed colonies which are non-acid fast. The patient described most likely has infection by the following organism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actinmyces israelii"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyognes"
+      },
+      {
+        "id": "C",
+        "text": "Nocardia"
+      },
+      {
+        "id": "D",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "E",
+        "text": "Staph. Aureus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Actinmyces israelii",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 75",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_050",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Clostridium perfringens infections are commonly associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contamination of deep lacerated wounds."
+      },
+      {
+        "id": "B",
+        "text": "Antibiotic treatment."
+      },
+      {
+        "id": "C",
+        "text": "Consumption of water contaminated with sewage."
+      },
+      {
+        "id": "D",
+        "text": "Immunosuppression."
+      },
+      {
+        "id": "E",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Contamination of deep lacerated wounds.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 77",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_051",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following is a characteristic of *Actinomyces species?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obligate aerobe"
+      },
+      {
+        "id": "B",
+        "text": "Weakly acid-fast"
+      },
+      {
+        "id": "C",
+        "text": "Anaerobic or facultative anaerobic"
+      },
+      {
+        "id": "D",
+        "text": "Spore-forming"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Anaerobic or facultative anaerobic",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 78",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_052",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Infections caused by *Actinomyces are often associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trauma to mucosal surfaces"
+      },
+      {
+        "id": "B",
+        "text": "Inhalation of spores"
+      },
+      {
+        "id": "C",
+        "text": "Contaminated food"
+      },
+      {
+        "id": "D",
+        "text": "Insect bites"
+      },
+      {
+        "id": "E",
+        "text": "Sexual intercourse"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Trauma to mucosal surfaces",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 79",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_053",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following is the most appropriate treatment for *Actinomyces infections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antiviral medications"
+      },
+      {
+        "id": "B",
+        "text": "Antifungal medications"
+      },
+      {
+        "id": "C",
+        "text": "Penicillins"
+      },
+      {
+        "id": "D",
+        "text": "Sulfonamides."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Penicillins",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 80",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_054",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 61-year-old man has a rapidly spreading painless subcutaneous mass with multiple sinuses on his leg after a truma and this truma is contaminated by soil. The sinus is discharging pus. His leg is warm and tender. Gram- positive branching filaments were seen in an aspirate from lesion. Culture under aerobic conditions showed colonies which are weakly acid- fast. The patient described most likely has infection by the following organism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actinomyces israelii"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "C",
+        "text": "Nocardia"
+      },
+      {
+        "id": "D",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "E",
+        "text": "Staph. Aureus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Nocardia",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 81",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_055",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which staining technique is commonly used to identify Nocardia spp. In clinical specimens?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gram staining"
+      },
+      {
+        "id": "B",
+        "text": "Acid- fast staining"
+      },
+      {
+        "id": "C",
+        "text": "Giemsa staining"
+      },
+      {
+        "id": "D",
+        "text": "Methylene blue staining"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Acid- fast staining",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 83",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_056",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The ability of Clostridium perfringens to produce gas gangrene is mainly due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Production of exotoxin"
+      },
+      {
+        "id": "B",
+        "text": "Adhesion to intestinal cells by pili"
+      },
+      {
+        "id": "C",
+        "text": "Invasion of mucosal cells"
+      },
+      {
+        "id": "D",
+        "text": "Production of IgA protease."
+      },
+      {
+        "id": "E",
+        "text": "Production of enterotoxin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer: Production of exotoxin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 84",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_057",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following is an environmental source of *Nocardia species?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Human respiratory tract"
+      },
+      {
+        "id": "B",
+        "text": "Soil and water"
+      },
+      {
+        "id": "C",
+        "text": "Animal intestines"
+      },
+      {
+        "id": "D",
+        "text": "Dairy products"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer: Soil and water",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 85",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_058",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Which of the following clinical manifestations is commonly associated with Nocardia infections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gas gangrene"
+      },
+      {
+        "id": "B",
+        "text": "Pulmonary infections and brain abscesses"
+      },
+      {
+        "id": "C",
+        "text": "Food poisoning"
+      },
+      {
+        "id": "D",
+        "text": "Skin boils"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Skin boils",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 86",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_059",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 29-year-old lady has a rapidly spreading painful erythematous rash on her arm. The patient is suffering from pain, cellulitis, and crepitation was detected on it. Gram- positive bacilli, spore forming, Anerobic, and non-motile but capsulated. Sub-Culture of the aspirate on blood agar grew colonies surrounded by clear (β) hemolysis. Primarily, it was cultivated on Robertson cooked meat media. The organism has strong saccrolytic activity and moderate protyolytic activity The patient described most likely has infection by the following organism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staph. Saprophyticus."
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyognes."
+      },
+      {
+        "id": "C",
+        "text": "Clostridium perfringes."
+      },
+      {
+        "id": "D",
+        "text": "Escherichia coli."
+      },
+      {
+        "id": "E",
+        "text": "Staph. Aureus."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Clostridium perfringes.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 88",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_060",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "A 27 y old man has a gun shot in his left thigh. He has recently developed severe pain with swelling of his left thigh. On examination his thigh is swollen and red. Crepitus is noted on palpation, including gas in the tissue. Gram stained film of deep wound exudate showed Gram positive bacilli. Aerobic culture on blood agar showed no bacterial growth. Which of the following is virulence factor produced by the organism that is responsible for this manifestation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coagulase"
+      },
+      {
+        "id": "B",
+        "text": "Enterotoxin"
+      },
+      {
+        "id": "C",
+        "text": "Fibrinolysin"
+      },
+      {
+        "id": "D",
+        "text": "Lecithinase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Lecithinase",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 90",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_061",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "Alpha toxin (lecithinase) is produced by:-",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "C",
+        "text": "diphtheria"
+      },
+      {
+        "id": "D",
+        "text": "Clostridium"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer: Clostridium",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 92",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_ansari_062",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Microbiology (bacteria)",
+    "showInExamPractice": true,
+    "question": "The drug of choice in treatment of Methicillin resistant staph.aureus is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ampicillin"
+      },
+      {
+        "id": "B",
+        "text": "aminoglycosides"
+      },
+      {
+        "id": "C",
+        "text": "Vancomycin."
+      },
+      {
+        "id": "D",
+        "text": "Tetracycline"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer: Vancomycin.",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Microbiology - Dr Ansari - Final Solved Questions.pdf",
+        "question": "page 96",
+        "driveId": "1TzCiyut_VypRCEqvdn6FLVon3qGMxES7"
+      }
+    ],
+    "importance": 1
   }
 ];
 
