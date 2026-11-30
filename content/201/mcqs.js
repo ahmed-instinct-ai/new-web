@@ -15924,6 +15924,20000 @@ window.practiceQuestions = [
     ]
   },
   {
+    "id": "must201_res_res201_anat02_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the features of the ribs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The upper 6 ribs are true rib"
+      },
+      {
+        "id": "B",
+        "text": "The last 2 ribs are called floating ribs"
+      },
+      {
+        "id": "C",
+        "text": "The first rib has a pointed anterior end"
+      },
+      {
+        "id": "D",
+        "text": "The ribs articulate with the bodies of the vertebrae at costovertebral joints"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The first rib has a pointed anterior end",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The intercostal nerve is characterized by the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The first intercostal nerve joins the brachial plexus"
+      },
+      {
+        "id": "B",
+        "text": "Each nerve gives a spinal branch"
+      },
+      {
+        "id": "C",
+        "text": "Each nerve is connected to a parasympathetic ganglion"
+      },
+      {
+        "id": "D",
+        "text": "The second intercostal nerve gives off the intercostobrachial branch"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Each nerve is connected to a parasympathetic ganglion",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding the posterior intercostal artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The first artery arises from the superior intercostal artery"
+      },
+      {
+        "id": "B",
+        "text": "Each artery gives off a spinal branch"
+      },
+      {
+        "id": "C",
+        "text": "It supplies the mammary gland"
+      },
+      {
+        "id": "D",
+        "text": "It extends in the intercostal space as far as the sternum"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It supplies the mammary gland",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The internal thoracic artery has the following features:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises from the subclavian artery"
+      },
+      {
+        "id": "B",
+        "text": "It is related to the tracheobronchial lymph nodes"
+      },
+      {
+        "id": "C",
+        "text": "It descends behind the costal cartilages"
+      },
+      {
+        "id": "D",
+        "text": "It gives off the anterior intercostal arteries"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It is related to the tracheobronchial lymph nodes",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following structures lie in the superior mediastinum:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trachea"
+      },
+      {
+        "id": "B",
+        "text": "Arch of the aorta"
+      },
+      {
+        "id": "C",
+        "text": "Thoracic duct"
+      },
+      {
+        "id": "D",
+        "text": "Ascending aorta"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Ascending aorta",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "2",
+        "question": "5",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The inter vertebral disc:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a secondary cartilaginous joint"
+      },
+      {
+        "id": "B",
+        "text": "It is composed of a peripheral annulus fibrosus and a nucleus pulposus"
+      },
+      {
+        "id": "C",
+        "text": "The discs in the thoracic region are thicker than in the lumbar region"
+      },
+      {
+        "id": "D",
+        "text": "All the discs added together constitute 1/5 of the length of the vertebral column"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The discs in the thoracic region are thicker than in the lumbar region",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "2",
+        "question": "6",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which pair of the following structures is covered with the same epithelial type?",
+    "options": [
+      {
+        "id": "A",
+        "text": "False vocal cords/ Laryngeal surface of epiglottis"
+      },
+      {
+        "id": "B",
+        "text": "Inferior conchae/ Lingual surface of epiglottis"
+      },
+      {
+        "id": "C",
+        "text": "Middle conchae/Vestibule of the nose"
+      },
+      {
+        "id": "D",
+        "text": "Superior conchae/Nasopharynx"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: False vocal cords/ Laryngeal surface of epiglottis",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "2",
+        "question": "7",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 40-years-old woman presented to the emergency room with fracture of the ethmoid bone following a car accident. She complained of headache, nasal bleeding and loss of smell sensation. After regularly using prescribed medications for 13 weeks, her perception of smell started to recover gradually. Which of the following cells are most probably damaged and responsible for loss of smell sensation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Small granule cells"
+      },
+      {
+        "id": "B",
+        "text": "Olfactory neurons"
+      },
+      {
+        "id": "C",
+        "text": "Supporting cells"
+      },
+      {
+        "id": "D",
+        "text": "Basal cells"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Olfactory neurons",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following cells of respiratory epithelium are columnar with numerous apical microvilli and their bases receive afferent nerve endings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Small granule cells"
+      },
+      {
+        "id": "B",
+        "text": "Goblet cells"
+      },
+      {
+        "id": "C",
+        "text": "Brush cells"
+      },
+      {
+        "id": "D",
+        "text": "Basal cells"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Brush cells",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the mechanism of inspiration:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The diaphragm is relaxed and descends down"
+      },
+      {
+        "id": "B",
+        "text": "The diaphragm is contracted and descends down"
+      },
+      {
+        "id": "C",
+        "text": "There is contraction of internal intercostal muscles"
+      },
+      {
+        "id": "D",
+        "text": "There is contraction of abdominal muscles"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The diaphragm is contracted and descends down",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "3",
+        "question": "10",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the mechanism of normal expiration during rest:",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is contraction of abdominal muscle"
+      },
+      {
+        "id": "B",
+        "text": "The diaphragm is contracted and descends down"
+      },
+      {
+        "id": "C",
+        "text": "There is no muscles contraction"
+      },
+      {
+        "id": "D",
+        "text": "There is contraction of internal intercostal muscles"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: There is no muscles contraction",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "3",
+        "question": "11",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Intra alveolar pressure at end of normal inspiration is ....... cmH2O:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero"
+      },
+      {
+        "id": "B",
+        "text": "-1"
+      },
+      {
+        "id": "C",
+        "text": "+1"
+      },
+      {
+        "id": "D",
+        "text": "+3"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Zero",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "3",
+        "question": "12",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Alveolar surfactant acts to increase pulmonary:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Surface tension"
+      },
+      {
+        "id": "B",
+        "text": "Compliance"
+      },
+      {
+        "id": "C",
+        "text": "Airway resistance"
+      },
+      {
+        "id": "D",
+        "text": "Work of breathing"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Compliance",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "3",
+        "question": "13",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning pneumothorax, one is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It means presence of air in the pleural space"
+      },
+      {
+        "id": "B",
+        "text": "The negativity of intrapleural pressure is increased"
+      },
+      {
+        "id": "C",
+        "text": "The heart and mediastinum shift to the same side of pneumothorax"
+      },
+      {
+        "id": "D",
+        "text": "It leads to collapse of chest and expansion of the lung"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: It means presence of air in the pleural space",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "3",
+        "question": "14",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Intra-pleural pressure:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is caused by recoil tendency of the lung"
+      },
+      {
+        "id": "B",
+        "text": "Is less negative during deep inspiration"
+      },
+      {
+        "id": "C",
+        "text": "Is more negative if the elasticity of the lung decreases"
+      },
+      {
+        "id": "D",
+        "text": "Is more negative during forced expiration with closed glottis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Is more negative if the elasticity of the lung decreases",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Dextromethorphan is an:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antihistaminic"
+      },
+      {
+        "id": "B",
+        "text": "Antitussive"
+      },
+      {
+        "id": "C",
+        "text": "Expectorant"
+      },
+      {
+        "id": "D",
+        "text": "Antiallergic"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Antitussive",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following virulence factors is the main determinant of pathogenicity of streptococcus pneumonia:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adhesins"
+      },
+      {
+        "id": "B",
+        "text": "Capsule"
+      },
+      {
+        "id": "C",
+        "text": "Exotoxin"
+      },
+      {
+        "id": "D",
+        "text": "Streptolysin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Capsule",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "4",
+        "question": "17",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A film of throat swab from 7-year-old child with tonsillitis showed Gram positive cocci arranged in chains, and sensitive to bacitracin disc the significant virulence factor of this microorganism is ..........",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endotoxin"
+      },
+      {
+        "id": "B",
+        "text": "Coagulase enzyme"
+      },
+      {
+        "id": "C",
+        "text": "D peptidoglycan in the cell wall"
+      },
+      {
+        "id": "D",
+        "text": "Streptolysin O & S"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Streptolysin O & S",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "4",
+        "question": "18",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_019",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 35 year old man presented to emergency department complaining of cough with blood streaked sputum 10 days ago associated with night fever and sweating. On examination a fever was observed and rales were heard on lung apex. chest X-ray revealed enlarged hailer lymph node. To coniform the clinical diagnosis of the case a rapid laboratory diagnostic test well be .....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Animal pathogenicity test"
+      },
+      {
+        "id": "B",
+        "text": "Lung biopsy and histopathology"
+      },
+      {
+        "id": "C",
+        "text": "Culture on selective ,differential media"
+      },
+      {
+        "id": "D",
+        "text": "Examine a samples for DNA detection"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Examine a samples for DNA detection",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "4",
+        "question": "19",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_020",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is non- suppurative lung disease:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchiectasis"
+      },
+      {
+        "id": "B",
+        "text": "Post-pneumonic abscess"
+      },
+      {
+        "id": "C",
+        "text": "Lobar pneumonia"
+      },
+      {
+        "id": "D",
+        "text": "Septic bronchopneumonia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Lobar pneumonia",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "4",
+        "question": "20",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_021",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a complication of septic bronchopneumonia:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lung abscess"
+      },
+      {
+        "id": "B",
+        "text": "Bronchogenic carcinoma"
+      },
+      {
+        "id": "C",
+        "text": "Obstruction of large bronchi"
+      },
+      {
+        "id": "D",
+        "text": "Amyloidosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Lung abscess",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "4",
+        "question": "21",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat02_022",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "An 11 year old boy complained of attacks of cough, wheezes and difficulty in breathing which were common in spring. During the attack, he was afebrile. The lungs were overinflated. Laboratory findings showed high IgE level. Which of the following histological features are characteristic for this patient's acute condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Focal squamous metaplasia with marked atypia of mucus gland"
+      },
+      {
+        "id": "B",
+        "text": "Dilatation of the bronchi with inflammatory destruction of the walls"
+      },
+      {
+        "id": "C",
+        "text": "Edema and numerous eosinophils, increased mucous glands and spiral-like mucous"
+      },
+      {
+        "id": "D",
+        "text": "Patchy areas of consolidation surrounding the bronchioles with neutrophilic infiltrate in affected alveoli"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Edema and numerous eosinophils, increased mucous glands and spiral-like mucous",
+    "sources": [
+      {
+        "file": "👑 باست عملي _ ونظري RES201 (1) with Answer Sheet.pdf",
+        "page": "5",
+        "question": "22",
+        "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is not considered as true rib:",
+    "options": [
+      {
+        "id": "A",
+        "text": "5th rib"
+      },
+      {
+        "id": "B",
+        "text": "6th rib"
+      },
+      {
+        "id": "C",
+        "text": "7th rib"
+      },
+      {
+        "id": "D",
+        "text": "8th rib"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: 8th rib",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which one is true regard to external intercostal muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arise from upper border of rib above to the upper border of the rib below"
+      },
+      {
+        "id": "B",
+        "text": "Extends from rib angle to costochondral junction"
+      },
+      {
+        "id": "C",
+        "text": "It's fibers directed downwards backwards"
+      },
+      {
+        "id": "D",
+        "text": "It continues as anterior intercostal membrane"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Extends from rib angle to costochondral junction",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Posterior (Internal) intercostal membrane is formed by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "External intercostal muscle"
+      },
+      {
+        "id": "B",
+        "text": "Internal intercostal muscle"
+      },
+      {
+        "id": "C",
+        "text": "Innermost intercostal muscle"
+      },
+      {
+        "id": "D",
+        "text": "Sternocostalis muscle"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Internal intercostal muscle",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following muscles separates Internal thoracic artery from pleura:",
+    "options": [
+      {
+        "id": "A",
+        "text": "External intercostal muscle"
+      },
+      {
+        "id": "B",
+        "text": "Internal intercostal muscle"
+      },
+      {
+        "id": "C",
+        "text": "Innermost intercostal muscle"
+      },
+      {
+        "id": "D",
+        "text": "Sternocostalis muscle"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Sternocostalis muscle",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following nerves considered as Atypical nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "2nd intercostal nerve"
+      },
+      {
+        "id": "B",
+        "text": "3rd intercostal nerve"
+      },
+      {
+        "id": "C",
+        "text": "5th intercostal nerve"
+      },
+      {
+        "id": "D",
+        "text": "6th intercostal nerve"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: 2nd intercostal nerve",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the following is correctly applied to the intercostal nerves except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nerves from 7th to 11th supply chest wall as well as abdominal wall"
+      },
+      {
+        "id": "B",
+        "text": "12 thoracic nerve supply abdominal wall only"
+      },
+      {
+        "id": "C",
+        "text": "In the costal Groove the intercostal nerve separated from pleural by Internal intercostal muscle"
+      },
+      {
+        "id": "D",
+        "text": "They Ends as anterior cutaneous nerve of chest"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: In the costal Groove the intercostal nerve separated from pleural by Internal intercostal muscle",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Intercostobrachial nerve is the lateral cutaneous branch of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st intercostal nerve"
+      },
+      {
+        "id": "B",
+        "text": "2nd intercostal nerve"
+      },
+      {
+        "id": "C",
+        "text": "3rd intercostal nerve"
+      },
+      {
+        "id": "D",
+        "text": "4th intercostal nerve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: 2nd intercostal nerve",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In the Subcostal Groove the order of neuromuscular band from above downwards is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vein - artery - nerve"
+      },
+      {
+        "id": "B",
+        "text": "Nerve - vein - artery"
+      },
+      {
+        "id": "C",
+        "text": "Artery - vein - nerve"
+      },
+      {
+        "id": "D",
+        "text": "Nerve - artery - vein"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Vein - artery - nerve",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "8",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the Posterior intercostal arteries all are true except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are single artery at each intercostal space"
+      },
+      {
+        "id": "B",
+        "text": "They anastomose with anterior intercostal arteries"
+      },
+      {
+        "id": "C",
+        "text": "They all arise from descending aorta"
+      },
+      {
+        "id": "D",
+        "text": "They run between intercostal veins and intercostal nerves"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: They all arise from descending aorta",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following correctly applied to the intercostal arteries:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anterior intercostal arteries are 2 arteries in each anterior intercostal space"
+      },
+      {
+        "id": "B",
+        "text": "Anterior intercostal arteries gives collateral branches"
+      },
+      {
+        "id": "C",
+        "text": "In the costal Groove it lies below the nerve and above the vein"
+      },
+      {
+        "id": "D",
+        "text": "Near the sternum it is separated from the pleural by Innermost intercostal muscle"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Anterior intercostal arteries are 2 arteries in each anterior intercostal space",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "At the 8th intercostal space posterior intercostal artery arise from..........while anterior intercostal artery arise from..........",
+    "options": [
+      {
+        "id": "A",
+        "text": "Descending aorta - Internal thoracic artery"
+      },
+      {
+        "id": "B",
+        "text": "Descending aorta - Musculophrenic artery"
+      },
+      {
+        "id": "C",
+        "text": "Superior intercostal artery - Internal thoracic artery"
+      },
+      {
+        "id": "D",
+        "text": "Superior intercostal artery - Musculophrenic artery"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Descending aorta - Musculophrenic artery",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "At the 2nd intercostal space posterior intercostal artery arise from............while anterior intercostal artery arise from..........",
+    "options": [
+      {
+        "id": "A",
+        "text": "Descending aorta - Internal thoracic artery"
+      },
+      {
+        "id": "B",
+        "text": "Descending aorta - Musculophrenic artery"
+      },
+      {
+        "id": "C",
+        "text": "Superior intercostal artery - Internal thoracic artery"
+      },
+      {
+        "id": "D",
+        "text": "Superior intercostal artery - Musculophrenic artery"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Superior intercostal artery - Internal thoracic artery",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "At 3rd intercostal space posterior intercostal artery arise from..........while anterior intercostal artery arise from..........",
+    "options": [
+      {
+        "id": "A",
+        "text": "Descending aorta - Internal thoracic artery"
+      },
+      {
+        "id": "B",
+        "text": "Descending aorta - Musculophrenic artery"
+      },
+      {
+        "id": "C",
+        "text": "Superior intercostal artery - Internal thoracic artery"
+      },
+      {
+        "id": "D",
+        "text": "Superior intercostal artery - Musculophrenic artery"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Descending aorta - Internal thoracic artery",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Internal thoracic artery terminates at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "6th costal cartilage"
+      },
+      {
+        "id": "B",
+        "text": "6th intercostal space"
+      },
+      {
+        "id": "C",
+        "text": "7th intercostal space"
+      },
+      {
+        "id": "D",
+        "text": "7th costal cartilage"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: 6th intercostal space",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding Internal thoracic artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arise from 3rd part of subclavian artery"
+      },
+      {
+        "id": "B",
+        "text": "It gives off one artery at each anterior intercostal space"
+      },
+      {
+        "id": "C",
+        "text": "It terminates as pericardiophrenic and superior epigastric artery"
+      },
+      {
+        "id": "D",
+        "text": "Doesn't give any Branches at the 7th intercostal space"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It terminates as pericardiophrenic and superior epigastric artery",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "15",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is not a branch from the Internal thoracic artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pericardiophrenic"
+      },
+      {
+        "id": "B",
+        "text": "Superior epigastric"
+      },
+      {
+        "id": "C",
+        "text": "Musculophrenic"
+      },
+      {
+        "id": "D",
+        "text": "Superior intercostal artery"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Superior intercostal artery",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In chest wall:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The neurovascular bundle lies between external and internal intercostal muscle"
+      },
+      {
+        "id": "B",
+        "text": "The intercostal artery is more Superficial than the vein"
+      },
+      {
+        "id": "C",
+        "text": "The intercostal artery lies between the intercostal nerve and vein"
+      },
+      {
+        "id": "D",
+        "text": "Each intercostal space contains pair of Posterior intercostal arteries"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The intercostal artery lies between the intercostal nerve and vein",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "17",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_022",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following correctly applied to the superior mediastinum:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It's superior border is a horizontal line between T1 and upper part of manubrium"
+      },
+      {
+        "id": "B",
+        "text": "Doesn't Contain any of the major vessels of the heart"
+      },
+      {
+        "id": "C",
+        "text": "It Contains right and left brachiocephalic vein"
+      },
+      {
+        "id": "D",
+        "text": "It Contains azygos vein"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It Contains right and left brachiocephalic vein",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "22",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_023",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is the Superior boundary of the Superior mediastinum:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Horizontal line between upper part of manubrium and T1"
+      },
+      {
+        "id": "B",
+        "text": "Oblique line between upper part of manubrium and T1"
+      },
+      {
+        "id": "C",
+        "text": "Horizontal line between sternal angle and T4"
+      },
+      {
+        "id": "D",
+        "text": "Oblique line between sternal angle and T4"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Oblique line between upper part of manubrium and T1",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "23",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_024",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is the Inferior boundary of the Superior mediastinum:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Horizontal line between upper part of manubrium and T1"
+      },
+      {
+        "id": "B",
+        "text": "Oblique line between upper part of manubrium and T1"
+      },
+      {
+        "id": "C",
+        "text": "Horizontal line between sternal angle and T4"
+      },
+      {
+        "id": "D",
+        "text": "Oblique line between sternal angle and T4"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Horizontal line between sternal angle and T4",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_025",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The most anterior structure in the superior mediastinum is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arch of aorta"
+      },
+      {
+        "id": "B",
+        "text": "Trachea"
+      },
+      {
+        "id": "C",
+        "text": "Esophagus"
+      },
+      {
+        "id": "D",
+        "text": "Right brachiocephalic vein"
+      },
+      {
+        "id": "E",
+        "text": "Thymus gland"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Thymus gland",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "25",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_026",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following structures not a content of the Superior mediastinum:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upper half of SVC"
+      },
+      {
+        "id": "B",
+        "text": "Left brachiocephalic vein"
+      },
+      {
+        "id": "C",
+        "text": "Left superior intercostal vein"
+      },
+      {
+        "id": "D",
+        "text": "Left Pulmonary veins"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Left Pulmonary veins",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "26",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_027",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "While preforming thymectomy to remove malignant tumor of thymus gland which of the following nerves is least likely to be injured:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Right vagus nerve"
+      },
+      {
+        "id": "B",
+        "text": "Left vagus nerve"
+      },
+      {
+        "id": "C",
+        "text": "Left recurrent laryngeal nerve"
+      },
+      {
+        "id": "D",
+        "text": "Right recurrent laryngeal nerve"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Right recurrent laryngeal nerve",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "27",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_029",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is true regarding the azygos vein:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arise from the union between Right Ascending lumbar vein and right Subcostal vein"
+      },
+      {
+        "id": "B",
+        "text": "May be arise from IVC"
+      },
+      {
+        "id": "C",
+        "text": "one of the contents of the deeper structure of the Superior mediastinum"
+      },
+      {
+        "id": "D",
+        "text": "Ends at Right brachiocephalic vein"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: May be arise from IVC",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "29",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_030",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following are tributaries of azygos vein except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superior Left intercostal vein"
+      },
+      {
+        "id": "B",
+        "text": "Right Superior intercostal vein"
+      },
+      {
+        "id": "C",
+        "text": "Hemiazygos vein"
+      },
+      {
+        "id": "D",
+        "text": "Right subcostal vein"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Superior Left intercostal vein",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "30",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat03_031",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The azygos passes thought Diaphragm at the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aortic opening"
+      },
+      {
+        "id": "B",
+        "text": "Esophageal opening"
+      },
+      {
+        "id": "C",
+        "text": "IVC opening"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Aortic opening",
+    "sources": [
+      {
+        "file": "👑 - 01 - Anatomy - Thoracic Wall and Intercostal Spaces - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "31",
+        "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "in first inter costal space, which is the correct order of the vessels",
+    "options": [
+      {
+        "id": "A",
+        "text": "NAV (nerve - Artery - Vein)"
+      },
+      {
+        "id": "B",
+        "text": "VAN (Vein - Artery - Nerve)"
+      },
+      {
+        "id": "C",
+        "text": "NVA (nerve - vein - artery)"
+      },
+      {
+        "id": "D",
+        "text": "AV (only artery and vein)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: NAV (nerve - Artery - Vein)",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "1",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which is odd",
+    "options": [
+      {
+        "id": "A",
+        "text": "3rd inter costal nerve"
+      },
+      {
+        "id": "B",
+        "text": "9th intercostal nerve"
+      },
+      {
+        "id": "C",
+        "text": "6th intercostal nerve"
+      },
+      {
+        "id": "D",
+        "text": "5th intercostal nerve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: 9th intercostal nerve",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "2",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "all the following is correct about Anterior inter costal artery EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "it comes from Subclavian artery"
+      },
+      {
+        "id": "B",
+        "text": "each inter costal space have one inter costal artery"
+      },
+      {
+        "id": "C",
+        "text": "Anterior inter costal artery divided into two branches in 5th intercostal space"
+      },
+      {
+        "id": "D",
+        "text": "B and C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: B and C",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "3",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "inspiratory muscle",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subcostal"
+      },
+      {
+        "id": "B",
+        "text": "pictorials major"
+      },
+      {
+        "id": "C",
+        "text": "External intercostal muscle"
+      },
+      {
+        "id": "D",
+        "text": "deep internal intercostal muscle"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: External intercostal muscle",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "4",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "supply skin intercostal space",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recurrent laryngeal nerve"
+      },
+      {
+        "id": "B",
+        "text": "Intercostal nerve"
+      },
+      {
+        "id": "C",
+        "text": "Vagus Nerve"
+      },
+      {
+        "id": "D",
+        "text": "Anterior Rami of C3 - C5 spinal nerve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Intercostal nerve",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "5",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "which is incorrect about posterior inter costal artery",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st and 2nd posterior inter costal arteries originate from superior inter costal artery"
+      },
+      {
+        "id": "B",
+        "text": "Superior intercostal artery originate from Costo cervical trunk"
+      },
+      {
+        "id": "C",
+        "text": "Sub costal arteries sharing with inter costal arteries to supply intercostal muscles"
+      },
+      {
+        "id": "D",
+        "text": "from 3rd to 11th posterior intercostal arteries directly arise from descending thoracic aorta"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: from 3rd to 11th posterior intercostal arteries directly arise from descending thoracic aorta",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "6",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "right intercostal veins (2, 3, 4)",
+    "options": [
+      {
+        "id": "A",
+        "text": "join to gather and form right superior inter costal vein"
+      },
+      {
+        "id": "B",
+        "text": "drains into left brachiocephalic vein"
+      },
+      {
+        "id": "C",
+        "text": "drains into accessory hemiazygos vein"
+      },
+      {
+        "id": "D",
+        "text": "Non"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: join to gather and form right superior inter costal vein",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "7",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "in right side, from 5th to 11th intercostal vein its drain into",
+    "options": [
+      {
+        "id": "A",
+        "text": "hemiazygos"
+      },
+      {
+        "id": "B",
+        "text": "Azygos"
+      },
+      {
+        "id": "C",
+        "text": "superior vena cava"
+      },
+      {
+        "id": "D",
+        "text": "accessory hemiazygos"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Azygos",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "8",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "left lumber azygos vein contain with",
+    "options": [
+      {
+        "id": "A",
+        "text": "left subcostal vein"
+      },
+      {
+        "id": "B",
+        "text": "right renal vein"
+      },
+      {
+        "id": "C",
+        "text": "Left renal vein"
+      },
+      {
+        "id": "D",
+        "text": "azygos vein"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Left renal vein",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "9",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "external intercostal muscles attachment with",
+    "options": [
+      {
+        "id": "A",
+        "text": "posterior intercostal membrane"
+      },
+      {
+        "id": "B",
+        "text": "middle intercostal membrane"
+      },
+      {
+        "id": "C",
+        "text": "posterior intercostal membrane"
+      },
+      {
+        "id": "D",
+        "text": "all"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: posterior intercostal membrane",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "10",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "which of the following is floating ribs",
+    "options": [
+      {
+        "id": "A",
+        "text": "11, 12"
+      },
+      {
+        "id": "B",
+        "text": "8, 9, 10"
+      },
+      {
+        "id": "C",
+        "text": "lower 5"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: 11, 12",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "11",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "from 6th to 10th ribs, the anterior intercostal artery originate form",
+    "options": [
+      {
+        "id": "A",
+        "text": "musculophrenic artery"
+      },
+      {
+        "id": "B",
+        "text": "internal thoracic artery"
+      },
+      {
+        "id": "C",
+        "text": "subcostal artery"
+      },
+      {
+        "id": "D",
+        "text": "superior epigastric artery"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: musculophrenic artery",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "12",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "origin of internal thoracic artery",
+    "options": [
+      {
+        "id": "A",
+        "text": "2nd part of subclavian artery"
+      },
+      {
+        "id": "B",
+        "text": "1st part of subclavian artery"
+      },
+      {
+        "id": "C",
+        "text": "subcostal artery"
+      },
+      {
+        "id": "D",
+        "text": "1st posterior intercostal artery"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: 1st part of subclavian artery",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "13",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In relation to the rib, the corresponding intercostal nerve lies",
+    "options": [
+      {
+        "id": "A",
+        "text": "deep to its superior border"
+      },
+      {
+        "id": "B",
+        "text": "superficial to its superior border"
+      },
+      {
+        "id": "C",
+        "text": "deep to its inferior border"
+      },
+      {
+        "id": "D",
+        "text": "superficial to its inferior border"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: deep to its inferior border",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "14",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The head of the sixth rib articulates with",
+    "options": [
+      {
+        "id": "A",
+        "text": "The inferior articular facet of T5 and superior articular facet of T6"
+      },
+      {
+        "id": "B",
+        "text": "The inferior articular demifacet of T5 and superior articular facet of T6"
+      },
+      {
+        "id": "C",
+        "text": "The inferior articular demifacet of T5 and the superior articular demifacet of T6"
+      },
+      {
+        "id": "D",
+        "text": "The superior and inferior demifacets of T6"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The inferior articular demifacet of T5 and the superior articular demifacet of T6",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "15",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following structures accompany the oesophagus through the diaphragm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The phrenic nerves"
+      },
+      {
+        "id": "B",
+        "text": "The splanchnic nerves"
+      },
+      {
+        "id": "C",
+        "text": "The sympathetic trunks"
+      },
+      {
+        "id": "D",
+        "text": "The vagus nerves"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: The vagus nerves",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "16",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "the cavity of superior mediastinum formed by",
+    "options": [
+      {
+        "id": "A",
+        "text": "from T1 to upper border of T4"
+      },
+      {
+        "id": "B",
+        "text": "from T2 to T4"
+      },
+      {
+        "id": "C",
+        "text": "from T1 to lower border of T4"
+      },
+      {
+        "id": "D",
+        "text": "from T1 to T3"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: from T1 to lower border of T4",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "17",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "regarding the superior mediastinum, which is odd",
+    "options": [
+      {
+        "id": "A",
+        "text": "thymus"
+      },
+      {
+        "id": "B",
+        "text": "pericardium"
+      },
+      {
+        "id": "C",
+        "text": "esophagus"
+      },
+      {
+        "id": "D",
+        "text": "trachea"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: pericardium",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "18",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_019",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "all the following is arteries found in superior mediastinum EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "little part of arch of aorta"
+      },
+      {
+        "id": "B",
+        "text": "brachiocephalic trunk"
+      },
+      {
+        "id": "C",
+        "text": "pulmonary trunk"
+      },
+      {
+        "id": "D",
+        "text": "left common carotid artery"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: pulmonary trunk",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "19",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_021",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is at the level of T4:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bifurcation of the larynx"
+      },
+      {
+        "id": "B",
+        "text": "Bifurcation of the aorta"
+      },
+      {
+        "id": "C",
+        "text": "Bifurcation of pulmonary trunk"
+      },
+      {
+        "id": "D",
+        "text": "1st costal cartilage"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Bifurcation of pulmonary trunk",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "21",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_022",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which one of the following structures is present in the superior mediastinum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ascending aorta"
+      },
+      {
+        "id": "B",
+        "text": "Arch of aorta"
+      },
+      {
+        "id": "C",
+        "text": "Descending aorta"
+      },
+      {
+        "id": "D",
+        "text": "Pulmonary trunk"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Arch of aorta",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "22",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_023",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "which of the following is lateral border of Mediastinum",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lungs & pleurae"
+      },
+      {
+        "id": "B",
+        "text": "12 Thoracic vertebrae"
+      },
+      {
+        "id": "C",
+        "text": "Sternum"
+      },
+      {
+        "id": "D",
+        "text": "Diaphragm"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Lungs & pleurae",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "23",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_024",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "regarding nerves in superior mediastinum, which is correct",
+    "options": [
+      {
+        "id": "A",
+        "text": "The phrenic nerve lies on the lateral position"
+      },
+      {
+        "id": "B",
+        "text": "The vagus nerve lies on the lateral position"
+      },
+      {
+        "id": "C",
+        "text": "right & left vagus nerve only"
+      },
+      {
+        "id": "D",
+        "text": "right & left phrenic nerve only"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: The phrenic nerve lies on the lateral position",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "24",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_anat04_025",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "how many veins in Superior mediastinum",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: 3",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Anatomy - RES - MCQs.pdf",
+        "page": "None",
+        "question": "25",
+        "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo01_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory Epithelium",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is the commonest cells of the respiratory epithelium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basal cells."
+      },
+      {
+        "id": "B",
+        "text": "Goblet cells."
+      },
+      {
+        "id": "C",
+        "text": "The ciliated cells."
+      },
+      {
+        "id": "D",
+        "text": "Brush cells."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The ciliated cells.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Histology - Respiratory Epithelium - MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo01_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory Epithelium",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following cells secrets surfactant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pneumocytes type II."
+      },
+      {
+        "id": "B",
+        "text": "Pneumocytes type I."
+      },
+      {
+        "id": "C",
+        "text": "Brush cells."
+      },
+      {
+        "id": "D",
+        "text": "Alveolar macrophages."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Pneumocytes type II.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Histology - Respiratory Epithelium - MCQs.pdf",
+        "page": "4",
+        "question": "4",
+        "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo01_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory Epithelium",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following parts is a conductive airway?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alveolar duct."
+      },
+      {
+        "id": "B",
+        "text": "Terminal bronchiole."
+      },
+      {
+        "id": "C",
+        "text": "Alveolar sac."
+      },
+      {
+        "id": "D",
+        "text": "Respiratory bronchiole."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Terminal bronchiole.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Histology - Respiratory Epithelium - MCQs.pdf",
+        "page": "5",
+        "question": "5",
+        "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo01_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory Epithelium",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which part of the following is lined by olfactory epithelium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mucosa of superior conchae."
+      },
+      {
+        "id": "B",
+        "text": "Mucosa of middle conchae."
+      },
+      {
+        "id": "C",
+        "text": "Mucosa of inferior conchae."
+      },
+      {
+        "id": "D",
+        "text": "Mucosa of nasal vestibule."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Mucosa of superior conchae.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Histology - Respiratory Epithelium - MCQs.pdf",
+        "page": "9",
+        "question": "9",
+        "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo01_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory Epithelium",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following represents the epithelial lining of the vestibule of the nasal cavity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pseudostratified columnar ciliated epithelium."
+      },
+      {
+        "id": "B",
+        "text": "Non-Keratinised stratified squamous epithelium."
+      },
+      {
+        "id": "C",
+        "text": "Keratinised stratified squamous epithelium."
+      },
+      {
+        "id": "D",
+        "text": "Pseudostratified columnar ciliated epithelium with goblet cells."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Keratinised stratified squamous epithelium.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Histology - Respiratory Epithelium - MCQs.pdf",
+        "page": "10",
+        "question": "10",
+        "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo01_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory Epithelium",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the type of epiglottis cartilage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contains no cartilage."
+      },
+      {
+        "id": "B",
+        "text": "White fibrocartilage."
+      },
+      {
+        "id": "C",
+        "text": "Elastic cartilage."
+      },
+      {
+        "id": "D",
+        "text": "Hyaline cartilage."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Elastic cartilage.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Histology - Respiratory Epithelium - MCQs.pdf",
+        "page": "11",
+        "question": "11",
+        "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo01_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory Epithelium",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which structure of the following is covered by non-keratinized stratified squamous epithelium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The laryngeal surface of epiglottis."
+      },
+      {
+        "id": "B",
+        "text": "The mucosa of trachea."
+      },
+      {
+        "id": "C",
+        "text": "The true vocal cords."
+      },
+      {
+        "id": "D",
+        "text": "The false vocal cords."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The true vocal cords.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Histology - Respiratory Epithelium - MCQs.pdf",
+        "page": "13",
+        "question": "13",
+        "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo01_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory Epithelium",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the nature of Bowmans gland secretion of the nasal lamina propria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mucous."
+      },
+      {
+        "id": "B",
+        "text": "Sebaceous."
+      },
+      {
+        "id": "C",
+        "text": "Cellular."
+      },
+      {
+        "id": "D",
+        "text": "Serous."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Serous.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Histology - Respiratory Epithelium - MCQs.pdf",
+        "page": "15",
+        "question": "15",
+        "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which component of the inter-alveolar septa is destroyed by emphysema?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reticular fibers"
+      },
+      {
+        "id": "B",
+        "text": "Collagen fibers"
+      },
+      {
+        "id": "C",
+        "text": "Elastic fibers"
+      },
+      {
+        "id": "D",
+        "text": "Capillary bed"
+      },
+      {
+        "id": "E",
+        "text": "Phagocytic cells"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Elastic fibers",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The olfactory mucosa differs from respiratory mucosa in having:",
+    "options": [
+      {
+        "id": "A",
+        "text": "True cilia"
+      },
+      {
+        "id": "B",
+        "text": "Goblet cells within the lining epithelium"
+      },
+      {
+        "id": "C",
+        "text": "Pigmented mucosa"
+      },
+      {
+        "id": "D",
+        "text": "Thinner lining epithelium"
+      },
+      {
+        "id": "E",
+        "text": "Thicker basement membrane beneath the lining epithelium"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pigmented mucosa",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "BALT are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lymphatic nodules found in the bronchi"
+      },
+      {
+        "id": "B",
+        "text": "Small granule cells in respiratory epithelium"
+      },
+      {
+        "id": "C",
+        "text": "mucoserous glands found in the bronchioles"
+      },
+      {
+        "id": "D",
+        "text": "Alveolar macrophages"
+      },
+      {
+        "id": "E",
+        "text": "Congested blood vessels"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Lymphatic nodules found in the bronchi",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Smokers suffer from disturbed ratio between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Small granule cells & ciliated columnar cells"
+      },
+      {
+        "id": "B",
+        "text": "Goblet cells & brush cells"
+      },
+      {
+        "id": "C",
+        "text": "Ciliated cells & goblet cells"
+      },
+      {
+        "id": "D",
+        "text": "Goblet cells & small granule cells"
+      },
+      {
+        "id": "E",
+        "text": "Olfactory cells & supporting cells"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Ciliated cells & goblet cells",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Sympathomimetic drugs would be effective in relieving bronchial asthma as they:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease secretion of mucoserous glands"
+      },
+      {
+        "id": "B",
+        "text": "Stimulate ciliary beating activity"
+      },
+      {
+        "id": "C",
+        "text": "Relax the smooth muscles of the bronchioles"
+      },
+      {
+        "id": "D",
+        "text": "Increase the diameter of the bronchi"
+      },
+      {
+        "id": "E",
+        "text": "Stimulate activity of Clara cells"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Relax the smooth muscles of the bronchioles",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Inflammation of the nasal sinuses which may persist for long time is probably the result of defect in the function of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cilia"
+      },
+      {
+        "id": "B",
+        "text": "Smooth muscle contraction"
+      },
+      {
+        "id": "C",
+        "text": "Glandular secretion"
+      },
+      {
+        "id": "D",
+        "text": "Skeletal muscle contraction"
+      },
+      {
+        "id": "E",
+        "text": "Nerve supply"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Cilia",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Neuroendocrine cells lining the respiratory epithelium:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Act as sensory receptors"
+      },
+      {
+        "id": "B",
+        "text": "Have numerous apical mitochondria"
+      },
+      {
+        "id": "C",
+        "text": "Have basal afferent nerve endings"
+      },
+      {
+        "id": "D",
+        "text": "Regulate glandular secretion"
+      },
+      {
+        "id": "E",
+        "text": "Act as stem cells for other cells"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Regulate glandular secretion",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The structural component which is not found in the bronchiole:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Goblet cells"
+      },
+      {
+        "id": "B",
+        "text": "Smooth muscle"
+      },
+      {
+        "id": "C",
+        "text": "Cilia"
+      },
+      {
+        "id": "D",
+        "text": "Clara cells"
+      },
+      {
+        "id": "E",
+        "text": "Elastic fibers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Goblet cells",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Elastic cartilage provides structural support for the following respiratory airways:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trachea"
+      },
+      {
+        "id": "B",
+        "text": "Bronchi"
+      },
+      {
+        "id": "C",
+        "text": "Bronchioles"
+      },
+      {
+        "id": "D",
+        "text": "Larynx"
+      },
+      {
+        "id": "E",
+        "text": "Nasal cavity"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Larynx",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is made of elastic cartilage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thyroid cartilage"
+      },
+      {
+        "id": "B",
+        "text": "C-shaped cartilage in trachea"
+      },
+      {
+        "id": "C",
+        "text": "Cuneiform cartilage"
+      },
+      {
+        "id": "D",
+        "text": "Cricoid cartilage"
+      },
+      {
+        "id": "E",
+        "text": "Cartilage plates in bronchi"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Cuneiform cartilage",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The first part of the respiratory tract which does NOT contain cilia is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Terminal bronchiole"
+      },
+      {
+        "id": "B",
+        "text": "Respiratory bronchiole"
+      },
+      {
+        "id": "C",
+        "text": "Trachea"
+      },
+      {
+        "id": "D",
+        "text": "Alveolar duct"
+      },
+      {
+        "id": "E",
+        "text": "Bronchi"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Alveolar duct",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The part of the airway which is located at the transition between the conducting and respiratory portions is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchioles"
+      },
+      {
+        "id": "B",
+        "text": "Secondary bronchi"
+      },
+      {
+        "id": "C",
+        "text": "Terminal bronchioles"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory bronchioles"
+      },
+      {
+        "id": "E",
+        "text": "Primary bronchi"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Respiratory bronchioles",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The inferior nasal concha is covered with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pseudostratified columnar ciliated epithelium with goblet cells"
+      },
+      {
+        "id": "B",
+        "text": "Pseudostratified columnar ciliated epithelium"
+      },
+      {
+        "id": "C",
+        "text": "Stratified squamous epithelium keratinized"
+      },
+      {
+        "id": "D",
+        "text": "Columnar ciliated epithelium with goblet cells"
+      },
+      {
+        "id": "E",
+        "text": "Stratified squamous epithelium non-keratinized"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Pseudostratified columnar ciliated epithelium with goblet cells",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Primary bronchi are characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Highly folded mucosa"
+      },
+      {
+        "id": "B",
+        "text": "Absent submucosa"
+      },
+      {
+        "id": "C",
+        "text": "C-shaped cartilage"
+      },
+      {
+        "id": "D",
+        "text": "Spirally arranged smooth muscles encircling the lumen"
+      },
+      {
+        "id": "E",
+        "text": "No elastic membrane between mucosa and submucosa"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: C-shaped cartilage",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the first portion of the respiratory tree where gas exchange can occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alveolar duct"
+      },
+      {
+        "id": "B",
+        "text": "Alveoli"
+      },
+      {
+        "id": "C",
+        "text": "Alveolar sac"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory bronchiole"
+      },
+      {
+        "id": "E",
+        "text": "Terminal bronchiole"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Respiratory bronchiole",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "2",
+        "question": "15",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Respiratory distress syndrome is caused by deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Goblet cells"
+      },
+      {
+        "id": "B",
+        "text": "Pulmonary surfactant"
+      },
+      {
+        "id": "C",
+        "text": "Elastic fibers"
+      },
+      {
+        "id": "D",
+        "text": "Mucoserous glands"
+      },
+      {
+        "id": "E",
+        "text": "Cilia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Pulmonary surfactant",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The main etiological factor in nasal epistaxis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease caliber of blood vessels"
+      },
+      {
+        "id": "B",
+        "text": "Damage of olfactory fibers"
+      },
+      {
+        "id": "C",
+        "text": "Injury to the nasal blood vessels"
+      },
+      {
+        "id": "D",
+        "text": "Decrease arterial pressure in the nasal septum"
+      },
+      {
+        "id": "E",
+        "text": "Deficiency of cytochrome P-450 enzymes in sER"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Injury to the nasal blood vessels",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "3",
+        "question": "17",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Pulmonary surfactant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Produced by type II pneumocytes"
+      },
+      {
+        "id": "B",
+        "text": "Produced by alveolar macrophages"
+      },
+      {
+        "id": "C",
+        "text": "Increases surface tension of alveolar epithelium"
+      },
+      {
+        "id": "D",
+        "text": "A component of the basement membrane of alveolar epithelium"
+      },
+      {
+        "id": "E",
+        "text": "Produced by type I pneumocytes"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Produced by type II pneumocytes",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "3",
+        "question": "18",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_019",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bowman's glands are present in the lamina propria of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Larynx"
+      },
+      {
+        "id": "B",
+        "text": "Trachea"
+      },
+      {
+        "id": "C",
+        "text": "Bronchi"
+      },
+      {
+        "id": "D",
+        "text": "Olfactory mucosa"
+      },
+      {
+        "id": "E",
+        "text": "Nasal cavity"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Olfactory mucosa",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "3",
+        "question": "19",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_020",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Clara cells are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dome shaped ciliated cells"
+      },
+      {
+        "id": "B",
+        "text": "Present within the epithelium of intrapulmonary bronchi"
+      },
+      {
+        "id": "C",
+        "text": "Act as stem cells for type I pneumocytes"
+      },
+      {
+        "id": "D",
+        "text": "Their cytoplasm contains apical sER & basal rER"
+      },
+      {
+        "id": "E",
+        "text": "Considered one of the neuroendocrine cells"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Their cytoplasm contains apical sER & basal rER",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "3",
+        "question": "20",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_021",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which one of the following is NOT part of the blood gas barrier:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytoplasm of type I pneumocyte"
+      },
+      {
+        "id": "B",
+        "text": "Cytoplasm of type II pneumocyte"
+      },
+      {
+        "id": "C",
+        "text": "Basal lamina of endothelial cells"
+      },
+      {
+        "id": "D",
+        "text": "Endothelium of continuous capillaries"
+      },
+      {
+        "id": "E",
+        "text": "The film of pulmonary surfactant on the alveolar surface"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Cytoplasm of type II pneumocyte",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "3",
+        "question": "21",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_022",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which one of the following statements concerning respiratory bronchioles is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No gas exchange occurs in their walls"
+      },
+      {
+        "id": "B",
+        "text": "Their walls contain a thin layer of smooth muscles"
+      },
+      {
+        "id": "C",
+        "text": "They contain goblet cells in their lining epithelium"
+      },
+      {
+        "id": "D",
+        "text": "They do not have alveoli in their walls"
+      },
+      {
+        "id": "E",
+        "text": "They are lined by simple columnar ciliated epithelium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Their walls contain a thin layer of smooth muscles",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "3",
+        "question": "22",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_023",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Fetal lung is characterized by the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its alveoli are separated by thin C.T. septa"
+      },
+      {
+        "id": "B",
+        "text": "Its alveoli are lined by simple squamous epithelium"
+      },
+      {
+        "id": "C",
+        "text": "It has no cartilage plates around bronchi"
+      },
+      {
+        "id": "D",
+        "text": "Its pulmonary vessels are full of blood"
+      },
+      {
+        "id": "E",
+        "text": "The whole lung floats on water"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Its pulmonary vessels are full of blood",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "3",
+        "question": "23",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_024",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A histological feature of the bronchiole is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has cartilage plates in its wall"
+      },
+      {
+        "id": "B",
+        "text": "Its lining epithelium contains goblet cells"
+      },
+      {
+        "id": "C",
+        "text": "It has well developed circular smooth muscles"
+      },
+      {
+        "id": "D",
+        "text": "It has mucoserous glands in its wall"
+      },
+      {
+        "id": "E",
+        "text": "It is lined with pseudostratified columnar ciliated epithelium"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It has well developed circular smooth muscles",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_025",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Alveolar sacs are characterized by the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are expanded irregular spaces at the distal ends of terminal bronchiole"
+      },
+      {
+        "id": "B",
+        "text": "Lined by simple cubical epithelium"
+      },
+      {
+        "id": "C",
+        "text": "They have smooth muscles in their walls"
+      },
+      {
+        "id": "D",
+        "text": "Formed of group of alveoli with common central space"
+      },
+      {
+        "id": "E",
+        "text": "Found at the distal ends of respiratory bronchiole"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Formed of group of alveoli with common central space",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "4",
+        "question": "25",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_026",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Interalveolar septa:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are delicate partitions separating alveoli"
+      },
+      {
+        "id": "B",
+        "text": "Contain smooth muscle fibers"
+      },
+      {
+        "id": "C",
+        "text": "Supported by cartilage plates"
+      },
+      {
+        "id": "D",
+        "text": "Have no blood capillaries"
+      },
+      {
+        "id": "E",
+        "text": "Contain Clara cells & CT cells"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Are delicate partitions separating alveoli",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "4",
+        "question": "26",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_027",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Olfactory cells are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regenerative for all three cell types"
+      },
+      {
+        "id": "B",
+        "text": "Provided with microvilli submerged in a fluid layer"
+      },
+      {
+        "id": "C",
+        "text": "Bipolar nerve cells."
+      },
+      {
+        "id": "D",
+        "text": "Pyramidal in shape."
+      },
+      {
+        "id": "E",
+        "text": "Their cytoplasm contains yellow pigments"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Bipolar nerve cells.",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "4",
+        "question": "27",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_028",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Paranasal sinuses are lined by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple squamous epithelium"
+      },
+      {
+        "id": "B",
+        "text": "Simple columnar epithelium"
+      },
+      {
+        "id": "C",
+        "text": "Stratified squamous epithelium"
+      },
+      {
+        "id": "D",
+        "text": "Pseudostratified columnar ciliated epithelium with goblet cells"
+      },
+      {
+        "id": "E",
+        "text": "Simple cubical epithelium"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Pseudostratified columnar ciliated epithelium with goblet cells",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "4",
+        "question": "28",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_029",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Type Ipneumocytes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are low cuboidal cells"
+      },
+      {
+        "id": "B",
+        "text": "Have membrane limited multilamellar bodies"
+      },
+      {
+        "id": "C",
+        "text": "Provide a thin membrane through which gaseous exchange occurs"
+      },
+      {
+        "id": "D",
+        "text": "Secrete the pulmonary surfactant"
+      },
+      {
+        "id": "E",
+        "text": "Can divide and act as stem cells"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Provide a thin membrane through which gaseous exchange occurs",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "4",
+        "question": "29",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_030",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Alveolar phagocytes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are present freely in alveolar air spaces but not in interalveolar septa"
+      },
+      {
+        "id": "B",
+        "text": "Are rich in rER and mitochondria"
+      },
+      {
+        "id": "C",
+        "text": "Arise mainly from neutrophils escaping from blood capillaries"
+      },
+      {
+        "id": "D",
+        "text": "Are macrophages that enter C.T from the blood"
+      },
+      {
+        "id": "E",
+        "text": "Can be stained with silver"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Are macrophages that enter C.T from the blood",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "4",
+        "question": "30",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_031",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Problem solving: A 30 years old male, smoker, complaining of cough not responding to cough mixtures. The change that could be detected in epithelium of a specimen taken from the trachea is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple columnar non ciliated epithelium"
+      },
+      {
+        "id": "B",
+        "text": "Pseudostratified columnar with no goblet cells"
+      },
+      {
+        "id": "C",
+        "text": "Pseudostratified columnar ciliated with numerous goblet cells"
+      },
+      {
+        "id": "D",
+        "text": "Pseudostratified columnar non ciliated"
+      },
+      {
+        "id": "E",
+        "text": "Stratified columnar ciliated epithelium"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pseudostratified columnar ciliated with numerous goblet cells",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "5",
+        "question": "31",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_032",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Problem solving: A 32 years old male complaining of infertility with a history of chronic sinusitis and bronchitis. He may suffer from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epistaxis"
+      },
+      {
+        "id": "B",
+        "text": "Bronchial asthma"
+      },
+      {
+        "id": "C",
+        "text": "Emphysema"
+      },
+      {
+        "id": "D",
+        "text": "Immotile cilia syndrome"
+      },
+      {
+        "id": "E",
+        "text": "Respiratory distress syndrome"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Immotile cilia syndrome",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "5",
+        "question": "32",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_033",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Problem solving: A 25 years old pregnant female had labour pains in 7th month of pregnancy. Predict the possible respiratory problem that the baby may suffer:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epistaxis."
+      },
+      {
+        "id": "B",
+        "text": "Bronchial asthma."
+      },
+      {
+        "id": "C",
+        "text": "Emphysema."
+      },
+      {
+        "id": "D",
+        "text": "Immotile cilia syndrome."
+      },
+      {
+        "id": "E",
+        "text": "Respiratory distress syndrome"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Respiratory distress syndrome",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "5",
+        "question": "33",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_034",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Problem solving: A 50 years old heavy smoker suffering from respiratory insufficiency was diagnosed as a case of emphysema, this may be due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metaplasia of respiratory epithelium"
+      },
+      {
+        "id": "B",
+        "text": "Destruction of alveolar wall"
+      },
+      {
+        "id": "C",
+        "text": "Impaired ciliary movement"
+      },
+      {
+        "id": "D",
+        "text": "Decrease secretion of surfactant"
+      },
+      {
+        "id": "E",
+        "text": "Decrease secretion of mucoserous glands"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Destruction of alveolar wall",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "5",
+        "question": "34",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_035",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Problem solving: A 40 years old patient complaining of asthmatic attacks and chronic cough, this condition may be due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Destruction of elastic fibers"
+      },
+      {
+        "id": "B",
+        "text": "Destruction of cartilage plates"
+      },
+      {
+        "id": "C",
+        "text": "Stimulation of sympathetic nervous system"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of parasympathetic nervous system"
+      },
+      {
+        "id": "E",
+        "text": "Contraction of bronchiolar muscle fibers"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Contraction of bronchiolar muscle fibers",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "5",
+        "question": "35",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_036",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Problem solving: A male patient, aged 40, married for 5 years, and complains of primary infertility. Semen analysis showed immotile sperms. This may be due to lack of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dynein"
+      },
+      {
+        "id": "B",
+        "text": "Actin"
+      },
+      {
+        "id": "C",
+        "text": "Myosin"
+      },
+      {
+        "id": "D",
+        "text": "Desmin"
+      },
+      {
+        "id": "E",
+        "text": "Vementin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Dynein",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "5",
+        "question": "36",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_037",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table I: Elastic fibers",
+    "options": [
+      {
+        "id": "A",
+        "text": "Warming of inspired air;"
+      },
+      {
+        "id": "B",
+        "text": "Destruction of inhaled antigens;"
+      },
+      {
+        "id": "C",
+        "text": "Secrete solvent for odorous gases;"
+      },
+      {
+        "id": "D",
+        "text": "Extensibility;"
+      },
+      {
+        "id": "E",
+        "text": "Perception of olfactory impulses;"
+      },
+      {
+        "id": "F",
+        "text": "Structural support;"
+      },
+      {
+        "id": "G",
+        "text": "Increase force of airflow"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Extensibility",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "6",
+        "question": "37",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_039",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table I: Blood vessels",
+    "options": [
+      {
+        "id": "A",
+        "text": "Warming of inspired air;"
+      },
+      {
+        "id": "B",
+        "text": "Destruction of inhaled antigens;"
+      },
+      {
+        "id": "C",
+        "text": "Secrete solvent for odorous gases;"
+      },
+      {
+        "id": "D",
+        "text": "Extensibility;"
+      },
+      {
+        "id": "E",
+        "text": "Perception of olfactory impulses;"
+      },
+      {
+        "id": "F",
+        "text": "Structural support;"
+      },
+      {
+        "id": "G",
+        "text": "Increase force of airflow"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Warming of inspired air",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "6",
+        "question": "39",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_040",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table I: BALT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Warming of inspired air;"
+      },
+      {
+        "id": "B",
+        "text": "Destruction of inhaled antigens;"
+      },
+      {
+        "id": "C",
+        "text": "Secrete solvent for odorous gases;"
+      },
+      {
+        "id": "D",
+        "text": "Extensibility;"
+      },
+      {
+        "id": "E",
+        "text": "Perception of olfactory impulses;"
+      },
+      {
+        "id": "F",
+        "text": "Structural support;"
+      },
+      {
+        "id": "G",
+        "text": "Increase force of airflow"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Destruction of inhaled antigens",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "6",
+        "question": "40",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_041",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table I: Bowman's glands",
+    "options": [
+      {
+        "id": "A",
+        "text": "Warming of inspired air;"
+      },
+      {
+        "id": "B",
+        "text": "Destruction of inhaled antigens;"
+      },
+      {
+        "id": "C",
+        "text": "Secrete solvent for odorous gases;"
+      },
+      {
+        "id": "D",
+        "text": "Extensibility;"
+      },
+      {
+        "id": "E",
+        "text": "Perception of olfactory impulses;"
+      },
+      {
+        "id": "F",
+        "text": "Structural support;"
+      },
+      {
+        "id": "G",
+        "text": "Increase force of airflow"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Secrete solvent for odorous gases",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "6",
+        "question": "41",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_042",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table II: Type I pneumocytes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arise mainly from monocytes escaping from blood capillaries;"
+      },
+      {
+        "id": "B",
+        "text": "Tall columnar cells containing yellow pigments;"
+      },
+      {
+        "id": "C",
+        "text": "Simple squamous cells providing a very thin membrane for gaseous exchange;"
+      },
+      {
+        "id": "D",
+        "text": "Have apical microvilli and basal afferent nerve endings;"
+      },
+      {
+        "id": "E",
+        "text": "Protect against development of emphysema;"
+      },
+      {
+        "id": "F",
+        "text": "Secrete pulmonary surfactant;"
+      },
+      {
+        "id": "G",
+        "text": "Have numerous granules with dense cores"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Simple squamous cells providing a very thin membrane for gaseous exchange",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "6",
+        "question": "42",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_044",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table II: Clara cells",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arise mainly from monocytes escaping from blood capillaries;"
+      },
+      {
+        "id": "B",
+        "text": "Tall columnar cells containing yellow pigments;"
+      },
+      {
+        "id": "C",
+        "text": "Simple squamous cells providing a very thin membrane for gaseous exchange;"
+      },
+      {
+        "id": "D",
+        "text": "Have apical microvilli and basal afferent nerve endings;"
+      },
+      {
+        "id": "E",
+        "text": "Protect against development of emphysema;"
+      },
+      {
+        "id": "F",
+        "text": "Secrete pulmonary surfactant;"
+      },
+      {
+        "id": "G",
+        "text": "Have numerous granules with dense cores"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Protect against development of emphysema",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "6",
+        "question": "44",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_045",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table II: Alveolar phagocytes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arise mainly from monocytes escaping from blood capillaries;"
+      },
+      {
+        "id": "B",
+        "text": "Tall columnar cells containing yellow pigments;"
+      },
+      {
+        "id": "C",
+        "text": "Simple squamous cells providing a very thin membrane for gaseous exchange;"
+      },
+      {
+        "id": "D",
+        "text": "Have apical microvilli and basal afferent nerve endings;"
+      },
+      {
+        "id": "E",
+        "text": "Protect against development of emphysema;"
+      },
+      {
+        "id": "F",
+        "text": "Secrete pulmonary surfactant;"
+      },
+      {
+        "id": "G",
+        "text": "Have numerous granules with dense cores"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Arise mainly from monocytes escaping from blood capillaries",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "6",
+        "question": "45",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_046",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table II: Sustentacular cells of olfactory epithelium",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arise mainly from monocytes escaping from blood capillaries;"
+      },
+      {
+        "id": "B",
+        "text": "Tall columnar cells containing yellow pigments;"
+      },
+      {
+        "id": "C",
+        "text": "Simple squamous cells providing a very thin membrane for gaseous exchange;"
+      },
+      {
+        "id": "D",
+        "text": "Have apical microvilli and basal afferent nerve endings;"
+      },
+      {
+        "id": "E",
+        "text": "Protect against development of emphysema;"
+      },
+      {
+        "id": "F",
+        "text": "Secrete pulmonary surfactant;"
+      },
+      {
+        "id": "G",
+        "text": "Have numerous granules with dense cores"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Tall columnar cells containing yellow pigments",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "6",
+        "question": "46",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_047",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table III: Extrapulmonary bronchi",
+    "options": [
+      {
+        "id": "A",
+        "text": "The region of transition between conducting & respiratory portions;"
+      },
+      {
+        "id": "B",
+        "text": "Expanded irregular spaces at the distal ends of alveolar ducts;"
+      },
+      {
+        "id": "C",
+        "text": "Have the same structure as trachea;"
+      },
+      {
+        "id": "D",
+        "text": "Lined with simple cubical ciliated epithelium with Clara cells;"
+      },
+      {
+        "id": "E",
+        "text": "First part of respiratory tract without cilia;"
+      },
+      {
+        "id": "F",
+        "text": "Contain multiple irregular plates of hyaline cartilage in their adventitia;"
+      },
+      {
+        "id": "G",
+        "text": "Lined with simple columnar ciliated epithelium with Clara cells"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Have the same structure as trachea",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "7",
+        "question": "47",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_048",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table III: Alveolar ducts",
+    "options": [
+      {
+        "id": "A",
+        "text": "The region of transition between conducting & respiratory portions;"
+      },
+      {
+        "id": "B",
+        "text": "Expanded irregular spaces at the distal ends of alveolar ducts;"
+      },
+      {
+        "id": "C",
+        "text": "Have the same structure as trachea;"
+      },
+      {
+        "id": "D",
+        "text": "Lined with simple cubical ciliated epithelium with Clara cells;"
+      },
+      {
+        "id": "E",
+        "text": "First part of respiratory tract without cilia;"
+      },
+      {
+        "id": "F",
+        "text": "Contain multiple irregular plates of hyaline cartilage in their adventitia;"
+      },
+      {
+        "id": "G",
+        "text": "Lined with simple columnar ciliated epithelium with Clara cells"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: First part of respiratory tract without cilia",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "7",
+        "question": "48",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_049",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table III: Terminal bronchioles",
+    "options": [
+      {
+        "id": "A",
+        "text": "The region of transition between conducting & respiratory portions;"
+      },
+      {
+        "id": "B",
+        "text": "Expanded irregular spaces at the distal ends of alveolar ducts;"
+      },
+      {
+        "id": "C",
+        "text": "Have the same structure as trachea;"
+      },
+      {
+        "id": "D",
+        "text": "Lined with simple cubical ciliated epithelium with Clara cells;"
+      },
+      {
+        "id": "E",
+        "text": "First part of respiratory tract without cilia;"
+      },
+      {
+        "id": "F",
+        "text": "Contain multiple irregular plates of hyaline cartilage in their adventitia;"
+      },
+      {
+        "id": "G",
+        "text": "Lined with simple columnar ciliated epithelium with Clara cells"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Lined with simple cubical ciliated epithelium with Clara cells",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "7",
+        "question": "49",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_histo02_051",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Histology - Respiratory System",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Match column (A) with column (B), Table III: Respiratory bronchioles",
+    "options": [
+      {
+        "id": "A",
+        "text": "The region of transition between conducting & respiratory portions;"
+      },
+      {
+        "id": "B",
+        "text": "Expanded irregular spaces at the distal ends of alveolar ducts;"
+      },
+      {
+        "id": "C",
+        "text": "Have the same structure as trachea;"
+      },
+      {
+        "id": "D",
+        "text": "Lined with simple cubical ciliated epithelium with Clara cells;"
+      },
+      {
+        "id": "E",
+        "text": "First part of respiratory tract without cilia;"
+      },
+      {
+        "id": "F",
+        "text": "Contain multiple irregular plates of hyaline cartilage in their adventitia;"
+      },
+      {
+        "id": "G",
+        "text": "Lined with simple columnar ciliated epithelium with Clara cells"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: The region of transition between conducting & respiratory portions",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Histology - Respiratory System - MCQs.pdf",
+        "page": "7",
+        "question": "51",
+        "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following structures is part of the upper respiratory tract?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trachea"
+      },
+      {
+        "id": "B",
+        "text": "Primary bronchi"
+      },
+      {
+        "id": "C",
+        "text": "Lungs"
+      },
+      {
+        "id": "D",
+        "text": "Pharynx"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Pharynx",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "1",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 7-year-old child presents with a sore throat, fever, and whitish exudate on the tonsils. Tender cervical lymphadenopathy is noted. The most likely causative agent is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "B",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "D",
+        "text": "Moraxella catarrhalis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pyogenes",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "2",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Scarlet fever is caused by strains of Streptococcus pyogenes that produce which virulence factor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pertussis toxin"
+      },
+      {
+        "id": "B",
+        "text": "Erythrogenic toxin"
+      },
+      {
+        "id": "C",
+        "text": "Diphtheria toxin"
+      },
+      {
+        "id": "D",
+        "text": "Pneumolysin By: Absalam101 2"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Erythrogenic toxin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "3",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The primary reason for administering antitoxin in the treatment of diphtheria is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eradicate the carrier state"
+      },
+      {
+        "id": "B",
+        "text": "Neutralize the circulating exotoxin"
+      },
+      {
+        "id": "C",
+        "text": "Kill the C. diphtheriae bacteria"
+      },
+      {
+        "id": "D",
+        "text": "Prevent secondary bacterial infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Neutralize the circulating exotoxin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "4",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is the most common cause of epiglottitis in young children?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "C",
+        "text": "Haemophilus influenzae type b"
+      },
+      {
+        "id": "D",
+        "text": "Moraxella catarrhalis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Haemophilus influenzae type b",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "5",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 4-year-old child presents with a sudden high fever, difficulty swallowing, and drooling. On examination, the epiglottis appears cherry-red. The most urgent priority in management is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administering intravenous antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Obtaining a throat culture"
+      },
+      {
+        "id": "C",
+        "text": "Ensuring a patent airway"
+      },
+      {
+        "id": "D",
+        "text": "Starting corticosteroid therapy"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Ensuring a patent airway",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "6",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The Quellung reaction is a laboratory test used to identify the capsule of which bacterium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "D",
+        "text": "Bordetella pertussis By: Absalam101 3"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "7",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following bacteria requires both X (hemin) and V factors for growth on chocolate agar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "B",
+        "text": "Moraxella catarrhalis"
+      },
+      {
+        "id": "C",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "D",
+        "text": "Corynebacterium diphtheriae"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Haemophilus influenzae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "8",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A Gram stain of sputum from a patient with pneumonia shows gram-positive, lancet- shaped diplococci. Which organism is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Mycoplasma pneumoniae"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "9",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a characteristic feature used to distinguish Streptococcus pneumoniae from other alpha-hemolytic streptococci?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Catalase positivity"
+      },
+      {
+        "id": "B",
+        "text": "Resistance to optochin"
+      },
+      {
+        "id": "C",
+        "text": "Insolubility in bile"
+      },
+      {
+        "id": "D",
+        "text": "Sensitivity to optochin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Sensitivity to optochin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "10",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The \"whoop\" in whooping cough is primarily caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Laryngeal edema"
+      },
+      {
+        "id": "B",
+        "text": "Inflammation of the bronchi"
+      },
+      {
+        "id": "C",
+        "text": "Rapid inspiration past a narrowed glottis after a coughing paroxysm"
+      },
+      {
+        "id": "D",
+        "text": "Excessive mucus production By: Absalam101 4"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Rapid inspiration past a narrowed glottis after a coughing paroxysm",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "11",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The virulence of Bordetella pertussis is partly due to tracheal cytotoxin, which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases cyclic AMP levels"
+      },
+      {
+        "id": "B",
+        "text": "Causes ADP-ribosylation of G proteins"
+      },
+      {
+        "id": "C",
+        "text": "Kills ciliated epithelial cells"
+      },
+      {
+        "id": "D",
+        "text": "Prevents phagocytosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Kills ciliated epithelial cells",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "12",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which vaccine is used for the prevention of invasive Haemophilus influenzae type b (Hib) disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A live attenuated vaccine"
+      },
+      {
+        "id": "B",
+        "text": "A capsular polysaccharide vaccine"
+      },
+      {
+        "id": "C",
+        "text": "A killed whole-cell vaccine"
+      },
+      {
+        "id": "D",
+        "text": "A toxoid vaccine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: A capsular polysaccharide vaccine",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "13",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 25-year-old previously healthy man presents with a gradual onset of fever, headache, and a persistent, non-productive cough. Chest X-ray shows diffuse infiltrates. This presentation is most consistent with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Typical pneumonia"
+      },
+      {
+        "id": "B",
+        "text": "Atypical pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Bronchitis"
+      },
+      {
+        "id": "D",
+        "text": "Epiglottitis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Atypical pneumonia",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "14",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a common cause of \"walking pneumonia\" in young adults?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Haemophilus influenzae By: Absalam101 5"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Mycoplasma pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "15",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Mycoplasma pneumoniae lacks a cell wall. Which class of antibiotics is therefore ineffective against it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macrolides"
+      },
+      {
+        "id": "B",
+        "text": "Tetracyclines"
+      },
+      {
+        "id": "C",
+        "text": "Beta-lactams"
+      },
+      {
+        "id": "D",
+        "text": "Fluoroquinolones"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Beta-lactams",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "16",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Psittacosis, a form of atypical pneumonia, is a zoonotic disease primarily associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cattle"
+      },
+      {
+        "id": "B",
+        "text": "Birds"
+      },
+      {
+        "id": "C",
+        "text": "Pigs"
+      },
+      {
+        "id": "D",
+        "text": "Rodents"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Birds",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "17",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is the most common cause of community-acquired typical pneumonia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Pseudomonas aeruginosa"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "18",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_019",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A hospitalized patient on a ventilator develops pneumonia 72 hours after intubation. The most likely causative pathogens are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mycoplasma pneumoniae and Chlamydia pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pneumoniae and Haemophilus influenzae"
+      },
+      {
+        "id": "C",
+        "text": "Gram-negative bacilli like E. coli and Pseudomonas aeruginosa"
+      },
+      {
+        "id": "D",
+        "text": "Bordetella pertussis and Corynebacterium diphtheriae By: Absalam101 6"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Gram-negative bacilli like E. coli and Pseudomonas aeruginosa",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "19",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_020",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which virulence factor of Klebsiella pneumoniae is primarily responsible for its antiphagocytic property?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endotoxin"
+      },
+      {
+        "id": "B",
+        "text": "Pili"
+      },
+      {
+        "id": "C",
+        "text": "Polysaccharide capsule"
+      },
+      {
+        "id": "D",
+        "text": "Exotoxin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Polysaccharide capsule",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "20",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_021",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The Elek test is used to demonstrate toxin production in which bacterium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "B",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "C",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "D",
+        "text": "Staphylococcus aureus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Corynebacterium diphtheriae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "21",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_022",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A patient presents with a pseudomembrane in the throat, which can cause airway obstruction. Which complication is also specifically associated with this disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strawberry tongue"
+      },
+      {
+        "id": "B",
+        "text": "Myocarditis"
+      },
+      {
+        "id": "C",
+        "text": "Whooping cough"
+      },
+      {
+        "id": "D",
+        "text": "Paroxysmal cough"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Myocarditis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "22",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_023",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is the drug of choice for treating Streptococcus pyogenes pharyngitis in a non-allergic patient?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythromycin"
+      },
+      {
+        "id": "B",
+        "text": "Vancomycin"
+      },
+      {
+        "id": "C",
+        "text": "Penicillin G"
+      },
+      {
+        "id": "D",
+        "text": "Azithromycin By: Absalam101 7"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Penicillin G",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "23",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_024",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Otitis media in children is most commonly caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Bordetella pertussis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "24",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_025",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a normal inhabitant of the human upper respiratory tract and can cause opportunistic infections like otitis media and sinusitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moraxella catarrhalis"
+      },
+      {
+        "id": "B",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "C",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Chlamydia psittaci"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Moraxella catarrhalis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "25",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_026",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The DTaP vaccine includes a component for protection against all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diphtheria"
+      },
+      {
+        "id": "B",
+        "text": "Tetanus"
+      },
+      {
+        "id": "C",
+        "text": "Pertussis"
+      },
+      {
+        "id": "D",
+        "text": "Pneumonia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Pneumonia",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "26",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_027",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A Gram stain of a specimen from a child with suspected meningitis shows small gram- negative coccobacilli. Which organism is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus agalactiae"
+      },
+      {
+        "id": "B",
+        "text": "Haemophilus influenzae type b"
+      },
+      {
+        "id": "C",
+        "text": "Neisseria meningitidis"
+      },
+      {
+        "id": "D",
+        "text": "Listeria monocytogenes By: Absalam101 8"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Haemophilus influenzae type b",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "27",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_028",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a major virulence factor of Streptococcus pneumoniae?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coagulase"
+      },
+      {
+        "id": "B",
+        "text": "Polysaccharide capsule"
+      },
+      {
+        "id": "C",
+        "text": "Pertussis toxin"
+      },
+      {
+        "id": "D",
+        "text": "Diphtheria toxin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Polysaccharide capsule",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "28",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_029",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The Border-Gengou medium is specifically used for the culture of which bacterium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "B",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "C",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Legionella pneumophila"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Bordetella pertussis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "29",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_030",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A non-capsulated strain of Haemophilus influenzae is most likely to cause:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningitis in young children"
+      },
+      {
+        "id": "B",
+        "text": "Bacteremia"
+      },
+      {
+        "id": "C",
+        "text": "Otitis media"
+      },
+      {
+        "id": "D",
+        "text": "Septic arthritis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Otitis media",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "30",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_031",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following bacteria is oxidase-positive and a common cause of otitis media in children?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "C",
+        "text": "Moraxella catarrhalis"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pyogenes By: Absalam101 9"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Moraxella catarrhalis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "31",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_032",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The primary mode of transmission for Corynebacterium diphtheriae is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fecal-oral route"
+      },
+      {
+        "id": "B",
+        "text": "Respiratory droplets"
+      },
+      {
+        "id": "C",
+        "text": "Direct contact with skin lesions"
+      },
+      {
+        "id": "D",
+        "text": "Ingestion of contaminated food"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Respiratory droplets",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "32",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_033",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Azithromycin chemoprophylaxis for pertussis is recommended for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "All school-aged children"
+      },
+      {
+        "id": "B",
+        "text": "Only symptomatic individuals"
+      },
+      {
+        "id": "C",
+        "text": "Close contacts of infected individuals"
+      },
+      {
+        "id": "D",
+        "text": "Individuals with penicillin allergy"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Close contacts of infected individuals",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "33",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_034",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A child presents with paroxysms of coughing followed by a high-pitched whoop and post-tussive vomiting. The causative organism is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "B",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Respiratory syncytial virus"
+      },
+      {
+        "id": "D",
+        "text": "Haemophilus influenzae"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Bordetella pertussis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "34",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_035",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A patient with pneumonia produces rusty-colored sputum. This is classically associated with infection by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Pseudomonas aeruginosa By: Absalam101 10"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "35",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_036",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The P1 protein is a key virulence factor for adherence in which organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "B",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "D",
+        "text": "Haemophilus influenzae"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Mycoplasma pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "36",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_037",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a complication of Corynebacterium diphtheriae infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rheumatic fever"
+      },
+      {
+        "id": "B",
+        "text": "Glomerulonephritis"
+      },
+      {
+        "id": "C",
+        "text": "Peripheral neuritis"
+      },
+      {
+        "id": "D",
+        "text": "Scarlet fever"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Peripheral neuritis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "37",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_038",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The latex agglutination test can be used to detect the capsular antigen in the CSF for the diagnosis of meningitis caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Haemophilus influenzae type b"
+      },
+      {
+        "id": "D",
+        "text": "Both B and C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Both B and C",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "38",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_039",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a common cause of ventilator-associated pneumonia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "C",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Bordetella pertussis By: Absalam101 11"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Klebsiella pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "39",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_040",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The catarrhal phase of whooping cough is characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paroxysmal coughing fits"
+      },
+      {
+        "id": "B",
+        "text": "Symptoms resembling a common cold"
+      },
+      {
+        "id": "C",
+        "text": "A characteristic whooping sound"
+      },
+      {
+        "id": "D",
+        "text": "Leukocytosis and vomiting"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Symptoms resembling a common cold",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "40",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_041",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following bacteria is a gram-negative coccobacillus that causes whooping cough?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "B",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "C",
+        "text": "Moraxella catarrhalis"
+      },
+      {
+        "id": "D",
+        "text": "Klebsiella pneumoniae"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Bordetella pertussis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "41",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_042",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The primary method for diagnosing Mycoplasma pneumoniae infection is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gram stain of sputum"
+      },
+      {
+        "id": "B",
+        "text": "Culture on blood agar"
+      },
+      {
+        "id": "C",
+        "text": "Serologic testing for antibodies"
+      },
+      {
+        "id": "D",
+        "text": "Capsule swelling test"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Serologic testing for antibodies",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "42",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_043",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Chlamydial pneumonia in newborns is often acquired through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhalation of contaminated dust"
+      },
+      {
+        "id": "B",
+        "text": "The birth canal from an infected mother"
+      },
+      {
+        "id": "C",
+        "text": "Respiratory droplets from family members"
+      },
+      {
+        "id": "D",
+        "text": "Contaminated hospital equipment By: Absalam101 12"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The birth canal from an infected mother",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "43",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_044",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The primary pathological effect of Bordetella pertussis tracheal cytotoxin is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of protein synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Killing of ciliated respiratory epithelial cells"
+      },
+      {
+        "id": "C",
+        "text": "Stimulation of excessive mucus production"
+      },
+      {
+        "id": "D",
+        "text": "Impairment of neutrophil function"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Killing of ciliated respiratory epithelial cells",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "44",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_045",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 30-year-old bird fancier presents with fever, headache, and dry cough. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tuberculosis"
+      },
+      {
+        "id": "B",
+        "text": "Psittacosis"
+      },
+      {
+        "id": "C",
+        "text": "Aspergillosis"
+      },
+      {
+        "id": "D",
+        "text": "Coccidioidomycosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Psittacosis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "45",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_046",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following organisms is a common cause of community-acquired pneumonia and is naturally resistant to beta-lactam antibiotics due to the lack of a cell wall?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Staphylococcus aureus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Mycoplasma pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "46",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_047",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The DTaP booster is recommended at what age?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 months"
+      },
+      {
+        "id": "B",
+        "text": "6 months"
+      },
+      {
+        "id": "C",
+        "text": "1 year and 6 years"
+      },
+      {
+        "id": "D",
+        "text": "12 years By: Absalam101 13"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: 1 year and 6 years",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "47",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_048",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following organisms is a common cause of otitis media but does not require X and V factors for growth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "B",
+        "text": "Moraxella catarrhalis"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Both B and C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Both B and C",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "48",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_049",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The primary mechanism of action of diphtheria toxin is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of protein synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Increase in intracellular cAMP"
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of cell wall synthesis"
+      },
+      {
+        "id": "D",
+        "text": "Lysis of ciliated epithelial cells"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Inhibition of protein synthesis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "49",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_050",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A patient presents with hoarseness and a dry cough. Laryngoscopy reveals inflamed vocal cords. The most common cause of this condition is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacterial infection"
+      },
+      {
+        "id": "B",
+        "text": "Respiratory viruses"
+      },
+      {
+        "id": "C",
+        "text": "Fungal infection"
+      },
+      {
+        "id": "D",
+        "text": "Acid reflux"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Respiratory viruses",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "50",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_051",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The primary method for preventing Haemophilus influenzae type b meningitis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Good hand hygiene"
+      },
+      {
+        "id": "B",
+        "text": "Isolation of infected patients"
+      },
+      {
+        "id": "C",
+        "text": "Prophylactic antibiotics for contacts"
+      },
+      {
+        "id": "D",
+        "text": "Hib conjugate vaccination By: Absalam101 14"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Hib conjugate vaccination By: Absalam101 14",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "51",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_052",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is the most common cause of Laryngitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacteria"
+      },
+      {
+        "id": "B",
+        "text": "Viruses"
+      },
+      {
+        "id": "C",
+        "text": "Fungi"
+      },
+      {
+        "id": "D",
+        "text": "Protozoa"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Viruses",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "52",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_053",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The most virulent strain of Haemophilus influenzae is characterized by which capsule type?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Type a"
+      },
+      {
+        "id": "B",
+        "text": "Type b"
+      },
+      {
+        "id": "C",
+        "text": "Type c"
+      },
+      {
+        "id": "D",
+        "text": "Type d"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Type b",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "53",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_054",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a gram-negative diplococcus that is part of the normal flora and causes otitis media?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moraxella catarrhalis"
+      },
+      {
+        "id": "B",
+        "text": "Neisseria meningitidis"
+      },
+      {
+        "id": "C",
+        "text": "Acinetobacter baumannii"
+      },
+      {
+        "id": "D",
+        "text": "Pseudomonas aeruginosa"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Moraxella catarrhalis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "54",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_055",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A patient presents with a sore throat and a grayish pseudomembrane covering the tonsils. A Gram stain reveals gram-positive rods arranged in palisades. The most likely organism is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "B",
+        "text": "Arcanobacterium haemolyticum"
+      },
+      {
+        "id": "C",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "D",
+        "text": "Listeria monocytogenes By: Absalam101 15"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Corynebacterium diphtheriae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "55",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_056",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following bacteria is known for its Chinese letter arrangement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mycobacterium tuberculosis"
+      },
+      {
+        "id": "B",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "C",
+        "text": "Bacillus anthracis"
+      },
+      {
+        "id": "D",
+        "text": "Clostridium tetani"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Corynebacterium diphtheriae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "56",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_057",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The primary reservoir for Haemophilus influenzae is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Soil and water"
+      },
+      {
+        "id": "B",
+        "text": "The human upper respiratory tract"
+      },
+      {
+        "id": "C",
+        "text": "Birds"
+      },
+      {
+        "id": "D",
+        "text": "Domestic animals"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The human upper respiratory tract",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "57",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_058",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a major cause of neonatal pneumonia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlamydia trachomatis"
+      },
+      {
+        "id": "B",
+        "text": "Chlamydia psittaci"
+      },
+      {
+        "id": "C",
+        "text": "Chlamydia pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Mycoplasma hominis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Chlamydia trachomatis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "58",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_059",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The drug of choice for treating diphtheria is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin alone"
+      },
+      {
+        "id": "B",
+        "text": "Erythromycin alone"
+      },
+      {
+        "id": "C",
+        "text": "Diphtheria antitoxin alone"
+      },
+      {
+        "id": "D",
+        "text": "Antitoxin + an antibiotic By: Absalam101 16"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Antitoxin + an antibiotic By: Absalam101 16",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "59",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_060",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a key feature of atypical pneumonia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sudden onset with high fever"
+      },
+      {
+        "id": "B",
+        "text": "Productive cough with rusty sputum"
+      },
+      {
+        "id": "C",
+        "text": "Gradual onset with dry cough"
+      },
+      {
+        "id": "D",
+        "text": "Lobar consolidation on X-ray"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Gradual onset with dry cough",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "60",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_061",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A patient with cystic fibrosis is at high risk for pneumonia caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Pseudomonas aeruginosa"
+      },
+      {
+        "id": "D",
+        "text": "Haemophilus influenzae"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pseudomonas aeruginosa",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "61",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_062",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The primary virulence factor of Klebsiella pneumoniae is its:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endotoxin"
+      },
+      {
+        "id": "B",
+        "text": "Pili for adherence"
+      },
+      {
+        "id": "C",
+        "text": "Production of an exotoxin"
+      },
+      {
+        "id": "D",
+        "text": "Large polysaccharide capsule"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Large polysaccharide capsule",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "62",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_063",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The PCV13 and PCV20 vaccines protect against:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Haemophilus influenzae type b"
+      },
+      {
+        "id": "D",
+        "text": "Mycoplasma pneumoniae By: Absalam101 17"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pneumoniae",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "63",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_064",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A Gram stain of a sputum sample shows numerous neutrophils and gram-positive cocci in clusters. This is most suggestive of pneumonia caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "D",
+        "text": "Enterococcus faecalis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Staphylococcus aureus",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "64",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_065",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a HAI of Klebsiella:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ventilator associated pneumonia"
+      },
+      {
+        "id": "B",
+        "text": "Urinary tract infection"
+      },
+      {
+        "id": "C",
+        "text": "Intravascular device related infections"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "65",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_066",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following organisms secrete IgA protease as a virulence factor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Hemophilus influenzae"
+      },
+      {
+        "id": "D",
+        "text": "B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: B & C",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "66",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_067",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is treated by azithromycin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mycoplasma pneumonia"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Hemophilus influenzae By: Absalam101 18"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Mycoplasma pneumonia",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "67",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_068",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is associated with acute tracheobronchitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tuberculosis"
+      },
+      {
+        "id": "B",
+        "text": "Pertussis"
+      },
+      {
+        "id": "C",
+        "text": "Aspergillosis"
+      },
+      {
+        "id": "D",
+        "text": "Coccidioidomycosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Pertussis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "68",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_069",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following causes conjunctivitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlamydia Pistacia"
+      },
+      {
+        "id": "B",
+        "text": "Chlamydia pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Chlamydia trachomatis"
+      },
+      {
+        "id": "D",
+        "text": "Staphylococcus aureus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Chlamydia trachomatis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "69",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro01_070",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is associated with cervical adenopathy (bull neck)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diphtheria"
+      },
+      {
+        "id": "B",
+        "text": "Scarlet fever"
+      },
+      {
+        "id": "C",
+        "text": "Whooping cough"
+      },
+      {
+        "id": "D",
+        "text": "Pneumonia By: Absalam101 19"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Diphtheria",
+    "sources": [
+      {
+        "file": "👑 - 01 - Microbiology - RES201 Midterm Questions - 70 Questions.pdf",
+        "page": "None",
+        "question": "70",
+        "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 55-year-old chronic alcoholic presents with high-grade fever, productive cough, and thick, blood-tinged sputum. Chest X-ray shows right upper lobe consolidation with bulging fissure confirming a case of pneumonia. Sputum Gram stain shows Gram-negative rods with prominent capsules lactose fermenter on macConkey agar. Most likely causative organism is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pseudomonas aeruginosa"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "E",
+        "text": "Legionella pneumophila"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Klebsiella pneumoniae",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 30-year-old man with extensive third-degree burns develops greenish-blue pus with a fruity odor. Culture on nutrient agar shows metallic sheen and beta-hemolytic colonies. The organism grows at 42C and is oxidase-positive. Which of the following best describes the pathogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-motile, lactose-fermenting, Gram-negative rod"
+      },
+      {
+        "id": "B",
+        "text": "Motile, non-lactose-fermenting, oxidase-positive Gram-negative rod"
+      },
+      {
+        "id": "C",
+        "text": "Gram-positive coccus, catalase-negative"
+      },
+      {
+        "id": "D",
+        "text": "Acid-fast bacillus"
+      },
+      {
+        "id": "E",
+        "text": "Anaerobic spore-forming rod"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Motile, non-lactose-fermenting, oxidase-positive Gram-negative rod",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "2",
+        "question": "2",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 45-year-old man presents with fever, productive cough, and pleuritic chest pain. Chest X-ray shows lobar consolidation. Sputum Gram stain shows lancet-shaped, Gram-positive diplococci. Culture on blood agar reveals alpha-hemolytic colonies, and the organism is optochin sensitive. Most likely organism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "C",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "D",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "E",
+        "text": "Haemophilus influenzae"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pneumoniae",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "3",
+        "question": "3",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 3-year-old unvaccinated child presents with fever, neck stiffness, and persistent ear pain with purulent discharge. CSF Gram stain shows small, pleomorphic Gram-negative coccobacilli. Growth occurs only on chocolate agar supplemented with factors X (hemin) and V (NAD). Which organism is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neisseria meningitidis"
+      },
+      {
+        "id": "B",
+        "text": "Haemophilus influenzae type b"
+      },
+      {
+        "id": "C",
+        "text": "Listeria monocytogenes"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "E",
+        "text": "Escherichia coli (K1)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Haemophilus influenzae type b",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "4",
+        "question": "4",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A throat swab is cultured on blood agar and chocolate agar. No growth appears on blood agar, but small colonies grow on chocolate agar near colonies of Staphylococcus aureus. What best explains this finding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "H. influenzae requires CO2 for growth"
+      },
+      {
+        "id": "B",
+        "text": "H. influenzae uses heme (factor X) and NAD (factor V) from lysed RBCs"
+      },
+      {
+        "id": "C",
+        "text": "H. influenzae is inhibited by S. aureus"
+      },
+      {
+        "id": "D",
+        "text": "H. influenzae is an anaerobe"
+      },
+      {
+        "id": "E",
+        "text": "H. influenzae grows on MacConkey agar"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: H. influenzae uses heme (factor X) and NAD (factor V) from lysed RBCs",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "6",
+        "question": "6",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 10-year-old unvaccinated boy presents with fever, sore throat, and difficulty swallowing. Examination shows grayish-white pseudomembrane over the tonsils and pharynx that bleeds on removal. The neck appears swollen (\"bull neck\"). Which of the following is the most likely causative organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "C",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "D",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "E",
+        "text": "Neisseria meningitidis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Corynebacterium diphtheriae",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "7",
+        "question": "7",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 12-year-old boy recovering from sore throat develops arrhythmias and heart failure. His throat swab earlier showed Gram-positive pleomorphic rods with metachromatic granules. What is the most important virulence factor causing this complication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Surface M protein"
+      },
+      {
+        "id": "B",
+        "text": "Lipopolysaccharide endotoxin"
+      },
+      {
+        "id": "C",
+        "text": "Diphtheria exotoxin (A-B type)"
+      },
+      {
+        "id": "D",
+        "text": "Biofilm formation"
+      },
+      {
+        "id": "E",
+        "text": "Capsule formation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Diphtheria exotoxin (A-B type)",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "8",
+        "question": "8",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 25-year-old man recently arrived from an area with poor vaccination coverage. He receives a booster dose of diphtheria toxoid. Which statement correctly describes this vaccine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contains killed whole bacteria"
+      },
+      {
+        "id": "B",
+        "text": "Contains inactivated toxin that induces antitoxin antibodies"
+      },
+      {
+        "id": "C",
+        "text": "Contains live attenuated bacteria"
+      },
+      {
+        "id": "D",
+        "text": "Produces passive immunity only"
+      },
+      {
+        "id": "E",
+        "text": "Provides protection against multiple bacteria"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Contains inactivated toxin that induces antitoxin antibodies",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "9",
+        "question": "9",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The exotoxin of Corynebacterium diphtheriae belongs to which of the following toxin types?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superantigen toxin"
+      },
+      {
+        "id": "B",
+        "text": "A-B type exotoxin"
+      },
+      {
+        "id": "C",
+        "text": "Endotoxin"
+      },
+      {
+        "id": "D",
+        "text": "Cytolysin"
+      },
+      {
+        "id": "E",
+        "text": "Enterotoxin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: A-B type exotoxin",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "10",
+        "question": "10",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the mechanism of action of the diphtheria toxin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blocks release of acetylcholine at neuromuscular junction"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of elongation factor-2 (EF-2) inhibiting protein synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Activation of adenylate cyclase -> increased cAMP -> ion imbalance"
+      },
+      {
+        "id": "D",
+        "text": "Hydrolysis of phospholipids in cell membrane"
+      },
+      {
+        "id": "E",
+        "text": "Inactivation of 60S ribosomal subunit"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Inhibition of elongation factor-2 (EF-2) inhibiting protein synthesis",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "11",
+        "question": "11",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 6-year-old unvaccinated child presents with paroxysms of violent cough followed by a high-pitched \"whoop\" and vomiting after coughing. There is lymphocytosis in the blood smear. Which of the following organisms is most likely responsible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "C",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "E",
+        "text": "Haemophilus influenzae"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Bordetella pertussis",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "12",
+        "question": "12",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 10-year-old child presents with fever, sore throat, and swollen tonsils with white exudate. No cough or runny nose is present. A throat swab shows Gram-positive cocci in chains, beta-hemolytic colonies, catalase negative, and bacitracin sensitive. What is the most likely causative organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "D",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "E",
+        "text": "Neisseria gonorrhoeae"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pyogenes",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "13",
+        "question": "13",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 7-year-old girl with recent sore throat develops a diffuse erythematous rash that feels like sandpaper, a strawberry tongue, and circumoral pallor. Which virulence factor is responsible for this clinical picture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptolysin O"
+      },
+      {
+        "id": "B",
+        "text": "Streptokinase"
+      },
+      {
+        "id": "C",
+        "text": "M protein"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcal pyrogenic exotoxin (erthrogenic toxin)"
+      },
+      {
+        "id": "E",
+        "text": "Hyaluronidase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcal pyrogenic exotoxin (erthrogenic toxin)",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "14",
+        "question": "14",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 7-year-old girl receives a DTaP vaccine. The pertussis component protects by inducing antibodies against which bacterial factors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capsule and endotoxin"
+      },
+      {
+        "id": "B",
+        "text": "Filamentous hemagglutinin and pertussis toxin"
+      },
+      {
+        "id": "C",
+        "text": "Tracheal cytotoxin only"
+      },
+      {
+        "id": "D",
+        "text": "Adenylate cyclase enzyme"
+      },
+      {
+        "id": "E",
+        "text": "Polysaccharide capsule"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Filamentous hemagglutinin and pertussis toxin",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "15",
+        "question": "15",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A nasopharyngeal swab from a 1-year-old with suspected whooping cough is cultured. The organism grows on Bordet-Gengou agar and Regan-Lowe medium (charcoal blood agar with cephalexin). Which organism is most likely isolated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "B",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "C",
+        "text": "Neisseria meningitidis"
+      },
+      {
+        "id": "D",
+        "text": "Moraxella catarrhalis"
+      },
+      {
+        "id": "E",
+        "text": "Streptococcus pyogenes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Bordetella pertussis",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "16",
+        "question": "16",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 42-year-old bird shop worker presents with fever, dry cough, headache, and myalgia. Chest X-ray shows patchy pneumonia. History reveals frequent contact with parrots. Most likely etiologic agent:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlamydia trachomatis"
+      },
+      {
+        "id": "B",
+        "text": "Chlamydia psittaci"
+      },
+      {
+        "id": "C",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Coxiella burnetii"
+      },
+      {
+        "id": "E",
+        "text": "Haemophilus influenzae"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Chlamydia psittaci",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "17",
+        "question": "17",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro02_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Microbiology - Respiratory cases",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 65-year-old man develops prolonged cough, low-grade fever, and mild pneumonia that doesn't respond to beta-lactam antibiotics. Laboratory tests reveal obligate intracellular bacteria, but no growth on standard media. Causative organism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlamydia pneumoniae"
+      },
+      {
+        "id": "B",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Legionella pneumophila"
+      },
+      {
+        "id": "E",
+        "text": "Moraxella catarrhalis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Chlamydia pneumoniae",
+    "sources": [
+      {
+        "file": "👑 Microbiology - Respiratory Cases - Past Exam Scanned MCQs.pdf",
+        "page": "18",
+        "question": "18",
+        "driveId": "1xVMAVJ8CmfyAwZXqdTY5NdSG76qvHMlL"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 27-year-old woman was admitted with productive cough and bloody sputum. Chest X-ray showed multiple pulmonary nodular shadows. She received anti-tuberculosis chemotherapy with no improvement. Lung malignancy was also rolled out. Repeated sputum examination revealed parasitic stage. What was the infective stage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydatid sand"
+      },
+      {
+        "id": "B",
+        "text": "Embryonated egg"
+      },
+      {
+        "id": "C",
+        "text": "Encysted metacercaria"
+      },
+      {
+        "id": "D",
+        "text": "Microcercus cercaria"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Encysted metacercaria",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "8-year-old boy from Thailand with a history of frequent consumption of crabs, was admitted with productive cough and bloody sputum. Chest X-ray showed pulmonary nodular shadows. He received anti-tuberculous therapy with no improvement. Sputum examination revealed no parasitic stage, but the suspicion is still there. What is the next investigation you recommend?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antigen detection"
+      },
+      {
+        "id": "B",
+        "text": "Repeat X ray"
+      },
+      {
+        "id": "C",
+        "text": "PAIR"
+      },
+      {
+        "id": "D",
+        "text": "Antibody detection"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Antibody detection",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "2",
+        "question": "2",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 10-year-old boy living in a rural area around the city central slaughter house presented by dyspnea, digestive disturbances and right upper abdominal pain. Imaging showed a well circumscribed cystic mass in right lung and confirmed the presence of another solitary cystic hepatic lesion. Management of the liver cystic lesion required intervention under imaging and a cover by the specific antiparasitics. What was the intervention done under imaging?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ELISA"
+      },
+      {
+        "id": "B",
+        "text": "Ultrasonography"
+      },
+      {
+        "id": "C",
+        "text": "PAIR"
+      },
+      {
+        "id": "D",
+        "text": "IHAT"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: PAIR",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "3",
+        "question": "3",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A human case who is suspected to have pulmonary hydatid disease, what is the 1st investigation you recommend?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CBC"
+      },
+      {
+        "id": "B",
+        "text": "Antibody detection"
+      },
+      {
+        "id": "C",
+        "text": "Antigen detection"
+      },
+      {
+        "id": "D",
+        "text": "Imaging"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Imaging",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "4",
+        "question": "4",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the drug of choice for treatment of paragonimiasis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mirazid"
+      },
+      {
+        "id": "B",
+        "text": "Metrifonate"
+      },
+      {
+        "id": "C",
+        "text": "Praziquantel"
+      },
+      {
+        "id": "D",
+        "text": "Albendazole"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Praziquantel",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "5",
+        "question": "5",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 25 years old student who owns a dog accidentally discovered a well circumscribed cystic mass proved a parasitic stage with fluid level in the right lung while undergoing X-ray for a job admission. What is the role of the student as a host in the infection cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Definitive host"
+      },
+      {
+        "id": "B",
+        "text": "Intermediate host"
+      },
+      {
+        "id": "C",
+        "text": "Reservoir host"
+      },
+      {
+        "id": "D",
+        "text": "End host"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: End host",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "6",
+        "question": "6",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A man from Central Africa presented with remittent fever and enlarged posterior cervical lymph nodes. There was hepatosplenomegaly. Later on he passed into mental confusion and apathy. There was a history of insect bites. What is the diagnostic stage by direct smear of lymph node aspirate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epimastigote"
+      },
+      {
+        "id": "B",
+        "text": "Trypomastigote"
+      },
+      {
+        "id": "C",
+        "text": "Amastigote"
+      },
+      {
+        "id": "D",
+        "text": "Promastigote"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Trypomastigote",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "7",
+        "question": "7",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the drug of choice for treatment of stage I of gambiense African sleeping sickness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metrifonate"
+      },
+      {
+        "id": "B",
+        "text": "Suramine"
+      },
+      {
+        "id": "C",
+        "text": "Pentamidine"
+      },
+      {
+        "id": "D",
+        "text": "Melarsoprol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pentamidine",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "8",
+        "question": "8",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the most reliable test to choose for starting diagnosis of acute bancroftian filariasis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nucleopore filteration of blood"
+      },
+      {
+        "id": "B",
+        "text": "Wet drop examination"
+      },
+      {
+        "id": "C",
+        "text": "Blood film examination"
+      },
+      {
+        "id": "D",
+        "text": "Immunochromatographic test"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Immunochromatographic test",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "9",
+        "question": "9",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In Bancroftian filariasis; the amicrofilaraemic individual is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Patient in acute stage"
+      },
+      {
+        "id": "B",
+        "text": "Asymptomatic carrier"
+      },
+      {
+        "id": "C",
+        "text": "Patient at any stage of the disease"
+      },
+      {
+        "id": "D",
+        "text": "Patient in chronic stage"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Patient in chronic stage",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "10",
+        "question": "10",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 24-year-old farmer visited PHC because of frequent attacks of dysentery and easy fatigue. Instant stool examination confirmed the presence of helminthic infection. Abdominal examination revealed hepatomegaly. He received a single dose of antiparasitic drug. He gave a history of contact to canal water. What was the antiparasitic prescribed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Praziquantel"
+      },
+      {
+        "id": "B",
+        "text": "Mirazid"
+      },
+      {
+        "id": "C",
+        "text": "Metrifonate"
+      },
+      {
+        "id": "D",
+        "text": "Oxaminiquine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Praziquantel",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "11",
+        "question": "11",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A middle aged Brazilian was admitted with a cardiac problem. He experienced high fever and unilateral oedema of the right eye. There was enlarged lymph nodes and a history of insect bites. What is the most probable parasitic diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lymphatic filariasis"
+      },
+      {
+        "id": "B",
+        "text": "Kala-azar"
+      },
+      {
+        "id": "C",
+        "text": "Chagas' disease"
+      },
+      {
+        "id": "D",
+        "text": "Sleeping sickness"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Chagas' disease",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "12",
+        "question": "12",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In complicated schistosomiasis mansoni, portal hypertension is due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biliary obstruction"
+      },
+      {
+        "id": "B",
+        "text": "Oesophageal varices"
+      },
+      {
+        "id": "C",
+        "text": "Periportal fibrosis"
+      },
+      {
+        "id": "D",
+        "text": "Liver cell failure"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Periportal fibrosis",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "13",
+        "question": "13",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 15-year-old son of a farmer presented to the outpatient clinic complaining of painful frequent micturition which ended by few drops of blood. He added that he is interested in swimming in the water canal outside the village. Urine examination revealed turbidity and high red blood count. Blood picture revealed anaemia and eosinophilia. What is the gold standard lab test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Complete blood count"
+      },
+      {
+        "id": "B",
+        "text": "Urine test for ova"
+      },
+      {
+        "id": "C",
+        "text": "Antigen detection in urine"
+      },
+      {
+        "id": "D",
+        "text": "Specific antibody detection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Urine test for ova",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "14",
+        "question": "14",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A man from Central Africa presented with remittent fever and enlarged posterior cervical lymph nodes. There was hepatosplenomegaly. Later on he passed into mental confusion and apathy. There was a history of insect bites. What is the diagnostic stage by culture of patient's blood?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Promastigote"
+      },
+      {
+        "id": "B",
+        "text": "Amastigote"
+      },
+      {
+        "id": "C",
+        "text": "Trypomastigote"
+      },
+      {
+        "id": "D",
+        "text": "Epimastigote"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Epimastigote",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "15",
+        "question": "15",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 39-year man from Sharkia presented with fever and lymphadenitis. Mild lymphedema was noted in his left leg and hydrocoele. His clinical condition, with geographical area of origin, created a suspicion of a parasitic infection. Which stage of disease is corresponding to this condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute condition"
+      },
+      {
+        "id": "B",
+        "text": "Occult state"
+      },
+      {
+        "id": "C",
+        "text": "Chronic condition"
+      },
+      {
+        "id": "D",
+        "text": "Carrier state"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Acute condition",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "16",
+        "question": "16",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 15-year-old farmer manifested by itching in his legs, erythema and rash. He gave history of swimming in the canal before his complaint. MOH recommended the use of molluscicides as a method of control of infection. What is the stage of the parasite causing this condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Miracidium"
+      },
+      {
+        "id": "B",
+        "text": "Metcercaria"
+      },
+      {
+        "id": "C",
+        "text": "Sporocyst"
+      },
+      {
+        "id": "D",
+        "text": "Cercaria"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Cercaria",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "17",
+        "question": "17",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_micro04t_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Parasitology - Paragonimiasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 24-year-old farmer visited PHC because of frequent attacks of tenesmus, dysentery, pallor and easy fatigue. Instant stool examination confirmed the presence of a diagnostic stage of helminthic infection. He gave a history of frequent use of canal water during his work. What is the most probable cause of easy fatigue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Haemorrhage"
+      },
+      {
+        "id": "B",
+        "text": "Pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Tenesmus"
+      },
+      {
+        "id": "D",
+        "text": "Hepatomegaly"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Haemorrhage",
+    "sources": [
+      {
+        "file": "Training - 04 - Parasitology - Paragonimiasis - Quiz MCQs.pdf",
+        "page": "18",
+        "question": "18",
+        "driveId": "1VRCy2Wew-2guHkRWi8Ovr_qb0fzEA30l"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the most common primary malignant tumor of the larynx?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenocarcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Sarcoma"
+      },
+      {
+        "id": "C",
+        "text": "Carcinoma of larynx"
+      },
+      {
+        "id": "D",
+        "text": "Lymphoma"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Carcinoma of larynx",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "1",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 52-year-old construction worker presents with progressive dysphagia. Laryngoscopy reveals an ulcerating mass in the post-cricoid region. Biopsy confirms squamous cell carcinoma. Which of the following best describes the expected behavior of this tumor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is an intrinsic type with a good prognosis."
+      },
+      {
+        "id": "B",
+        "text": "It arises from the vocal cords and causes early voice change."
+      },
+      {
+        "id": "C",
+        "text": "It is a supraglottic extrinsic type with early metastases."
+      },
+      {
+        "id": "D",
+        "text": "It is a subglottic tumor often diagnosed late due to silent progression."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: It is a subglottic tumor often diagnosed late due to silent progression.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "2",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a precancerous lesion for laryngeal carcinoma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pulmonary Embolism"
+      },
+      {
+        "id": "B",
+        "text": "Squamous Cell Papilloma"
+      },
+      {
+        "id": "C",
+        "text": "Bronchiectasis"
+      },
+      {
+        "id": "D",
+        "text": "Emphysema By: Absalam101 2"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Squamous Cell Papilloma",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "3",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A laryngeal carcinoma arising from the vocal folds (glottic) typically presents with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Difficulty swallowing"
+      },
+      {
+        "id": "B",
+        "text": "Change of voice"
+      },
+      {
+        "id": "C",
+        "text": "Early metastases"
+      },
+      {
+        "id": "D",
+        "text": "Poor prognosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Change of voice",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "4",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of laryngeal carcinoma is well-differentiated and has a good prognosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extrinsic Type"
+      },
+      {
+        "id": "B",
+        "text": "Supra-glottic Type"
+      },
+      {
+        "id": "C",
+        "text": "Intrinsic Type"
+      },
+      {
+        "id": "D",
+        "text": "Subglottic Type"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Intrinsic Type",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "5",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The microscopic appearance of laryngeal carcinoma is most commonly:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenocarcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Small Cell Carcinoma"
+      },
+      {
+        "id": "C",
+        "text": "Squamous Cell Carcinoma"
+      },
+      {
+        "id": "D",
+        "text": "Transitional Cell Carcinoma"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Squamous Cell Carcinoma",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "6",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which complication of laryngeal carcinoma can result from aspiration of septic material?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Myocardial Infarction"
+      },
+      {
+        "id": "B",
+        "text": "Lung Abscess"
+      },
+      {
+        "id": "C",
+        "text": "Liver Cirrhosis"
+      },
+      {
+        "id": "D",
+        "text": "Renal Failure By: Absalam101 3"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Lung Abscess",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "7",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bronchial asthma is characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inspiratory dyspnea and stridor"
+      },
+      {
+        "id": "B",
+        "text": "Expiratory dyspnea and wheeze"
+      },
+      {
+        "id": "C",
+        "text": "Pleuritic chest pain"
+      },
+      {
+        "id": "D",
+        "text": "Productive cough with purulent sputum"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Expiratory dyspnea and wheeze",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "8",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Extrinsic asthma is typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-immune mediated"
+      },
+      {
+        "id": "B",
+        "text": "Triggered by respiratory infections"
+      },
+      {
+        "id": "C",
+        "text": "IgE-mediated hypersensitivity"
+      },
+      {
+        "id": "D",
+        "text": "Associated with normal serum IgE"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: IgE-mediated hypersensitivity",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "9",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A key feature of Intrinsic asthma is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Onset in childhood"
+      },
+      {
+        "id": "B",
+        "text": "Strong family history of atopy"
+      },
+      {
+        "id": "C",
+        "text": "Normal serum IgE levels"
+      },
+      {
+        "id": "D",
+        "text": "Triggered solely by environmental allergens"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Normal serum IgE levels",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "10",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which cell type is characteristically numerous in the microscopic inflammatory infiltrate of asthma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neutrophils"
+      },
+      {
+        "id": "B",
+        "text": "Lymphocytes"
+      },
+      {
+        "id": "C",
+        "text": "Eosinophils"
+      },
+      {
+        "id": "D",
+        "text": "Plasma Cells By: Absalam101 4"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Eosinophils",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "11",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What are Curschmann's spirals in asthma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eosinophilic protein crystals"
+      },
+      {
+        "id": "B",
+        "text": "Dilated bronchi"
+      },
+      {
+        "id": "C",
+        "text": "Spiral-shaped mucus plugs"
+      },
+      {
+        "id": "D",
+        "text": "Hypertrophied smooth muscle bundles"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Spiral-shaped mucus plugs",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "12",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Charcot-Leyden crystals in asthma are composed of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcium"
+      },
+      {
+        "id": "B",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Eosinophilic Protein"
+      },
+      {
+        "id": "D",
+        "text": "Fibrin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Eosinophilic Protein",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "13",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The gross appearance of a lung in bronchial asthma shows:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uniform consolidation"
+      },
+      {
+        "id": "B",
+        "text": "Overdistension with air"
+      },
+      {
+        "id": "C",
+        "text": "Patchy atelectasis"
+      },
+      {
+        "id": "D",
+        "text": "B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: B & C",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "14",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Pneumonia is defined as an infection of the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchi"
+      },
+      {
+        "id": "B",
+        "text": "Pleura"
+      },
+      {
+        "id": "C",
+        "text": "Lung Alveoli"
+      },
+      {
+        "id": "D",
+        "text": "Mediastinum By: Absalam101 5"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Lung Alveoli",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "15",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bronchopneumonia is best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diffuse fibrinous inflammation of a lobe"
+      },
+      {
+        "id": "B",
+        "text": "Patchy consolidation with suppurative inflammation"
+      },
+      {
+        "id": "C",
+        "text": "A disease only of young adults"
+      },
+      {
+        "id": "D",
+        "text": "Always caused by a single organism"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Patchy consolidation with suppurative inflammation",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "16",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bronchopneumonia most commonly affects:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Young and middle-aged adults"
+      },
+      {
+        "id": "B",
+        "text": "The two extremes of age"
+      },
+      {
+        "id": "C",
+        "text": "Exclusively males"
+      },
+      {
+        "id": "D",
+        "text": "Exclusively females"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The two extremes of age",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "17",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which organism is LEAST likely to be a common cause of bronchopneumonia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "B",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "D",
+        "text": "Mycobacterium tuberculosis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Mycobacterium tuberculosis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "18",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_019",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The pathological feature characteristic of bronchopneumonia is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrinous exudate in alveoli"
+      },
+      {
+        "id": "B",
+        "text": "Suppurative exudate"
+      },
+      {
+        "id": "C",
+        "text": "Curschmann's spirals"
+      },
+      {
+        "id": "D",
+        "text": "Gangrenous necrosis By: Absalam101 6"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Suppurative exudate",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "19",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_020",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Lobar pneumonia is most commonly caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staphylococci"
+      },
+      {
+        "id": "B",
+        "text": "Streptococci"
+      },
+      {
+        "id": "C",
+        "text": "Pneumococci"
+      },
+      {
+        "id": "D",
+        "text": "H. influenzae"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pneumococci",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "20",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_021",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The stage of lobar pneumonia where the red cells disintegrate giving a grey brown gross appearance is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stage of Congestion"
+      },
+      {
+        "id": "B",
+        "text": "Stage of Red Hepatization"
+      },
+      {
+        "id": "C",
+        "text": "Stage of Grey Hepatization"
+      },
+      {
+        "id": "D",
+        "text": "Stage of Resolution"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Stage of Grey Hepatization",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "21",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_022",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A pathologist receives a lung lobe specimen that is heavy, airless, and has a liver-like consistency with a red color. Microscopy shows alveoli filled with fibrin, neutrophils, and red blood cells. Which stage of pneumonia does this represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stage of Red Hepatization"
+      },
+      {
+        "id": "B",
+        "text": "Stage of Congestion"
+      },
+      {
+        "id": "C",
+        "text": "Stage of Grey Hepatization"
+      },
+      {
+        "id": "D",
+        "text": "Stage of Resolution By: Absalam101 7"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Stage of Red Hepatization",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "22",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_023",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 40-year-old man has a lifelong history of chronic sinus infections, recurrent pneumonias, and has been diagnosed with bronchiectasis. He is also concerned about infertility. This clinical picture is most suggestive of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Laryngeal Carcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Intrinsic Asthma"
+      },
+      {
+        "id": "C",
+        "text": "Chronic Lung Abscess"
+      },
+      {
+        "id": "D",
+        "text": "Kartagener Syndrome"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Kartagener Syndrome",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "23",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_024",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of pneumonia typically heals by resolution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lobular Pneumonia"
+      },
+      {
+        "id": "B",
+        "text": "Lobar Pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Aspiration Pneumonia"
+      },
+      {
+        "id": "D",
+        "text": "All types equally"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Lobar Pneumonia",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "24",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_025",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A complication of pneumonia characterized by spread of infection to the pleural cavity is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchiectasis"
+      },
+      {
+        "id": "B",
+        "text": "Empyema"
+      },
+      {
+        "id": "C",
+        "text": "Pericarditis"
+      },
+      {
+        "id": "D",
+        "text": "Gangrene"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Empyema",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "25",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_026",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bronchiectasis is defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reversible bronchospasm"
+      },
+      {
+        "id": "B",
+        "text": "Irreversible abnormal dilation of airways"
+      },
+      {
+        "id": "C",
+        "text": "Temporary airway inflammation"
+      },
+      {
+        "id": "D",
+        "text": "Alveolar consolidation By: Absalam101 8"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Irreversible abnormal dilation of airways",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "26",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_027",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Kartagener syndrome is associated with bronchiectasis and is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A viral infection"
+      },
+      {
+        "id": "B",
+        "text": "A defect in ciliary action"
+      },
+      {
+        "id": "C",
+        "text": "An autoimmune disorder"
+      },
+      {
+        "id": "D",
+        "text": "A vitamin deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: A defect in ciliary action",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "27",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_028",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Microscopically, active bronchiectasis shows bronchi filled with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Charcot-Leyden crystals"
+      },
+      {
+        "id": "B",
+        "text": "Acute inflammatory exudate"
+      },
+      {
+        "id": "C",
+        "text": "Fibrinous plugs"
+      },
+      {
+        "id": "D",
+        "text": "Amyloid deposits"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Acute inflammatory exudate",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "28",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_029",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A lung abscess is best defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diffuse pulmonary fibrosis"
+      },
+      {
+        "id": "B",
+        "text": "Localized infectious suppurative necrosis of lung tissue"
+      },
+      {
+        "id": "C",
+        "text": "Generalized lung edema"
+      },
+      {
+        "id": "D",
+        "text": "Obstructive lung disease"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Localized infectious suppurative necrosis of lung tissue",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "29",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_030",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The most common type of lung abscess is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Post-pneumonic"
+      },
+      {
+        "id": "B",
+        "text": "Pyemic"
+      },
+      {
+        "id": "C",
+        "text": "Inhalation/Aspiration"
+      },
+      {
+        "id": "D",
+        "text": "Due to bronchial obstruction By: Absalam101 9"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Inhalation/Aspiration",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "30",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_031",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Inhalation lung abscesses are more common in which lung?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Left Lung"
+      },
+      {
+        "id": "B",
+        "text": "Right Lung"
+      },
+      {
+        "id": "C",
+        "text": "Both equally"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Right Lung",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "31",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_032",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A chronic lung abscess is characterized by being lined by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Irregular necrotic tissue"
+      },
+      {
+        "id": "B",
+        "text": "A thick, smooth fibrous wall"
+      },
+      {
+        "id": "C",
+        "text": "Ciliated columnar epithelium"
+      },
+      {
+        "id": "D",
+        "text": "Granulation tissue only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: A thick, smooth fibrous wall",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "32",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_033",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which organism is commonly associated with a post-pneumonic abscess?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "B",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "C",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "D",
+        "text": "Klebsiella pneumoniae"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Staphylococcus aureus",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "33",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_034",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Pyemic lung abscesses are typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single and large"
+      },
+      {
+        "id": "B",
+        "text": "Located in the hilar region"
+      },
+      {
+        "id": "C",
+        "text": "Multiple, small, and peripheral"
+      },
+      {
+        "id": "D",
+        "text": "Lined by fibrous tissue By: Absalam101 10"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Multiple, small, and peripheral",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "34",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_035",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is NOT a common complication of a lung abscess?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Haemoptysis"
+      },
+      {
+        "id": "B",
+        "text": "Pyemia"
+      },
+      {
+        "id": "C",
+        "text": "Amyloidosis"
+      },
+      {
+        "id": "D",
+        "text": "Pulmonary Hypertension"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Pulmonary Hypertension",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "35",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_036",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bronchopleural fistula is a complication of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchial Asthma"
+      },
+      {
+        "id": "B",
+        "text": "Lobar Pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Lung Abscess"
+      },
+      {
+        "id": "D",
+        "text": "Chronic Bronchitis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Lung Abscess",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "36",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_037",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 70-year-old bedridden patient with diabetes develops fever, cough, and patchy bilateral basal lung consolidation. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lobar Pneumonia"
+      },
+      {
+        "id": "B",
+        "text": "Bronchiectasis"
+      },
+      {
+        "id": "C",
+        "text": "Lung Abscess"
+      },
+      {
+        "id": "D",
+        "text": "Bronchopneumonia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Bronchopneumonia",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "37",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_038",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 45-year-old presents with chronic cough, copious sputum, and recurrent pneumonia. High-resolution CT shows dilated bronchi. What is the underlying pathology?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchiectasis"
+      },
+      {
+        "id": "B",
+        "text": "Lobar Pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Bronchial Asthma"
+      },
+      {
+        "id": "D",
+        "text": "Lung Abscess By: Absalam101 11"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Bronchiectasis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "38",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_039",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 25-year-old female with a family history of eczema and allergic rhinitis develops acute dyspnea and wheezing after visiting a farm. Which type of asthma is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exercise-induced asthma"
+      },
+      {
+        "id": "B",
+        "text": "Intrinsic asthma"
+      },
+      {
+        "id": "C",
+        "text": "Infectious asthma"
+      },
+      {
+        "id": "D",
+        "text": "Extrinsic asthma"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Extrinsic asthma",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "39",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho01_040",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Respiratory pathology (midterm)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 35-year-old woman with no personal or family history of allergies develops wheezing and shortness of breath after a severe bout of bronchitis. Her serum IgE levels are within normal limits. Which type of asthma is most consistent with this presentation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intrinsic Asthma"
+      },
+      {
+        "id": "B",
+        "text": "Allergic Asthma"
+      },
+      {
+        "id": "C",
+        "text": "Extrinsic Asthma"
+      },
+      {
+        "id": "D",
+        "text": "Atopic Asthma By: Absalam101 12"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Intrinsic Asthma",
+    "sources": [
+      {
+        "file": "👑 - 01 - Pathology - RES201 Midterm Questions - 40 Questions.pdf",
+        "page": "None",
+        "question": "40",
+        "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Scarring of lung tissue is a predisposing factor in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenocarcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Squamous cell carcinoma"
+      },
+      {
+        "id": "C",
+        "text": "Small cell carcinoma"
+      },
+      {
+        "id": "D",
+        "text": "Large cell carcinoma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Adenocarcinoma",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Lung carcinoma showed immune reactivity to neuroendocrine markers is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Large cell carcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Small cell carcinoma"
+      },
+      {
+        "id": "C",
+        "text": "Bronchiolo-alveolar carcinoma"
+      },
+      {
+        "id": "D",
+        "text": "Bronchial-derived adenocarcinoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Small cell carcinoma",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following is correct regarding bronchiolo-alveolar type of lung cancer",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is mostly poorly differentiated tumor"
+      },
+      {
+        "id": "B",
+        "text": "It is a type of squamous cell carcinoma"
+      },
+      {
+        "id": "C",
+        "text": "It shows immunoreactivity to neuroendocrine markers"
+      },
+      {
+        "id": "D",
+        "text": "It occurs in the peripheral portion of the lung"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: It occurs in the peripheral portion of the lung",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following is correct considering bronchiectasis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute diffuse fibrinous inflammation"
+      },
+      {
+        "id": "B",
+        "text": "Localized suppurative necrosis"
+      },
+      {
+        "id": "C",
+        "text": "Permanent enlargement of distal air spaces"
+      },
+      {
+        "id": "D",
+        "text": "Necrotizing suppurative inflammation and dilatation of bronchi"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Necrotizing suppurative inflammation and dilatation of bronchi",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "2",
+        "question": "4",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Adult patient without family history of atopic disease. He complains of attacks of dyspnea which is triggered by infections and chemicals. The possible diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intrinsic asthma"
+      },
+      {
+        "id": "B",
+        "text": "Extrinsic asthma"
+      },
+      {
+        "id": "C",
+        "text": "Emphysema"
+      },
+      {
+        "id": "D",
+        "text": "Lobar pneumonia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Intrinsic asthma",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "2",
+        "question": "5",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Well differentiated laryngeal squamous carcinoma is probably",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arises from epiglottis"
+      },
+      {
+        "id": "B",
+        "text": "Sends early metastasis"
+      },
+      {
+        "id": "C",
+        "text": "Arises from vocal cord"
+      },
+      {
+        "id": "D",
+        "text": "Has poor prognosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Arises from vocal cord",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "2",
+        "question": "6",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following is correct regarding stage of grey hepatization",
+    "options": [
+      {
+        "id": "A",
+        "text": "The alveoli contains neutrophils and RBCs"
+      },
+      {
+        "id": "B",
+        "text": "The alveoli contains fibrinous exudate only"
+      },
+      {
+        "id": "C",
+        "text": "It is one stage of bronchopneumonia"
+      },
+      {
+        "id": "D",
+        "text": "It is among the microscopic picture of lung abscess"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The alveoli contains fibrinous exudate only",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "3",
+        "question": "7",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following is false describing aspiration lung abscess",
+    "options": [
+      {
+        "id": "A",
+        "text": "The commonest type of lung abscesses"
+      },
+      {
+        "id": "B",
+        "text": "More common in right lung"
+      },
+      {
+        "id": "C",
+        "text": "Tonsillectomy and dental sepsis increase its occurrence"
+      },
+      {
+        "id": "D",
+        "text": "Chronic form is lined by irregular necrotic lung tissue"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Chronic form is lined by irregular necrotic lung tissue",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "3",
+        "question": "8",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "a1-antitrypsin deficiency is a cause of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Localized suppurative necrosis of the lung"
+      },
+      {
+        "id": "B",
+        "text": "Chronic necrotizing suppurative inflammation of the lung"
+      },
+      {
+        "id": "C",
+        "text": "Patchy suppurative consolidation of the lung"
+      },
+      {
+        "id": "D",
+        "text": "Permanent enlargement of distal air space with destruction of their wall"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Permanent enlargement of distal air space with destruction of their wall",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "3",
+        "question": "9",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following is correct regarding invasive lobular carcinoma",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indian file pattern of growth"
+      },
+      {
+        "id": "B",
+        "text": "Large pleomorphic tumor cells"
+      },
+      {
+        "id": "C",
+        "text": "True and clear gland formation"
+      },
+      {
+        "id": "D",
+        "text": "Mostly not associated with in situ lobular neoplasia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Indian file pattern of growth",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "4",
+        "question": "10",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The stage of exudate liquelaction and absorption in lobar pneumonia is known as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stage of congestion"
+      },
+      {
+        "id": "B",
+        "text": "Stage of resolution"
+      },
+      {
+        "id": "C",
+        "text": "Stage of grey hepatization"
+      },
+      {
+        "id": "D",
+        "text": "Stage of red hepatization"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Stage of resolution",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "4",
+        "question": "11",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Lung tissue edema, inflammatory infiltrate with numerous eosinophil and muscle hypertrophy are the microscopic finding in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lung abscess"
+      },
+      {
+        "id": "B",
+        "text": "Bronchial asthma"
+      },
+      {
+        "id": "C",
+        "text": "Bronchiectasis"
+      },
+      {
+        "id": "D",
+        "text": "Lobar pneumonia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Bronchial asthma",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "4",
+        "question": "12",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_patho02_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pathology - Lung Tumors and Bronchiectasis",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following is false regarding complications of lung abscess",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hematemesis"
+      },
+      {
+        "id": "B",
+        "text": "Pyemia"
+      },
+      {
+        "id": "C",
+        "text": "Bronchopleural fistula"
+      },
+      {
+        "id": "D",
+        "text": "Gangrene"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Hematemesis",
+    "sources": [
+      {
+        "file": "👑 - 02 - Pathology - Lung Tumors and Bronchiectasis - Past Exam Scanned MCQs.pdf",
+        "page": "4",
+        "question": "13",
+        "driveId": "1_EoA3x2yXdJkyOrlfsjuUpI9Kel5fJH9"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Indicate the drug belonging to antitussives of narcotic type of action:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glaucine hydrochloride"
+      },
+      {
+        "id": "B",
+        "text": "Aethylmorphine hydrochloride"
+      },
+      {
+        "id": "C",
+        "text": "Tusuprex"
+      },
+      {
+        "id": "D",
+        "text": "Libexine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Aethylmorphine hydrochloride",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of these drugs contain free sulfhydryl groups EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetylcysteine"
+      },
+      {
+        "id": "B",
+        "text": "Ambroxol"
+      },
+      {
+        "id": "C",
+        "text": "Bromhexin"
+      },
+      {
+        "id": "D",
+        "text": "Trypsin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Trypsin",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following drugs is proteolytic enzyme?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potassium iodide"
+      },
+      {
+        "id": "B",
+        "text": "Desoxiribonuclease"
+      },
+      {
+        "id": "C",
+        "text": "Carbocysteine"
+      },
+      {
+        "id": "D",
+        "text": "Acetylcysteine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Desoxiribonuclease",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the following drugs destroy disulfide bonds of proteoglycans, which causes depolymerization and reduction of viscosity of sputum, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetylcysteine"
+      },
+      {
+        "id": "B",
+        "text": "Ambroxol"
+      },
+      {
+        "id": "C",
+        "text": "Desoxiribonuclease"
+      },
+      {
+        "id": "D",
+        "text": "Bromhexin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Desoxiribonuclease",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Antitussives act by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquifying bronchial secretions"
+      },
+      {
+        "id": "B",
+        "text": "Raising the threshold of cough centre"
+      },
+      {
+        "id": "C",
+        "text": "Reducing cough inducing impulses from the lungs"
+      },
+      {
+        "id": "D",
+        "text": "Both 'B' and 'C' are correct"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Both 'B' and 'C' are correct",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Dextromethorphan is an:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesic"
+      },
+      {
+        "id": "B",
+        "text": "Antitussive"
+      },
+      {
+        "id": "C",
+        "text": "Expectorant"
+      },
+      {
+        "id": "D",
+        "text": "Antihistaminic"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Antitussive",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is not an antitussive",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxeladin"
+      },
+      {
+        "id": "B",
+        "text": "Clophedianol"
+      },
+      {
+        "id": "C",
+        "text": "Dextropropoxyphene"
+      },
+      {
+        "id": "D",
+        "text": "Dextromethorphan"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Dextropropoxyphene",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "8",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following ingredients has neither specific antitussive nor expectorant nor bronchodilator action, but is commonly present in proprietary cough formulations:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ambroxol"
+      },
+      {
+        "id": "B",
+        "text": "Chlorpheniramine"
+      },
+      {
+        "id": "C",
+        "text": "Guaiphenesin"
+      },
+      {
+        "id": "D",
+        "text": "Noscapine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Chlorpheniramine",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "9",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following expectorant acts both directly on the airway mucosa as well as reflexly:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potassium iodide"
+      },
+      {
+        "id": "B",
+        "text": "Guaiphenesin"
+      },
+      {
+        "id": "C",
+        "text": "Terpin hydrate"
+      },
+      {
+        "id": "D",
+        "text": "Bromhexine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Potassium iodide",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bromhexine acts by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibiting cough centre"
+      },
+      {
+        "id": "B",
+        "text": "Irritating gastric mucosa and reflexly increasing bronchial secretion"
+      },
+      {
+        "id": "C",
+        "text": "Depolymerizing mucopolysaccharides present in sputum"
+      },
+      {
+        "id": "D",
+        "text": "Desensitizing stretch receptors in the lungs"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Depolymerizing mucopolysaccharides present in sputum",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bronchodilators are useful in cough:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only when cough is nonproductive"
+      },
+      {
+        "id": "B",
+        "text": "Only when cough is associated with thick sticky secretions"
+      },
+      {
+        "id": "C",
+        "text": "Only when reflex bronchoconstriction is associated"
+      },
+      {
+        "id": "D",
+        "text": "Irrespective of nature of cough or associated features"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Only when reflex bronchoconstriction is associated",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is an Antihistamine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlorpheniramine"
+      },
+      {
+        "id": "B",
+        "text": "Pseudoephedrine"
+      },
+      {
+        "id": "C",
+        "text": "Glycopyrrolate"
+      },
+      {
+        "id": "D",
+        "text": "Epinephrine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Chlorpheniramine",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which if the following can also be used to treat acetaminophen toxicity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atropine"
+      },
+      {
+        "id": "B",
+        "text": "Codeine"
+      },
+      {
+        "id": "C",
+        "text": "Guaifenesin"
+      },
+      {
+        "id": "D",
+        "text": "Acetylcysteine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Acetylcysteine",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Codeine is used clinically as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesic"
+      },
+      {
+        "id": "B",
+        "text": "Antitussive"
+      },
+      {
+        "id": "C",
+        "text": "Antidiarrhoeal"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "15",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Mucokinetic is a drug which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduces airway mucus secretion"
+      },
+      {
+        "id": "B",
+        "text": "Increases airway mucus secretion"
+      },
+      {
+        "id": "C",
+        "text": "Makes respiratory secretions more watery"
+      },
+      {
+        "id": "D",
+        "text": "Stimulates mucociliary activity of bronchial epithelium"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Makes respiratory secretions more watery",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "16",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following antitussive is present in opium but has no analgesic or addicting properties:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Noscapine"
+      },
+      {
+        "id": "B",
+        "text": "Codeine"
+      },
+      {
+        "id": "C",
+        "text": "Pholcodeine"
+      },
+      {
+        "id": "D",
+        "text": "Ethylmorphine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Noscapine",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "17",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is NOT an antitussive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Codeine"
+      },
+      {
+        "id": "B",
+        "text": "Butamirate"
+      },
+      {
+        "id": "C",
+        "text": "Dextromethorphan"
+      },
+      {
+        "id": "D",
+        "text": "Guaifenesin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Guaifenesin",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "18",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_019",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "best antitussive agent is.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzonatate"
+      },
+      {
+        "id": "B",
+        "text": "Codeine"
+      },
+      {
+        "id": "C",
+        "text": "Dextromethorphan"
+      },
+      {
+        "id": "D",
+        "text": "Hydrocodone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Dextromethorphan",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "19",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_020",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is not an adverse effect of codeine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Drowsiness"
+      },
+      {
+        "id": "B",
+        "text": "Paradoxical excitement (in children below 6 years)"
+      },
+      {
+        "id": "C",
+        "text": "Mild dependence"
+      },
+      {
+        "id": "D",
+        "text": "Diarrhea"
+      },
+      {
+        "id": "E",
+        "text": "Respiratory depression, when used in large doses as analgesic"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Diarrhea",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "20",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_022",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following is not true concerning antihistamines as antitussives:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are central antitussives"
+      },
+      {
+        "id": "B",
+        "text": "Anticholinergic effect contributes to their antitussive effect"
+      },
+      {
+        "id": "C",
+        "text": "Newer generations of antihistamines are preferred as antitussives"
+      },
+      {
+        "id": "D",
+        "text": "Dryness of mouth is a troublesome side effect"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Newer generations of antihistamines are preferred as antitussives",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "22",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_023",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "An ingredient of an OTC medication dangerous in hypertensive patients is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dextromethorphan"
+      },
+      {
+        "id": "C",
+        "text": "Pseudoephedrine"
+      },
+      {
+        "id": "B",
+        "text": "Bromhexine"
+      },
+      {
+        "id": "D",
+        "text": "Guaiphensin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pseudoephedrine",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "23",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_pharma01_024",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Pharmacology - Cough",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is not correctly matched",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzonatate / opioid antitussive"
+      },
+      {
+        "id": "B",
+        "text": "Acetylcystiene/ paracetamol toxicity"
+      },
+      {
+        "id": "C",
+        "text": "Iodides/expectorants &mucolytics"
+      },
+      {
+        "id": "D",
+        "text": "Volatile oils/antitussives & expectorants"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Benzonatate / opioid antitussive",
+    "sources": [
+      {
+        "file": "⭐️ - 01 - Pharmacology - Cough - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "24",
+        "driveId": "1Kr1pK3HixG5UkKV77erznWWYqNNUQ-pk"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "One is correct about intra-pleural pressure:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is almost always negative"
+      },
+      {
+        "id": "B",
+        "text": "It is less negative during inspiration"
+      },
+      {
+        "id": "C",
+        "text": "It is -6 at the end of normal expiration"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: It is almost always negative",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Moving from the top of the erect lung to the bottom:",
+    "options": [
+      {
+        "id": "A",
+        "text": "PCO2 at apex is higher than at the base"
+      },
+      {
+        "id": "B",
+        "text": "PO2 at the base is lower than at the apex"
+      },
+      {
+        "id": "C",
+        "text": "Ventilation increases as we go up the lung"
+      },
+      {
+        "id": "D",
+        "text": "VA/Q ratio decreases from base to apex"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: PO2 at the base is lower than at the apex",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Type II pneumocytes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are macrophage cells"
+      },
+      {
+        "id": "B",
+        "text": "They are flat and devoid of organelles"
+      },
+      {
+        "id": "C",
+        "text": "They produce surfactant and recycle it"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: They produce surfactant and recycle it",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding respiration, which of the following is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inspiration is an active process caused mainly by contraction of diaphragm"
+      },
+      {
+        "id": "B",
+        "text": "Expiration is active in obstructive lung disease (asthma)"
+      },
+      {
+        "id": "C",
+        "text": "Intra-alveolar pressure 0 at the end of inspiration"
+      },
+      {
+        "id": "D",
+        "text": "All of the above are true"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above are true",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the following about dead space are correct, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is 150 ml"
+      },
+      {
+        "id": "B",
+        "text": "It is the volume of air in alveoli"
+      },
+      {
+        "id": "C",
+        "text": "It determines difference between alveolar and expired air"
+      },
+      {
+        "id": "D",
+        "text": "Physiological dead space normally equal anatomical dead space"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It is the volume of air in alveoli",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Surfactant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases surface tension of the fluid lining the alveoli"
+      },
+      {
+        "id": "B",
+        "text": "It is dipalmitoyl sphingomyelin"
+      },
+      {
+        "id": "C",
+        "text": "It decreases in premature infants"
+      },
+      {
+        "id": "D",
+        "text": "It increases in hypocortisolism"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It decreases in premature infants",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "7",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Static compliance increases:",
+    "options": [
+      {
+        "id": "A",
+        "text": "If Surfactant decreases"
+      },
+      {
+        "id": "B",
+        "text": "In obstructive lung diseases"
+      },
+      {
+        "id": "C",
+        "text": "In emphysema"
+      },
+      {
+        "id": "D",
+        "text": "In lung fibrosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: In emphysema",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Providing that barometric pressure is 760 mmHg, H2O vapor pressure is 60 mmHg, concentration of O2 is 20%, so partial pressure of O2 will equal:",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "120 mmHg"
+      },
+      {
+        "id": "C",
+        "text": "140 mmHg"
+      },
+      {
+        "id": "D",
+        "text": "160 mmHg"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: 140 mmHg",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the following about respiratory membrane are correct, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thickness is less than 1u"
+      },
+      {
+        "id": "B",
+        "text": "Area is about 70-80 m2 in adult male"
+      },
+      {
+        "id": "C",
+        "text": "O2 diffusion is easier than CO2 diffusion"
+      },
+      {
+        "id": "D",
+        "text": "Area increases during exercise"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: O2 diffusion is easier than CO2 diffusion",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding pressure (tension) of gases, which of the following is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "PO2 in arterial blood 100 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "PO2 in venous blood 40 mmHg"
+      },
+      {
+        "id": "C",
+        "text": "PCO2 in resting tissue 46 mmHg"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "13",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which is correct about VA/Q ratio:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normally 0.6 at lung apex"
+      },
+      {
+        "id": "B",
+        "text": "Increases in pulmonary thrombosis"
+      },
+      {
+        "id": "C",
+        "text": "Ratio between pulmonary ventilation/ cardiac output"
+      },
+      {
+        "id": "D",
+        "text": "Differences between apex & base of the lung compensate for each other"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Increases in pulmonary thrombosis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "14",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "About P50 which of the following is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is % of saturation of Hb at P50 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "It is decreased by increased affinity of Hb to O2"
+      },
+      {
+        "id": "C",
+        "text": "It is increased by decreased PCO2 in blood"
+      },
+      {
+        "id": "D",
+        "text": "Increased P50 occurs by shift of O2 dissociation curve to left"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It is decreased by increased affinity of Hb to O2",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "17",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All are correct about myoglobin, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has less affinity to O2 than Hb"
+      },
+      {
+        "id": "B",
+        "text": "It acts as small storage of O2"
+      },
+      {
+        "id": "C",
+        "text": "It is fully saturated during rest"
+      },
+      {
+        "id": "D",
+        "text": "Its curve is rectangular hyperpola"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: It has less affinity to O2 than Hb",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "18",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_019",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "One is correct about O2 dissociation curve for Hb:",
+    "options": [
+      {
+        "id": "A",
+        "text": "O2 content is plotted against O2 tension"
+      },
+      {
+        "id": "B",
+        "text": "It has steep part at lung"
+      },
+      {
+        "id": "C",
+        "text": "It is more shifted to the right for adult Hb compared to fetal Hb"
+      },
+      {
+        "id": "D",
+        "text": "It is shifted to the right in alkalosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It is more shifted to the right for adult Hb compared to fetal Hb",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "19",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_020",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "During inspiration, all these pressures decreased, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intra-alveolar pressure"
+      },
+      {
+        "id": "B",
+        "text": "Intra-thoracic pressure"
+      },
+      {
+        "id": "C",
+        "text": "Intra-atrial pressure"
+      },
+      {
+        "id": "D",
+        "text": "Intra-abdominal pressure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Intra-abdominal pressure",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "20",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_023",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Equilibration between air in the alveoli and blood in pulmonary capillary:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Does not occur in exercise"
+      },
+      {
+        "id": "B",
+        "text": "Occurs for CO2 earlier than for O2"
+      },
+      {
+        "id": "C",
+        "text": "During rest when blood passing one third the capillary"
+      },
+      {
+        "id": "D",
+        "text": "All of the above are correct"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: During rest when blood passing one third the capillary",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "23",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_024",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding airway resistance:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is increased during inspiration"
+      },
+      {
+        "id": "B",
+        "text": "It is inversely proportional with surface area"
+      },
+      {
+        "id": "C",
+        "text": "Bronchioles are main site of resistance"
+      },
+      {
+        "id": "D",
+        "text": "It is increased with beta-blockers"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It is inversely proportional with surface area",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_025",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "VA/Q:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is higher in the base of the lung"
+      },
+      {
+        "id": "B",
+        "text": "Is corrected in bronchial obstruction by pulmonary vasodilatation"
+      },
+      {
+        "id": "C",
+        "text": "Is normally equal 0.4"
+      },
+      {
+        "id": "D",
+        "text": "Is corrected in pulmonary thrombosis by bronchoconstriction"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Is corrected in pulmonary thrombosis by bronchoconstriction",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "25",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_026",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Pulmonary surfactant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protects the surface of the lungs"
+      },
+      {
+        "id": "B",
+        "text": "Eliminates small particles and dust"
+      },
+      {
+        "id": "C",
+        "text": "Is made by bronchioles"
+      },
+      {
+        "id": "D",
+        "text": "Prevents the alveoli from collapsing"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Prevents the alveoli from collapsing",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "26",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_027",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "During expiration, which of the following takes place?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intra-alveolar pressure reaches +1 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "Intra-pleural pressure becomes less negative"
+      },
+      {
+        "id": "C",
+        "text": "The diaphragm contracts & moves up"
+      },
+      {
+        "id": "D",
+        "text": "Both a & b"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Both a & b",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "27",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_028",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Pulmonary surfactant increases:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The surface tension of the fluid lining the alveolar walls"
+      },
+      {
+        "id": "B",
+        "text": "Lung compliance"
+      },
+      {
+        "id": "C",
+        "text": "In amount in lungs of smokers"
+      },
+      {
+        "id": "D",
+        "text": "In amount when pulmonary blood flow is interrupted"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Lung compliance",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "28",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_029",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following shifts the oxyhemoglobin dissociation curve to the left?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon monoxide"
+      },
+      {
+        "id": "B",
+        "text": "Increase in 2,3 DPG in RBCs"
+      },
+      {
+        "id": "C",
+        "text": "Increase in tissue temperature"
+      },
+      {
+        "id": "D",
+        "text": "Decrease in tissue pH"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Carbon monoxide",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "29",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_030",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following usually contains the highest PCO2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pulmonary venous blood"
+      },
+      {
+        "id": "B",
+        "text": "Left atrial blood"
+      },
+      {
+        "id": "C",
+        "text": "Alveolar air"
+      },
+      {
+        "id": "D",
+        "text": "Pulmonary arterial blood"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Pulmonary arterial blood",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "30",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_031",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding lung compliance one of the following is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased with pulmonary fibrosis"
+      },
+      {
+        "id": "B",
+        "text": "Decreased in emphysema"
+      },
+      {
+        "id": "C",
+        "text": "Increased in pneumothorax"
+      },
+      {
+        "id": "D",
+        "text": "Decreased with pulmonary congestion"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Decreased with pulmonary congestion",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "31",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_032",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of these statements about intra-pulmonary pressure & intra-pleural pressure is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The intra-pulmonary pressure is always subatmospheric"
+      },
+      {
+        "id": "B",
+        "text": "The intra-pleural pressure is always greater than the intra-pulmonary pressure"
+      },
+      {
+        "id": "C",
+        "text": "The intra-pulmonary pressure is greater than intra-pleural pressure"
+      },
+      {
+        "id": "D",
+        "text": "The intra-pleural pressure equals the atmospheric pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The intra-pulmonary pressure is greater than intra-pleural pressure",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "32",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_033",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "When the diaphragm and external intercostal muscles contract, which of the following actions does NOT occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Air moves into the lung"
+      },
+      {
+        "id": "B",
+        "text": "The intra-pleural pressure increases"
+      },
+      {
+        "id": "C",
+        "text": "The diaphragm moves inferiorly"
+      },
+      {
+        "id": "D",
+        "text": "The intra-pulmonary pressure decreases"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The intra-pleural pressure increases",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "33",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_034",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "When we inhale:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alveolar pressure decreases and intra-pleural pressure increases"
+      },
+      {
+        "id": "B",
+        "text": "Both alveolar pressure and intra-pleural pressure increase"
+      },
+      {
+        "id": "C",
+        "text": "Both alveolar pressure and intra-pleural pressure decrease"
+      },
+      {
+        "id": "D",
+        "text": "Alveolar pressure increases and intra-pleural pressure decreases"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Both alveolar pressure and intra-pleural pressure decrease",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "34",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_035",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In the lungs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "PCO2 in the alveoli is the same as that in the capillaries"
+      },
+      {
+        "id": "B",
+        "text": "PO2 in the alveoli is the same as that in the capillaries"
+      },
+      {
+        "id": "C",
+        "text": "PCO2 in the alveoli is higher than that in the capillaries"
+      },
+      {
+        "id": "D",
+        "text": "PCO2 in the alveoli is lower than that in the capillaries"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: PCO2 in the alveoli is lower than that in the capillaries",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "35",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_036",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "As blood enters the systemic capillaries:",
+    "options": [
+      {
+        "id": "A",
+        "text": "PO2 in the blood is the same as PCO2 in the tissues"
+      },
+      {
+        "id": "B",
+        "text": "PO2 in the blood is higher than that in the tissues"
+      },
+      {
+        "id": "C",
+        "text": "PO2 in the blood is lower than that in the tissues"
+      },
+      {
+        "id": "D",
+        "text": "PO2 in the blood is the same as that in the tissues"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: PO2 in the blood is higher than that in the tissues",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "36",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_037",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The volume of air that can be exhaled after normal exhalation is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tidal volume"
+      },
+      {
+        "id": "B",
+        "text": "Residual volume"
+      },
+      {
+        "id": "C",
+        "text": "Inspiratory reserve volume"
+      },
+      {
+        "id": "D",
+        "text": "Expiratory reserve volume"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Expiratory reserve volume",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "37",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_038",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Most oxygen in the blood is transported:",
+    "options": [
+      {
+        "id": "A",
+        "text": "As gas dissolved in plasma"
+      },
+      {
+        "id": "B",
+        "text": "As oxyhemoglobin"
+      },
+      {
+        "id": "C",
+        "text": "As carboxyhemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "As bicarbonate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: As oxyhemoglobin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "38",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_039",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding the O2 dissociation curve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each gram of Hb can bind 1 molecule of O2"
+      },
+      {
+        "id": "B",
+        "text": "2,3 DPG levels fall at high altitude"
+      },
+      {
+        "id": "C",
+        "text": "An increase in the affinity of Hb for O2 in an acid environment is called the Bohr effect"
+      },
+      {
+        "id": "D",
+        "text": "The P50 is an index of the affinity of Hb for O2"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: The P50 is an index of the affinity of Hb for O2",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "39",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_040",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Surfactant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Surface tension is proportional to its concentration"
+      },
+      {
+        "id": "B",
+        "text": "Is produced by type I alveolar cells"
+      },
+      {
+        "id": "C",
+        "text": "Is increased in cigarette smoking"
+      },
+      {
+        "id": "D",
+        "text": "Prevents pulmonary edema"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Prevents pulmonary edema",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "40",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_041",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Hemoglobin dissociation curve shifts:",
+    "options": [
+      {
+        "id": "A",
+        "text": "To the right with CO poisoning"
+      },
+      {
+        "id": "B",
+        "text": "To the left with a rise in temperature"
+      },
+      {
+        "id": "C",
+        "text": "To the left with a rise in pH"
+      },
+      {
+        "id": "D",
+        "text": "To the right with a decrease in 2,3 DPG"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: To the left with a rise in pH",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "41",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_042",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In regional ventilation and perfusion of the lung:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upper regions of the lung ventilate better than the lower regions"
+      },
+      {
+        "id": "B",
+        "text": "When supine the apical and basal ventilation is equal"
+      },
+      {
+        "id": "C",
+        "text": "VA/Q ratio increases down the lung"
+      },
+      {
+        "id": "D",
+        "text": "The highest alveolar PO2 is at the base of the lung"
+      },
+      {
+        "id": "E",
+        "text": "Blood flow is uniform throughout the normal lung"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: When supine the apical and basal ventilation is equal",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "42",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_043",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Oxygen transport:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The oxygen dissociation curve shifts left with a fall in pH"
+      },
+      {
+        "id": "B",
+        "text": "More oxygen is supplied to tissues by a fall in 2,3 DPG levels"
+      },
+      {
+        "id": "C",
+        "text": "2,3 DPG levels are increased by ascent to 7000 m"
+      },
+      {
+        "id": "D",
+        "text": "oxygen dissociation curve shifts right with a drop in temperature"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: 2,3 DPG levels are increased by ascent to 7000 m",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "43",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_044",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following are true regarding lung volumes and compliance, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compliance decreases in obstructive lung disease"
+      },
+      {
+        "id": "B",
+        "text": "FEV1/FVC ratio increases in obstructive lung disease"
+      },
+      {
+        "id": "C",
+        "text": "FRC is the sum of ERV and RV"
+      },
+      {
+        "id": "D",
+        "text": "The change in lung volume per unit change in airway pressure is the compliance of the lung"
+      },
+      {
+        "id": "E",
+        "text": "Vital capacity is the largest amount of air that can be expired after a maximal inspiratory effort"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: FEV1/FVC ratio increases in obstructive lung disease",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "44",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_045",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which one of the following definitions is incorrect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The respiratory minute volume equals the amount of air inspired per minute"
+      },
+      {
+        "id": "B",
+        "text": "Residual volume is the air left in the lungs after a maximal expiratory effort"
+      },
+      {
+        "id": "C",
+        "text": "Vital capacity is the maximal amount of air that can be expired after a normal inspiration"
+      },
+      {
+        "id": "D",
+        "text": "Physiological dead space is the amount of air not equilibrating with blood"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Vital capacity is the maximal amount of air that can be expired after a normal inspiration",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "45",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_046",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The oxygen Hb dissocation curve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The P50 is roughly 14"
+      },
+      {
+        "id": "B",
+        "text": "In the low part of the curve, large amounts of oxygen is liberated to the tissues for small decreases in the O2"
+      },
+      {
+        "id": "C",
+        "text": "In the flat part of the curve, there is large changes in the saturation for small changes in pO2"
+      },
+      {
+        "id": "D",
+        "text": "A fall in pH shifts the curve to the left"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: In the low part of the curve, large amounts of oxygen is liberated to the tissues for small decreases in the O2",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "46",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_047",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Pulmonary compliance:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is decreased in emphysema"
+      },
+      {
+        "id": "B",
+        "text": "Is defined as the change in pressure per unit change in volume"
+      },
+      {
+        "id": "C",
+        "text": "Compliance is slightly greater when measured during deflation than when measured during inflation"
+      },
+      {
+        "id": "D",
+        "text": "Is increased by pulmonary fibrosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Compliance is slightly greater when measured during deflation than when measured during inflation",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "47",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_048",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "With regard to pulmonary function:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tidal volume is the volume of each maximal inspiration"
+      },
+      {
+        "id": "B",
+        "text": "Residual volume is the volume remaining at the end of passive expiration"
+      },
+      {
+        "id": "C",
+        "text": "Vital capacity is equivalent to the total inspiratory reserve volume, tidal volume and expiratory reserve volume"
+      },
+      {
+        "id": "D",
+        "text": "Tidal volume is measured by the single breath nitrogen technique"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Vital capacity is equivalent to the total inspiratory reserve volume, tidal volume and expiratory reserve volume",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "48",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_049",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Residual volume in a 70 kg man most closely approximates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1L"
+      },
+      {
+        "id": "B",
+        "text": "2L"
+      },
+      {
+        "id": "C",
+        "text": "3L"
+      },
+      {
+        "id": "D",
+        "text": "4L"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: 1L",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "49",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_050",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "By the time inspired air reaches the respiratory exchange surfaces, the partial pressure of water (water vapor pressure) in this gas mixture is ______. Assume normal body temperature (37 C).",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "37 mmHg"
+      },
+      {
+        "id": "C",
+        "text": "47 mmHg"
+      },
+      {
+        "id": "D",
+        "text": "760 mmHg"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: 47 mmHg",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "50",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_051",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "If the trans-pulmonary pressure equals zero:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A pneumothorax has probably occurred"
+      },
+      {
+        "id": "B",
+        "text": "The lungs can't inflate"
+      },
+      {
+        "id": "C",
+        "text": "Elastic recoil causes the lungs to collapse"
+      },
+      {
+        "id": "D",
+        "text": "All of these apply"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of these apply",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "51",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_052",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A shift of the oxygen dissociation curve of blood to the right:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occurs in the pulmonary capillaries"
+      },
+      {
+        "id": "B",
+        "text": "Occurs if blood temperature decreases"
+      },
+      {
+        "id": "C",
+        "text": "Favors O2 delivery to the tissues"
+      },
+      {
+        "id": "D",
+        "text": "decreases the P50"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Favors O2 delivery to the tissues",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "52",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_053",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "If an area of the lung is not ventilated because of bronchial obstruction, the pulmonary capillary blood serving that area will have a PO2 that is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "equal to atmospheric PO2"
+      },
+      {
+        "id": "B",
+        "text": "equal to venous PO2"
+      },
+      {
+        "id": "C",
+        "text": "equal to normal systemic arterial PO2"
+      },
+      {
+        "id": "D",
+        "text": "lower than venous PO2"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: equal to venous PO2",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "53",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_054",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "About myoglobin, all of the following is true except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its O2 dissociation curve has the shape of a rectangular hyperbola"
+      },
+      {
+        "id": "B",
+        "text": "It is shifted to the left of the Hb O2 dissociation curve"
+      },
+      {
+        "id": "C",
+        "text": "It has a higher affinity to O2 than blood Hb"
+      },
+      {
+        "id": "D",
+        "text": "It has a low affinity to O2 at low PO2"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: It has a low affinity to O2 at low PO2",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "54",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys01_055",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration and Inspiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding intra-pleural pressure:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is always subatmospheric during both resting inspiration & expiration"
+      },
+      {
+        "id": "B",
+        "text": "It becomes more negative during forced expiration against closed glottis"
+      },
+      {
+        "id": "C",
+        "text": "Its negativity is due to presence of air in the pleural space"
+      },
+      {
+        "id": "D",
+        "text": "It decreases VR to the heart"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: It is always subatmospheric during both resting inspiration & expiration",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Expiration and Inspiration - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "55",
+        "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is not part of the respiratory zone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "alveolar sacs"
+      },
+      {
+        "id": "B",
+        "text": "Alveolar ducts"
+      },
+      {
+        "id": "C",
+        "text": "Terminal bronchioles"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory bronchiole"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Terminal bronchioles",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Inspiration occurs when the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diaphragm contracts"
+      },
+      {
+        "id": "B",
+        "text": "The alveolar pressure equals the atmospheric pressure"
+      },
+      {
+        "id": "C",
+        "text": "The alveolar pressure increases"
+      },
+      {
+        "id": "D",
+        "text": "The intra-pleural pressure becomes less negative"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Diaphragm contracts",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The muscles of inspiration include all of following, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "diaphragm."
+      },
+      {
+        "id": "B",
+        "text": "external intercostals."
+      },
+      {
+        "id": "C",
+        "text": "sterno-cleidomastoil."
+      },
+      {
+        "id": "D",
+        "text": "internal intercostal."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: internal intercostal.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The recoil tendency of the lungs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "results from tendency of the lung to expand."
+      },
+      {
+        "id": "B",
+        "text": "is due to surface tension of the fluid lining the alveoli."
+      },
+      {
+        "id": "C",
+        "text": "increases during emphysema."
+      },
+      {
+        "id": "D",
+        "text": "decreases in lung fibrosis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: is due to surface tension of the fluid lining the alveoli.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "During inspiration there is decrease in the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intra-alveolar pressure"
+      },
+      {
+        "id": "B",
+        "text": "Intra-thoracic pressure"
+      },
+      {
+        "id": "C",
+        "text": "Intra-atrial pressure"
+      },
+      {
+        "id": "D",
+        "text": "Intra-abdominal pressure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Intra-abdominal pressure",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following represents the pressure difference that acts to distend the lungs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alveolar pressure"
+      },
+      {
+        "id": "B",
+        "text": "Airway opening pressure"
+      },
+      {
+        "id": "C",
+        "text": "Transthoracic pressure"
+      },
+      {
+        "id": "D",
+        "text": "Transpulmonary pressure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Transpulmonary pressure",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "6",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Intra-alveolar pressure:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is negative throughout normal quiet breathing"
+      },
+      {
+        "id": "B",
+        "text": "Is zero during pause between inspiration and expiration"
+      },
+      {
+        "id": "C",
+        "text": "Is greater than 5-6 mmHg during quiet expiration"
+      },
+      {
+        "id": "D",
+        "text": "Is more negative than 5-6 mmHg during quiet inspiration"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Is zero during pause between inspiration and expiration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "7",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The intrapleural pressure at the end of inspiration is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "-4 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "+4 mmHg"
+      },
+      {
+        "id": "C",
+        "text": "-6 mmHg"
+      },
+      {
+        "id": "D",
+        "text": "+6 mmHg"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: -6 mmHg",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The intra-pleural pressure, all are correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is always subatmospheric"
+      },
+      {
+        "id": "B",
+        "text": "Helps in lung expansibility"
+      },
+      {
+        "id": "C",
+        "text": "Is done by elastic recoil of lung against expansion of thoracic cage"
+      },
+      {
+        "id": "D",
+        "text": "Is 40 cmH2O during inspiration and 30 cmH2O during expiration"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Is 40 cmH2O during inspiration and 30 cmH2O during expiration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following cells produce surfactant in lung alveoli?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endothelial cells"
+      },
+      {
+        "id": "B",
+        "text": "Goblet cells"
+      },
+      {
+        "id": "C",
+        "text": "Type I alveolar cells"
+      },
+      {
+        "id": "D",
+        "text": "Type II alveolar cells"
+      },
+      {
+        "id": "E",
+        "text": "Dust cells"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Type II alveolar cells",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Surfactant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is the only cause of lung expansion"
+      },
+      {
+        "id": "B",
+        "text": "Is produced by type-1 alveolar cells"
+      },
+      {
+        "id": "C",
+        "text": "Is commonly deficient in full term neonates"
+      },
+      {
+        "id": "D",
+        "text": "Acts as surface tension lowering agent"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Acts as surface tension lowering agent",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "11",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Surfactant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is a glycoprotein"
+      },
+      {
+        "id": "B",
+        "text": "Is secreted by type I pneumocytes"
+      },
+      {
+        "id": "C",
+        "text": "Increases the surface tension of the alveolar fluid"
+      },
+      {
+        "id": "D",
+        "text": "May be deficient in respiratory distress syndrome premature babies"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: May be deficient in respiratory distress syndrome premature babies",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "12",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The action of the ribs during breathing:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carries the larynx downward"
+      },
+      {
+        "id": "B",
+        "text": "Results in the contraction of the diaphragm, during expiration"
+      },
+      {
+        "id": "C",
+        "text": "Increase antero-posterior and transverse diameters of thoracic cavity."
+      },
+      {
+        "id": "D",
+        "text": "Is that they are lowered during inhalation."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Increase antero-posterior and transverse diameters of thoracic cavity.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "13",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In quiet breathing, expiration is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passive due to elastic tissue alone"
+      },
+      {
+        "id": "B",
+        "text": "Passive due to surface tension in the alveoli and elastic tissue recoil"
+      },
+      {
+        "id": "C",
+        "text": "Active due to contraction of internal intercostal muscles"
+      },
+      {
+        "id": "D",
+        "text": "Active due to contraction of diaphragm"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Passive due to surface tension in the alveoli and elastic tissue recoil",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "14",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following occurs during inspiration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diaphragm contracts and flattens"
+      },
+      {
+        "id": "B",
+        "text": "Intrathoracic pressure does not change"
+      },
+      {
+        "id": "C",
+        "text": "External intercostals relax"
+      },
+      {
+        "id": "D",
+        "text": "Thoracic volume decreases"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Diaphragm contracts and flattens",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Forced expiration",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is called hyperpnoea."
+      },
+      {
+        "id": "B",
+        "text": "Involves contraction of internal intercostal and abdominal muscles"
+      },
+      {
+        "id": "C",
+        "text": "Is caused by contraction of external intercostal muscles"
+      },
+      {
+        "id": "D",
+        "text": "Is that in which the intrathoracic pressure markedly decreased"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Involves contraction of internal intercostal and abdominal muscles",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bronchoconstriction is produced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Histamine"
+      },
+      {
+        "id": "B",
+        "text": "Noradrenalin"
+      },
+      {
+        "id": "C",
+        "text": "Vasopressin"
+      },
+      {
+        "id": "D",
+        "text": "Adrenaline"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Histamine",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "17",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_019",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The tidal volume in a normal man at rest is about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.5 L"
+      },
+      {
+        "id": "B",
+        "text": "1.2 L"
+      },
+      {
+        "id": "C",
+        "text": "2.5 L"
+      },
+      {
+        "id": "D",
+        "text": "4.9 L"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: 0.5 L",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "19",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_020",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which one of the following would increase in obstructive, but not in restrictive, lung disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vital capacity"
+      },
+      {
+        "id": "B",
+        "text": "Maximum breathing capacity"
+      },
+      {
+        "id": "C",
+        "text": "FEV1"
+      },
+      {
+        "id": "D",
+        "text": "Functional residual capacity"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Functional residual capacity",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "20",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_021",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Tidal volume is air:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remaining in the lungs after forced expiration"
+      },
+      {
+        "id": "B",
+        "text": "Exchanged during normal breathing"
+      },
+      {
+        "id": "C",
+        "text": "Inhaled after quiet inspiration"
+      },
+      {
+        "id": "D",
+        "text": "Forcibly expelled after normal expiration"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Exchanged during normal breathing",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "21",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_022",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Total lung capacity is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vital capacity x Tidal volume"
+      },
+      {
+        "id": "B",
+        "text": "Functional residual capacity + Expiratory reserve volume"
+      },
+      {
+        "id": "C",
+        "text": "Anatomical dead space + Alveolar dead space"
+      },
+      {
+        "id": "D",
+        "text": "Residual volume + Vital capacity"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Residual volume + Vital capacity",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "22",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_023",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Inspiratory capacity is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The total amount of air that can be inspired after a tidal expiration"
+      },
+      {
+        "id": "B",
+        "text": "The total amount of exchangeable air"
+      },
+      {
+        "id": "C",
+        "text": "Another name for functional residual capacity"
+      },
+      {
+        "id": "D",
+        "text": "The amount of air inspired after a tidal inspiration"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: The total amount of air that can be inspired after a tidal expiration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "23",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_024",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Vital capacity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is increased in pregnancy"
+      },
+      {
+        "id": "B",
+        "text": "Is dependent on the strength of the respiratory muscle"
+      },
+      {
+        "id": "C",
+        "text": "Is higher in females than males"
+      },
+      {
+        "id": "D",
+        "text": "All of the above are correct"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Is dependent on the strength of the respiratory muscle",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "24",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_025",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The residual volume is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The air remaining in the lung after maximal inspiration"
+      },
+      {
+        "id": "B",
+        "text": "A dynamic lung volume"
+      },
+      {
+        "id": "C",
+        "text": "Measured directly using spirometer"
+      },
+      {
+        "id": "D",
+        "text": "Measured by dilution method"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Measured by dilution method",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "25",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_026",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "If tidal volume is 0.5 L, respiratory rate is 12/min and dead space volume is 0.15 L, the pulmonary ventilation is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "4.2 L/min"
+      },
+      {
+        "id": "B",
+        "text": "4.2 ml/min"
+      },
+      {
+        "id": "C",
+        "text": "6 L/min"
+      },
+      {
+        "id": "D",
+        "text": "6 ml/min"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: 6 L/min",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "26",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_027",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Functional residual capacity equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Residual volume + tidal volume."
+      },
+      {
+        "id": "B",
+        "text": "Residual volume + expiratory reserve volume."
+      },
+      {
+        "id": "C",
+        "text": "total lung capacity - tidal volume."
+      },
+      {
+        "id": "D",
+        "text": "tidal volume + inspiratory reserve volume."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Residual volume + expiratory reserve volume.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "27",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_028",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The vital capacity is reduced by all, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lung fibres"
+      },
+      {
+        "id": "B",
+        "text": "kyphosis"
+      },
+      {
+        "id": "C",
+        "text": "athletes."
+      },
+      {
+        "id": "D",
+        "text": "decreased secretion of surfactant"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: athletes.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "28",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_029",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "One of the following is NOT a function of dead space?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Warms expired air to body temperature,"
+      },
+      {
+        "id": "B",
+        "text": "Saturates inspired air with water vapor,"
+      },
+      {
+        "id": "C",
+        "text": "Removes bacteria and other particulate matter,"
+      },
+      {
+        "id": "D",
+        "text": "Conducts the warmed air to the respiratory membranes"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Warms expired air to body temperature,",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "29",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_030",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning dead space:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is about 150 L in normal persons"
+      },
+      {
+        "id": "B",
+        "text": "It is not present in normal persons"
+      },
+      {
+        "id": "C",
+        "text": "Anatomical dead space can not be measured directly"
+      },
+      {
+        "id": "D",
+        "text": "Physiological dead space equals anatomical dead space in healthy"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Physiological dead space equals anatomical dead space in healthy",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "30",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_031",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning alveolar ventilation, all is true, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "May be reduced while the pulmonary ventilation is normal."
+      },
+      {
+        "id": "B",
+        "text": "Is decreased by shallow rapid respiration."
+      },
+      {
+        "id": "C",
+        "text": "Equals 350 ml x 16 at rest."
+      },
+      {
+        "id": "D",
+        "text": "Equals tidal volume x respiratory rate."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Equals tidal volume x respiratory rate.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "31",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_032",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of following is a component of respiratory membrane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plasma membrane of the alveolar cell"
+      },
+      {
+        "id": "B",
+        "text": "Plasma membrane of the capillary endothelial cell"
+      },
+      {
+        "id": "C",
+        "text": "Fused basal laminae of the alveolar and the capillary endothelial cell"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "32",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_033",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following factors affect the rate of gas diffusion through the respiratory membrane:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thickness of the respiratory membrane"
+      },
+      {
+        "id": "B",
+        "text": "Surface area of the membrane"
+      },
+      {
+        "id": "C",
+        "text": "Partial pressure difference between the two sides of the membrane ."
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "33",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_034",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "With respect to gas exchange across the alveolar membrane:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The oxygen saturation in venous blood is 40%"
+      },
+      {
+        "id": "B",
+        "text": "On average, the hemoglobin in 100ml of blood can combine with 20 ml of Oxygen"
+      },
+      {
+        "id": "C",
+        "text": "Acidosis causes the oxygen - Hb dissociation curve to shift to the left"
+      },
+      {
+        "id": "D",
+        "text": "Decreased CO2 concentration causes the oxygen - Hb dissociation curve to shift to the right"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: On average, the hemoglobin in 100ml of blood can combine with 20 ml of Oxygen",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "34",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_035",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Gas diffusion across the pulmonary membrane occurs through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "simple diffusion."
+      },
+      {
+        "id": "B",
+        "text": "active transport."
+      },
+      {
+        "id": "C",
+        "text": "facilitated diffusion"
+      },
+      {
+        "id": "D",
+        "text": "several layers of alveoli epithelium."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: simple diffusion.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "35",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_036",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Most CO2 is transported in the blood in the form of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dissolved gas"
+      },
+      {
+        "id": "B",
+        "text": "Carbaminohemoglobin"
+      },
+      {
+        "id": "C",
+        "text": "Bicarbonate ion"
+      },
+      {
+        "id": "D",
+        "text": "Carboxyhemoglobin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Bicarbonate ion",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "36",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_037",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "About 70% of the carbon dioxide is transported to the lungs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the form of bicarbonate ions"
+      },
+      {
+        "id": "B",
+        "text": "In the form of carbonic acid"
+      },
+      {
+        "id": "C",
+        "text": "In the form of Carbaminohemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "In chemical combination with albumin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: In the form of bicarbonate ions",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "37",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_038",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "With respect to gas exchange across the alveolar membrane:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen diffusion across the alveolar membrane is more rapid than carbon dioxide diffusion"
+      },
+      {
+        "id": "B",
+        "text": "The intracellular partial pressure of CO2 is 100 mmHg"
+      },
+      {
+        "id": "C",
+        "text": "The partial pressure of CO2 in tissue fluid is 45 mmHg"
+      },
+      {
+        "id": "D",
+        "text": "The partial pressure of CO2 in venous blood leaving tissues is 40 mmHg"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The partial pressure of CO2 in tissue fluid is 45 mmHg",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "38",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_039",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Carbonic anhydrase:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is present in plasma"
+      },
+      {
+        "id": "B",
+        "text": "Is present in erythrocytes"
+      },
+      {
+        "id": "C",
+        "text": "Catalyses the reaction between carbon dioxide and hemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Catalyses decomposition of citric acid into bicarbonate & hydrogen ions"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Is present in erythrocytes",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "39",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_040",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Oxygen is mainly transported as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carboxyhemoglobin"
+      },
+      {
+        "id": "B",
+        "text": "Carbaminohemoglobin"
+      },
+      {
+        "id": "C",
+        "text": "Oxyhemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Dissolved gas in the blood"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Oxyhemoglobin",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "40",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_041",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The oxygen content of arterial blood is about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "19 mg%"
+      },
+      {
+        "id": "B",
+        "text": "19 ml%"
+      },
+      {
+        "id": "C",
+        "text": "19 ml/mg"
+      },
+      {
+        "id": "D",
+        "text": "19 mg/min"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: 19 ml%",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "41",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_042",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Factors that cause shift of oxygen dissociation curve to right are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased 2, 3 DPG"
+      },
+      {
+        "id": "B",
+        "text": "Acidosis."
+      },
+      {
+        "id": "C",
+        "text": "Increased temperature."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "42",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_043",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "During chloride shift:",
+    "options": [
+      {
+        "id": "A",
+        "text": "HCO3 enters the RBC in exchange for Cl-"
+      },
+      {
+        "id": "B",
+        "text": "Red cell in arterial blood shrinks in size."
+      },
+      {
+        "id": "C",
+        "text": "Blood becomes more acidic."
+      },
+      {
+        "id": "D",
+        "text": "RBCs size in arterial blood is increased"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Blood becomes more acidic.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "43",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_044",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Factors that shift oxygen dissociation curve to the left include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acidosis"
+      },
+      {
+        "id": "B",
+        "text": "Increased temperature."
+      },
+      {
+        "id": "C",
+        "text": "Carbon monoxide poisoning."
+      },
+      {
+        "id": "D",
+        "text": "Increased 2, 3 DPG"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Carbon monoxide poisoning.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "44",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_045",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How much oxygen is normally carried in the blood?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 ml oxygen/100 ml blood"
+      },
+      {
+        "id": "B",
+        "text": "5 ml oxygen/100ml blood"
+      },
+      {
+        "id": "C",
+        "text": "10 ml oxygen/100ml blood"
+      },
+      {
+        "id": "D",
+        "text": "20 mi oxygen/100ml blood"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: 20 mi oxygen/100ml blood",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "45",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_046",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The oxygen-hemoglobin dissociation curve will shift to the right with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute alkalosis"
+      },
+      {
+        "id": "B",
+        "text": "Decrease in PCO2"
+      },
+      {
+        "id": "C",
+        "text": "Decrease in temperature"
+      },
+      {
+        "id": "D",
+        "text": "Exercise"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Exercise",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "46",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_047",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "CO2 is transported mainly as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbonic acid"
+      },
+      {
+        "id": "B",
+        "text": "HCO-3"
+      },
+      {
+        "id": "C",
+        "text": "Carboxy hemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Carbonate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: HCO-3",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "47",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_048",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In the arterial blood: all are correct, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The PCO2 is 46 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "The carbamino-cornpounds are less than in the venous blood"
+      },
+      {
+        "id": "C",
+        "text": "CO2 present as bicarbonate is 42 ml/100 mi blood"
+      },
+      {
+        "id": "D",
+        "text": "CO2 in physical solution is 3 ml/100 blood"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: The PCO2 is 46 mmHg",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "48",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_049",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Tidal CO2 means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Volume of CO2 produced in the body/min"
+      },
+      {
+        "id": "B",
+        "text": "Volume of CO2 given to each 100 ml blood at the tissues"
+      },
+      {
+        "id": "C",
+        "text": "Carried mainly as bicarbonate"
+      },
+      {
+        "id": "D",
+        "text": "Decreased during exercise"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Volume of CO2 given to each 100 ml blood at the tissues",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "49",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_050",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "During the chloride shift phenomena:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bicarbonate ion enter the red cell in exchange for chloride"
+      },
+      {
+        "id": "B",
+        "text": "Red cell size in venous blood is increased"
+      },
+      {
+        "id": "C",
+        "text": "Blood pH rises"
+      },
+      {
+        "id": "D",
+        "text": "Potassium ion concentration inside RBC decreases"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Red cell size in venous blood is increased",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "50",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_051",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "When compared with alveolar air, the expired air has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Less oxygen"
+      },
+      {
+        "id": "B",
+        "text": "Less water vapour"
+      },
+      {
+        "id": "C",
+        "text": "Less CO2"
+      },
+      {
+        "id": "D",
+        "text": "More O2 and CO2"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Less CO2",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "51",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_052",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The respiratory center receives inhibitory impulses from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypothalamus"
+      },
+      {
+        "id": "B",
+        "text": "Cerebral cortex"
+      },
+      {
+        "id": "C",
+        "text": "Aortic bodies"
+      },
+      {
+        "id": "D",
+        "text": "Pneumotaxic center"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Pneumotaxic center",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "52",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_053",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Respiratory chemoreceptors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the carotid and aortic-bodies are most important in the ventilator response to an elevated PCO2"
+      },
+      {
+        "id": "B",
+        "text": "In the carotid and aortic bodies are strongly stimulated by the high arterial O2 content"
+      },
+      {
+        "id": "C",
+        "text": "In the medulla are responsive to changes in arterial PCO2"
+      },
+      {
+        "id": "D",
+        "text": "All of the above are correct"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: In the medulla are responsive to changes in arterial PCO2",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "11",
+        "question": "53",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_054",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following discharge spontaneously during quiet breathing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stretch receptors in lung"
+      },
+      {
+        "id": "B",
+        "text": "Motor neurons of respiratory muscles"
+      },
+      {
+        "id": "C",
+        "text": "Dorsal respiratory group of neurons"
+      },
+      {
+        "id": "D",
+        "text": "Ventral respiratory group of neurons"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Dorsal respiratory group of neurons",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "11",
+        "question": "54",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_055",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Pneumotaxic center functions primarily to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Limit inspiration"
+      },
+      {
+        "id": "B",
+        "text": "Prolong expiration"
+      },
+      {
+        "id": "C",
+        "text": "Decrease rate"
+      },
+      {
+        "id": "D",
+        "text": "Discharge inspiratory action potentials"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Limit inspiration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "11",
+        "question": "55",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_056",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The respiratory center is located in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypothalamus"
+      },
+      {
+        "id": "B",
+        "text": "Pons and medulla"
+      },
+      {
+        "id": "C",
+        "text": "Cerebral cortex"
+      },
+      {
+        "id": "D",
+        "text": "Cerebellum"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Pons and medulla",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "11",
+        "question": "56",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_057",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "An immediate stoppage of respiration occurs in the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transection of the spinal cord below the 7th cervical vertebra"
+      },
+      {
+        "id": "B",
+        "text": "Transection of spinal cord at the level of the second cervical vertebra"
+      },
+      {
+        "id": "C",
+        "text": "Transection between the pons and medulla"
+      },
+      {
+        "id": "D",
+        "text": "Section of both vagi"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Transection of spinal cord at the level of the second cervical vertebra",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "11",
+        "question": "57",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_058",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The apneustic center:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is present in the lower pons"
+      },
+      {
+        "id": "B",
+        "text": "Can initiate rhythmic inspirations"
+      },
+      {
+        "id": "C",
+        "text": "Sends excitatory impulses to the Inspiratory center"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "58",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_059",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Peripheral chemoreceptors are stimulated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypoxia"
+      },
+      {
+        "id": "B",
+        "text": "Anemia"
+      },
+      {
+        "id": "C",
+        "text": "Hypocapnia"
+      },
+      {
+        "id": "D",
+        "text": "Alkalosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Hypoxia",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "59",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_060",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The activity of the central chemoreceptors is stimulated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An increase in the PCO2 of blood flowing through the brain"
+      },
+      {
+        "id": "B",
+        "text": "A decrease in the PO2 of blood flowing through the brain"
+      },
+      {
+        "id": "C",
+        "text": "A decrease in the oxygen content of blood flowing through the brain"
+      },
+      {
+        "id": "D",
+        "text": "A decrease in the metabolic rate of the surrounding brain tissue"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: An increase in the PCO2 of blood flowing through the brain",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "60",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_061",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Non-chemical regulation of respiration include all of the following, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pain sensation through hypothalamus."
+      },
+      {
+        "id": "B",
+        "text": "swallowing."
+      },
+      {
+        "id": "C",
+        "text": "coughing,"
+      },
+      {
+        "id": "D",
+        "text": "hypoxia."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: hypoxia.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "61",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_062",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "If the vagus nerves are cut, the respiratory rate:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increases"
+      },
+      {
+        "id": "B",
+        "text": "decreases."
+      },
+      {
+        "id": "C",
+        "text": "remains constant."
+      },
+      {
+        "id": "D",
+        "text": "stops."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: decreases.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "62",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_063",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Hypoxic hypoxia:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is characterized by normal oxygen tension in arterial blood and normal saturation of hemoglobin with oxygen."
+      },
+      {
+        "id": "B",
+        "text": "Is accompanied with cyanosis,"
+      },
+      {
+        "id": "C",
+        "text": "Is produced by carbon monoxide poisoning,"
+      },
+      {
+        "id": "D",
+        "text": "Is accompanied with low hemoglobin content."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Is accompanied with cyanosis,",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "13",
+        "question": "63",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_064",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Hypoxic hypoxia is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperventilation"
+      },
+      {
+        "id": "B",
+        "text": "Anemia"
+      },
+      {
+        "id": "C",
+        "text": "Ascending to high altitude"
+      },
+      {
+        "id": "D",
+        "text": "Severe cold"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Ascending to high altitude",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "13",
+        "question": "64",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_065",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Pulmonary fibrosis would be expected to produce:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Histotoxic hypoxia"
+      },
+      {
+        "id": "B",
+        "text": "Stagnant hypoxia"
+      },
+      {
+        "id": "C",
+        "text": "Decreased vital capacity"
+      },
+      {
+        "id": "D",
+        "text": "Cyanosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Decreased vital capacity",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "13",
+        "question": "65",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_066",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning CO-poisoning:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemoglobin content is normal"
+      },
+      {
+        "id": "B",
+        "text": "Oxygen tension is below normal"
+      },
+      {
+        "id": "C",
+        "text": "Oxygen content is normal"
+      },
+      {
+        "id": "D",
+        "text": "The oxyhemoglobin dissociation curve is shifted to the right"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Hemoglobin content is normal",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "13",
+        "question": "66",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_067",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Anemic hypoxia is caused by all of the following, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "CO-poisoning"
+      },
+      {
+        "id": "B",
+        "text": "Blood loss"
+      },
+      {
+        "id": "C",
+        "text": "Anemia"
+      },
+      {
+        "id": "D",
+        "text": "Polycythemia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Polycythemia",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "13",
+        "question": "67",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_068",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Stagnant hypoxia is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A large increase in RBC count (polycythemia)"
+      },
+      {
+        "id": "B",
+        "text": "A decrease in Hb content (anemia)"
+      },
+      {
+        "id": "C",
+        "text": "Ascending to high altitude"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: None of the above",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "14",
+        "question": "68",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_069",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Anemic hypoxia is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lung fibrosis"
+      },
+      {
+        "id": "B",
+        "text": "Congestive heart failure"
+      },
+      {
+        "id": "C",
+        "text": "Cyanide poisoning"
+      },
+      {
+        "id": "D",
+        "text": "CO-poisoning"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: CO-poisoning",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "14",
+        "question": "69",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_070",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cyanosis is caused by which of the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An increase in the affinity of hemoglobin for oxygen"
+      },
+      {
+        "id": "B",
+        "text": "A decrease in the percent of red blood cells"
+      },
+      {
+        "id": "C",
+        "text": "An increase amount of carbon monoxide"
+      },
+      {
+        "id": "D",
+        "text": "An increase in the concentration of deoxygenated hemoglobin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: An increase in the concentration of deoxygenated hemoglobin",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "14",
+        "question": "70",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_071",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cyanosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can be seen in a person if his capillary blood contains 5 mg reduced hemoglobin per 100 ml blood."
+      },
+      {
+        "id": "B",
+        "text": "Is observed in histotoxic hypoxia."
+      },
+      {
+        "id": "C",
+        "text": "Is seen in carbon monoxide poisoning"
+      },
+      {
+        "id": "D",
+        "text": "Is present in severe lung disease"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Is present in severe lung disease",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "14",
+        "question": "71",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_072",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Coughing:",
+    "options": [
+      {
+        "id": "A",
+        "text": "is initiated by irritation of the alveoli."
+      },
+      {
+        "id": "B",
+        "text": "is associated with relaxation of airways smooth muscle."
+      },
+      {
+        "id": "C",
+        "text": "depends on contraction of the diaphragm"
+      },
+      {
+        "id": "D",
+        "text": "differs from sneezing in that the glottis is initially closed."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: differs from sneezing in that the glottis is initially closed.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "14",
+        "question": "72",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_073",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cyanosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "may be caused by high levels of Carboxyhemoglobin in the blood."
+      },
+      {
+        "id": "B",
+        "text": "occurs more easily in anemic than in polycythemic patients."
+      },
+      {
+        "id": "C",
+        "text": "is severe in cyanide poisoning."
+      },
+      {
+        "id": "D",
+        "text": "Observed in stagnant and hypoxic hypoxia."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Observed in stagnant and hypoxic hypoxia.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "15",
+        "question": "73",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_074",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Expiration during rest occurs when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The diaphragm contracts"
+      },
+      {
+        "id": "B",
+        "text": "The respiratory center gets active"
+      },
+      {
+        "id": "C",
+        "text": "The pressure inside the alveoli becomes less than atmospheric pressure"
+      },
+      {
+        "id": "D",
+        "text": "The diaphragm relaxes"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: The diaphragm relaxes",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "15",
+        "question": "74",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_077",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "During normal inspiration, the intra-alveolar pressure:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Does not change"
+      },
+      {
+        "id": "B",
+        "text": "Becomes about 1 mmHg negative to the atmospheric pressure"
+      },
+      {
+        "id": "C",
+        "text": "Decreases to 6 mmHg"
+      },
+      {
+        "id": "D",
+        "text": "Becomes positive at the end of inspiration"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Becomes about 1 mmHg negative to the atmospheric pressure",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "15",
+        "question": "77",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_078",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The most likely response in a patient with pneumothorax upon entry of air into the chest would be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lungs collapse inward and the chest wall collapses inward"
+      },
+      {
+        "id": "B",
+        "text": "The lungs collapse inward and the chest wall springs outward"
+      },
+      {
+        "id": "C",
+        "text": "The lungs expand outward and the chest wall springs inward"
+      },
+      {
+        "id": "D",
+        "text": "The lungs expand outward and the chest wall springs outward"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The lungs collapse inward and the chest wall springs outward",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "16",
+        "question": "78",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_079",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the alveolar pressure:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is negative only during inspiration"
+      },
+      {
+        "id": "B",
+        "text": "It is always negative"
+      },
+      {
+        "id": "C",
+        "text": "It is negative between breaths"
+      },
+      {
+        "id": "D",
+        "text": "It is higher during inspiration than during expiration"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: It is negative only during inspiration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "16",
+        "question": "79",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_081",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A major function of surfactant is to increase:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alveolar surface tension"
+      },
+      {
+        "id": "B",
+        "text": "Pulmonary compliance"
+      },
+      {
+        "id": "C",
+        "text": "Release of 62 from hemoglobin in alveolar capillaries"
+      },
+      {
+        "id": "D",
+        "text": "The work of breathing"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Pulmonary compliance",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "16",
+        "question": "81",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_083",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Inspiration:",
+    "options": [
+      {
+        "id": "A",
+        "text": "is accomplished by increasing the volume of the lungs."
+      },
+      {
+        "id": "B",
+        "text": "Takes place when the air pressure in the lungs equals atmospheric pressure"
+      },
+      {
+        "id": "C",
+        "text": "Is accompanied by an increase in intrapleural pressure"
+      },
+      {
+        "id": "D",
+        "text": "Occurs when the lung volume is decreased"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: is accomplished by increasing the volume of the lungs.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "17",
+        "question": "83",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_085",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following are muscles of inspiration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abdominal muscles and external intercostals"
+      },
+      {
+        "id": "B",
+        "text": "Diaphragm and abdominal muscles"
+      },
+      {
+        "id": "C",
+        "text": "Diaphragm and external intercostals"
+      },
+      {
+        "id": "D",
+        "text": "Diaphragm and internal intercostals"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Diaphragm and external intercostals",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "17",
+        "question": "85",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_086",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Forced expiration",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is called hyperpnoea."
+      },
+      {
+        "id": "B",
+        "text": "Involves contraction of internal intercostal and abdominal muscles"
+      },
+      {
+        "id": "C",
+        "text": "Is caused by contraction of both internal and external intercostals"
+      },
+      {
+        "id": "D",
+        "text": "Is that in which the intrathoracic pressure markedly decreased"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Involves contraction of internal intercostal and abdominal muscles",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "17",
+        "question": "86",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_087",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Bronchoconstriction is produced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Histamine"
+      },
+      {
+        "id": "B",
+        "text": "Noradrenaline"
+      },
+      {
+        "id": "C",
+        "text": "Vasopressin"
+      },
+      {
+        "id": "D",
+        "text": "Adrenaline"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Histamine",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "17",
+        "question": "87",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_088",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "When the respiratory muscles are relaxed, the lungs are at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Residual volume (RV)"
+      },
+      {
+        "id": "B",
+        "text": "Expiratory reserve volume (ERV)"
+      },
+      {
+        "id": "C",
+        "text": "Functional residual capacity (FRC)"
+      },
+      {
+        "id": "D",
+        "text": "Inspiratory reserve volume (IRV)"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Functional residual capacity (FRC)",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "18",
+        "question": "88",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_089",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The residual volume:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cannot be measured directly with a spirometer"
+      },
+      {
+        "id": "B",
+        "text": "Is part of vital capacity"
+      },
+      {
+        "id": "C",
+        "text": "Is part of the expiratory reserve volume"
+      },
+      {
+        "id": "D",
+        "text": "Is the volume at which the lungs tend to recoil outwards"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Cannot be measured directly with a spirometer",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "18",
+        "question": "89",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_090",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Surfactant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is completely formed at 6 months of intrauterine life"
+      },
+      {
+        "id": "B",
+        "text": "Is secreted by type II alveolar cells"
+      },
+      {
+        "id": "C",
+        "text": "Is responsible for static hysteresis"
+      },
+      {
+        "id": "D",
+        "text": "Increased with cigarette smoking"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Is secreted by type II alveolar cells",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "18",
+        "question": "90",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_091",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Deficient surfactant secretion may lead to all, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Respiratory distress syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Pulmonary edema"
+      },
+      {
+        "id": "C",
+        "text": "Decreased wok of breathing"
+      },
+      {
+        "id": "D",
+        "text": "Normal respiratory rate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Decreased wok of breathing",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "18",
+        "question": "91",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_092",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following lung volumes and capacities can not be measured directly by an ordinary spirometer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VC"
+      },
+      {
+        "id": "B",
+        "text": "FRC"
+      },
+      {
+        "id": "C",
+        "text": "TV"
+      },
+      {
+        "id": "D",
+        "text": "IRV"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: FRC",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "18",
+        "question": "92",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_093",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "After forced expiration, the lung contains:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Functional residual capacity"
+      },
+      {
+        "id": "B",
+        "text": "Residual volume"
+      },
+      {
+        "id": "C",
+        "text": "Minimal air"
+      },
+      {
+        "id": "D",
+        "text": "Total lung capacity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Residual volume",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "19",
+        "question": "93",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_094",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Vital capacity is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The sum of the Inspiratory and expiratory reserve volumes"
+      },
+      {
+        "id": "B",
+        "text": "Increased in old age"
+      },
+      {
+        "id": "C",
+        "text": "The volume of air expired from full inspiration to full expiration"
+      },
+      {
+        "id": "D",
+        "text": "Greater in women than in men"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The volume of air expired from full inspiration to full expiration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "19",
+        "question": "94",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_095",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "FEV1:",
+    "options": [
+      {
+        "id": "A",
+        "text": "is normally 55% of vital capacity in health."
+      },
+      {
+        "id": "B",
+        "text": "reduced in obstructive lung disease."
+      },
+      {
+        "id": "C",
+        "text": "is greater than FVC in healthy subject."
+      },
+      {
+        "id": "D",
+        "text": "increases in bronchial asthma."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: reduced in obstructive lung disease.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "19",
+        "question": "95",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_096",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Functional residual capacity (FRC):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Volume of air remaining in the lung after end of forced expiration"
+      },
+      {
+        "id": "B",
+        "text": "Volume of air remaining in the lung after quite inspiration"
+      },
+      {
+        "id": "C",
+        "text": "Volume of air remaining in the lung by the end of quite expiration"
+      },
+      {
+        "id": "D",
+        "text": "When the lung contains FRC, the intra-pleural pressure is 6 mmHg"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Volume of air remaining in the lung by the end of quite expiration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "19",
+        "question": "96",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_097",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All the following volumes can be measured by spirometry, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The tidal volume"
+      },
+      {
+        "id": "B",
+        "text": "The expiratory reserve volume"
+      },
+      {
+        "id": "C",
+        "text": "The vital capacity"
+      },
+      {
+        "id": "D",
+        "text": "The functional residual capacity"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: The functional residual capacity",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "19",
+        "question": "97",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_098",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Maximal breathing capacity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increases in pregnancy."
+      },
+      {
+        "id": "B",
+        "text": "is measured by dilution method."
+      },
+      {
+        "id": "C",
+        "text": "is measured by spirometer."
+      },
+      {
+        "id": "D",
+        "text": "equals 3500 ml/minute."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: is measured by spirometer.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "20",
+        "question": "98",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_100",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "By spirometry alone it is impossible to find out values for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "functional residual capacity."
+      },
+      {
+        "id": "B",
+        "text": "total lung capacity,"
+      },
+      {
+        "id": "C",
+        "text": "residual volume,"
+      },
+      {
+        "id": "D",
+        "text": "all of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: all of the above.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "20",
+        "question": "100",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_101",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The residual volume:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is measured by nitrogen meter method"
+      },
+      {
+        "id": "B",
+        "text": "Increases with emphysema"
+      },
+      {
+        "id": "C",
+        "text": "Normally equal to 35% of total lung capacity"
+      },
+      {
+        "id": "D",
+        "text": "Decreases in old age"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Increases with emphysema",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "20",
+        "question": "101",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_102",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The functional residual capacity includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The residual volume + the tidal volume"
+      },
+      {
+        "id": "B",
+        "text": "The ideal volume + the expiratory reserve volume"
+      },
+      {
+        "id": "C",
+        "text": "The tidal volume + the inspiratory reserve volume"
+      },
+      {
+        "id": "D",
+        "text": "The residual volume + the expiratory reserve volume"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: The residual volume + the expiratory reserve volume",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "20",
+        "question": "102",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_104",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the pulmonary volumes, all the following are correct, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The tidal volume in a normal adult is 500 ml air"
+      },
+      {
+        "id": "B",
+        "text": "The residual volume cannot be measured by spirometry"
+      },
+      {
+        "id": "C",
+        "text": "The vital capacity increases in restrictive lung disease"
+      },
+      {
+        "id": "D",
+        "text": "The total lung capacity = The vital capacity + the residual volume"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The vital capacity increases in restrictive lung disease",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "22",
+        "question": "104",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_106",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The breathing reserve is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximum breathing capacity minus respiratory minute volume"
+      },
+      {
+        "id": "B",
+        "text": "Maximum breathing capacity minus tidal volume"
+      },
+      {
+        "id": "C",
+        "text": "Maximum breathing capacity divided by minute volume"
+      },
+      {
+        "id": "D",
+        "text": "Maximum breathing capacity divided by tidal volume"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Maximum breathing capacity minus respiratory minute volume",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "22",
+        "question": "106",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_108",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning dead space:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dead space volume equals the alveolar ventilation"
+      },
+      {
+        "id": "B",
+        "text": "Anatomical dead space measures the volume of air in the conducting airways only"
+      },
+      {
+        "id": "C",
+        "text": "Physiological dead space measures the volume of air in the alveoli and conducting airways"
+      },
+      {
+        "id": "D",
+        "text": "Anatomical dead space volume is usually greater than the physiological dead space"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Anatomical dead space measures the volume of air in the conducting airways only",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "21",
+        "question": "108",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_109",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Dead space:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Volume of air that undergoes gas exchange"
+      },
+      {
+        "id": "B",
+        "text": "Explain the difference between alveolar and pulmonary ventilation"
+      },
+      {
+        "id": "C",
+        "text": "Normally, physiological dead space is more than anatomical dead space"
+      },
+      {
+        "id": "D",
+        "text": "Can be measured by respirometer"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Explain the difference between alveolar and pulmonary ventilation",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "21",
+        "question": "109",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_110",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In a normal adult, the dead space contributes to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "10% of the tidal volume"
+      },
+      {
+        "id": "B",
+        "text": "20% of the tidal volume"
+      },
+      {
+        "id": "C",
+        "text": "30% of the tidal volume"
+      },
+      {
+        "id": "D",
+        "text": "40% of the tidal volume"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: 30% of the tidal volume",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "21",
+        "question": "110",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_111",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Compliance of the lung:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measures the recoil tendency of the lung"
+      },
+      {
+        "id": "B",
+        "text": "Is expressed as change in volume per unit change in pressure"
+      },
+      {
+        "id": "C",
+        "text": "Is expressed as change in pressure per unit change in volume"
+      },
+      {
+        "id": "D",
+        "text": "Is less than the total thoracic compliance (combined compliance of the lung and chest wall)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Is expressed as change in volume per unit change in pressure",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "21",
+        "question": "111",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_112",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The lung compliance:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measures the recoil tendency of lung"
+      },
+      {
+        "id": "B",
+        "text": "Is a measure of the expansibility of the lung"
+      },
+      {
+        "id": "C",
+        "text": "Is increased in fibrosis"
+      },
+      {
+        "id": "D",
+        "text": "Does not change in emphysema"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Does not change in emphysema",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "21",
+        "question": "112",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_113",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is correct concerning lung compliance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If can be obtained from the pressure-volume curve"
+      },
+      {
+        "id": "B",
+        "text": "Lung compliance is highest at TLC"
+      },
+      {
+        "id": "C",
+        "text": "Lung compliance is highest at residual volume"
+      },
+      {
+        "id": "D",
+        "text": "Total thoracic compliance = lung compliance + chest wall compliance"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: If can be obtained from the pressure-volume curve",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "23",
+        "question": "113",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_114",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Work of breathing increases in all, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased lung compliance"
+      },
+      {
+        "id": "B",
+        "text": "Narrowing of respiratory passages"
+      },
+      {
+        "id": "C",
+        "text": "Hyaline membrane diseases"
+      },
+      {
+        "id": "D",
+        "text": "Restrictive lung diseases"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Increased lung compliance",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "23",
+        "question": "114",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_115",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Lung compliance:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is a measure of recoil tendency of the lungs"
+      },
+      {
+        "id": "B",
+        "text": "Decreases in emphysema"
+      },
+      {
+        "id": "C",
+        "text": "Increases during lung fibrosis"
+      },
+      {
+        "id": "D",
+        "text": "Is ratio of changes of lung volume to changes in transmural pressure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Is ratio of changes of lung volume to changes in transmural pressure",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "23",
+        "question": "115",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_116",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the ventilation/perfusion ratio all the following are correct, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is normally 0.8"
+      },
+      {
+        "id": "B",
+        "text": "Is uniform throughout the lung"
+      },
+      {
+        "id": "C",
+        "text": "It increases in the apex"
+      },
+      {
+        "id": "D",
+        "text": "Decreases in the base"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Decreases in the base",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "23",
+        "question": "116",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_117",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Increased airway resistance occurs in all, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sympathetic stimulation"
+      },
+      {
+        "id": "B",
+        "text": "Bronchial asthma"
+      },
+      {
+        "id": "C",
+        "text": "Parasympathetic stimulation"
+      },
+      {
+        "id": "D",
+        "text": "Old age"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Sympathetic stimulation",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "23",
+        "question": "117",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_118",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning ventilation perfusion ratio:",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is more ventilation than perfusion at the base of the lung"
+      },
+      {
+        "id": "B",
+        "text": "The ratio is constant throughout the lung"
+      },
+      {
+        "id": "C",
+        "text": "The ratio is 8.0 for the whole lung"
+      },
+      {
+        "id": "D",
+        "text": "The ratio is less at the base than at the apex of the lung"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: The ratio is less at the base than at the apex of the lung",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "24",
+        "question": "118",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_119",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is higher at the apex of the lung that standing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blood flow"
+      },
+      {
+        "id": "B",
+        "text": "V/Q ratio"
+      },
+      {
+        "id": "C",
+        "text": "Ventilation"
+      },
+      {
+        "id": "D",
+        "text": "Lung compliance"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: V/Q ratio",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "24",
+        "question": "119",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_120",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Alveolar ventilation. All are true, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "May be reduced while the pulmonary ventilation is normal"
+      },
+      {
+        "id": "B",
+        "text": "Is decreased by shallow rapid respiration"
+      },
+      {
+        "id": "C",
+        "text": "Equals 350 ml x 16 at rest"
+      },
+      {
+        "id": "D",
+        "text": "Equals tidal volume x respiratory rate"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Equals tidal volume x respiratory rate",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "24",
+        "question": "120",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_123",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning distribution of ventilation and perfusion:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gradient of change in ventilation is greater than that for perfusion"
+      },
+      {
+        "id": "B",
+        "text": "Ventilation increases as we go up the lung"
+      },
+      {
+        "id": "C",
+        "text": "Perfusion increases as we go up the lung"
+      },
+      {
+        "id": "D",
+        "text": "VA/Q ratio at apex is greater than at base"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: VA/Q ratio at apex is greater than at base",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "25",
+        "question": "123",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_124",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which one of the following is higher at the apex of the lung than at the base when a person is standing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VA/Q ratio"
+      },
+      {
+        "id": "B",
+        "text": "Blood flow"
+      },
+      {
+        "id": "C",
+        "text": "Ventilation"
+      },
+      {
+        "id": "D",
+        "text": "PaCO2"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: VA/Q ratio",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "25",
+        "question": "124",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_125",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Ventilation/perfusion (VA/Q) ratio:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is lower at the apices of the lungs than at bases in the upright position"
+      },
+      {
+        "id": "B",
+        "text": "Is expected to increase in obstructive lung disease"
+      },
+      {
+        "id": "C",
+        "text": "May be determined from the respiratory minute volume and the pulmonary blood flow"
+      },
+      {
+        "id": "D",
+        "text": "Is expected to increase following blockage of a major pulmonary artery"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Is expected to increase following blockage of a major pulmonary artery",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "25",
+        "question": "125",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_128",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "With respect to the binding of carbon monoxide to haemoglobin:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The binding site of carbon monoxide to Hb is different from that of oxygen"
+      },
+      {
+        "id": "B",
+        "text": "Hemoglobin has a higher affinity for carbon monoxide than for oxygen"
+      },
+      {
+        "id": "C",
+        "text": "97% of carbon monoxide transported by blood is in solution in the water of plasma"
+      },
+      {
+        "id": "D",
+        "text": "The carbon monoxide-Hb dissociation curve lies to the right of the oxygen-Hb dissociation curve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Hemoglobin has a higher affinity for carbon monoxide than for oxygen",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "26",
+        "question": "128",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_129",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Carbon dioxide is transported in blood in the following forms, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In solution in the water of plasma"
+      },
+      {
+        "id": "B",
+        "text": "As bicarbonate ion"
+      },
+      {
+        "id": "C",
+        "text": "Combined to hemoglobin to form Carboxyhemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Bound to plasma proteins"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Combined to hemoglobin to form Carboxyhemoglobin",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "26",
+        "question": "129",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_131",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Adult hemoglobin:",
+    "options": [
+      {
+        "id": "A",
+        "text": "has more affinity for O2 than myoglobin."
+      },
+      {
+        "id": "B",
+        "text": "has less affinity for O2 than fetal Hb."
+      },
+      {
+        "id": "C",
+        "text": "has 2 alpha and 2 gamma polypeptide chain."
+      },
+      {
+        "id": "D",
+        "text": "has iron in the ferric state."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: has less affinity for O2 than fetal Hb.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "26",
+        "question": "131",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_132",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Oxygen-Hb dissociation curve shift to the left by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "acidosis."
+      },
+      {
+        "id": "B",
+        "text": "adult Hb."
+      },
+      {
+        "id": "C",
+        "text": "fetal Hb."
+      },
+      {
+        "id": "D",
+        "text": "hyperthermia."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: fetal Hb.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "28",
+        "question": "132",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_133",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Tidal CO2:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the amount of CO2 in the tidal air."
+      },
+      {
+        "id": "B",
+        "text": "carried mainly in the form of carbamino compound."
+      },
+      {
+        "id": "C",
+        "text": "is about 20 ml."
+      },
+      {
+        "id": "D",
+        "text": "is the amount of CO2 added to each 100 ml arterial blood."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: is the amount of CO2 added to each 100 ml arterial blood.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "28",
+        "question": "133",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_135",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Most of venous CO2 is in the form of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "bicarbonate."
+      },
+      {
+        "id": "B",
+        "text": "carbonic acid."
+      },
+      {
+        "id": "C",
+        "text": "dissolved CO2."
+      },
+      {
+        "id": "D",
+        "text": "carbamino haemoglobin."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: bicarbonate.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "28",
+        "question": "135",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_137",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In chloride shift phenomena at the tissues:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chloride ions increases in plasma"
+      },
+      {
+        "id": "B",
+        "text": "Bicarbonate ions increase in plasma"
+      },
+      {
+        "id": "C",
+        "text": "Na+ ions diffuses out of RBCs"
+      },
+      {
+        "id": "D",
+        "text": "K+ ions diffuses in the RBCs"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Bicarbonate ions increase in plasma",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "28",
+        "question": "137",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_138",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Carbonic anhydrase:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is present in plasma"
+      },
+      {
+        "id": "B",
+        "text": "Is present in erythrocytes"
+      },
+      {
+        "id": "C",
+        "text": "Catalyses the reaction between carbon dioxide and hemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Catalyses decomposition of carbonic acid into bicarbonate & hydrogen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Is present in erythrocytes",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "27",
+        "question": "138",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_141",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following variables must be known to calculate Inspiratory reserve volume?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tidal volume and expiratory reserve volume"
+      },
+      {
+        "id": "B",
+        "text": "Tidal volume and residual volume"
+      },
+      {
+        "id": "C",
+        "text": "Tidal volume, vital capacity and expiratory reserve volume"
+      },
+      {
+        "id": "D",
+        "text": "Tidal volume, vital capacity and residual volume"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Tidal volume, vital capacity and expiratory reserve volume",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "27",
+        "question": "141",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_142",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All about diffusion of O2 across a membrane is correct, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing the thickness of the membrane would decrease flow of O2"
+      },
+      {
+        "id": "B",
+        "text": "Increasing the area of the membrane would increase the flow of O2."
+      },
+      {
+        "id": "C",
+        "text": "If you increased the alveolar concentration of C2, you would increase the total flow of O2 across the alveolar membrane"
+      },
+      {
+        "id": "D",
+        "text": "The lower the diffusion coefficient, the higher the flow."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: The lower the diffusion coefficient, the higher the flow.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "27",
+        "question": "142",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_143",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Oxygen unloading:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases with increased Paco2"
+      },
+      {
+        "id": "B",
+        "text": "Decreases with increase in temperature"
+      },
+      {
+        "id": "C",
+        "text": "Decreases with increase in 2, 3 DPG"
+      },
+      {
+        "id": "D",
+        "text": "Increases with exposure to carbon monoxide poisoning"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Increases with increased Paco2",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "29",
+        "question": "143",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_144",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the interaction of respiratory centers in the brainstem and their effect on respiration:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sectioning the brainstem above the pons, near the inferior colliculus of the midbrain results in immediate respiratory arrest"
+      },
+      {
+        "id": "B",
+        "text": "The medullary center is a discrete group of neurons whose rhythmicity is abolished when the brain is transected above and below this area"
+      },
+      {
+        "id": "C",
+        "text": "Transection above the apneustic center results in prolonged expiration and very short inspiration"
+      },
+      {
+        "id": "D",
+        "text": "Transection of the afferent fibers of the vagus and glossopharyngeal nerves results in prolonged inspiration and shortened expiration"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Transection of the afferent fibers of the vagus and glossopharyngeal nerves results in prolonged inspiration and shortened expiration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "29",
+        "question": "144",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_145",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The most potent stimulator of the respiratory center is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease in the blood oxygen tension"
+      },
+      {
+        "id": "B",
+        "text": "Decrease in the blood hydrogen ion concentration"
+      },
+      {
+        "id": "C",
+        "text": "Decrease in the carbon dioxide tension in the cerebrospinal fluid"
+      },
+      {
+        "id": "D",
+        "text": "Increase in the blood carbon dioxide tension"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Increase in the blood carbon dioxide tension",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "29",
+        "question": "145",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_146",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The largest amount of CO2 is transported by the blood as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "CO2 in plasma."
+      },
+      {
+        "id": "B",
+        "text": "H2CO3 in plasma."
+      },
+      {
+        "id": "C",
+        "text": "HbCO2."
+      },
+      {
+        "id": "D",
+        "text": "HCO3- ion in plasma."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: HCO3- ion in plasma.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "29",
+        "question": "146",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_147",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Medullary Inspiratory neurons are stimulated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "afferent impulses from proprioceptots."
+      },
+      {
+        "id": "B",
+        "text": "Vagal afferent from lung stretch receptors."
+      },
+      {
+        "id": "C",
+        "text": "increased hydrogen ion concentration in arterial blood."
+      },
+      {
+        "id": "D",
+        "text": "afferent impulses from arterial baroreceptors."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: afferent impulses from proprioceptots.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "30",
+        "question": "147",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_148",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding the nervous control of respiration:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the apneustic centre sends inhibitory impulses to inspiratory centre,"
+      },
+      {
+        "id": "B",
+        "text": "the Inspiratory centre is present in the medulla."
+      },
+      {
+        "id": "C",
+        "text": "the cerebral cortex has no effect on respiration."
+      },
+      {
+        "id": "D",
+        "text": "Pneumotaxic centre stimulates inspiration."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: the Inspiratory centre is present in the medulla.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "30",
+        "question": "148",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_150",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Destruction of the pneumotaxic centre and cutting of the vagus nerves lead to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "apnea."
+      },
+      {
+        "id": "B",
+        "text": "hyperventilation."
+      },
+      {
+        "id": "C",
+        "text": "periodic breathing"
+      },
+      {
+        "id": "D",
+        "text": "apneusis."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: apneusis.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "30",
+        "question": "150",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_152",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Respiratory chemoreceptors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the carotid and aortic-bodies are most important in the ventilator response to an elevated PCO2"
+      },
+      {
+        "id": "B",
+        "text": "In the carotid and aortic bodies are strongly stimulated by the low arterial O2 content in anemic patients"
+      },
+      {
+        "id": "C",
+        "text": "In the medulla are responsive to changes in arterial PCO2"
+      },
+      {
+        "id": "D",
+        "text": "All of the above are correct"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: In the medulla are responsive to changes in arterial PCO2",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "31",
+        "question": "152",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_156",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All about peripheral chemoreceptors is true, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are located in the carotid sinus"
+      },
+      {
+        "id": "B",
+        "text": "Are located in the aortic body"
+      },
+      {
+        "id": "C",
+        "text": "Are more sensitive to changes in PC2 than the central chemoreceptors"
+      },
+      {
+        "id": "D",
+        "text": "Have a rich blood supply"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Are located in the carotid sinus",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "31",
+        "question": "156",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_157",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The carotid and aortic bodies increase their rate of discharge in response to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blood H+ concentration"
+      },
+      {
+        "id": "B",
+        "text": "Blood O2 content,"
+      },
+      {
+        "id": "C",
+        "text": "The partial pressure of CO."
+      },
+      {
+        "id": "D",
+        "text": "Dissolved oxygen in CSF"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Blood H+ concentration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "32",
+        "question": "157",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_160",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The main function of the Pneumotaxic center is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "To limit the duration of inspiration"
+      },
+      {
+        "id": "B",
+        "text": "To activate the apneustic center"
+      },
+      {
+        "id": "C",
+        "text": "To mediate the Herring Breuer reflexes"
+      },
+      {
+        "id": "D",
+        "text": "Inhibited by Vagal afferents"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: To limit the duration of inspiration",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "32",
+        "question": "160",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_161",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the respiratory centers:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apneustic center is a medullary center"
+      },
+      {
+        "id": "B",
+        "text": "Ramp signal increase 3 second and stop 2 second"
+      },
+      {
+        "id": "C",
+        "text": "Bilateral vagotomy is associated with increase the tidal volume"
+      },
+      {
+        "id": "D",
+        "text": "Damage of the apneustic centers causes apneustic respiration"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Bilateral vagotomy is associated with increase the tidal volume",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "32",
+        "question": "161",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_162",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "An increase in the activity of the afferent nerves associated with Hering-Breuer reflex indicates that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "inspiration is occurring."
+      },
+      {
+        "id": "B",
+        "text": "expiration is occurring."
+      },
+      {
+        "id": "C",
+        "text": "pulmonary congestion."
+      },
+      {
+        "id": "D",
+        "text": "PO2 in arterial blood is less than 60 mmHg."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: inspiration is occurring.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "33",
+        "question": "162",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_163",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The basic respiratory rhythm is generated in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pneumotaxic centre."
+      },
+      {
+        "id": "B",
+        "text": "nucleus parabrachialis."
+      },
+      {
+        "id": "C",
+        "text": "dorsal medulla."
+      },
+      {
+        "id": "D",
+        "text": "apneustic centre."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: dorsal medulla.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "33",
+        "question": "163",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_165",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Concerning the chemoreceptors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The aortic bodies are the main central chemoreceptors"
+      },
+      {
+        "id": "B",
+        "text": "Central chemoreceptors are not normally responding to hypercapnia"
+      },
+      {
+        "id": "C",
+        "text": "Peripheral chemoreceptors are stimulated mainly by alkalosis"
+      },
+      {
+        "id": "D",
+        "text": "Impulses from the carotid bodies to the RC are carried through the glossopharyngeal nerve"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Impulses from the carotid bodies to the RC are carried through the glossopharyngeal nerve",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "33",
+        "question": "165",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_166",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Peripheral and central chemoreceptors are stimulated simultaneously as a result of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A decrease in arterial oxygen content"
+      },
+      {
+        "id": "B",
+        "text": "A decrease in arterial oxygen tension"
+      },
+      {
+        "id": "C",
+        "text": "An increase in arterial carbon dioxide tension"
+      },
+      {
+        "id": "D",
+        "text": "An increase in arterial pH"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: An increase in arterial carbon dioxide tension",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "33",
+        "question": "166",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_167",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Peripheral chemoreceptors respond mainly to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkalosis"
+      },
+      {
+        "id": "B",
+        "text": "Hypoxia"
+      },
+      {
+        "id": "C",
+        "text": "Hypothermia"
+      },
+      {
+        "id": "D",
+        "text": "Hyperventilation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Hypoxia",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "34",
+        "question": "167",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_174",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cyanosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "is due to pressure of 5 mg reduced hemoglobin per 100 ml blood"
+      },
+      {
+        "id": "B",
+        "text": "is observed in anemia,"
+      },
+      {
+        "id": "C",
+        "text": "is observed in hypoxic hypoxia"
+      },
+      {
+        "id": "D",
+        "text": "is observed in cyanide poisoning."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: is observed in hypoxic hypoxia",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "35",
+        "question": "174",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_175",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Anemic hypoxia include all of the following, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lower Hb content."
+      },
+      {
+        "id": "B",
+        "text": "low number of RBCs."
+      },
+      {
+        "id": "C",
+        "text": "low PO2 in physical solution in arterial blood."
+      },
+      {
+        "id": "D",
+        "text": "increased 2,3 DPG."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: low PO2 in physical solution in arterial blood.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "35",
+        "question": "175",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_176",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding cyanosis, all are true, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "is more likely with a person with a high than with a low Hb level."
+      },
+      {
+        "id": "B",
+        "text": "is produced when there is at least 5 gms of reduced Hb/100 ml blood."
+      },
+      {
+        "id": "C",
+        "text": "is seen in histotoxic type of hypoxia."
+      },
+      {
+        "id": "D",
+        "text": "when it is central in origin the tongue is also affected."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: is seen in histotoxic type of hypoxia.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "35",
+        "question": "176",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_177",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cyanosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "is due to the presence of reduced Hb more than 5 gm% in blood."
+      },
+      {
+        "id": "B",
+        "text": "is seen in histotoxic hypoxia."
+      },
+      {
+        "id": "C",
+        "text": "is commonly seen in anemic person."
+      },
+      {
+        "id": "D",
+        "text": "is due to increased % of oxygenated Hb."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: is due to the presence of reduced Hb more than 5 gm% in blood.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "36",
+        "question": "177",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_178",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Hypoxic hypoxia is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "more oxygen in air."
+      },
+      {
+        "id": "B",
+        "text": "poisoning of oxidative enzyme."
+      },
+      {
+        "id": "C",
+        "text": "high altitude"
+      },
+      {
+        "id": "D",
+        "text": "too little Hb in blood."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: high altitude",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "36",
+        "question": "178",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_179",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cyanosis is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "presence of 5 mg of reduced hemoglobin per 100 ml blood."
+      },
+      {
+        "id": "B",
+        "text": "carbon monoxide poisoning."
+      },
+      {
+        "id": "C",
+        "text": "low Hb percentage."
+      },
+      {
+        "id": "D",
+        "text": "slow blood flow."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: slow blood flow.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "36",
+        "question": "179",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys02t_181",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Respiration",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cyanosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "can be seen in a person if his capillary blood contains 5 mg reduced hemoglobin per 100 ml blood."
+      },
+      {
+        "id": "B",
+        "text": "is observed in histotoxic hypoxia."
+      },
+      {
+        "id": "C",
+        "text": "is seen in carbon monoxide poisoning."
+      },
+      {
+        "id": "D",
+        "text": "is present in severe ventilation perfusion imbalance."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: is present in severe ventilation perfusion imbalance.",
+    "sources": [
+      {
+        "file": "Training - 02 - Physiology - Respiration - Scanned MCQs.pdf",
+        "page": "36",
+        "question": "181",
+        "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_001",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding expiration, all of the following are true except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is passive process"
+      },
+      {
+        "id": "B",
+        "text": "Caused by relaxation of inspiratory muscles"
+      },
+      {
+        "id": "C",
+        "text": "Needs contraction of expiratory muscles"
+      },
+      {
+        "id": "D",
+        "text": "It is prolonged in obstructive lung diseases"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Needs contraction of expiratory muscles",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_002",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Maximum transpulmonary pressure occurs",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the beginning of inspiration"
+      },
+      {
+        "id": "B",
+        "text": "At the end of inspiration"
+      },
+      {
+        "id": "C",
+        "text": "At the beginning of expiration"
+      },
+      {
+        "id": "D",
+        "text": "At the end of expiration"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: At the end of inspiration",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_003",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding intrapleural pressure",
+    "options": [
+      {
+        "id": "A",
+        "text": "it is always negative"
+      },
+      {
+        "id": "B",
+        "text": "it is -3 mmHg at the beginning of normal inspiration"
+      },
+      {
+        "id": "C",
+        "text": "it is -6 at the end of normal expiration"
+      },
+      {
+        "id": "D",
+        "text": "none of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: it is always negative",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_004",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Type II pneumocytes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are macrophage cells"
+      },
+      {
+        "id": "B",
+        "text": "Are flat and devoid of organelles"
+      },
+      {
+        "id": "C",
+        "text": "They produce surfactant and recycle it"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: They produce surfactant and recycle it",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_005",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding respiration",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inspiration is an active process caused mainly by contraction of diaphragm"
+      },
+      {
+        "id": "B",
+        "text": "Expiration is active in obstructive lung disease (asthma)"
+      },
+      {
+        "id": "C",
+        "text": "Intra-alveolar pressure 0 at the end of inspiration"
+      },
+      {
+        "id": "D",
+        "text": "All of the above are true"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above are true",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_006",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding dead space , all are correct except :",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is 150 ml"
+      },
+      {
+        "id": "B",
+        "text": "It is the volume of air in alveoli"
+      },
+      {
+        "id": "C",
+        "text": "It determines difference between alveolar and expired air"
+      },
+      {
+        "id": "D",
+        "text": "Physiological dead space normally equal anatomical dead space"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It is the volume of air in alveoli",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_007",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Surfactant",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases surface tension of the fluid lining the alveoli"
+      },
+      {
+        "id": "B",
+        "text": "It is dipalmitoyl sphingomylin"
+      },
+      {
+        "id": "C",
+        "text": "It decreases in premature infants"
+      },
+      {
+        "id": "D",
+        "text": "It increases in hypocortisism"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It decreases in premature infants",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_008",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Static compliance increases if",
+    "options": [
+      {
+        "id": "A",
+        "text": "Surfactant decreases"
+      },
+      {
+        "id": "B",
+        "text": "In obstructive lung diseases"
+      },
+      {
+        "id": "C",
+        "text": "In emphysema"
+      },
+      {
+        "id": "D",
+        "text": "In lung fibrosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: In emphysema",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "1",
+        "question": "8",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_009",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding dynamic compliance",
+    "options": [
+      {
+        "id": "A",
+        "text": "It’s curve show hystresis"
+      },
+      {
+        "id": "B",
+        "text": "It decrease in bronchial asthma"
+      },
+      {
+        "id": "C",
+        "text": "It increases in athletes"
+      },
+      {
+        "id": "D",
+        "text": "All of the above are true"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above are true",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_010",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding work of breathing all are correct except",
+    "options": [
+      {
+        "id": "A",
+        "text": "occurs during inspiration in eupnea"
+      },
+      {
+        "id": "B",
+        "text": "mostly due to frictional resistance in bronchial tree"
+      },
+      {
+        "id": "C",
+        "text": "expiratory work is needed with rapid air flow"
+      },
+      {
+        "id": "D",
+        "text": "Mainly an elastic work"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: mostly due to frictional resistance in bronchial tree",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_011",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Providing barometric P 760 mmHg , H20 vapour P 60mmHg, % of O2 is 20% partial pressure of O2=",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "120 mmHg"
+      },
+      {
+        "id": "C",
+        "text": "140 mmHg"
+      },
+      {
+        "id": "D",
+        "text": "160 mmHg"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: 140 mmHg",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_012",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding pulmonary membrane all are correct except :",
+    "options": [
+      {
+        "id": "A",
+        "text": "thickness <1M"
+      },
+      {
+        "id": "B",
+        "text": "Area around 70-80m2 in adult male"
+      },
+      {
+        "id": "C",
+        "text": "O2 diffusion is easier than CO2 diffusion"
+      },
+      {
+        "id": "D",
+        "text": "Area increases during exercise"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: O2 diffusion is easier than CO2 diffusion",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_013",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding P (tension) of gases",
+    "options": [
+      {
+        "id": "A",
+        "text": "PO2 in arterial blood 100 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "PO2 in venous blood 40mmHg"
+      },
+      {
+        "id": "C",
+        "text": "PCO2 in resting tissue 46 mmHg"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_014",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding AV/Q ratio",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normally 0.6 at lung apex"
+      },
+      {
+        "id": "B",
+        "text": "Increases in pulmonary thrombosis"
+      },
+      {
+        "id": "C",
+        "text": "Ratio between pulmonary ventilation/ cardiac output"
+      },
+      {
+        "id": "D",
+        "text": "Differences between apex &base of the lung compensate for each other"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Increases in pulmonary thrombosis",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_015",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding 02 in physical form in arterial blood, all are correct except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tissues use physical then chemical form"
+      },
+      {
+        "id": "B",
+        "text": "It determines % saturation of Hb with O2"
+      },
+      {
+        "id": "C",
+        "text": "It determines O2 capacity of Hb"
+      },
+      {
+        "id": "D",
+        "text": "It is responsible for O2 tension"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It determines O2 capacity of Hb",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "2",
+        "question": "15",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_016",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "O2 dissociation curve of Hb is shifted to the left by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fever"
+      },
+      {
+        "id": "B",
+        "text": "--PH"
+      },
+      {
+        "id": "C",
+        "text": "++DPG"
+      },
+      {
+        "id": "D",
+        "text": "Fetal Hb"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Fetal Hb",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "2",
+        "question": "16",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_017",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding P50",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is % of saturation of Hb at P50mmHg"
+      },
+      {
+        "id": "B",
+        "text": "Is decreased by ++ affinity of Hb to 02"
+      },
+      {
+        "id": "C",
+        "text": "Is increased by–PCO2 in blood"
+      },
+      {
+        "id": "D",
+        "text": "++P50 occurs by shift of O2 dissociation curve to left"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Is decreased by ++ affinity of Hb to 02",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "3",
+        "question": "17",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_018",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding myoglobin all are correct except",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has less affinity to O2 than Hb"
+      },
+      {
+        "id": "B",
+        "text": "It acts as small storage of O2"
+      },
+      {
+        "id": "C",
+        "text": "it is fully saturated during rest"
+      },
+      {
+        "id": "D",
+        "text": "its curve is rectangular hyperpola"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It acts as small storage of O2",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "3",
+        "question": "18",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_019",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding O2 dissociation curve for Hb",
+    "options": [
+      {
+        "id": "A",
+        "text": "O2content is plotted aganist O2 tension"
+      },
+      {
+        "id": "B",
+        "text": "it has steep part at lung"
+      },
+      {
+        "id": "C",
+        "text": "is more shifted to the right for adult Hb compared to fetal Hb"
+      },
+      {
+        "id": "D",
+        "text": "Is shifted to the right in alkalosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: is more shifted to the right for adult Hb compared to fetal Hb",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "3",
+        "question": "19",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_020",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Most of the CO2 transported in the blood is",
+    "options": [
+      {
+        "id": "A",
+        "text": "dissolved in the plasma"
+      },
+      {
+        "id": "B",
+        "text": "in carbamino compounds formed from plasma proteins"
+      },
+      {
+        "id": "C",
+        "text": "in carbamino compounds formed from hemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "in HCO3"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: in HCO3",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "3",
+        "question": "20",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_021",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following has the greatest effect on the ability of blood to transport oxygen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capacity of the blood to dissolve oxygen"
+      },
+      {
+        "id": "B",
+        "text": "Amount of hemoglobin in the blood"
+      },
+      {
+        "id": "C",
+        "text": "PH of plasma"
+      },
+      {
+        "id": "D",
+        "text": "CO2 content of red blood cell"
+      },
+      {
+        "id": "E",
+        "text": "Temperature of the blood"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Amount of hemoglobin in the blood",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "3",
+        "question": "21",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_022",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In comparing uncompensated respiratory acidosis and uncompensated metabolic acidosis which of the following is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plasma pH change is always greater in uncompensated respiratory acidosis"
+      },
+      {
+        "id": "B",
+        "text": "There are no compensation mechanisms for respiratory acidosis , whereas there is"
+      },
+      {
+        "id": "C",
+        "text": "uncompensated respiratory acidosis involves changes in plasma HCO3 whereas"
+      },
+      {
+        "id": "D",
+        "text": "Uncompensated respiratory acidosis is associated with a change in Pco2 , whereas in"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Uncompensated respiratory acidosis is associated with a change in Pco2 , whereas in",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "3",
+        "question": "22",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_023",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The main respiratory control neurons",
+    "options": [
+      {
+        "id": "A",
+        "text": "Send out regular bursts of impulses to expiratory muscles during quiet respiration"
+      },
+      {
+        "id": "B",
+        "text": "Are unaffected by stimulation of pain receptors"
+      },
+      {
+        "id": "C",
+        "text": "Are located in pons"
+      },
+      {
+        "id": "D",
+        "text": "Send out regular bursts of impulses to inspiratory muscles during quiet respiration"
+      },
+      {
+        "id": "E",
+        "text": "Are unaffected by impulses from cerebral cortex"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Send out regular bursts of impulses to inspiratory muscles during quiet respiration",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "3",
+        "question": "23",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_024",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Intravenous lactic acid increases ventilation . The receptors responsible for the effect are located in the",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medulla oblongata"
+      },
+      {
+        "id": "B",
+        "text": "Carotid bodies"
+      },
+      {
+        "id": "C",
+        "text": "Lung parenchyma"
+      },
+      {
+        "id": "D",
+        "text": "Aortic baroceptors"
+      },
+      {
+        "id": "E",
+        "text": "Trachea and large bronchi"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Carotid bodies",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_025",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Spontaneous respiration ceases after",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transection of the brainstem above the pons"
+      },
+      {
+        "id": "B",
+        "text": "Transection of the brainstem at the caudal end of the medulla"
+      },
+      {
+        "id": "C",
+        "text": "Bilateral vagotomy combined with transection of the brainstem at superior border"
+      },
+      {
+        "id": "D",
+        "text": "Transection of the spinal cord at the level of the first thoracic segment"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Transection of the brainstem at the caudal end of the medulla",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "4",
+        "question": "25",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_027",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the following regarding cyanosis are correct except",
+    "options": [
+      {
+        "id": "A",
+        "text": "It occurs when reduced Hb exceeds 5 mg %"
+      },
+      {
+        "id": "B",
+        "text": "It can be generalized or localized"
+      },
+      {
+        "id": "C",
+        "text": "It occurs in hypoxic hypoxia"
+      },
+      {
+        "id": "D",
+        "text": "It is rarely appears in anemia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: It occurs when reduced Hb exceeds 5 mg %",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "4",
+        "question": "27",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
+    "id": "must201_res_res201_phys04t_028",
+    "moduleId": "res",
+    "lectureIds": [],
+    "topic": "Physiology - Expiration - MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is correct regarding hypoxia :",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is cyanosis in histotoxic hypoxia"
+      },
+      {
+        "id": "B",
+        "text": "O2 therapy is highly beneficial in hypoxic hypoxia"
+      },
+      {
+        "id": "C",
+        "text": "Co poisoning is a type of stagnant hypoxia"
+      },
+      {
+        "id": "D",
+        "text": "O2 therapy is of good value in treating histotoxic hypoxia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: O2 therapy is highly beneficial in hypoxic hypoxia",
+    "sources": [
+      {
+        "file": "Training - 04 - Physiology - Expiration - MCQs.pdf",
+        "page": "4",
+        "question": "28",
+        "driveId": "1kszG1FYCVxmiKD1eHA5uDM34uShwdZT_"
+      }
+    ]
+  },
+  {
     "id": "must201_met_met201_bioc02_001",
     "moduleId": "met",
     "lectureIds": [],
