@@ -39510,6 +39510,3210 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true
+  },
+  {
+    "id": "msk1022_abd02_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ciprofloxacin not useful in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anaerobic infections"
+      },
+      {
+        "id": "B",
+        "text": "Atypical infections"
+      },
+      {
+        "id": "C",
+        "text": "Gm -ve infections"
+      },
+      {
+        "id": "D",
+        "text": "Gm +ve infections"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Atypical infections",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 1, question 1",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Sulfonamides is useful in pneumocystis Carinii Pneumonia",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 1, question 2",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The drug which targets nucleic acids & is used in Tuberculosis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trimethoprim"
+      },
+      {
+        "id": "B",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "C",
+        "text": "Ciprofloxacin"
+      },
+      {
+        "id": "D",
+        "text": "Pyrimethamine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Rifampicin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 1, question 3",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The following drug which targets nucleic acids is useful in Anaerobic infection",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "B",
+        "text": "Cotrimoxazole"
+      },
+      {
+        "id": "C",
+        "text": "Sulfdoxine"
+      },
+      {
+        "id": "D",
+        "text": "Rifampicin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Metronidazole",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 1, question 4",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The following drug which targets nucleic acids is useful in Urinary tract infections",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sulfdoxine"
+      },
+      {
+        "id": "B",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "C",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "D",
+        "text": "Cotrimoxazole"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Cotrimoxazole",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 1, question 5",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Typhoid fever is treated by Metronidazole",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 1, question 6",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Useful in Trachoma",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ciprofloxacin"
+      },
+      {
+        "id": "B",
+        "text": "Sulfacetamide"
+      },
+      {
+        "id": "C",
+        "text": "Cotrimoxazole"
+      },
+      {
+        "id": "D",
+        "text": "Metronidazole"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Sulfacetamide",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 1, question 7",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Cefazolin: first generation cephalosporin, parenteral, for gm-ve infection",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 2, question 8",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Cefotaxime: third generation cephalosporin,, parenteral, for gm-ve & anaerobes",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "True"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 2, question 9",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Streptococcal Endocarditis can be treated with",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ampicillin + chloramphenicol"
+      },
+      {
+        "id": "B",
+        "text": "PG + Gentamicin"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): PG + Gentamicin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 2, question 10",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ticarcillin: wide spectrum including pseudomonas, beta lactamase susceptible, only parenterally, short acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "True"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 2, question 11",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ampiclox: wide spectrum, beta lactamase resistant, active orally, long acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 2, question 12",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Cefepime: fourth generation cephalosporin, parenteral, for gm-ve but not for pseudomonas infections",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 2, question 13",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Augmentin: wide spectrum, beta lactamase resistant, active orally, short acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 2, question 14",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ceftazidime: third generation cephalosporin,, parenteral, for anaerobes & gm-ve",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "True"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 2, question 15",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Dicloxacillin: narrow spectrum for gm +ve, beta lactamase resistant, active orally, short acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "True"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 2, question 16",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Cefoxitin: second generation cephalosporin,, parenteral, for anaerobes",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 3, question 17",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Cefpodoxime: third generation cephalosporin,, oral, for gm-ve, & anaerobes",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 3, question 18",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Rheumatic fever Prophylaxis is achieved by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzathine P. / month"
+      },
+      {
+        "id": "B",
+        "text": "Benzathine P. once"
+      },
+      {
+        "id": "C",
+        "text": "Benzathine P. double strength once"
+      },
+      {
+        "id": "D",
+        "text": "Pevmicillinam / 8h"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Benzathine P. / month",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 3, question 19",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Cefuroxime: second generation cephalosporin, oral, for gm-ve & Gm+ve, but not for anaerobes",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "True"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 3, question 20",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Benzathine Penicillin: narrow spectrum for gm +ve, beta lactamase susceptible, only parenterally, long acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "True"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 3, question 21",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Timentin: narrow spectrum, beta lactamase resistant, only parenterally, short acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "True"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 3, question 22",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "NOT used for Prophylaxis before dental extraction",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzathine Penicillin single dose"
+      },
+      {
+        "id": "B",
+        "text": "Clindamycin single dose"
+      },
+      {
+        "id": "C",
+        "text": "Clarithromycin single dose"
+      },
+      {
+        "id": "D",
+        "text": "Amoxicillin single dose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Benzathine Penicillin single dose",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 3, question 23",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Nafcillin: narrow spectrum for gm +ve, beta lactamase resistant, available orally, short acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 3, question 24",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ceftaroline: fifth generation cephalosporin,, parenteral, for MRSA",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "True"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 3, question 25",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Bacillary dysentery is treated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pivmecillinam / 8h"
+      },
+      {
+        "id": "B",
+        "text": "Benzathine life long"
+      },
+      {
+        "id": "C",
+        "text": "Benzathine P. once"
+      },
+      {
+        "id": "D",
+        "text": "Benzathine P. double strength once"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Pivmecillinam / 8h",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 4, question 26",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "NOT USEFUL in staphylococcal infection",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxycillin"
+      },
+      {
+        "id": "B",
+        "text": "Augmentin"
+      },
+      {
+        "id": "C",
+        "text": "Flucloxacillin"
+      },
+      {
+        "id": "D",
+        "text": "Ampiclox"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Amoxycillin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 4, question 27",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Meningococcal Meningitis can be treated with",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ampicillin + chloramphenicol"
+      },
+      {
+        "id": "B",
+        "text": "PG + Gentamicin"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Ampicillin + chloramphenicol",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 4, question 28",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Streptococcal Tonsillitis is treated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzathine life long"
+      },
+      {
+        "id": "B",
+        "text": "Benzathine P. double strength once"
+      },
+      {
+        "id": "C",
+        "text": "Benzathine P. once"
+      },
+      {
+        "id": "D",
+        "text": "Pivmecillinam / 8h"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Benzathine P. once",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 4, question 29",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_030",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Penicillin G: narrow spectrum for gm +ve, beta lactamase susceptible, parenteral only, short acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): True",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 4, question 30",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_031",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Penicillin V: narrow spectrum for gm -ve, beta lactamase susceptible, active orally, short acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 4, question 31",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_032",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Syphilis is treated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzathine life long"
+      },
+      {
+        "id": "B",
+        "text": "Benzathine P. double strength once"
+      },
+      {
+        "id": "C",
+        "text": "Pivmecillinam / 8h"
+      },
+      {
+        "id": "D",
+        "text": "Benzathine P. once"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Benzathine P. double strength once",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 4, question 32",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_033",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Amoxicillin: wide spectrum, beta lactamase resistant, active orally, short acting",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 5, question 33",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_034",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Gentamicin alone is used for",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gm+ve infections"
+      },
+      {
+        "id": "B",
+        "text": "Gm-ve infections"
+      },
+      {
+        "id": "C",
+        "text": "TB"
+      },
+      {
+        "id": "D",
+        "text": "Anaerobic infections"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Gm-ve infections",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 5, question 34",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_035",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Clarithromycin is used for",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syndrome of inappropriate ADH secretion"
+      },
+      {
+        "id": "B",
+        "text": "H pylori in peptic ulcer"
+      },
+      {
+        "id": "C",
+        "text": "Anaerobic infection"
+      },
+      {
+        "id": "D",
+        "text": "Resistant gm-ve infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): H pylori in peptic ulcer",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 5, question 35",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_036",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Aminoglycosides",
+    "options": [
+      {
+        "id": "A",
+        "text": "can be used in meningitis"
+      },
+      {
+        "id": "B",
+        "text": "are eliminated by the liver"
+      },
+      {
+        "id": "C",
+        "text": "are Lipophilic"
+      },
+      {
+        "id": "D",
+        "text": "are concentrated in urine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): are concentrated in urine",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 5, question 36",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_037",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "An Aminoglycoside kept for TB",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "B",
+        "text": "Gentamicin"
+      },
+      {
+        "id": "C",
+        "text": "Amikacin"
+      },
+      {
+        "id": "D",
+        "text": "Neomycin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Streptomycin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 5, question 37",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_038",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Oxytetracycline eye ointment is the best treatment for",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trachoma"
+      },
+      {
+        "id": "B",
+        "text": "Mucopurulent conjunctivitis"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Trachoma",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 5, question 38",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_039",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The aminoglycoside which can be used for resistant gm-ve infections is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spectinomycin"
+      },
+      {
+        "id": "B",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "C",
+        "text": "Gentamicin"
+      },
+      {
+        "id": "D",
+        "text": "Amikacin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Amikacin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 5, question 39",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_040",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Minocycline is useful in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningococcal prophylaxis"
+      },
+      {
+        "id": "B",
+        "text": "Meningococcal treatment"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Meningococcal prophylaxis",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 6, question 40",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_041",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The main indication of linezolid is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningococcal prophylaxis"
+      },
+      {
+        "id": "B",
+        "text": "MRSA"
+      },
+      {
+        "id": "C",
+        "text": "TB"
+      },
+      {
+        "id": "D",
+        "text": "Campylobacter enterocolitis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): MRSA",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 6, question 41",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_042",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Characterized by Dose dependent killing & Post antibiotic effect",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gentamicin"
+      },
+      {
+        "id": "B",
+        "text": "Penicillins"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Gentamicin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 6, question 42",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_043",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The aminoglycoside which is used only as anti-protozoal (for amebiasis) is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gentamicin"
+      },
+      {
+        "id": "B",
+        "text": "Amikacin"
+      },
+      {
+        "id": "C",
+        "text": "Paromomycin"
+      },
+      {
+        "id": "D",
+        "text": "Streptomycin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Paromomycin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 6, question 43",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_044",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The aminoglycoside which is used only for gonorrhea is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amikacin"
+      },
+      {
+        "id": "B",
+        "text": "Gentamicin"
+      },
+      {
+        "id": "C",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "D",
+        "text": "Spectinomycin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Spectinomycin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 6, question 44",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_045",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Chlamydial infections in non-pregnant females are best treated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clarithromycin"
+      },
+      {
+        "id": "B",
+        "text": "Chloramphenicol"
+      },
+      {
+        "id": "C",
+        "text": "Azithromycin"
+      },
+      {
+        "id": "D",
+        "text": "Doxycycline"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Doxycycline",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 6, question 45",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_046",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Chloramphenicol eye drops is the best treatment for",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trachoma"
+      },
+      {
+        "id": "B",
+        "text": "Mucopurulent conjunctivitis"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Mucopurulent conjunctivitis",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 7, question 46",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_047",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The aminoglycoside which is used only locally is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gentamicin"
+      },
+      {
+        "id": "B",
+        "text": "Amikacin"
+      },
+      {
+        "id": "C",
+        "text": "Neomycin"
+      },
+      {
+        "id": "D",
+        "text": "Streptomycin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Neomycin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 7, question 47",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_048",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Gentamicin is better given as single oral daily dose",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 7, question 48",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_049",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Chlamydial infections in pregnant females are best treated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Azithromycin"
+      },
+      {
+        "id": "B",
+        "text": "Clarithromycin"
+      },
+      {
+        "id": "C",
+        "text": "Chloramphenicol"
+      },
+      {
+        "id": "D",
+        "text": "Doxycycline"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Azithromycin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 7, question 49",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_050",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ethambutol",
+    "options": [
+      {
+        "id": "A",
+        "text": "nephrotoxic &amp; neurotoxic"
+      },
+      {
+        "id": "B",
+        "text": "hepatotoxic &amp; neurotoxic"
+      },
+      {
+        "id": "C",
+        "text": "retrobulbar optic neuritis"
+      },
+      {
+        "id": "D",
+        "text": "flu-like syndrome &amp; enzyme induction"
+      },
+      {
+        "id": "E",
+        "text": "hepatitis &amp; hyperuricemia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): retrobulbar optic neuritis",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 7, question 50",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_051",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ethambutol",
+    "options": [
+      {
+        "id": "A",
+        "text": "misreading of mRNA genetic code"
+      },
+      {
+        "id": "B",
+        "text": "inhibits arabinosyl transferase"
+      },
+      {
+        "id": "C",
+        "text": "inhibits RNA polymerase"
+      },
+      {
+        "id": "D",
+        "text": "inhibits Fatty Acid Synthase"
+      },
+      {
+        "id": "E",
+        "text": "inhibits mycolic acid synthesis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): inhibits arabinosyl transferase",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 7, question 51",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_052",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Izoniazid",
+    "options": [
+      {
+        "id": "A",
+        "text": "inhibits Fatty Acid Synthase"
+      },
+      {
+        "id": "B",
+        "text": "misreading of mRNA genetic code"
+      },
+      {
+        "id": "C",
+        "text": "inhibits arabinosyl transferase"
+      },
+      {
+        "id": "D",
+        "text": "inhibits mycolic acid synthesis"
+      },
+      {
+        "id": "E",
+        "text": "inhibits RNA polymerase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): inhibits mycolic acid synthesis",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 8, question 52",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_053",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Izoniazid",
+    "options": [
+      {
+        "id": "A",
+        "text": "nephrotoxic &amp; neurotoxic"
+      },
+      {
+        "id": "B",
+        "text": "hepatitis &amp; hyperuricemia"
+      },
+      {
+        "id": "C",
+        "text": "retrobulbar optic neuritis"
+      },
+      {
+        "id": "D",
+        "text": "flu-like syndrome &amp; enzyme induction"
+      },
+      {
+        "id": "E",
+        "text": "hepatotoxic &amp; neurotoxic"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): hepatotoxic &amp; neurotoxic",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 8, question 53",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_054",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Pyrazinamide",
+    "options": [
+      {
+        "id": "A",
+        "text": "inhibits mycolic acid synthesis"
+      },
+      {
+        "id": "B",
+        "text": "inhibits Fatty Acid Synthase"
+      },
+      {
+        "id": "C",
+        "text": "misreading of mRNA genetic code"
+      },
+      {
+        "id": "D",
+        "text": "inhibits arabinosyl transferase"
+      },
+      {
+        "id": "E",
+        "text": "inhibits RNA polymerase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): inhibits Fatty Acid Synthase",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 8, question 54",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_055",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Pyrazinamide",
+    "options": [
+      {
+        "id": "A",
+        "text": "flu-like syndrome &amp; enzyme induction"
+      },
+      {
+        "id": "B",
+        "text": "retrobulbar optic neuritis"
+      },
+      {
+        "id": "C",
+        "text": "nephrotoxic &amp; neurotoxic"
+      },
+      {
+        "id": "D",
+        "text": "hepatitis &amp; hyperuricemia"
+      },
+      {
+        "id": "E",
+        "text": "hepatotoxic &amp; neurotoxic"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): hepatitis &amp; hyperuricemia",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 8, question 55",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_056",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Rifampicin",
+    "options": [
+      {
+        "id": "A",
+        "text": "hepatotoxic &amp; neurotoxic"
+      },
+      {
+        "id": "B",
+        "text": "hepatitis &amp; hyperuricemia"
+      },
+      {
+        "id": "C",
+        "text": "retrobulbar optic neuritis"
+      },
+      {
+        "id": "D",
+        "text": "nephrotoxic &amp; neurotoxic"
+      },
+      {
+        "id": "E",
+        "text": "flu-like syndrome &amp; enzyme induction"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): flu-like syndrome &amp; enzyme induction",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 8, question 56",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_057",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Rifampicin",
+    "options": [
+      {
+        "id": "A",
+        "text": "bacteriostatic &amp; acts on extracellular TB bacilli"
+      },
+      {
+        "id": "B",
+        "text": "bactericidal &amp; acts on extracellular TB bacilli"
+      },
+      {
+        "id": "C",
+        "text": "bactericidal &amp; acts on extra- and intracellular TB bacilli"
+      },
+      {
+        "id": "D",
+        "text": "bacteriostatic &amp; acts on extra- and intracellular TB bacilli"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): bactericidal &amp; acts on extra- and intracellular TB bacilli",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 9, question 57",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_058",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Streptomycin",
+    "options": [
+      {
+        "id": "A",
+        "text": "flu-like syndrome &amp; enzyme induction"
+      },
+      {
+        "id": "B",
+        "text": "retrobulbar optic neuritis"
+      },
+      {
+        "id": "C",
+        "text": "hepatitis &amp; hyperuricemia"
+      },
+      {
+        "id": "D",
+        "text": "hepatotoxic &amp; neurotoxic"
+      },
+      {
+        "id": "E",
+        "text": "nephrotoxic &amp; neurotoxic"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): nephrotoxic &amp; neurotoxic",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 9, question 58",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_059",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Streptomycin",
+    "options": [
+      {
+        "id": "A",
+        "text": "bactericidal &amp; acts on extracellular TB bacilli"
+      },
+      {
+        "id": "B",
+        "text": "bacteriostatic &amp; acts on extra- and intracellular TB bacilli"
+      },
+      {
+        "id": "C",
+        "text": "bacteriostatic &amp; acts on extracellular TB bacilli"
+      },
+      {
+        "id": "D",
+        "text": "bactericidal &amp; acts on extra- and intracellular TB bacilli"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): bactericidal &amp; acts on extracellular TB bacilli",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 9, question 59",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_060",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Trimethoprim",
+    "options": [
+      {
+        "id": "A",
+        "text": "its reduced form disrupts DNA"
+      },
+      {
+        "id": "B",
+        "text": "inhibits DNA gyrase"
+      },
+      {
+        "id": "C",
+        "text": "competes with PABA to inhibit folic acid synthesis"
+      },
+      {
+        "id": "D",
+        "text": "inhibits DHF reductase to prevent folic acid activation"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): inhibits DHF reductase to prevent folic acid activation",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 10, question 60",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_061",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Flu like syndrome occurs with rifampicin at initiation of TB therapy",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "True"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): False",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 10, question 61",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_062",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Metronidazole",
+    "options": [
+      {
+        "id": "A",
+        "text": "competes with PABA to inhibit folic acid synthesis"
+      },
+      {
+        "id": "B",
+        "text": "its reduced form disrupts DNA"
+      },
+      {
+        "id": "C",
+        "text": "inhibits DHF reductase to prevent folic acid activation"
+      },
+      {
+        "id": "D",
+        "text": "inhibits DNA gyrase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): its reduced form disrupts DNA",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 10, question 62",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_063",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ciprofloxacin may induce",
+    "options": [
+      {
+        "id": "A",
+        "text": "Orange discoloration of secretions"
+      },
+      {
+        "id": "B",
+        "text": "Dental discoloration"
+      },
+      {
+        "id": "C",
+        "text": "Crystalluria"
+      },
+      {
+        "id": "D",
+        "text": "Arthropathy"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Arthropathy",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 10, question 63",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_064",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Sulfamethoxazole",
+    "options": [
+      {
+        "id": "A",
+        "text": "its reduced form disrupts DNA"
+      },
+      {
+        "id": "B",
+        "text": "inhibits DNA gyrase"
+      },
+      {
+        "id": "C",
+        "text": "competes with PABA to inhibit folic acid synthesis"
+      },
+      {
+        "id": "D",
+        "text": "inhibits DHF reductase to prevent folic acid activation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): competes with PABA to inhibit folic acid synthesis",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 10, question 64",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_065",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Rifampicin",
+    "options": [
+      {
+        "id": "A",
+        "text": "inhibits transpeptidation of peptidoglycan"
+      },
+      {
+        "id": "B",
+        "text": "inhibits tranglycosilation of peptidoglycan"
+      },
+      {
+        "id": "C",
+        "text": "inhibits dephosphorylation of murein carrier"
+      },
+      {
+        "id": "D",
+        "text": "inhibits RNA polymerase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): inhibits RNA polymerase",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 10, question 65",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_066",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Tetracyclines",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binds to 30 S mRNA to induce misreading of genetic code"
+      },
+      {
+        "id": "B",
+        "text": "Binds to 50 S mRNA to inhibit aminoacyl translocation"
+      },
+      {
+        "id": "C",
+        "text": "Binds to 50 S mRNA to inhibit peptidyl transferase"
+      },
+      {
+        "id": "D",
+        "text": "Binds 30 S mRNA to inhibit binding of aminoacyl group"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Binds 30 S mRNA to inhibit binding of aminoacyl group",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 11, question 66",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_067",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Tetracycline should not be taken by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pregnant females"
+      },
+      {
+        "id": "B",
+        "text": "Young children"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Both",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 11, question 67",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_068",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Gentamicin is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Broad spectrum, bacteriostatic"
+      },
+      {
+        "id": "B",
+        "text": "Narrow spectrum for Gm+ve, bacteriostatic"
+      },
+      {
+        "id": "C",
+        "text": "Narrow spectrum for Gm+ve, bactericidal"
+      },
+      {
+        "id": "D",
+        "text": "Narrow spectrum for Gm-ve, bactericidal"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Narrow spectrum for Gm-ve, bactericidal",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 11, question 68",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_069",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Vancomycin",
+    "options": [
+      {
+        "id": "A",
+        "text": "inhibits dephosphorylation of murein carrier"
+      },
+      {
+        "id": "B",
+        "text": "inhibits enol pyruvate kinase"
+      },
+      {
+        "id": "C",
+        "text": "inhibits tranglycosilation of peptidoglycan"
+      },
+      {
+        "id": "D",
+        "text": "inhibits transpeptidation of peptidoglycan"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): inhibits tranglycosilation of peptidoglycan",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 11, question 69",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_070",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Penicillin",
+    "options": [
+      {
+        "id": "A",
+        "text": "inhibits tranglycosilation of peptidoglycan"
+      },
+      {
+        "id": "B",
+        "text": "inhibits transpeptidation of peptidoglycan"
+      },
+      {
+        "id": "C",
+        "text": "inhibits enol pyruvate kinase"
+      },
+      {
+        "id": "D",
+        "text": "inhibits dephosphorylation of murein carrier"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): inhibits transpeptidation of peptidoglycan",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 11, question 70",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_071",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Vancomycin does not induce",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neurotoxicity"
+      },
+      {
+        "id": "B",
+        "text": "Epigastric distress"
+      },
+      {
+        "id": "C",
+        "text": "Nephrotoxicity …..???"
+      },
+      {
+        "id": "D",
+        "text": "Red man syndrome"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Epigastric distress",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 11, question 71",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_072",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Erythromycin may induce",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epigastric distress"
+      },
+      {
+        "id": "B",
+        "text": "Pseudomembranous colitis"
+      },
+      {
+        "id": "C",
+        "text": "Aplastic anemia"
+      },
+      {
+        "id": "D",
+        "text": "Anaphylactic shock"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Epigastric distress",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 12, question 72",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_073",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Gentamicin",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binds 30 S mRNA to inhibit binding of aminoacyl group"
+      },
+      {
+        "id": "B",
+        "text": "Binds to 30 S mRNA to induce misreading of genetic code"
+      },
+      {
+        "id": "C",
+        "text": "Binds to 50 S mRNA to inhibit aminoacyl translocation"
+      },
+      {
+        "id": "D",
+        "text": "Binds to 50 S mRNA to inhibit peptidyl transferase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Binds to 30 S mRNA to induce misreading of genetic code",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 12, question 73",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_074",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Erythromycin is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Narrow spectrum for Gm+ve, bacteriostatic"
+      },
+      {
+        "id": "B",
+        "text": "Narrow spectrum for Gm+ve, bactericidal"
+      },
+      {
+        "id": "C",
+        "text": "Narrow spectrum for Gm-ve, bactericidal"
+      },
+      {
+        "id": "D",
+        "text": "Broad spectrum, bacteriostatic"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Narrow spectrum for Gm+ve, bacteriostatic",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 12, question 74",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_075",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Broad spectrum, bactericidal",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ciprofloxacin"
+      },
+      {
+        "id": "B",
+        "text": "Ticarcillin"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Both",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 12, question 75",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_076",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Ciprofloxacin",
+    "options": [
+      {
+        "id": "A",
+        "text": "inhibits DNA gyrase"
+      },
+      {
+        "id": "B",
+        "text": "competes with PABA to inhibit folic acid synthesis"
+      },
+      {
+        "id": "C",
+        "text": "its reduced form disrupts DNA"
+      },
+      {
+        "id": "D",
+        "text": "inhibits DHF reductase to prevent folic acid activation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): inhibits DNA gyrase",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 12, question 76",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_077",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Narrow spectrum, bactericidal",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polymyxin B"
+      },
+      {
+        "id": "B",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Polymyxin B",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 12, question 77",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_078",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Chloramphenicol is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Narrow spectrum for Gm+ve, bactericidal"
+      },
+      {
+        "id": "B",
+        "text": "Broad spectrum, bacteriostatic"
+      },
+      {
+        "id": "C",
+        "text": "Narrow spectrum for Gm-ve, bactericidal"
+      },
+      {
+        "id": "D",
+        "text": "Narrow spectrum for Gm+ve, bacteriostatic"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Broad spectrum, bacteriostatic",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 13, question 78",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_079",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Chloramphenicol",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binds 30 S mRNA to inhibit binding of aminoacyl group"
+      },
+      {
+        "id": "B",
+        "text": "Binds to 50 S mRNA to inhibit aminoacyl translocation"
+      },
+      {
+        "id": "C",
+        "text": "Binds to 50 S mRNA to inhibit peptidyl transferase"
+      },
+      {
+        "id": "D",
+        "text": "Binds to 30 S mRNA to induce misreading of genetic code"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Binds to 50 S mRNA to inhibit peptidyl transferase",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 13, question 79",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_080",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Brown discoloration of urine",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythromycin"
+      },
+      {
+        "id": "B",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "C",
+        "text": "Sulfamethoxazole"
+      },
+      {
+        "id": "D",
+        "text": "Rifampicin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Metronidazole",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 13, question 80",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_081",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Penicillin G is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Broad spectrum, bacteriostatic"
+      },
+      {
+        "id": "B",
+        "text": "Narrow spectrum for Gm-ve, bactericidal"
+      },
+      {
+        "id": "C",
+        "text": "Narrow spectrum for Gm+ve, bacteriostatic"
+      },
+      {
+        "id": "D",
+        "text": "Narrow spectrum for Gm+ve, bactericidal"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Narrow spectrum for Gm+ve, bactericidal",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 13, question 81",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_082",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Pseudomembranous colitis is treated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "B",
+        "text": "Vancomycin"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Both",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 13, question 82",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_083",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Nephrotoxicity does not occur with",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vancomycin"
+      },
+      {
+        "id": "B",
+        "text": "Sulfamethoxazole"
+      },
+      {
+        "id": "C",
+        "text": "Gentamicin"
+      },
+      {
+        "id": "D",
+        "text": "Benzathine P"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Benzathine P",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 13, question 83",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_084",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Broad spectrum, bactericidal",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ciprofloxacin"
+      },
+      {
+        "id": "B",
+        "text": "Tetracyclines"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "Neither"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Ciprofloxacin",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 14, question 84",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_085",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Macrolides",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binds 30 S mRNA to inhibit binding of aminoacyl group"
+      },
+      {
+        "id": "B",
+        "text": "Binds to 50 S mRNA to inhibit peptidyl transferase"
+      },
+      {
+        "id": "C",
+        "text": "Binds to 50 S mRNA to inhibit aminoacyl translocation"
+      },
+      {
+        "id": "D",
+        "text": "Binds to 30 S mRNA to induce misreading of genetic code"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Binds to 50 S mRNA to inhibit aminoacyl translocation",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 14, question 85",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_086",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Effective against tissue but not luminal form of amoebiasis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iodoquinol"
+      },
+      {
+        "id": "B",
+        "text": "Diloxanide"
+      },
+      {
+        "id": "C",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "D",
+        "text": "Paromomycin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Metronidazole",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 14, question 86",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_087",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Arrange the following infections according to the duration of treatment by metronidazole; the shortest first:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giardiasis, Amoebiasis, Trichomoniasis"
+      },
+      {
+        "id": "B",
+        "text": "Amoebiasis, Giardiasis, Trichomoniasis"
+      },
+      {
+        "id": "C",
+        "text": "Giardiasis, Trichomoniasis, Amoebiasis"
+      },
+      {
+        "id": "D",
+        "text": "Trichomoniasis, Giardiasis, Amoebiasis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Trichomoniasis, Giardiasis, Amoebiasis",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 14, question 87",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_088",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Not an adverse effect of emetine",
+    "options": [
+      {
+        "id": "A",
+        "text": "Myotoxic"
+      },
+      {
+        "id": "B",
+        "text": "Vomiting"
+      },
+      {
+        "id": "C",
+        "text": "Hypertension"
+      },
+      {
+        "id": "D",
+        "text": "Cardiotoxic"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Hypertension",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 14, question 88",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_089",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The most common adverse effect of Diloxanide",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flatulence"
+      },
+      {
+        "id": "B",
+        "text": "Neurotoxicity"
+      },
+      {
+        "id": "C",
+        "text": "Bitter taste"
+      },
+      {
+        "id": "D",
+        "text": "Elevation of hepatic enzymes"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Flatulence",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 14, question 89",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_090",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The best treatment for acute amoebic dysentery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metronidazole followed by Chloroquine"
+      },
+      {
+        "id": "B",
+        "text": "Dehydroemetine followed by Iodoquinol"
+      },
+      {
+        "id": "C",
+        "text": "Chloroquine followed by Diloxanide"
+      },
+      {
+        "id": "D",
+        "text": "Metronidazole followed by Iodoquinol"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Metronidazole followed by Iodoquinol",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 15, question 90",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_091",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Effective against luminal but not tissue form of amoebiasis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dehydroemetine"
+      },
+      {
+        "id": "B",
+        "text": "Chloroquine"
+      },
+      {
+        "id": "C",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "D",
+        "text": "Iodoquinol"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Iodoquinol",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 15, question 91",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_092",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "The best treatment of acute amoebic hepatitis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metronidazole + Chloroquine followed by Diloxanide"
+      },
+      {
+        "id": "B",
+        "text": "Doxycycline + Paromomycin followed by Iodoquinol"
+      },
+      {
+        "id": "C",
+        "text": "Chloroquine + Diloxanide followed by Metronidazole"
+      },
+      {
+        "id": "D",
+        "text": "Dehydroemetine + Diloxanide followed by Iodoquinol"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Metronidazole + Chloroquine followed by Diloxanide",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 15, question 92",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "msk1022_abd02_093",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Antimicrobials",
+    "showInExamPractice": true,
+    "question": "Effective at hepatic tissue forms than on intestinal forms of amoebiasis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doxycycline"
+      },
+      {
+        "id": "B",
+        "text": "Chloroquine"
+      },
+      {
+        "id": "C",
+        "text": "Iodoquinol"
+      },
+      {
+        "id": "D",
+        "text": "Dehydroemetine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (bold option): Chloroquine",
+    "sources": [
+      {
+        "file": "⭐️⭐️⭐️ - 02 - Pharmacology - Dr Abdelaziz - Questions.pdf",
+        "question": "page 15, question 93",
+        "driveId": "1MydSBdWcTXxTXjF4aycYlptccBJvVeJ0"
+      }
+    ],
+    "importance": 1
   }
 ];
 
