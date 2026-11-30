@@ -44148,6 +44148,426 @@ window.practiceQuestions = [
       }
     ],
     "importance": 1
+  },
+  {
+    "id": "bio102_hl_001",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Gallstone blocking the common bile duct. Which vitamin is NOT affected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Retinol"
+      },
+      {
+        "id": "B",
+        "text": "Cholecalciferol"
+      },
+      {
+        "id": "C",
+        "text": "Folic acid"
+      },
+      {
+        "id": "D",
+        "text": "Tocopherol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Folic acid",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 1",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_002",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "A 52-year-old woman has macrocytic anemia with elevated homocysteine and normal methylmalonic acid. The most likely deficiency is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Folic acid"
+      },
+      {
+        "id": "B",
+        "text": "Folic acid and vitamin B12"
+      },
+      {
+        "id": "C",
+        "text": "Iron"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin C"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Folic acid",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 1",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_003",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Riboflavin is a coenzyme for the enzyme:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acyl CoA synthetase"
+      },
+      {
+        "id": "B",
+        "text": "Succinate dehydrogenase"
+      },
+      {
+        "id": "C",
+        "text": "β-Hydroxy acyl CoA dehydrogenase"
+      },
+      {
+        "id": "D",
+        "text": "Enoyl CoA dehydrogenase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Succinate dehydrogenase",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_004",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Glossitis is a deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Riboflavin"
+      },
+      {
+        "id": "B",
+        "text": "Thiamin"
+      },
+      {
+        "id": "C",
+        "text": "Nicotinic acid"
+      },
+      {
+        "id": "D",
+        "text": "Pyridoxine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Riboflavin",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_005",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Corneal vascularisation is a deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "B1"
+      },
+      {
+        "id": "B",
+        "text": "B2 (Riboflavin)"
+      },
+      {
+        "id": "C",
+        "text": "B12"
+      },
+      {
+        "id": "D",
+        "text": "B6"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): B2 (Riboflavin)",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_006",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Pellagra preventive factor is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Riboflavin"
+      },
+      {
+        "id": "B",
+        "text": "Pantothenic acid"
+      },
+      {
+        "id": "C",
+        "text": "Niacin (B3)"
+      },
+      {
+        "id": "D",
+        "text": "Pyridoxine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Niacin (B3)",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_007",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Niacin is synthesized from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tryptophan"
+      },
+      {
+        "id": "B",
+        "text": "Tyrosine"
+      },
+      {
+        "id": "C",
+        "text": "Glutamate"
+      },
+      {
+        "id": "D",
+        "text": "Aspartate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Tryptophan",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_008",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Coenzyme for transaminases is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Niacin"
+      },
+      {
+        "id": "B",
+        "text": "Pantothenic acid"
+      },
+      {
+        "id": "C",
+        "text": "Pyridoxal phosphate"
+      },
+      {
+        "id": "D",
+        "text": "Riboflavin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Pyridoxal phosphate",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_009",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Precursor of CoA is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Riboflavin"
+      },
+      {
+        "id": "B",
+        "text": "Pyridoxamine"
+      },
+      {
+        "id": "C",
+        "text": "Thiamin"
+      },
+      {
+        "id": "D",
+        "text": "Pantothenate (B5)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Pantothenate (B5)",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_010",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Biotin is a coenzyme of the enzyme:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carboxylase"
+      },
+      {
+        "id": "B",
+        "text": "Hydroxylase"
+      },
+      {
+        "id": "C",
+        "text": "Decarboxylase"
+      },
+      {
+        "id": "D",
+        "text": "Deaminase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Carboxylase",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_011",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "Cofactor for oxidative decarboxylation of pyruvate is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipoic acid"
+      },
+      {
+        "id": "B",
+        "text": "Pantothenic acid"
+      },
+      {
+        "id": "C",
+        "text": "Biotin"
+      },
+      {
+        "id": "D",
+        "text": "Para aminobenzoic acid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Lipoic acid",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_012",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and tumour markers)",
+    "showInExamPractice": true,
+    "question": "A 57-year-old man with colon cancer. Which tumour marker is used for follow-up?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha fetoprotein (AFP)"
+      },
+      {
+        "id": "B",
+        "text": "Carcinoembryonic antigen (CEA)"
+      },
+      {
+        "id": "C",
+        "text": "Chloroacetate esterase (CAE)"
+      },
+      {
+        "id": "D",
+        "text": "hCG"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Carcinoembryonic antigen (CEA)",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 5",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
   }
 ];
 
