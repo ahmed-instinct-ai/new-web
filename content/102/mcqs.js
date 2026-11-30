@@ -45322,7 +45322,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Binding with glycine to form hippuric acid"
+        "text": "Binding to glutathione in the liver"
       },
       {
         "id": "B",
@@ -45483,6 +45483,784 @@ window.practiceQuestions = [
       {
         "file": "ورق د. مصطفى هلال.pdf",
         "question": "page 14",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_050",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which reaction is not involved in Phase 2 of xenobiotic metabolism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetylation"
+      },
+      {
+        "id": "B",
+        "text": "Glucuronidation"
+      },
+      {
+        "id": "C",
+        "text": "Hydroxylation"
+      },
+      {
+        "id": "D",
+        "text": "Sulfation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Hydroxylation",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 15",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_051",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements is not true about cytochrome p450?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytochrome p450 is a hemoprotein"
+      },
+      {
+        "id": "B",
+        "text": "It catalyzes hydroxylation reactions"
+      },
+      {
+        "id": "C",
+        "text": "It uses NADPH as a cofactor"
+      },
+      {
+        "id": "D",
+        "text": "It releases superoxides from xenobiotics"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): It releases superoxides from xenobiotics",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 15",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_052",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Regarding chemical carcinogens, which of the following statements is not true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Environmental factors are one of the main causes of cancer"
+      },
+      {
+        "id": "B",
+        "text": "Most carcinogens are electrophiles and attack nucleophilic DNA"
+      },
+      {
+        "id": "C",
+        "text": "Some chemicals are converted to carcinogens by cyt p450"
+      },
+      {
+        "id": "D",
+        "text": "They usually interact non covalently with DNA"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): They usually interact non covalently with DNA",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 15",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_053",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following vitamins is required for DNA repair?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Folic acid"
+      },
+      {
+        "id": "B",
+        "text": "Niacin"
+      },
+      {
+        "id": "C",
+        "text": "Pyridoxine"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B12"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Niacin",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 15",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_054",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Children with autism and other disorders with mental disability are often put on megavitamin supplements despite no scientific evidence of benefit. Although most vitamins are harmless in excess, merely being excreted in urine, vitamin A can be toxic. Which of the following accurately describes vitamin A?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is not an essential vitamin"
+      },
+      {
+        "id": "B",
+        "text": "It is related to tocopherol"
+      },
+      {
+        "id": "C",
+        "text": "It is a component of rhodopsin"
+      },
+      {
+        "id": "D",
+        "text": "It is derived from ethanol"
+      },
+      {
+        "id": "E",
+        "text": "It is also known as opsin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): It is a component of rhodopsin",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 16",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_055",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements describes the chemical nature of alpha-fetoprotein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a carbohydrate"
+      },
+      {
+        "id": "B",
+        "text": "It is a glycolipid"
+      },
+      {
+        "id": "C",
+        "text": "It is a lipoprotein"
+      },
+      {
+        "id": "D",
+        "text": "It is a protein"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): It is a protein",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 16",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_060",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following vitamins induces the mRNA that synthesizes a calcium binding protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcitriol"
+      },
+      {
+        "id": "B",
+        "text": "Retinal"
+      },
+      {
+        "id": "C",
+        "text": "Menaquinone"
+      },
+      {
+        "id": "D",
+        "text": "Tocopherol"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Calcitriol",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 17",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_061",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Some vitamins play important roles in metabolism through their derived coenzymes. Which of the following vitamins produces a coenzyme required for reactions of citric acid cycle and fatty acid metabolism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Folic acid"
+      },
+      {
+        "id": "B",
+        "text": "L-ascorbic acid"
+      },
+      {
+        "id": "C",
+        "text": "Pantothenic acid"
+      },
+      {
+        "id": "D",
+        "text": "Pyridoxine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Pantothenic acid",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 17",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_062",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "A patient with vitamin B6 deficiency can develop:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Beri beri"
+      },
+      {
+        "id": "B",
+        "text": "Pellagra"
+      },
+      {
+        "id": "C",
+        "text": "Pernicious anemia"
+      },
+      {
+        "id": "D",
+        "text": "Scurvy"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Pellagra",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 17",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_063",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Glycine acts as an important conjugating agent in xenobiotic metabolism. Which of the following phase I products is conjugated with glycine for urinary excretion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzoic acid"
+      },
+      {
+        "id": "B",
+        "text": "Hippuric acid"
+      },
+      {
+        "id": "C",
+        "text": "Phenol"
+      },
+      {
+        "id": "D",
+        "text": "Sulfa drugs"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Benzoic acid",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 18",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_064",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements describes the activation of oncogenes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single activated oncogene can precipitate cancer if associated with other mutations"
+      },
+      {
+        "id": "B",
+        "text": "Amplification of tumor suppressor genes activates it to an oncogene"
+      },
+      {
+        "id": "C",
+        "text": "Mutation of retinoblastoma gene converts it to an oncogene"
+      },
+      {
+        "id": "D",
+        "text": "Some oncogenes are cytokines which act as protein kinases"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): A single activated oncogene can precipitate cancer if associated with other mutations",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 18",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_065",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Tumor markers are substances released from tumor tissue and can be used to diagnose cancer. Which of the following tumor markers is used to specifically diagnose hepatocellular carcinoma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CA-125"
+      },
+      {
+        "id": "B",
+        "text": "Carcinoembryonic antigen"
+      },
+      {
+        "id": "C",
+        "text": "PSA"
+      },
+      {
+        "id": "D",
+        "text": "α-fetoprotein"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): α-fetoprotein",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 18",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_066",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Pernicious anemia is caused by deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin B2"
+      },
+      {
+        "id": "B",
+        "text": "Folic acid"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B12"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Vitamin B12",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 18",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_067",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Niacin is known as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anti-beri beri"
+      },
+      {
+        "id": "B",
+        "text": "Intrinsic factor"
+      },
+      {
+        "id": "C",
+        "text": "Pellagra preventing factor"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B5"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Pellagra preventing factor",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 18",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_068",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "A patient was diagnosed with thyroid medullary carcinoma. The surgeon performed the proper surgery and gave him chemotherapy. Which of the following markers can be used to monitor this patient?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkaline phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "CA125"
+      },
+      {
+        "id": "C",
+        "text": "CA19-9"
+      },
+      {
+        "id": "D",
+        "text": "Calcitonin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Calcitonin",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 18",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_070",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements describes the biochemical concept of drug interaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytochrome p450 enzyme isoforms are inducible"
+      },
+      {
+        "id": "B",
+        "text": "Cytochrome p450s isoforms act as mono-oxygenases"
+      },
+      {
+        "id": "C",
+        "text": "Drugs must first be hydroxylated to become more hydrophilic"
+      },
+      {
+        "id": "D",
+        "text": "There are 150 isoforms of cytochrome P450"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Cytochrome p450 enzyme isoforms are inducible",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 19",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_071",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which statement is true regarding urea?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is composed of glycine, arginine & methionine"
+      },
+      {
+        "id": "B",
+        "text": "Normal blood urea level is 20-40 mg%"
+      },
+      {
+        "id": "C",
+        "text": "Normal blood urea level is 3-6 mg%"
+      },
+      {
+        "id": "D",
+        "text": "Uremia occurs due to liver failure"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Normal blood urea level is 20-40 mg%",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 19",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_072",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "R + GSH gives R-S-G. Which of the following enzymes catalyzes this reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkaline phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "Cytochrome P450"
+      },
+      {
+        "id": "C",
+        "text": "Glutathione peroxidase"
+      },
+      {
+        "id": "D",
+        "text": "Glutathione-S-transferase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Glutathione-S-transferase",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 19",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_073",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Both Wernicke's disease and Beriberi can be reversed by administrating:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Retinol"
+      },
+      {
+        "id": "B",
+        "text": "Thiamin"
+      },
+      {
+        "id": "C",
+        "text": "Pyridoxine"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B12"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Thiamin",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 20",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_074",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Absorption of vitamin B12 requires the presence of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pepsin"
+      },
+      {
+        "id": "B",
+        "text": "Hydrochloric acid"
+      },
+      {
+        "id": "C",
+        "text": "Intrinsic factor"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B6"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Intrinsic factor",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 20",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_080",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following is not a symptom of Scurvy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Poor healing of wounds"
+      },
+      {
+        "id": "B",
+        "text": "Cheilosis"
+      },
+      {
+        "id": "C",
+        "text": "Anaemia"
+      },
+      {
+        "id": "D",
+        "text": "Loosening of teeth"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Cheilosis",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 22",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_090",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following vitamins provides the cofactor for the transfer of one carbon atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Folate"
+      },
+      {
+        "id": "B",
+        "text": "Niacin"
+      },
+      {
+        "id": "C",
+        "text": "Riboflavin"
+      },
+      {
+        "id": "D",
+        "text": "Thiamin"
+      },
+      {
+        "id": "E",
+        "text": "Vitamin B6"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Folate",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 23",
         "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
       }
     ]
