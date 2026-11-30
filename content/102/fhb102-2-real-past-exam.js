@@ -36,7 +36,7 @@ window.separateExamQuestions = [
         "text": "Number of chromosomes."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "No answer key: the exam paper has none and the lectures do not settle this question, so no answer is shown.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
@@ -45,12 +45,15 @@ window.separateExamQuestions = [
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
         "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
       }
-    ]
+    ],
+    "heldReason": "The lectures say genetic classification uses nucleotide base composition (G+C content) and DNA base homology, and that homology groups organisms by relatedness. The printed options contain base composition (D) but no homology option, and option A is garbled on the paper (DNA to RNA cell ration), so the lectures do not settle which one the exam wants."
   },
   {
     "id": "fhb102-2-written-2025-q02",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-fhb102-2-4-14-gmxt6h"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -60,7 +63,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Staphylococcus aureus is Gram positive bacteria that causes wound infection. Which of the following is characteristic structure of its cell to differentiate it from Gram negative bacteria?",
     "options": [
       {
@@ -84,21 +86,26 @@ window.separateExamQuestions = [
         "text": "The structure of its outer membrane is polysaccharide helps for bacterial identification."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: fhb102-2--4-14. Supporting statement: \"Gram positive bacteria A thick layer of peptidoglycan\" Peptidoglycan also gives osmotic protection (same lecture).",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 1,
         "question": "2",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "D",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q03",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-ch-6-host-microbe-relationship-rnumna"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -108,7 +115,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following is a powerful virulent factor that allow bacteria to invade tissues?",
     "options": [
       {
@@ -132,21 +138,26 @@ window.separateExamQuestions = [
         "text": "Ordinary Pili."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: CH 6: Host Microbe relationship. Supporting statement: \"b. Exoenzymes: e.g. – Hyaluronidase: that dissolves the hyaluronic acid, which is the cement substance of connective tissue leading to spreading of infection.\" The lecture lists capsule, coagulase and leukocidin under resistance to phagocytosis, not invasion.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 1,
         "question": "3",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q04",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-2-general-mycology-ch-7-kr3i-g"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -156,7 +167,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following is specific feature that differentiate Fungi from bacteria?",
     "options": [
       {
@@ -180,21 +190,26 @@ window.separateExamQuestions = [
         "text": "Replicate by simple binary fission."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 2.General mycology (Ch 7). Supporting statement: \"Cell wall contain chitin (N- acetylglucosamine)\" The lecture also says fungi have multiple chromosomes and bacteria one.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 2,
         "question": "4",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "B",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q05",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-3-general-virology-ch-8-5u1l5a"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -204,7 +219,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following define Latent viral infection?",
     "options": [
       {
@@ -228,21 +242,26 @@ window.separateExamQuestions = [
         "text": "The virus is secreted by the host after clinical recovery."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 3.General virology (Ch 8). Supporting statement: \"the virus is hidden in the cell and could not\" The lecture lists chronic carrier infection (virus secreted after recovery) as a separate type; option A is the only option that fits latent infection.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 2,
         "question": "5",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "A",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q06",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-2-general-mycology-ch-7-kr3i-g"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -252,7 +271,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following is the main function of fungal spores?",
     "options": [
       {
@@ -276,21 +294,26 @@ window.separateExamQuestions = [
         "text": "Resistance to phagocytic cells."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 2.General mycology (Ch 7). Supporting statement: \"Fungal spores are microscopic biological particles that allow fungi to be reproduced.\"",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 2,
         "question": "6",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "B",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q07",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-3-general-virology-ch-8-5u1l5a"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -300,7 +323,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following is useful for detection of viral nucleic acid?",
     "options": [
       {
@@ -324,16 +346,19 @@ window.separateExamQuestions = [
         "text": "Viral isolation in cell culture"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 3.General virology (Ch 8). Supporting statement: \"Detection of viral nucleic acid\" The lecture lists PCR on the same line.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 2,
         "question": "7",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q08",
@@ -372,7 +397,7 @@ window.separateExamQuestions = [
         "text": "Streptococcus pyogenes."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "No answer key: the exam paper has none and the lectures do not settle this question, so no answer is shown.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
@@ -382,7 +407,8 @@ window.separateExamQuestions = [
         "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
       }
     ],
-    "transcriptionNote": "The right edge of the scan clips the ends of three words (\"forming\", \"causative\"); completed from the visible letters."
+    "transcriptionNote": "The right edge of the scan clips the ends of three words (\"forming\", \"causative\"); completed from the visible letters.",
+    "heldReason": "Corynebacterium diphtheriae and its Chinese-letter appearance are not described in the 102 lectures (diphtheria is only mentioned for treatment and the Tdap booster)."
   },
   {
     "id": "fhb102-2-written-2025-q09",
@@ -421,7 +447,7 @@ window.separateExamQuestions = [
         "text": "Propionibacterium acnes."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "No answer key: the exam paper has none and the lectures do not settle this question, so no answer is shown.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
@@ -431,12 +457,15 @@ window.separateExamQuestions = [
         "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
       }
     ],
-    "transcriptionNote": "The right edge of the scan clips the first stem line after \"surround\" and \"spore f\"; completed as \"surrounded by\" and \"spore forming\"."
+    "transcriptionNote": "The right edge of the scan clips the first stem line after \"surround\" and \"spore f\"; completed as \"surrounded by\" and \"spore forming\".",
+    "heldReason": "Bacillus anthracis is mentioned in the 102 lectures only as a spore-forming organism for hand hygiene, with no description of its skin lesion or morphology."
   },
   {
     "id": "fhb102-2-written-2025-q10",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -446,7 +475,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "When the organism passes to the offspring, the transmission type is called:",
     "options": [
       {
@@ -470,22 +498,27 @@ window.separateExamQuestions = [
         "text": "Developmental."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 2 - Arthropoda + Myiasis. Supporting statement: \"TRANS-OVARIAN (vertical transmission): organism passes to the offspring.\" Question number was not readable (see transcription note).",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 3,
         "question": "10",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
     ],
-    "transcriptionNote": "The question number is not readable on the scan; it follows from the order (Q9 before, Q11 after)."
+    "transcriptionNote": "The question number is not readable on the scan; it follows from the order (Q9 before, Q11 after).",
+    "correctOptionId": "D",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q11",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-parasitology-1-introduction-to-medical-parasitology-zrbhz3"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -495,7 +528,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "What is the definition of a vector in parasitology?",
     "options": [
       {
@@ -519,21 +551,26 @@ window.separateExamQuestions = [
         "text": "A Host that harbors larval stages accidentally."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 1.Introduction to medical Parasitology. Supporting statement: \"usually, an arthropod that transmits parasites from one host to another.\"",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 3,
         "question": "11",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q12",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -543,7 +580,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "A 60-year-old diabetic male arrived at General Hospital complaining of ulcers on both lower extremities covered by necrotic tissues. He was diagnosed as having a diabetic foot. He requested to utilize maggot debridement therapy (MDT) to treat his necrotic lower extremities. Which flies' maggots are used in maggot therapy?",
     "options": [
       {
@@ -567,21 +603,26 @@ window.separateExamQuestions = [
         "text": "Estralis"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 2 - Arthropoda + Myiasis. Supporting statement: \"Usually Greenbottle flies are used.\" The lecture lists Lucilia under Calliphoridae with colour green.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 3,
         "question": "12",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q13",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-parasitology-summary-of-para-fhb-jznldl"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -591,7 +632,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following is a correct matching pair of disease and vector?",
     "options": [
       {
@@ -615,21 +655,26 @@ window.separateExamQuestions = [
         "text": "Congenital microcephaly- Lutzomyia"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: Summary of PARA fhb. Supporting statement: \"Dengue fever Propagative/ virus ----------- ------------ inoculation Aedes\"",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 3,
         "question": "13",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "D",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q14",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -639,7 +684,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "As regards specific myiasis by Dermatobia fly. Which of the following is correct?",
     "options": [
       {
@@ -663,21 +707,26 @@ window.separateExamQuestions = [
         "text": "Through the anus during sleep or defecation in open latrines."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 2 - Arthropoda + Myiasis. Supporting statement: \"It lays its eggs on man-visiting insects, e.g. Stomoxys, and when the latter visits man for a blood meal, the eggs hatch, and the larvae fall on the skin and penetrate it causing cutaneous myiasis.\" The word phoresis is not used in the lecture.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 3,
         "question": "14",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "B",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q15",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-parasitology-4-sandfly-pfubu"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -687,7 +736,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "A geologist on a desert exploration trip in the Middle East presented with irregular fever, malaise, generalized lymphadenopathy, and hepatosplenomegaly. He experienced frequent very allergic insect bites. Blood film examination was negative for an intra-erythrocytic parasite. A bone marrow puncture is recommended to confirm the diagnosis. How did this patient get this infection?",
     "options": [
       {
@@ -711,21 +759,26 @@ window.separateExamQuestions = [
         "text": "Oral ingestion of mature eggs."
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 4 - Sandfly. Supporting statement: \"The infective stage (promastigote) is passed in the saliva of infected sandfly.\"",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 3,
         "question": "15",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "D",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q16",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-parasitology-3-mosquitoes-lh0kux"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -735,7 +788,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which type of control method is used when breeding fish or frogs that feed on mosq…",
     "options": [
       {
@@ -759,22 +811,27 @@ window.separateExamQuestions = [
         "text": "Chemo physical control"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 3.Mosquitoes. Supporting statement: \"Breeding of natural enemies that feed on aquatic stages e.g frogs, Gambusia fish, and ducks\" Stem is clipped after \"feed on mosq\" (see transcription note); the answer rests on the readable first part of the stem.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 4,
         "question": "16",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
     ],
-    "transcriptionNote": "The right edge of the scan clips the end of the stem after \"feed on mosq\"; left as clipped, not completed."
+    "transcriptionNote": "The right edge of the scan clips the end of the stem after \"feed on mosq\"; left as clipped, not completed.",
+    "correctOptionId": "C",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q17",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-parasitology-summary-of-para-fhb-jznldl"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -784,7 +841,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "A baby with congenital microcephaly was born to a mother from Brazil due to a vector-transmitted viral infection. What is the type of transmission in this case?",
     "options": [
       {
@@ -808,21 +864,26 @@ window.separateExamQuestions = [
         "text": "Developmental"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: Summary of PARA fhb. Supporting statement: \"Zika virus Propagative/ Virus ----------- --------------- Inoculation Transovarian\" The same table also lists transovarian for Zika, which is not an option here.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 4,
         "question": "17",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q18",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -832,7 +893,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "What type of larva is responsible for myiasis?",
     "options": [
       {
@@ -856,21 +916,26 @@ window.separateExamQuestions = [
         "text": "Larva of Phlebotomus"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 2 - Arthropoda + Myiasis. Supporting statement: \"e.g. Calliphora, Lucilia, Musca and Sarcophaga.\" Listed as flies whose larvae cause myiasis.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 4,
         "question": "18",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q19",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-general-antibacterial-1-qi7a8y"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -880,7 +945,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following is the penicillin preparation with the longest duration of action ?",
     "options": [
       {
@@ -904,21 +968,26 @@ window.separateExamQuestions = [
         "text": "Ceftriaxone"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: general antibacterial 1. Supporting statement: \"Benzathine Penicillin (long acting –IM/month-prophylaxis of rheumatic fever)\"",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 4,
         "question": "19",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "A",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q20",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-rivision-cell-wall-inhibitors-iovq9x"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -928,7 +997,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "A man is given a prophylactic IV dose of antibiotic before surgery. As the antibiotic is being infused, the patient becomes flushed (redness & hotness) over most of his body. Which of the following is most likely responsible for this manifestation?",
     "options": [
       {
@@ -952,21 +1020,26 @@ window.separateExamQuestions = [
         "text": "Aztreonam"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: Rivision cell wall inhibitors. Supporting statement: \"Vancomycin flushing syndrome or red man syndrome, is associated with rapid IV infusion of vancomycin.\"",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 4,
         "question": "20",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q21",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-rivision-cell-wall-inhibitors-iovq9x"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -976,7 +1049,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "A patient receiving antimicrobial therapy develops pseudomembranous colitis, which of the following drugs is most likely to cause this disease ............... and it can be treated with ...............?",
     "options": [
       {
@@ -1000,21 +1072,26 @@ window.separateExamQuestions = [
         "text": "Metronidazole - Vancomycin"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: Rivision cell wall inhibitors. Supporting statement: \"caused by Clindamycin, Ampicillin, Chloramphenicol, Tetracyclines Treatment Metronidazole, Vancomycin, Cholestyramine\" Clindamycin is not paired with a correct treatment in any option; ampicillin with vancomycin is the only option where both parts match the lecture.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 4,
         "question": "21",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "D",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q22",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-cell-wall-z0in6g"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -1024,7 +1101,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following is Beta lactam agent that can be given in penicillin allergy and is effective against Gram negative aerobic organisms?",
     "options": [
       {
@@ -1048,22 +1124,27 @@ window.separateExamQuestions = [
         "text": "Vancomycin"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: cell wall. Supporting statement: \"Act only on G-ve including Pseudomonas No effect on G+ve or anaerobes. Low risk of cross allergy with penicillin\" Stem number partly covered (see transcription note).",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 5,
         "question": "22",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
     ],
-    "transcriptionNote": "The question number is partly covered; it follows from the order (Q21 before, Q23 after)."
+    "transcriptionNote": "The question number is partly covered; it follows from the order (Q21 before, Q23 after).",
+    "correctOptionId": "B",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q23",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-rivision-cell-wall-inhibitors-iovq9x"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -1073,7 +1154,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following is a narrow spectrum oral antibiotic that is susceptible to beta lactamase?",
     "options": [
       {
@@ -1097,21 +1177,26 @@ window.separateExamQuestions = [
         "text": "Ampicillin"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: Rivision cell wall inhibitors. Supporting statement: \"phenoxymethylpenicillin = penicillin V given orally\" The lecture also lists natural penicillins as acting on G+ve bacteria.",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 5,
         "question": "23",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "B",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q24",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-general-antibacterial-2-il5ubz"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -1121,7 +1206,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following define the persistent suppression of bacteria that occurs after limited exposure to some antimicrobials ?",
     "options": [
       {
@@ -1145,21 +1229,26 @@ window.separateExamQuestions = [
         "text": "Post antibiotic effect"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: general antibacterial 2. Supporting statement: \"Have high postantibiotic effect (PAE) in which bactericidal action continues for a period of time after stopping of drug\"",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 5,
         "question": "24",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "E",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q25",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-pharmacology-2-b-lactam-vancomycin-bpqcz6"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -1169,7 +1258,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which of the following is a potent inhibitor of beta-lactamase?",
     "options": [
       {
@@ -1193,21 +1281,26 @@ window.separateExamQuestions = [
         "text": "Amoxycillin"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: 2. B-Lactam & Vancomycin. Supporting statement: \"β-Lactamase Inhibitors: Clavulanic acid & Sulbactam\"",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 5,
         "question": "25",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "B",
+    "lectureDerived": true
   },
   {
     "id": "fhb102-2-written-2025-q26",
     "moduleId": "fhb102-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "102-fhb102-2-microbiology-rivision-cell-wall-inhibitors-iovq9x"
+    ],
     "topic": "Real past exam",
     "examStages": [
       "midterm"
@@ -1217,7 +1310,6 @@ window.separateExamQuestions = [
       "text": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
       "label": "FHB 102-2 Written exam, Mid Spring -2025, exam date 27/3/2025 (printed on the paper; no answer key)"
     },
-    "noAnswerKey": true,
     "question": "Which ONE of the following effects is an adverse effect of penicillins?",
     "options": [
       {
@@ -1241,15 +1333,18 @@ window.separateExamQuestions = [
         "text": "Ototoxicity"
       }
     ],
-    "explanation": "No answer key: the source is the printed exam paper only, with no bubble sheet, key page or marked answers. The correct answer is not available.",
+    "explanation": "Lecture-derived answer (the exam paper has no answer key). Lecture: Rivision cell wall inhibitors. Supporting statement: \"Adverse Effects of Penicillins Penicillin hypersensitivity\"",
     "sources": [
       {
         "file": "MSK102-1 Midterm 16-3-2025 + FHB102-2 Midterm 27-3-2025 (real past exam).pdf",
         "page": 5,
         "question": "26",
         "driveId": "1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA",
-        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view"
+        "url": "https://drive.google.com/file/d/1YUW4LjS40dh4a1m5z0J85vCEQ7c-zZjA/view",
+        "answerBasis": "lecture-derived"
       }
-    ]
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true
   }
 ];
