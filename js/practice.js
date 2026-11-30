@@ -112,8 +112,12 @@ function renderQuestion(question, index) {
     input.name = `question-${index}`;
     input.value = option.id;
     input.addEventListener("change", () => {
-      const result = input.value === question.correctOptionId ? "Correct." : "Incorrect.";
-      feedback.textContent = `${result} ${question.explanation}`;
+      if (!question.correctOptionId) {
+        feedback.textContent = question.explanation;
+      } else {
+        const result = input.value === question.correctOptionId ? "Correct." : "Incorrect.";
+        feedback.textContent = `${result} ${question.explanation}`;
+      }
       const box = fieldset.querySelector(".mcq-citations");
       if (box) box.hidden = false;
     });

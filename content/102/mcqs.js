@@ -11825,3 +11825,145 @@ window.practiceQuestions = [
     ]
   }
 ];
+
+window.practiceExamPanels = {
+  "msk102-1": {
+    "separateQuestionFile": "content/102/msk102-1-real-past-exam.js",
+    "topics": [
+      {
+        "title": "Thigh and femoral triangle / gluteal region",
+        "questionIds": [
+          "msk1021_mahran05_001",
+          "msk1021_mahran05_004",
+          "msk1021_mahran05_006",
+          "msk1021_mahran05_007",
+          "msk1021_mahran05_008",
+          "msk1021_mahran05_009",
+          "msk1021_mahran05_010",
+          "msk1021_mahran05_011",
+          "msk1021_mahran05_012",
+          "msk1021_mahran05_013",
+          "msk1021_mahran05_014",
+          "msk1021_mahran05_015",
+          "msk1021_mahran05_016",
+          "msk1021_mahran05_017",
+          "msk1021_mahran05_018",
+          "msk1021_mahran05_019",
+          "msk1021_mahran05_020",
+          "msk1021_mahran05_021",
+          "msk1021_mahran05_022",
+          "msk1021_mahran05_023",
+          "msk1021_mahran05_024",
+          "msk1021_mahran05_025",
+          "msk1021_mahran05_027",
+          "msk1021_mahran05_029",
+          "msk1021_mahran05_030",
+          "msk1021_mahran05_031",
+          "msk1021_mahran05_033",
+          "msk1021_mahran05_034",
+          "msk1021_mahran05_035",
+          "msk1021_mahran05_036",
+          "msk1021_mahran05_037",
+          "msk1021_mahran05_038",
+          "msk1021_mahran05_039",
+          "msk1021_mahran05_040",
+          "msk1021_mahran05_041",
+          "msk1021_mahran05_042",
+          "msk1021_mahran05_043",
+          "msk1021_mahran05_044",
+          "msk1021_mahran05_045",
+          "msk1021_mahran05_046",
+          "msk1021_mahran05_047",
+          "msk1021_mahran05_048",
+          "msk1021_mahran05_049",
+          "msk1021_mahran05_050",
+          "msk1021_mahran05_051",
+          "msk1021_mahran05_052",
+          "msk1021_mahran05_054",
+          "msk1021_mahran05_055",
+          "msk1021_mahran05_056",
+          "msk1021_mahran05_057",
+          "msk1021_mahran05_058",
+          "msk1021_mahran05_059",
+          "msk1021_mahran05_061",
+          "msk1021_mahran05_062",
+          "msk1021_mahran05_063",
+          "msk1021_mahran05_064",
+          "msk1021_mahran05_065",
+          "msk1021_mahran05_066",
+          "msk1021_mahran05_067",
+          "msk1021_mahran05_069",
+          "msk1021_mahran05_070",
+          "msk1021_mahran05_071"
+        ]
+      }
+    ],
+    "stages": {
+      "midterm": [
+        {
+          "title": "MSK102-1 Midterm · Spring 2025 · 16/3/2025 👑👑👑",
+          "questionIds": [
+            "msk102-1-midterm-2025-q01",
+            "msk102-1-midterm-2025-q02",
+            "msk102-1-midterm-2025-q03",
+            "msk102-1-midterm-2025-q04",
+            "msk102-1-midterm-2025-q05",
+            "msk102-1-midterm-2025-q06",
+            "msk102-1-midterm-2025-q07",
+            "msk102-1-midterm-2025-q08",
+            "msk102-1-midterm-2025-q09",
+            "msk102-1-midterm-2025-q10",
+            "msk102-1-midterm-2025-q11",
+            "msk102-1-midterm-2025-q12",
+            "msk102-1-midterm-2025-q13",
+            "msk102-1-midterm-2025-q14",
+            "msk102-1-midterm-2025-q15",
+            "msk102-1-midterm-2025-q16",
+            "msk102-1-midterm-2025-q17",
+            "msk102-1-midterm-2025-q18",
+            "msk102-1-midterm-2025-q19",
+            "msk102-1-midterm-2025-q20"
+          ]
+        }
+      ]
+    }
+  },
+  "fhb102-2": {
+    "separateQuestionFile": "content/102/fhb102-2-real-past-exam.js",
+    "stages": {
+      "midterm": [
+        {
+          "title": "FHB102-2 Written · Mid Spring -2025 · 27/3/2025 👑👑👑",
+          "questionIds": [
+            "fhb102-2-written-2025-q01",
+            "fhb102-2-written-2025-q02",
+            "fhb102-2-written-2025-q03",
+            "fhb102-2-written-2025-q04",
+            "fhb102-2-written-2025-q05",
+            "fhb102-2-written-2025-q06",
+            "fhb102-2-written-2025-q07",
+            "fhb102-2-written-2025-q08",
+            "fhb102-2-written-2025-q09",
+            "fhb102-2-written-2025-q10",
+            "fhb102-2-written-2025-q11",
+            "fhb102-2-written-2025-q12",
+            "fhb102-2-written-2025-q13",
+            "fhb102-2-written-2025-q14",
+            "fhb102-2-written-2025-q15",
+            "fhb102-2-written-2025-q16",
+            "fhb102-2-written-2025-q17",
+            "fhb102-2-written-2025-q18",
+            "fhb102-2-written-2025-q19",
+            "fhb102-2-written-2025-q20",
+            "fhb102-2-written-2025-q21",
+            "fhb102-2-written-2025-q22",
+            "fhb102-2-written-2025-q23",
+            "fhb102-2-written-2025-q24",
+            "fhb102-2-written-2025-q25",
+            "fhb102-2-written-2025-q26"
+          ]
+        }
+      ]
+    }
+  }
+};
