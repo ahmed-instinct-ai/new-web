@@ -25035,6 +25035,7242 @@ window.practiceQuestions = [
         "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
       }
     ]
+  },
+  {
+    "id": "bio102_midbio_001",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Michaelis-Menten equation is a relation between enzymatic activity and:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Change of PH"
+      },
+      {
+        "id": "B",
+        "text": "Change in temperature"
+      },
+      {
+        "id": "C",
+        "text": "Change of substrate concertation"
+      },
+      {
+        "id": "D",
+        "text": "Change of enzyme concentration"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 1",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_002",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Km is not changed in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Competitive inhibition"
+      },
+      {
+        "id": "B",
+        "text": "Non-competitive inhibition"
+      },
+      {
+        "id": "C",
+        "text": "The presence of activators"
+      },
+      {
+        "id": "D",
+        "text": "Different temperatures"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 2",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_003",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An enzyme specifically increased in acute pancreatitis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acid phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "Amylase"
+      },
+      {
+        "id": "C",
+        "text": "Alkaline phosphatase"
+      },
+      {
+        "id": "D",
+        "text": "CK-MB"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 3",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_004",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "In non-competitive inhibition:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vmax is increased"
+      },
+      {
+        "id": "B",
+        "text": "Vmax is decreased"
+      },
+      {
+        "id": "C",
+        "text": "Vmax is not changed"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 4",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_005",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The preferred marker for detection of myocardial infarction is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Troponin I and T"
+      },
+      {
+        "id": "B",
+        "text": "LDH"
+      },
+      {
+        "id": "C",
+        "text": "SGOT"
+      },
+      {
+        "id": "D",
+        "text": "CK-MB"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 5",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_006",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "an important therapeutic enzyme for treatment of myocardial infarction is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "asparaginase"
+      },
+      {
+        "id": "B",
+        "text": "glutaminase"
+      },
+      {
+        "id": "C",
+        "text": "streptokinase"
+      },
+      {
+        "id": "D",
+        "text": "glucokinase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 6",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_007",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "catalase need which of the following as a specific metal ion activator:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mg++"
+      },
+      {
+        "id": "B",
+        "text": "Ca++"
+      },
+      {
+        "id": "C",
+        "text": "Zn++"
+      },
+      {
+        "id": "D",
+        "text": "Fe++"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 7",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_008",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The allosteric sites of an enzyme differ from the active sites as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They can bind to the substrate"
+      },
+      {
+        "id": "B",
+        "text": "They are the sites of competitive inhibition"
+      },
+      {
+        "id": "C",
+        "text": "They are always only one site on the enzyme"
+      },
+      {
+        "id": "D",
+        "text": "The can bind to the effectors which may be activators or inhibitors"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 8",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_009",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Pepsinogen can be activated to pepsin by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Autoactivation"
+      },
+      {
+        "id": "B",
+        "text": "Trypsin"
+      },
+      {
+        "id": "C",
+        "text": "Enterokinase"
+      },
+      {
+        "id": "D",
+        "text": "All the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 9",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_010",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "All the following are examples for competitive inhibition except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Succinate and malonate"
+      },
+      {
+        "id": "B",
+        "text": "Sulfanilamide and PABA"
+      },
+      {
+        "id": "C",
+        "text": "Succinate and pyruvate"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K and dicumarol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 10",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_011",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Dehydrogenases are related to which of the following classes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrolase"
+      },
+      {
+        "id": "B",
+        "text": "Oxidoreductase"
+      },
+      {
+        "id": "C",
+        "text": "Transferases"
+      },
+      {
+        "id": "D",
+        "text": "Isomerases"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 11",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_012",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Variant forms of the same enzymes are called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zymogens"
+      },
+      {
+        "id": "B",
+        "text": "Isozymes"
+      },
+      {
+        "id": "C",
+        "text": "Co-enzymes"
+      },
+      {
+        "id": "D",
+        "text": "Holoenzymes"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 12",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_013",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The action of L-amino acid oxidase represents:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Absolute specificity"
+      },
+      {
+        "id": "B",
+        "text": "Group specificity"
+      },
+      {
+        "id": "C",
+        "text": "Linkage specificity"
+      },
+      {
+        "id": "D",
+        "text": "Stereochemical specificity"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 13",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_014",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Examples of non-competitive irreversible inhibitors are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "All denaturing agents"
+      },
+      {
+        "id": "B",
+        "text": "Oxidizing agents"
+      },
+      {
+        "id": "C",
+        "text": "Heavy metals"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 14",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_015",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Digestive enzymes are considered good examples for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxidoreductases"
+      },
+      {
+        "id": "B",
+        "text": "Transferases"
+      },
+      {
+        "id": "C",
+        "text": "Hydrolases"
+      },
+      {
+        "id": "D",
+        "text": "Lyases"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 15",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_016",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The kinetic effect of purely competitive inhibitor of an enzyme is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase Km without affecting Vmax"
+      },
+      {
+        "id": "B",
+        "text": "Decreases Km without affecting Vmax"
+      },
+      {
+        "id": "C",
+        "text": "Increases Vmax without affecting Km"
+      },
+      {
+        "id": "D",
+        "text": "Decreases Vmax without affecting Km"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 16",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_017",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Isoenzymes are: Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chemically, immunologically and electrophoretically different forms of an enzymes"
+      },
+      {
+        "id": "B",
+        "text": "Different forms of an enzyme similar in all properties"
+      },
+      {
+        "id": "C",
+        "text": "Catalyzing different reactions"
+      },
+      {
+        "id": "D",
+        "text": "Having the same quaternary structures like the enzymes"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 17",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_018",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Isoenzymes are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chemically, immunologically and electrophoretically different forms of an enzymes"
+      },
+      {
+        "id": "B",
+        "text": "Different forms of an enzyme similar in all properties"
+      },
+      {
+        "id": "C",
+        "text": "Catalyzing different reactions"
+      },
+      {
+        "id": "D",
+        "text": "Having the same quaternary structures like the enzymes"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 18",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_019",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The Isoenzymes of LDH",
+    "options": [
+      {
+        "id": "A",
+        "text": "Differ only in a single amino acid"
+      },
+      {
+        "id": "B",
+        "text": "Differ in catalytic activity"
+      },
+      {
+        "id": "C",
+        "text": "Exist in 5 forms depending on M and H monomer content"
+      },
+      {
+        "id": "D",
+        "text": "Occur as monomers"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 19",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_020",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements is true regarding isoenzymes",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are chemically, immunologically and electrophoretically different forms of an enzyme"
+      },
+      {
+        "id": "B",
+        "text": "They are different forms of an enzyme similar in all properties"
+      },
+      {
+        "id": "C",
+        "text": "They catalyze different reactions"
+      },
+      {
+        "id": "D",
+        "text": "They all have the same quaternary structures"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 20",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_021",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following factors does not affect enzyme activity",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concentration of enzyme and substrate"
+      },
+      {
+        "id": "B",
+        "text": "pH"
+      },
+      {
+        "id": "C",
+        "text": "Temperature"
+      },
+      {
+        "id": "D",
+        "text": "The shape of catalytic site"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 21",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_022",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "a non-functional plasma enzyme is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pseudo-cholinesterase"
+      },
+      {
+        "id": "B",
+        "text": "lipoprotein lipase"
+      },
+      {
+        "id": "C",
+        "text": "pro-enzyme of blood coagulation"
+      },
+      {
+        "id": "D",
+        "text": "lipase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 22",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_023",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Regarding enzyme specificity",
+    "options": [
+      {
+        "id": "A",
+        "text": "Catalase has absolute specificity"
+      },
+      {
+        "id": "B",
+        "text": "Pepsin is an example for group specificity"
+      },
+      {
+        "id": "C",
+        "text": "L-amino acid oxidase is an enzyme of stereospecificity"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 23",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_024",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The Michaelis-Menten constant (Km) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The equilibrium constant for the dissociation of ES to E+S"
+      },
+      {
+        "id": "B",
+        "text": "Increased in value with increasing affinity of the enzyme for its substrate"
+      },
+      {
+        "id": "C",
+        "text": "The substrate concentration at ½ Vmax"
+      },
+      {
+        "id": "D",
+        "text": "The intercept on the I/V axis of a line waver Burk transform"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 24",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_025",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An enzyme with dual specificity is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Succinate dehydrogenase"
+      },
+      {
+        "id": "B",
+        "text": "Catalase"
+      },
+      {
+        "id": "C",
+        "text": "Xanthine oxidase"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 25",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_026",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "A 40 year old obese female was admitted to the hospital with sever retrosternal pain. Immediately, after admission, serum enzymes were measured revealed that the patient has myocardial infarction, All the following except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Troponin"
+      },
+      {
+        "id": "B",
+        "text": "LDH"
+      },
+      {
+        "id": "C",
+        "text": "ALT(GPT)"
+      },
+      {
+        "id": "D",
+        "text": "CK MB"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 26",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_027",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Alkaline phosphatase enzyme had a Km value of 0.25 mM, and Vmax 0.03 umol/min. After addition of an inhibitor, Vmax changed to 0.01 umol/min without any change in Km. On increasing Mg++ concentration, Vmax started to increase again. What was the inhibitor type?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Competitive inhibitor"
+      },
+      {
+        "id": "B",
+        "text": "Non competitive irreversible inhibitor"
+      },
+      {
+        "id": "C",
+        "text": "Non competitive reversible inhibitor"
+      },
+      {
+        "id": "D",
+        "text": "competitive irreversible inhibitor"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 27",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_028",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "A patient presented to the emergency room complaining of abdominal pain, on performing some lab tests, ALT, AST levels were normal with elevated serum amylase and lipase. This patient has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute pancreatitis"
+      },
+      {
+        "id": "B",
+        "text": "Acute hepatitis"
+      },
+      {
+        "id": "C",
+        "text": "Renal stone"
+      },
+      {
+        "id": "D",
+        "text": "myocardial disease"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 28",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_029",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "All of the following statements about Enzymes are true EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are specific"
+      },
+      {
+        "id": "B",
+        "text": "They act as catalysts for chemical reactions"
+      },
+      {
+        "id": "C",
+        "text": "They help absorption"
+      },
+      {
+        "id": "D",
+        "text": "They are protein in nature"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 29",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_030",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following is a proenzyme?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carboxypeptidase"
+      },
+      {
+        "id": "B",
+        "text": "Aminopeptidase"
+      },
+      {
+        "id": "C",
+        "text": "Chymotrypsin"
+      },
+      {
+        "id": "D",
+        "text": "Pepsinogen"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 30",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_031",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following serum enzymes is used to diagnose liver disease",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkaline phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "SGPT"
+      },
+      {
+        "id": "C",
+        "text": "Gama glutamyl transferase"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 31",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_032",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Factors affecting enzyme activity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concentration of enzyme and substrate"
+      },
+      {
+        "id": "B",
+        "text": "pH"
+      },
+      {
+        "id": "C",
+        "text": "Temperature"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 32",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_033",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Factors not affecting enzyme activity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concentration of enzyme and substrate"
+      },
+      {
+        "id": "B",
+        "text": "pH"
+      },
+      {
+        "id": "C",
+        "text": "Temperature"
+      },
+      {
+        "id": "D",
+        "text": "Enzyme solubility"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 33",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_034",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "In competitive enzyme inhibition",
+    "options": [
+      {
+        "id": "A",
+        "text": "The structure of inhibitor generally resembles that of the substrate"
+      },
+      {
+        "id": "B",
+        "text": "Inhibitor decreases Km"
+      },
+      {
+        "id": "C",
+        "text": "Km remains unaffected"
+      },
+      {
+        "id": "D",
+        "text": "Inhibitor decreases Vmax without affecting Km"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 34",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_035",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An example of functional plasma enzyme is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipoprotein lipase"
+      },
+      {
+        "id": "B",
+        "text": "Amylase"
+      },
+      {
+        "id": "C",
+        "text": "Aminotransferase"
+      },
+      {
+        "id": "D",
+        "text": "Lactate dehydrogenase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 35",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_036",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Pepsin is a proteolytic enzyme of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linkage specificity"
+      },
+      {
+        "id": "B",
+        "text": "Group specificity"
+      },
+      {
+        "id": "C",
+        "text": "Absolute specificity"
+      },
+      {
+        "id": "D",
+        "text": "Stereochemical specificity"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 36",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_037",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Enzymes, which are produced in an inactive form in the living cells, are called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isozymes"
+      },
+      {
+        "id": "B",
+        "text": "Lysozymes"
+      },
+      {
+        "id": "C",
+        "text": "Apoenzymes"
+      },
+      {
+        "id": "D",
+        "text": "zymogens"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 37",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_038",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following is not considered as a method for reversible enzyme regulation",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalent modification"
+      },
+      {
+        "id": "B",
+        "text": "Allosteric modification"
+      },
+      {
+        "id": "C",
+        "text": "Oxidizing agents"
+      },
+      {
+        "id": "D",
+        "text": "Hormonal regulation"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 38",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_039",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An enzyme with absolute specificity is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipase"
+      },
+      {
+        "id": "B",
+        "text": "Catalase"
+      },
+      {
+        "id": "C",
+        "text": "Xanthine oxidase"
+      },
+      {
+        "id": "D",
+        "text": "b& c"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 39",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_040",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "In diagnosis of myocardial injury, the most sensitive marker is",
+    "options": [
+      {
+        "id": "A",
+        "text": "SGOT"
+      },
+      {
+        "id": "B",
+        "text": "Lactate dehydrogenase"
+      },
+      {
+        "id": "C",
+        "text": "Troponin"
+      },
+      {
+        "id": "D",
+        "text": "Creatine kinase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 40",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_041",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "In diagnosis of myocardial injury, the least sensitive marker is",
+    "options": [
+      {
+        "id": "A",
+        "text": "SGOT"
+      },
+      {
+        "id": "B",
+        "text": "Lactate dehydrogenase"
+      },
+      {
+        "id": "C",
+        "text": "Troponin"
+      },
+      {
+        "id": "D",
+        "text": "Creatine kinase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 41",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_042",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Competitive inhibitors include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Malonate and succinate"
+      },
+      {
+        "id": "B",
+        "text": "Sulfa drugs and PABA"
+      },
+      {
+        "id": "C",
+        "text": "Dicumarol and PABA"
+      },
+      {
+        "id": "D",
+        "text": "A& B"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 42",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_043",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Competitive inhibitors include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dicumarol and vitamin K"
+      },
+      {
+        "id": "B",
+        "text": "Sulfa drugs and folates"
+      },
+      {
+        "id": "C",
+        "text": "Dicumarol and PABA"
+      },
+      {
+        "id": "D",
+        "text": "malonate and vitamin K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 43",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_044",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An allosteric modifier",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binds to the catalytic site"
+      },
+      {
+        "id": "B",
+        "text": "Can increase or decrease enzyme activity"
+      },
+      {
+        "id": "C",
+        "text": "Both a & b"
+      },
+      {
+        "id": "D",
+        "text": "Can only decrease enzyme activity"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 44",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_045",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An allosteric modifier",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binds to the catalytic site"
+      },
+      {
+        "id": "B",
+        "text": "Can increase or decrease enzyme activity"
+      },
+      {
+        "id": "C",
+        "text": "Resembles the structure of substerate"
+      },
+      {
+        "id": "D",
+        "text": "Increases the Km"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 45",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_046",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Troponin T and I are",
+    "options": [
+      {
+        "id": "A",
+        "text": "Very specific for cardiac injury"
+      },
+      {
+        "id": "B",
+        "text": "Very specific for liver disease"
+      },
+      {
+        "id": "C",
+        "text": "Very specific for kidney disease"
+      },
+      {
+        "id": "D",
+        "text": "Are found in serum of healthy people"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 46",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_047",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following is true regarding non- functional plasma enzymes",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are increased in blood when there is tissue damage"
+      },
+      {
+        "id": "B",
+        "text": "They are present in blood in high concentrations"
+      },
+      {
+        "id": "C",
+        "text": "They perform their action normally in the blood"
+      },
+      {
+        "id": "D",
+        "text": "lipoprotein lipase is a non -functional plasma enzyme"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 47",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_048",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The rate of enzyme catalyzed reaction decreases with the increase of temperature above the optimum temperature due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Denaturation of the enzyme"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition by inhibitors"
+      },
+      {
+        "id": "C",
+        "text": "Cofactors do not work"
+      },
+      {
+        "id": "D",
+        "text": "The enzyme is saturated with substrate"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 48",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_049",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following plasma enzyme is elevated in cases of rickets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ALT"
+      },
+      {
+        "id": "B",
+        "text": "CK"
+      },
+      {
+        "id": "C",
+        "text": "LDH"
+      },
+      {
+        "id": "D",
+        "text": "Alkaline phosphatase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 49",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_050",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following tissues does not contain creatine kinase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Myocardium"
+      },
+      {
+        "id": "C",
+        "text": "Muscles"
+      },
+      {
+        "id": "D",
+        "text": "Brain"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 50",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_051",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Vmax of an enzyme may be affected by",
+    "options": [
+      {
+        "id": "A",
+        "text": "PH"
+      },
+      {
+        "id": "B",
+        "text": "both A &C"
+      },
+      {
+        "id": "C",
+        "text": "Non-competitive inhibition"
+      },
+      {
+        "id": "D",
+        "text": "Competitive inhibition"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 51",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_052",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements is not true regarding pepsin",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its optimum pH is 1-2"
+      },
+      {
+        "id": "B",
+        "text": "It can be autoactivated"
+      },
+      {
+        "id": "C",
+        "text": "It is activated by hydrogen ions"
+      },
+      {
+        "id": "D",
+        "text": "it is activated by trypsin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 52",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_053",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Non functional plasma enzymes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are increased in blood when there is damage in their target organs"
+      },
+      {
+        "id": "B",
+        "text": "Are present in blood in low concentrations"
+      },
+      {
+        "id": "C",
+        "text": "Have no function in blood"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 53",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_054",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Non functional plasma enzymes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are increased in blood when there is damage in their target organs"
+      },
+      {
+        "id": "B",
+        "text": "Are present in blood in high concentrations"
+      },
+      {
+        "id": "C",
+        "text": "Have important functions in blood"
+      },
+      {
+        "id": "D",
+        "text": "Lipoprotein lipase is one of them"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 54",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_055",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The majority of enzymes are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbohydrates in nature."
+      },
+      {
+        "id": "B",
+        "text": "Proteins in nature."
+      },
+      {
+        "id": "C",
+        "text": "Lipids in nature."
+      },
+      {
+        "id": "D",
+        "text": "Metals."
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 55",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_056",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "During the chemical reaction, the enzyme forms a temporary bond with one or more substrates, so the reaction goes faster. This mechanism is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalent catalysis"
+      },
+      {
+        "id": "B",
+        "text": "Catalysis by strain"
+      },
+      {
+        "id": "C",
+        "text": "Add base catalysis"
+      },
+      {
+        "id": "D",
+        "text": "Bond forming distance catalysis"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 56",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_057",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following statement is correct about Hydrolases",
+    "options": [
+      {
+        "id": "A",
+        "text": "They include dehydrogenases, peroxidases and lyases"
+      },
+      {
+        "id": "B",
+        "text": "They catalyze oxidation reduction reactions"
+      },
+      {
+        "id": "C",
+        "text": "They catalyze transfer of groups from a donor molecule to an acceptor molecule"
+      },
+      {
+        "id": "D",
+        "text": "They include digestive enzymes, phosphatases, and esterases"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 57",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_058",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An example of lyases is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glutamine synthetase"
+      },
+      {
+        "id": "B",
+        "text": "Fumarase"
+      },
+      {
+        "id": "C",
+        "text": "Cholinesterase"
+      },
+      {
+        "id": "D",
+        "text": "Amylase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 58",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_059",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Covalent modification of an enzyme usually involves phosphorylation / dephosphorylation of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serine residue"
+      },
+      {
+        "id": "B",
+        "text": "Proline residue"
+      },
+      {
+        "id": "C",
+        "text": "Hydroxy-lysine residue"
+      },
+      {
+        "id": "D",
+        "text": "Hydroxy-proline residue"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 59",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_060",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following regulatory actions involves a reversible covalent modification of an enzyme",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allosteric modulation"
+      },
+      {
+        "id": "B",
+        "text": "Competitive inhibition"
+      },
+      {
+        "id": "C",
+        "text": "Conversion of zymogen to active enzyme"
+      },
+      {
+        "id": "D",
+        "text": "Phosphorylation of a serine hydroxyl on the enzyme"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 60",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_061",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Choose the incorrect statement about lactate dehydrogenase",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a tetrameric, with four subunits"
+      },
+      {
+        "id": "B",
+        "text": "It has 3 isozymes which can be distinguished from each other by electrophoresis"
+      },
+      {
+        "id": "C",
+        "text": "The I1 isozyme increases markedly 3-10 hours after myocardial infarction"
+      },
+      {
+        "id": "D",
+        "text": "Its isozymes differ in chemical structure, immunological and electrophoretic pattern"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 61",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_062",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following can be of useful diagnosis for a case of pancreatitis",
+    "options": [
+      {
+        "id": "A",
+        "text": "AST & ALT"
+      },
+      {
+        "id": "B",
+        "text": "Creatine Kinase -MB fraction"
+      },
+      {
+        "id": "C",
+        "text": "Serum levels of amylase and lipase"
+      },
+      {
+        "id": "D",
+        "text": "Acid phosphatase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 62",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_063",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An allosteric enzyme is generally inhibited by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initial substrate of the pathway"
+      },
+      {
+        "id": "B",
+        "text": "Cofactors of the reaction"
+      },
+      {
+        "id": "C",
+        "text": "Metal ions"
+      },
+      {
+        "id": "D",
+        "text": "Product of the pathway"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 63",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_064",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "All of the following are considered methods for reversible enzyme regulation EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalent modification"
+      },
+      {
+        "id": "B",
+        "text": "Allosteric modification"
+      },
+      {
+        "id": "C",
+        "text": "Hormonal regulation"
+      },
+      {
+        "id": "D",
+        "text": "Heavy metals"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 64",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_065",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following is not considered methods for reversible enzyme regulation",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalent modification"
+      },
+      {
+        "id": "B",
+        "text": "Allosteric modification"
+      },
+      {
+        "id": "C",
+        "text": "Oxidizing agents"
+      },
+      {
+        "id": "D",
+        "text": "Hormonal regulation"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 65",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_066",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An enzyme with absolute specificity is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipase"
+      },
+      {
+        "id": "B",
+        "text": "Catalase"
+      },
+      {
+        "id": "C",
+        "text": "Xanthine oxidase"
+      },
+      {
+        "id": "D",
+        "text": "L-amino acid oxidase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 66",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_067",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "All are true about pepsin except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its optimum pH is 1-2"
+      },
+      {
+        "id": "B",
+        "text": "It’s a proteolytic enzyme"
+      },
+      {
+        "id": "C",
+        "text": "It’s activated by hydrogen ions"
+      },
+      {
+        "id": "D",
+        "text": "It’s an exopeptidase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 67",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_068",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "All are true about pepsin EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its optimum pH is 1 -2"
+      },
+      {
+        "id": "B",
+        "text": "it can be auto-activated"
+      },
+      {
+        "id": "C",
+        "text": "It is activated by hydrogen ions"
+      },
+      {
+        "id": "D",
+        "text": "it is activated by trypsin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 68",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_069",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following is not true about pepsin",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its optimum pH is 1 -2"
+      },
+      {
+        "id": "B",
+        "text": "it can be auto-activated"
+      },
+      {
+        "id": "C",
+        "text": "It is activated by hydrogen ions"
+      },
+      {
+        "id": "D",
+        "text": "it is activated by trypsin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 69",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_070",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "V max of an enzyme may be affected by",
+    "options": [
+      {
+        "id": "A",
+        "text": "PH"
+      },
+      {
+        "id": "B",
+        "text": "Both A & C"
+      },
+      {
+        "id": "C",
+        "text": "Non-competitive inhibitors"
+      },
+      {
+        "id": "D",
+        "text": "Competitive inhibitors"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 70",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_071",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following serum enzymes is used to diagnose obstructive liver disease",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkaline phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "Both A & C"
+      },
+      {
+        "id": "C",
+        "text": "Gama glutamyl transferase"
+      },
+      {
+        "id": "D",
+        "text": "Amylase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 71",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_072",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following serum enzymes is used to diagnose obstructive bone disease",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkaline phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "SGPT"
+      },
+      {
+        "id": "C",
+        "text": "Gama glutamyl transferase"
+      },
+      {
+        "id": "D",
+        "text": "SGOT"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 72",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_073",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Which of the following serum enzymes is used to diagnose acute pancreatitis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkaline phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "SGPT"
+      },
+      {
+        "id": "C",
+        "text": "Gama glutamyl transferase"
+      },
+      {
+        "id": "D",
+        "text": "Amylase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 73",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_074",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The CK isoenzymes present in cardiac muscle is",
+    "options": [
+      {
+        "id": "A",
+        "text": "BB and MB"
+      },
+      {
+        "id": "B",
+        "text": "MM and MB"
+      },
+      {
+        "id": "C",
+        "text": "BB fraction only"
+      },
+      {
+        "id": "D",
+        "text": "MB fraction only"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 74",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_075",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Functioning plasma enzymes Includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipoprotein lipase."
+      },
+      {
+        "id": "B",
+        "text": "Pseudocholine esterase."
+      },
+      {
+        "id": "C",
+        "text": "Proenzymes of blood clotting."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 75",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_076",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Factors affecting the rate of enzyme action include all of the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temperature."
+      },
+      {
+        "id": "B",
+        "text": "PH."
+      },
+      {
+        "id": "C",
+        "text": "Concentration of the enzymes"
+      },
+      {
+        "id": "D",
+        "text": "Enzyme specificity."
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 76",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_077",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "The preferred markers for detecting myocardial cell injury are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Troponin T and I."
+      },
+      {
+        "id": "B",
+        "text": "Creatine kinase (CK-MM)."
+      },
+      {
+        "id": "C",
+        "text": "Creatine kinase (CK-BB)."
+      },
+      {
+        "id": "D",
+        "text": "Lactate dehydrogenase LDH (MMMM)."
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 77",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_078",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Competitive inhibition is characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "No similarity between substrate and the inhibitor."
+      },
+      {
+        "id": "B",
+        "text": "The inhibitor binds the enzyme at its active site."
+      },
+      {
+        "id": "C",
+        "text": "It decreases the Km of the enzyme and increases the Vmax."
+      },
+      {
+        "id": "D",
+        "text": "Not affected by increasing the concentration of the substrate."
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 78",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_079",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Regulation of enzyme activity includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalent modification."
+      },
+      {
+        "id": "B",
+        "text": "Allosteric modification,"
+      },
+      {
+        "id": "C",
+        "text": "Activation of zymogen."
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 79",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_080",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An enzyme that catalyzes the conversion of an aldose sugar to a ketose sugar would be classified as one of the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxidoreductases"
+      },
+      {
+        "id": "B",
+        "text": "transferases"
+      },
+      {
+        "id": "C",
+        "text": "Hydrolases"
+      },
+      {
+        "id": "D",
+        "text": "isomerases"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 80",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_081",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "An allosteric modulator influences enzyme activity by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Competing for the catalytic site with the substrate"
+      },
+      {
+        "id": "B",
+        "text": "Binding to a site on the enzyme molecule far from the catalytic site"
+      },
+      {
+        "id": "C",
+        "text": "Changing the nature of the product formed"
+      },
+      {
+        "id": "D",
+        "text": "Changing the specificity of the enzyme for its substrate"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 81",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_082",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "As regard the effects of a competitive inhibitor on the kinetics of an enzyme reaction all are true except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The V max is not changed"
+      },
+      {
+        "id": "B",
+        "text": "Increased concentration of substrate reverse the inhibition"
+      },
+      {
+        "id": "C",
+        "text": "The Km is increased"
+      },
+      {
+        "id": "D",
+        "text": "The inhibitor binds to a site on the enzyme other than the catalytic site"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 82",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_083",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "In phosphorylation - dephosphorylation mechanism of regulation, phosphate is bound to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "OH group of serine residue"
+      },
+      {
+        "id": "B",
+        "text": "SH group of cysteine residue"
+      },
+      {
+        "id": "C",
+        "text": "NH2 group of tyrosine residue"
+      },
+      {
+        "id": "D",
+        "text": "none of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 83",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_084",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "A feedback inhibitor will bind to the enzyme at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "catalytic site"
+      },
+      {
+        "id": "B",
+        "text": "allosteric site"
+      },
+      {
+        "id": "C",
+        "text": "both of them"
+      },
+      {
+        "id": "D",
+        "text": "none of them"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 84",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_085",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Auto activation is achieved by which of the following zymogens:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pepsinogen"
+      },
+      {
+        "id": "B",
+        "text": "Trypsinogen"
+      },
+      {
+        "id": "C",
+        "text": "pepsinogen & trypsinogen"
+      },
+      {
+        "id": "D",
+        "text": "none of them"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 85",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_086",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "Succinic dehydrogenase “Dehydrogenases” related to which of classes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrolases"
+      },
+      {
+        "id": "B",
+        "text": "Oxidoreductases"
+      },
+      {
+        "id": "C",
+        "text": "Transferases"
+      },
+      {
+        "id": "D",
+        "text": "Isomerases"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 86",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_087",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (enzymes)",
+    "showInExamPractice": true,
+    "question": "In competitive inhibition",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vmax is increased"
+      },
+      {
+        "id": "B",
+        "text": "Vmax is decreased"
+      },
+      {
+        "id": "C",
+        "text": "Vmax is not changed"
+      },
+      {
+        "id": "D",
+        "text": "Non of above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 87",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_088",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "INH drug inactivates which of the following vitamins",
+    "options": [
+      {
+        "id": "A",
+        "text": "Retinol"
+      },
+      {
+        "id": "B",
+        "text": "Menadione"
+      },
+      {
+        "id": "C",
+        "text": "B6"
+      },
+      {
+        "id": "D",
+        "text": "Calcitriol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 88",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_089",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A patient came to the ophthalmology doctor, complaining of dryness in his eyes and skin. He also noticed that he can't differentiate between some colors. This patient most probably has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anemia"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Hypervitaminosis A"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 89",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_090",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A women complaining of bone pain after repeated pregnancies mostly has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin D deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E deficiency"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 90",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_091",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A woman with repeated pregnancies can have vitamin D deficiency that leads to ostcomalacia due to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "De- mineralization of bone"
+      },
+      {
+        "id": "B",
+        "text": "Decreased parathyroid hormone"
+      },
+      {
+        "id": "C",
+        "text": "Increased blood calcium level"
+      },
+      {
+        "id": "D",
+        "text": "Increased blood phosphate level"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 91",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_092",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "An infant present with prominent forehead, bowing of the limbs, tender wrists, swelling of ribs. Which of the following treatments are recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lotions containing retinoic acid"
+      },
+      {
+        "id": "B",
+        "text": "Diet of body food containing leafy vegetables"
+      },
+      {
+        "id": "C",
+        "text": "Milk and sunlight exposure"
+      },
+      {
+        "id": "D",
+        "text": "Removal of egg from diet"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 92",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_093",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A newborn baby has multiple hemorrhages. Clotting studies demonstrate an elevated prothrombin time. An abnormality of which of the following processes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conversion of homocysteine to methionine"
+      },
+      {
+        "id": "B",
+        "text": "Conversion of methyl malonyl CoA to succinyl CoA"
+      },
+      {
+        "id": "C",
+        "text": "Formation of gamma carboxy glutamate"
+      },
+      {
+        "id": "D",
+        "text": "Hydroxylation of proline"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 93",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_094",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A 2-year old child presents with chronic cough and bronchitis, growth failure, and chronic diarrhea with light-coloured stools. A deficiency of which of the following vitamins should be",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 94",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_095",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A 4 year old child prevented with chronic cough and growth failure, His mother reported that he finds difficulty in locating things in dim light. The doctor's prescription should include?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dietary supplement of vitamin E & B12"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin A supplement"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin C suppleinent"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K injections"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 95",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_096",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A 45 year old female has been suffering from gall stones for few months, with abdominal discomfort especially after consuming a fatty meal. Which vitamin absorption would likely be affected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Folate & vitamin B12"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin C& A"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin D& E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K& B6"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 96",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_097",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A patient has been taking warfarin tablets for several months, his doctor has increased the anticoagulant dose last week as it was insufficient. He suddenly had an attack of hematuria (blood in urine). He was admitted to hospital to treat his condition. What is the first line of treatment for this patient?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease the warfarin dose"
+      },
+      {
+        "id": "B",
+        "text": "Oral intake of vitamin C"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E capsules"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K injections"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 97",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_098",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A term infant is born at home and does well with breast feeding. Two days later, the mother calls scared because the baby is bleeding from the umbilical cord and nostrils. The most likely cause",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deficiency of vitamin C due to a citrus-poor diet during pregnancy"
+      },
+      {
+        "id": "B",
+        "text": "Hypervitaminosis A due to ingestion of beef liver during pregnancy"
+      },
+      {
+        "id": "C",
+        "text": "Deficiency of vitamin K because infant intestines are sterile"
+      },
+      {
+        "id": "D",
+        "text": "Deficiency of vitamin E due to maternal malabsorption during pregnancy"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 98",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_099",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A patient with history of myocardial infarction, has been taking Dicumarol for 6 months now. He suddenly had an attack of hematuria (blood in urine). What shall we do for this patient",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give him vitamin K"
+      },
+      {
+        "id": "B",
+        "text": "Stope dicumarol"
+      },
+      {
+        "id": "C",
+        "text": "Give him 6-mercaptopurine"
+      },
+      {
+        "id": "D",
+        "text": "Stope dicumarol and give him vitamin K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 99",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_100",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A 50 year old male patient has been on dicumarol therapy since he experienced a DVT(deep venous thrombosis) in his right leg. He suddenly had hematuria (blood in urine). Which of the following most likely predisposed to this condition ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dicumarol competitively inhibits vitamin K"
+      },
+      {
+        "id": "B",
+        "text": "Dicumarol induces vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Dicumarol therapy resulted in vitamin E deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Non competitive inhibition of vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 100",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_101",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Children who are not exposed to the sun are liable to develop",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rickets"
+      },
+      {
+        "id": "B",
+        "text": "Osteomalicia"
+      },
+      {
+        "id": "C",
+        "text": "Night blindness"
+      },
+      {
+        "id": "D",
+        "text": "Anemia"
+      },
+      {
+        "id": "E",
+        "text": "Both a & c"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 101",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_102",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "All the following statements about vitamin D is true Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a steroid hormone"
+      },
+      {
+        "id": "B",
+        "text": "It stimulates the synthesis of calbindin"
+      },
+      {
+        "id": "C",
+        "text": "It is important for secretion of parathyroid and thyroid hormones"
+      },
+      {
+        "id": "D",
+        "text": "Its deficiency results in hypercalcemia"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 102",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_103",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A specific mRNA is induced by which of the following for synthesis of calcium binding protein",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcitriol"
+      },
+      {
+        "id": "B",
+        "text": "Retinal"
+      },
+      {
+        "id": "C",
+        "text": "Menaquinone"
+      },
+      {
+        "id": "D",
+        "text": "Biotin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 103",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_104",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "1- hydroxylation of 25-OH Vitamin D3 takes place in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Kidneys"
+      },
+      {
+        "id": "C",
+        "text": "Intestine"
+      },
+      {
+        "id": "D",
+        "text": "Pancreas"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 104",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_105",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "1- hydroxylation of Vitamin D3 takes place in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Kidneys"
+      },
+      {
+        "id": "C",
+        "text": "Intestine"
+      },
+      {
+        "id": "D",
+        "text": "Pancreas"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 105",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_106",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "25-hydroxylation of vitamin D3 takes place in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Kidneys"
+      },
+      {
+        "id": "C",
+        "text": "Intestine"
+      },
+      {
+        "id": "D",
+        "text": "Pancreas"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 106",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_107",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Hydroxylation of Vitamin D3 in the kidney occurs at",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon no.1"
+      },
+      {
+        "id": "B",
+        "text": "Carbon no.25"
+      },
+      {
+        "id": "C",
+        "text": "Carbon no.24"
+      },
+      {
+        "id": "D",
+        "text": "Carbon no.24 & 25"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 107",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_108",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Hydroxylation of vit. D in the kidney is stimulated by which of the following hormones:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thyroxin"
+      },
+      {
+        "id": "B",
+        "text": "Parathyroid hormone"
+      },
+      {
+        "id": "C",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Insulin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 108",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_109",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "One of the main functions of Vitamin K is the cofactor for",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carboxylase for the formation of ɣ-carboxy glutamate"
+      },
+      {
+        "id": "B",
+        "text": "Methylation by S-adenosyl methionine"
+      },
+      {
+        "id": "C",
+        "text": "Carboxylation by biotin"
+      },
+      {
+        "id": "D",
+        "text": "One carbon transfer by tetra hydrofolate"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 109",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_110",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Under the influence of the sun, vitamin D is synthesized in our skin from?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "B",
+        "text": "Fatty acid"
+      },
+      {
+        "id": "C",
+        "text": "Glucose"
+      },
+      {
+        "id": "D",
+        "text": "Starch"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 110",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_111",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A provitamin D synthesized in human beings is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ergosterol"
+      },
+      {
+        "id": "B",
+        "text": "7-Dehydrocholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Cholecalciferol"
+      },
+      {
+        "id": "D",
+        "text": "25-Hydroxycholecalciferol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 111",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_112",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A patient on prolonged antibiotic therapy can develop deficiency of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menaquinone"
+      },
+      {
+        "id": "B",
+        "text": "α-tocopherol"
+      },
+      {
+        "id": "C",
+        "text": "Riboflavin"
+      },
+      {
+        "id": "D",
+        "text": "Niacin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 112",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_113",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A patient on prolonged antibiotic therapy can develop deficiency of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biotin"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin E"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 113",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_114",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "β-Carotene, precursor of vitamin A, is oxidatively cleaved by",
+    "options": [
+      {
+        "id": "A",
+        "text": "β-Carotene dioxygenase"
+      },
+      {
+        "id": "B",
+        "text": "Oxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Hydroxylase"
+      },
+      {
+        "id": "D",
+        "text": "Transferase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 114",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_115",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Retinal is reduced to retinol in intestinal mucosa by a specific retinaldehyde reductase utilizing",
+    "options": [
+      {
+        "id": "A",
+        "text": "NADPH + H+"
+      },
+      {
+        "id": "B",
+        "text": "FAD"
+      },
+      {
+        "id": "C",
+        "text": "NAD"
+      },
+      {
+        "id": "D",
+        "text": "NADH + H+"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 115",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_116",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Retinol and retinal are interconverted requiring dehydrogenase or reductase in the presence of",
+    "options": [
+      {
+        "id": "A",
+        "text": "NAD or NADP"
+      },
+      {
+        "id": "B",
+        "text": "NADH + H+"
+      },
+      {
+        "id": "C",
+        "text": "NADPH"
+      },
+      {
+        "id": "D",
+        "text": "FAD"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 116",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_117",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Retinol is transported in blood bound to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apo retinol binding protein"
+      },
+      {
+        "id": "B",
+        "text": "α2-Globulin"
+      },
+      {
+        "id": "C",
+        "text": "β-Globulin"
+      },
+      {
+        "id": "D",
+        "text": "Albumin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 117",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_118",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "One manifestation of vitamin A deficiency is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Painful joints"
+      },
+      {
+        "id": "B",
+        "text": "Night blindness"
+      },
+      {
+        "id": "C",
+        "text": "Loss of hair"
+      },
+      {
+        "id": "D",
+        "text": "Thickening of long bones"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 118",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_119",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Deficiency of Vitamin A causes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xeropthalmia"
+      },
+      {
+        "id": "B",
+        "text": "Hypoprothrombinemia"
+      },
+      {
+        "id": "C",
+        "text": "Megaloblastic anemia"
+      },
+      {
+        "id": "D",
+        "text": "Pernicious anemia"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 119",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_120",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "An important function of vitamin A is",
+    "options": [
+      {
+        "id": "A",
+        "text": "To act as coenzyme for a few enzymes"
+      },
+      {
+        "id": "B",
+        "text": "To play an integral role in protein synthesis"
+      },
+      {
+        "id": "C",
+        "text": "To prevent hemorrhages"
+      },
+      {
+        "id": "D",
+        "text": "To maintain the integrity of epithelial tissue"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 120",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_121",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Retinal is a component of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iodopsin"
+      },
+      {
+        "id": "B",
+        "text": "Rhodopsin"
+      },
+      {
+        "id": "C",
+        "text": "Cardiolipin"
+      },
+      {
+        "id": "D",
+        "text": "Glycoproteins"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 121",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_122",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "On exposure to light rhodopsin forms",
+    "options": [
+      {
+        "id": "A",
+        "text": "All trans-retinal"
+      },
+      {
+        "id": "B",
+        "text": "Cis-retinal"
+      },
+      {
+        "id": "C",
+        "text": "Retinol"
+      },
+      {
+        "id": "D",
+        "text": "Retinoic acid"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 122",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_123",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "The most important natural antioxidant is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 123",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_124",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "The most potent Vitamin D metabolite is",
+    "options": [
+      {
+        "id": "A",
+        "text": "25-Hydroxycholecalciferol"
+      },
+      {
+        "id": "B",
+        "text": "1,25-Dihydroxycholecalciferol"
+      },
+      {
+        "id": "C",
+        "text": "24, 25-Dihydroxycholecalciferol"
+      },
+      {
+        "id": "D",
+        "text": "7-Dehydrocholesterol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 124",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_125",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Richest source of Vitamin D is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fish liver oils"
+      },
+      {
+        "id": "B",
+        "text": "Margarine"
+      },
+      {
+        "id": "C",
+        "text": "Egg yolk"
+      },
+      {
+        "id": "D",
+        "text": "Butter"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 125",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_126",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Calcitriol synthesis involves",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both liver and kidney"
+      },
+      {
+        "id": "B",
+        "text": "Intestine"
+      },
+      {
+        "id": "C",
+        "text": "Adipose tissue"
+      },
+      {
+        "id": "D",
+        "text": "Muscle"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 126",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_127",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "All the following conditions produce a real or functional deficiency of vitamin K except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prolonged oral, broad spectrum antibiotic therapy"
+      },
+      {
+        "id": "B",
+        "text": "Total lack of red meat in the diet"
+      },
+      {
+        "id": "C",
+        "text": "The total lack of green leafy vegetables in the diet"
+      },
+      {
+        "id": "D",
+        "text": "Being a new born infant"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 127",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_128",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Vitamin synthesized by bacterial in the intestine is",
+    "options": [
+      {
+        "id": "A",
+        "text": "A"
+      },
+      {
+        "id": "B",
+        "text": "C"
+      },
+      {
+        "id": "C",
+        "text": "D"
+      },
+      {
+        "id": "D",
+        "text": "K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 128",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_129",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Vitamin K is involved in post translational modification of the blood clotting factors by acting as cofactor for the enzyme:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carboxylase"
+      },
+      {
+        "id": "B",
+        "text": "Decarboxylase"
+      },
+      {
+        "id": "C",
+        "text": "Hydroxylase"
+      },
+      {
+        "id": "D",
+        "text": "Oxidase"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 129",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_130",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Dicoumarol is antagonist to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Riboflavin"
+      },
+      {
+        "id": "B",
+        "text": "Retinol"
+      },
+      {
+        "id": "C",
+        "text": "Menadione"
+      },
+      {
+        "id": "D",
+        "text": "Tocopherol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 130",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_131",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Two molecules of vitamin A can be formed from 1 molecule of",
+    "options": [
+      {
+        "id": "A",
+        "text": "α-Carotene"
+      },
+      {
+        "id": "B",
+        "text": "β-Carotene"
+      },
+      {
+        "id": "C",
+        "text": "γ-Carotene"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 131",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_132",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "When light falls on rod cells",
+    "options": [
+      {
+        "id": "A",
+        "text": "All-cis-retinal is converted into all-trans-retinal"
+      },
+      {
+        "id": "B",
+        "text": "11-cis-retinal is converted into 11-trans-retinal"
+      },
+      {
+        "id": "C",
+        "text": "11-trans-retinal is converted into all-trans-retinal"
+      },
+      {
+        "id": "D",
+        "text": "11-cis-retinal is converted into all-trans-retinal"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 132",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_133",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Anti-oxidant activity is present in",
+    "options": [
+      {
+        "id": "A",
+        "text": "β-Carotene"
+      },
+      {
+        "id": "B",
+        "text": "Retinol"
+      },
+      {
+        "id": "C",
+        "text": "Retinoic acid"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 133",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_134",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Calcification of soft tissues can occur in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Hypervitaminosis D"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 134",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_135",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Retina contains this photo sensitive pigment.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rhodopsin"
+      },
+      {
+        "id": "B",
+        "text": "Opsin"
+      },
+      {
+        "id": "C",
+        "text": "Retinol"
+      },
+      {
+        "id": "D",
+        "text": "Malanin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 135",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_136",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Anti-xerophthalmic vitamin is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin B1"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin B2"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B6"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin A"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 136",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_137",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "which of the following A specific mRNA which is induced to synthesis of calcium binding protein",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcitriol"
+      },
+      {
+        "id": "B",
+        "text": "Retinal"
+      },
+      {
+        "id": "C",
+        "text": "Menaquinone"
+      },
+      {
+        "id": "D",
+        "text": "Tocopherol"
+      },
+      {
+        "id": "E",
+        "text": "Calbindin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 137",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_138",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which vitamin is considered the most potent (important) antioxidant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "α-tocopherol"
+      },
+      {
+        "id": "B",
+        "text": "Calcitriol"
+      },
+      {
+        "id": "C",
+        "text": "Niacin"
+      },
+      {
+        "id": "D",
+        "text": "β-Carotenes"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 138",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_139",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Biological activity of tocopherols has been attributed in part to their action as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antioxidant"
+      },
+      {
+        "id": "B",
+        "text": "Anticoagulant"
+      },
+      {
+        "id": "C",
+        "text": "Provitamin"
+      },
+      {
+        "id": "D",
+        "text": "Carriers in electron transport system"
+      },
+      {
+        "id": "E",
+        "text": "Anti -pernicious anemia"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 139",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_140",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "An early effect of vitamin A deficiency is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xerophthalmia"
+      },
+      {
+        "id": "B",
+        "text": "Keratomalacia"
+      },
+      {
+        "id": "C",
+        "text": "Prolonged dark adaptation time"
+      },
+      {
+        "id": "D",
+        "text": "Increased susceptibility to infections"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 140",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_141",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Rhodopsin contains Opsin and",
+    "options": [
+      {
+        "id": "A",
+        "text": "11-cis-retinal"
+      },
+      {
+        "id": "B",
+        "text": "11-trans-retinal"
+      },
+      {
+        "id": "C",
+        "text": "All-cis-retinal"
+      },
+      {
+        "id": "D",
+        "text": "All trans-retinal"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 141",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_142",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A patient suffering from hemorrhage can have:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin E deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B12 deficiency"
+      },
+      {
+        "id": "E",
+        "text": "Biotin deficiency"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 142",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_143",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Repeated infection of respiratory tract may be due to deficiency of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vit D"
+      },
+      {
+        "id": "B",
+        "text": "Vit A"
+      },
+      {
+        "id": "C",
+        "text": "Vit K"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 143",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_144",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Deficiency of Vitamin D leads to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rickets"
+      },
+      {
+        "id": "B",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "C",
+        "text": "Xeropthalmia"
+      },
+      {
+        "id": "D",
+        "text": "Both (A) and (B)"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 144",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_145",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Deficiency of Vitamin D leads to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anemia"
+      },
+      {
+        "id": "B",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "C",
+        "text": "Xeropthalmia"
+      },
+      {
+        "id": "D",
+        "text": "Night blindness"
+      },
+      {
+        "id": "E",
+        "text": "loss of sensitivity to green light"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 145",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_146",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A woman complaining of bone pain after repeated pregnancies mostly has",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin D deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B12 deficiency"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 146",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_147",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "All of the following are considered antioxidants except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superoxide dismutase"
+      },
+      {
+        "id": "B",
+        "text": "Catalase"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Cholesterol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 147",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_148",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following is not considered antioxidants",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superoxide dismutase"
+      },
+      {
+        "id": "B",
+        "text": "Catalase"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Cholesterol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 148",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_149",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following vitamins can be synthesized by intestinal bacteria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phylloquinone"
+      },
+      {
+        "id": "B",
+        "text": "Menaquinone"
+      },
+      {
+        "id": "C",
+        "text": "Tocopherol"
+      },
+      {
+        "id": "D",
+        "text": "Menadione"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 149",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_150",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Intestinal bacteria can synthesize",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phylloquinone"
+      },
+      {
+        "id": "B",
+        "text": "Menaquinone"
+      },
+      {
+        "id": "C",
+        "text": "Both (a) and (b)"
+      },
+      {
+        "id": "D",
+        "text": "Menadione"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 150",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_151",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following describes the chemical nature of calcitriol? Calcitriol is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-OH cholecalciferol"
+      },
+      {
+        "id": "B",
+        "text": "25-OH cholecalciferol"
+      },
+      {
+        "id": "C",
+        "text": "24,25-di OH cholecalciferol"
+      },
+      {
+        "id": "D",
+        "text": "1,25-di OH cholecalciferol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 151",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_152",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Cholesterol is a precursor in the synthesis of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 152",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_153",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Studies on blood coagulation revealed that vitamin K dependent factors are",
+    "options": [
+      {
+        "id": "A",
+        "text": "II, X, V"
+      },
+      {
+        "id": "B",
+        "text": "I, II, III, V"
+      },
+      {
+        "id": "C",
+        "text": "II, VII, IX, X"
+      },
+      {
+        "id": "D",
+        "text": "III, VI, VII"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 153",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_154",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "One of the main functions of Vitamin K is the cofactor for",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carboxylase for the formation of γ-carboxy glutamate"
+      },
+      {
+        "id": "B",
+        "text": "Methylation by S-adenosyl methionine"
+      },
+      {
+        "id": "C",
+        "text": "Carboxylation by biotin"
+      },
+      {
+        "id": "D",
+        "text": "One carbon transfer by tetra hydrofolate"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 154",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_155",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Vitamin A is present in blood bound to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Retinol binding protein"
+      },
+      {
+        "id": "B",
+        "text": "Albumin"
+      },
+      {
+        "id": "C",
+        "text": "Both of them"
+      },
+      {
+        "id": "D",
+        "text": "None of them"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 155",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_156",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "The following vitamins are excreted in urine except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vit E"
+      },
+      {
+        "id": "B",
+        "text": "Vit C"
+      },
+      {
+        "id": "C",
+        "text": "Vit B1"
+      },
+      {
+        "id": "D",
+        "text": "Niacine"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 156",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_157",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Manifestations of vitamin A deficiency include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loss of sensitivity to green light"
+      },
+      {
+        "id": "B",
+        "text": "Increase susceptibility to infections"
+      },
+      {
+        "id": "C",
+        "text": "Both A & B"
+      },
+      {
+        "id": "D",
+        "text": "Anemia"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 157",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_158",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A patient suffering from hemorrhage can have:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin E deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Both a & b"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 158",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_159",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A vitamin which can act as a prohormone is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "calcitriol"
+      },
+      {
+        "id": "B",
+        "text": "α-tocopherol"
+      },
+      {
+        "id": "C",
+        "text": "Retinol"
+      },
+      {
+        "id": "D",
+        "text": "Menaquinone"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 159",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_160",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A vitamin D3 is hydroxylated in carbon no.25 in which organ:",
+    "options": [
+      {
+        "id": "A",
+        "text": "heart"
+      },
+      {
+        "id": "B",
+        "text": "liver"
+      },
+      {
+        "id": "C",
+        "text": "kidney"
+      },
+      {
+        "id": "D",
+        "text": "skin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 160",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_161",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "All of the following are antioxidant except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menadione"
+      },
+      {
+        "id": "B",
+        "text": "super oxide dismutase"
+      },
+      {
+        "id": "C",
+        "text": "Catalase"
+      },
+      {
+        "id": "D",
+        "text": "tocopherol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 161",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_162",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A free radical is dangerous because of all of the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "traps any electron and result in damaging the tissues"
+      },
+      {
+        "id": "B",
+        "text": "it is completely inactive"
+      },
+      {
+        "id": "C",
+        "text": "it leads to cancer and serious diseases"
+      },
+      {
+        "id": "D",
+        "text": "it is a hyperactive"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 162",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_163",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which vitamin is not needed to be taken in diet if sun light is available",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vit. A"
+      },
+      {
+        "id": "B",
+        "text": "Vit. D"
+      },
+      {
+        "id": "C",
+        "text": "Vit. E"
+      },
+      {
+        "id": "D",
+        "text": "Vit. K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 163",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_164",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Sterility in animals is due to deficiency of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 164",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_165",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Rhodopsin is formed of:-",
+    "options": [
+      {
+        "id": "A",
+        "text": "11 cis retinal & opsin"
+      },
+      {
+        "id": "B",
+        "text": "All trans retinal & opsin"
+      },
+      {
+        "id": "C",
+        "text": "11 cis retinol & opsin"
+      },
+      {
+        "id": "D",
+        "text": "All trans retinol & opsin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 165",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_166",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "K play an important role in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preventing thrombosis"
+      },
+      {
+        "id": "B",
+        "text": "The biosynthesis of prothrombin"
+      },
+      {
+        "id": "C",
+        "text": "Maintaining retinal integrity"
+      },
+      {
+        "id": "D",
+        "text": "Electron transport"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 166",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_167",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "All the following are fat soluble vitamins EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 167",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_168",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "β-carotene is converted to vitamin A in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Kidney"
+      },
+      {
+        "id": "C",
+        "text": "Intestine"
+      },
+      {
+        "id": "D",
+        "text": "Spleen"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 168",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_169",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Vitamin necessary for health skin",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 169",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_170",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Vitamin necessary for normal bone formation",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 170",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_171",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements regarding vitamin A is true",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is not essential for normal growth"
+      },
+      {
+        "id": "B",
+        "text": "It is a component of rhodopsin"
+      },
+      {
+        "id": "C",
+        "text": "It is derived from ethanol"
+      },
+      {
+        "id": "D",
+        "text": "It is also known as opsin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 171",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_172",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Xerophthalmia is due to deficiency of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 172",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_173",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements regarding vitamin K is true",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is not essential for normal growth"
+      },
+      {
+        "id": "B",
+        "text": "It is fat soluble antioxidant"
+      },
+      {
+        "id": "C",
+        "text": "It enhances Ca ion binding of clotting factors"
+      },
+      {
+        "id": "D",
+        "text": "Inhibit blood clotting by inactivating clotting factors"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 173",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_174",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements regarding vitamin A is true",
+    "options": [
+      {
+        "id": "A",
+        "text": "It promotes maintenance of epithelial tissue"
+      },
+      {
+        "id": "B",
+        "text": "It is necessary for hearing but not for vision"
+      },
+      {
+        "id": "C",
+        "text": "It is synthesized in skin"
+      },
+      {
+        "id": "D",
+        "text": "It is a form of calciferol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 174",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_175",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements regarding vitamin E is true",
+    "options": [
+      {
+        "id": "A",
+        "text": "It suppresses the formation of hydroperoxidase & free radical"
+      },
+      {
+        "id": "B",
+        "text": "It is an important water soluble antioxidant"
+      },
+      {
+        "id": "C",
+        "text": "Its main source in diet is animal food"
+      },
+      {
+        "id": "D",
+        "text": "It is quinone derivative"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 175",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_176",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Rickets is due to deficiency of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 176",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_177",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "For ɣ-carboxylation of protein, which vitamin is strongly associated",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 177",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_178",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "One of the following vitamins is not an antioxidant",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin C"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 178",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_179",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "The biological activity of vitamin E is",
+    "options": [
+      {
+        "id": "A",
+        "text": "A precursor of steroid hormone"
+      },
+      {
+        "id": "B",
+        "text": "An antioxidant"
+      },
+      {
+        "id": "C",
+        "text": "An anticoagulant"
+      },
+      {
+        "id": "D",
+        "text": "A coenzyme"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 179",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_180",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "A is important for all the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Health of epithelium"
+      },
+      {
+        "id": "B",
+        "text": "Immune system cells"
+      },
+      {
+        "id": "C",
+        "text": "Absorption of Ca"
+      },
+      {
+        "id": "D",
+        "text": "Vision"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 180",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_181",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Deficiency manifestations of vitamin D are due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insufficient exposure to sun light"
+      },
+      {
+        "id": "B",
+        "text": "Defective blood clotting factor"
+      },
+      {
+        "id": "C",
+        "text": "Defective synthesis by intestinal bacteria"
+      },
+      {
+        "id": "D",
+        "text": "Hemorrhage"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 181",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_182",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Patients receiving \"isoniazid\" for treatment of tuberculosis are suffering from",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin B1 deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B6 deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D deficiency"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 182",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_183",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "The absorption of light by cells in the retina of the eye results in the conversion of",
+    "options": [
+      {
+        "id": "A",
+        "text": "β-carotene to retinal."
+      },
+      {
+        "id": "B",
+        "text": "11-cis-retinal to all-trans retinal"
+      },
+      {
+        "id": "C",
+        "text": "All trans-retinal to 11-cis-retinal"
+      },
+      {
+        "id": "D",
+        "text": "Retinal to retinol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 183",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_184",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "In biliary obstruction there is decrease absorption of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A,D,E and K"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin B1, B2 and niacin"
+      },
+      {
+        "id": "C",
+        "text": "All water soluble and fat soluble vitamin"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 184",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_185",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which one of the following carotenes gives 2 molecules of vitamin A in the body",
+    "options": [
+      {
+        "id": "A",
+        "text": "α-carotene"
+      },
+      {
+        "id": "B",
+        "text": "β-carotene"
+      },
+      {
+        "id": "C",
+        "text": "γ-carotene"
+      },
+      {
+        "id": "D",
+        "text": "cryptoxanthines"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 185",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_186",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Retinal can be converted to retinol by specific enzyme",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reductase"
+      },
+      {
+        "id": "B",
+        "text": "Dioxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Isomerase"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 186",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_187",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Night blindness is due to deficiency of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 187",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_188",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which type of vitamin A is responsible for regulation of growth and tissue differentiation",
+    "options": [
+      {
+        "id": "A",
+        "text": "Retinal"
+      },
+      {
+        "id": "B",
+        "text": "Retinol"
+      },
+      {
+        "id": "C",
+        "text": "Retinoic acid"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 188",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_189",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following vitamins are considered as anti-oxidants",
+    "options": [
+      {
+        "id": "A",
+        "text": "β-carotenes & Vitamin E"
+      },
+      {
+        "id": "B",
+        "text": "β-carotenes & Vitamin D"
+      },
+      {
+        "id": "C",
+        "text": "β-carotenes & Vitamin K"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D & Vitamin K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 189",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_190",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following vitamins are steroid",
+    "options": [
+      {
+        "id": "A",
+        "text": "Retinal"
+      },
+      {
+        "id": "B",
+        "text": "Cholecalciferol"
+      },
+      {
+        "id": "C",
+        "text": "Menaquinone"
+      },
+      {
+        "id": "D",
+        "text": "α-tocopherol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 190",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_191",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "In adults, a sever deficiency of vitamin D causes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Night blindness"
+      },
+      {
+        "id": "B",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "C",
+        "text": "Rickets"
+      },
+      {
+        "id": "D",
+        "text": "Osteoporosis"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 191",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_192",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Patients of rend failure suffering from Vitamin D deficiency should be treated with",
+    "options": [
+      {
+        "id": "A",
+        "text": "1- hydroxy-cholecalciferol"
+      },
+      {
+        "id": "B",
+        "text": "25-hydroxy-cholecalciferol"
+      },
+      {
+        "id": "C",
+        "text": "1,25-dihydroxy-cholecalciferol"
+      },
+      {
+        "id": "D",
+        "text": "24,25-dihydroxy-cholecalciferol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 192",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_193",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Parathyroid hormone is stimulated as result of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease Ca++ level in blood"
+      },
+      {
+        "id": "B",
+        "text": "Increase Ca++ level in blood"
+      },
+      {
+        "id": "C",
+        "text": "Decrease alkaline phosphatase in blood"
+      },
+      {
+        "id": "D",
+        "text": "Decrease Fe++ level in blood"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 193",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_194",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Studies of action of anticoagulants",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin C necessary for synthesis of fibrinogen"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin C activates fibrinogen"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin k is a clotting factor"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin k is essential for γ-carboxylation of glutamate"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 194",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_195",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following is NOT a characteristic of vitamin",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are organic"
+      },
+      {
+        "id": "B",
+        "text": "They mostly need careful handling"
+      },
+      {
+        "id": "C",
+        "text": "They yield energy"
+      },
+      {
+        "id": "D",
+        "text": "Their need is much smaller than CHO, liquid & proteins"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 195",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_196",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following for vitamin k is true",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin K is broken down by intestinal bacteria"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K is obtained by eating citrus fruits, spinach, and cabbage"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K is required for liver synthesis of prothrombin"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K prevents thrombosis"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 196",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_197",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following conditions most rapidly produces a functional deficiency of vitamin K",
+    "options": [
+      {
+        "id": "A",
+        "text": "DDicumarol therapy to prevent thrombosis in patients prone to clot formation"
+      },
+      {
+        "id": "B",
+        "text": "Broad-spectrum antibiotic therapy"
+      },
+      {
+        "id": "C",
+        "text": "Lack of red meat in the diet"
+      },
+      {
+        "id": "D",
+        "text": "Lack of citrus fruits in the diet"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 197",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_198",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "All are true for calcitriol, Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts like a steroid hormone"
+      },
+      {
+        "id": "B",
+        "text": "It binds to a nuclear receptor protein that regulates gene expression"
+      },
+      {
+        "id": "C",
+        "text": "Its action is not related to synthesis of Ca++ binding protein"
+      },
+      {
+        "id": "D",
+        "text": "It helps absorption of calcium"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 198",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_199",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Plasma alkaline phosphatase is characteristically elevated in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cases of rickets"
+      },
+      {
+        "id": "B",
+        "text": "Cases of night blindness"
+      },
+      {
+        "id": "C",
+        "text": "Cases of hemorrhage"
+      },
+      {
+        "id": "D",
+        "text": "Cases of anemia"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 199",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_200",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Nyctalopia is due to the deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "D",
+        "text": "V itamin A"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 200",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_201",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "When kidney diseases are present, oral doses of vitamin D may not be effective in curing rickets, because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydroxylation reaction is taking place in kidney which activates vitamin"
+      },
+      {
+        "id": "B",
+        "text": "Dehydrogenation of vitamin D is taking place in kidney"
+      },
+      {
+        "id": "C",
+        "text": "Hydroxylation of vitamin D is taking place in kidney which destroys vitamin"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D is stored in kidney"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 201",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_202",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Deficiency of vitamin D leads to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Night blindness"
+      },
+      {
+        "id": "B",
+        "text": "Macrocytic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Rickets"
+      },
+      {
+        "id": "D",
+        "text": "Microcytic anemia"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 202",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_203",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Cholecalciferol is synthesized in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Skin"
+      },
+      {
+        "id": "C",
+        "text": "Kidney"
+      },
+      {
+        "id": "D",
+        "text": "Intestinal mucosa"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 203",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_204",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "The most important biological role for vitamin E is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "To produce clotting factors"
+      },
+      {
+        "id": "B",
+        "text": "Treatment for selenium poisoning"
+      },
+      {
+        "id": "C",
+        "text": "Anticoagulant"
+      },
+      {
+        "id": "D",
+        "text": "Antioxidant"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 204",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_205",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Deficiency of vitamin K can occur in the following conditions, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Following gastrectomy"
+      },
+      {
+        "id": "B",
+        "text": "Prolonged antibiotic therapy"
+      },
+      {
+        "id": "C",
+        "text": "Obstructive jaundice"
+      },
+      {
+        "id": "D",
+        "text": "Administration of dicoumarol"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 205",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_206",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Biochemical function of vitamin K is for the",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting praline to hydroxyproline"
+      },
+      {
+        "id": "B",
+        "text": "Conversion of prothrombin to thrombin"
+      },
+      {
+        "id": "C",
+        "text": "Gamma carboxylation of clotting factors"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of lipid peroxidationin biomembranes"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 206",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_207",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Vitamin K is inhibited by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lsoniazid (INH)"
+      },
+      {
+        "id": "B",
+        "text": "Methotrexate"
+      },
+      {
+        "id": "C",
+        "text": "Dicoumarol"
+      },
+      {
+        "id": "D",
+        "text": "Avidin"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 207",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_208",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "The physiologically active form of vitamin D occurs through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "hydroxylation in the liver followed by 25- hydroxylation in the kidney."
+      },
+      {
+        "id": "B",
+        "text": "25- hydroxylation in the liver followed by 1- hydroxylation in the kidney."
+      },
+      {
+        "id": "C",
+        "text": "1 and 25 hydroxylation in the liver."
+      },
+      {
+        "id": "D",
+        "text": "25- hydroxylation in the kidney followed by dehydrogenation in the kidney."
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 208",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_209",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following vitamins is involved in calcium homeostasis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin B6"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 209",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_210",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Deficiency of which of the following vitamins leads to hemolytic anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 210",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_211",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Deficiency of which one of these vitamins is a major cause of blindness worldwide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B6"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "E",
+        "text": "Vitamin K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 211",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
+  },
+  {
+    "id": "bio102_midbio_212",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins)",
+    "showInExamPractice": true,
+    "question": "Which of the following enzymes is involved in blood clotting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B6"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "E",
+        "text": "Vitamin K"
+      }
+    ],
+    "explanation": "No answer is marked on the source file.",
+    "sources": [
+      {
+        "file": "mid bio no answers.pdf",
+        "question": "question 212",
+        "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      }
+    ]
   }
 ];
 
