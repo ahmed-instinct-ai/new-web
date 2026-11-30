@@ -36176,5 +36176,2547 @@ window.practiceQuestions = [
         "driveId": "1AFzYcLrp1DzBYwqRIYBQiXOElZndxElM"
       }
     ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_001",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Rouleaux formation is defined as an aggregation of which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RBCs"
+      },
+      {
+        "id": "B",
+        "text": "Platelets"
+      },
+      {
+        "id": "C",
+        "text": "Lymphocytes"
+      },
+      {
+        "id": "D",
+        "text": "Neutrophils"
+      },
+      {
+        "id": "E",
+        "text": "Megakaryocytes"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: RBCs",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_002",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Rouleaux formation occurs as a result of which of the followings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Genetic defect in haemoglobin."
+      },
+      {
+        "id": "B",
+        "text": "Slow circulation."
+      },
+      {
+        "id": "C",
+        "text": "Increase neutrophils/lymphocytes."
+      },
+      {
+        "id": "D",
+        "text": "Hypoproteinemia."
+      },
+      {
+        "id": "E",
+        "text": "Reduction in the number of platelets."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Slow circulation.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_003",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "When the majority of RBCs measures less than 6um in diameter the condition is termed:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anisocytosis."
+      },
+      {
+        "id": "B",
+        "text": "Macrocytosis."
+      },
+      {
+        "id": "C",
+        "text": "Microcytosis."
+      },
+      {
+        "id": "D",
+        "text": "Poikilocytosis."
+      },
+      {
+        "id": "E",
+        "text": "Spherocytosis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Microcytosis.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_004",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Macrocytes define the RBC when its diameter is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "4um"
+      },
+      {
+        "id": "B",
+        "text": "6um"
+      },
+      {
+        "id": "C",
+        "text": "7um"
+      },
+      {
+        "id": "D",
+        "text": "8um"
+      },
+      {
+        "id": "E",
+        "text": "10um"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: 10um",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_005",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the terminology that describes the great variation in the diameter of RBCs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anisocytosis."
+      },
+      {
+        "id": "B",
+        "text": "Macrocytosis."
+      },
+      {
+        "id": "C",
+        "text": "Microcytosis."
+      },
+      {
+        "id": "D",
+        "text": "Poikilocytosis."
+      },
+      {
+        "id": "E",
+        "text": "Spherocytosis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Anisocytosis.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_006",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the terminology that describes the abnormal shape of RBCs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anisocytosis."
+      },
+      {
+        "id": "B",
+        "text": "Macrocytosis"
+      },
+      {
+        "id": "C",
+        "text": "Microcytosis"
+      },
+      {
+        "id": "D",
+        "text": "Spherocytosis"
+      },
+      {
+        "id": "E",
+        "text": "Hypochromasia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Spherocytosis",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "6",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_007",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following stains is suitable for staining of blood film?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Toluidine blue."
+      },
+      {
+        "id": "B",
+        "text": "PAS."
+      },
+      {
+        "id": "C",
+        "text": "Leishman."
+      },
+      {
+        "id": "D",
+        "text": "Van Gieson."
+      },
+      {
+        "id": "E",
+        "text": "Mallory."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Leishman.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "7",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_008",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the followings characterizes the structure of the RBCs EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are surrounded by lipoprotein cell membrane."
+      },
+      {
+        "id": "B",
+        "text": "Their inner surface of cell membrane is associated with cytoskeleton proteins."
+      },
+      {
+        "id": "C",
+        "text": "Their outer surface contains genetically determined antigens."
+      },
+      {
+        "id": "D",
+        "text": "They lack nucleus."
+      },
+      {
+        "id": "E",
+        "text": "They contain organelles."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: They contain organelles.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_009",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The genetically determined antigen related to the blood groups in the RBCs is associated with which of the following structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytoplasm."
+      },
+      {
+        "id": "B",
+        "text": "Nucleus."
+      },
+      {
+        "id": "C",
+        "text": "Glycocalyx."
+      },
+      {
+        "id": "D",
+        "text": "Transmembrane protein."
+      },
+      {
+        "id": "E",
+        "text": "Cytoskeleton proteins."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Glycocalyx.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_010",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Biconcave shape of the RBCs is maintained due to the presence of which of the followings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Absence of nucleus."
+      },
+      {
+        "id": "B",
+        "text": "Absence of the organelles."
+      },
+      {
+        "id": "C",
+        "text": "Presence of glycolytic enzymes."
+      },
+      {
+        "id": "D",
+        "text": "Molecular structure of the cell membrane."
+      },
+      {
+        "id": "E",
+        "text": "Presence of hexose monophosphatase shunt."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Molecular structure of the cell membrane.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_011",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following proteins is responsible for maintaining the characteristic shape of RBCs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spectrin"
+      },
+      {
+        "id": "B",
+        "text": "Myosin."
+      },
+      {
+        "id": "C",
+        "text": "Desmin"
+      },
+      {
+        "id": "D",
+        "text": "Keratin."
+      },
+      {
+        "id": "E",
+        "text": "Vimentin."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Spectrin",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "11",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_012",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A Young Egyptian female patient suffered from easy fatigability, pale appearance and slow growth. Lab examination reveals hypochromic microcytic anemia. She was diagnosed as having thalassemia. Which of the following structures of the RBCs is defective?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipoprotein membrane."
+      },
+      {
+        "id": "B",
+        "text": "Cytoskeleton proteins."
+      },
+      {
+        "id": "C",
+        "text": "Hemoglobin."
+      },
+      {
+        "id": "D",
+        "text": "Glycocalyx"
+      },
+      {
+        "id": "E",
+        "text": "Spectrin and ankyrin."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Hemoglobin.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "12",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_013",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "10-year-old boy suffered from easy fatigability, pale appearance, yellowish discoloration of the skin and enlarged spleen. He was diagnosed as having hereditary spherocytosis. Which of the following structures of the RBCs is the underlying cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholesterol component of cell membrane."
+      },
+      {
+        "id": "B",
+        "text": "Lipid bilayer of cell membrane."
+      },
+      {
+        "id": "C",
+        "text": "Hemoglobin."
+      },
+      {
+        "id": "D",
+        "text": "Glycocalyx"
+      },
+      {
+        "id": "E",
+        "text": "Spectrin and ankyrin."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Spectrin and ankyrin.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "13",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_014",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "High selectivity of the cell membrane of RBCs allow them to perform which of the following functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevents escape of Hb outside the cell."
+      },
+      {
+        "id": "B",
+        "text": "Changes the shape of the cell."
+      },
+      {
+        "id": "C",
+        "text": "Resists their damage."
+      },
+      {
+        "id": "D",
+        "text": "Provides flexibility to squeeze."
+      },
+      {
+        "id": "E",
+        "text": "Gives more space for Hb."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Prevents escape of Hb outside the cell.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "14",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_015",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "High plasticity and rounded edges of the cell membrane of RBCs allow them to perform which of the following functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevents escape of Hb outside the cell."
+      },
+      {
+        "id": "B",
+        "text": "Gaseous exchange."
+      },
+      {
+        "id": "C",
+        "text": "Increase surface area."
+      },
+      {
+        "id": "D",
+        "text": "Provides flexibility to squeeze."
+      },
+      {
+        "id": "E",
+        "text": "Gives more space for Hb."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Provides flexibility to squeeze.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_016",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Absence of the nucleus and organelles of RBCs allow them to perform which of the following functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevents escape of Hb outside the cell."
+      },
+      {
+        "id": "B",
+        "text": "Changes the shape of the cell."
+      },
+      {
+        "id": "C",
+        "text": "Resists their damage."
+      },
+      {
+        "id": "D",
+        "text": "Provides flexibility to squeeze."
+      },
+      {
+        "id": "E",
+        "text": "Gives more space for Hb."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Gives more space for Hb.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "16",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_017",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Biconcave shape of RBCs adapts which of the following functions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevents escape of Hb outside the cell."
+      },
+      {
+        "id": "B",
+        "text": "Changes the shape of the cell."
+      },
+      {
+        "id": "C",
+        "text": "Resists their damage."
+      },
+      {
+        "id": "D",
+        "text": "Provides flexibility to squeeze."
+      },
+      {
+        "id": "E",
+        "text": "Increases surface area for gas exchange."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Increases surface area for gas exchange.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "17",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_018",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Leukocytes differ from erythrocytes in all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are true cells having nuclei and organelles."
+      },
+      {
+        "id": "B",
+        "text": "They are larger."
+      },
+      {
+        "id": "C",
+        "text": "They are more numerous."
+      },
+      {
+        "id": "D",
+        "text": "They have shorter life span."
+      },
+      {
+        "id": "E",
+        "text": "They have a role in immunity."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: They are more numerous.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "18",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_019",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which leukocytic cells have multilobed deeply stained nucleus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neutrophils."
+      },
+      {
+        "id": "B",
+        "text": "Eosinophils."
+      },
+      {
+        "id": "C",
+        "text": "Basophils."
+      },
+      {
+        "id": "D",
+        "text": "Monocytes."
+      },
+      {
+        "id": "E",
+        "text": "Lymphocytes."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Neutrophils.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "19",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_020",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In blood film under normal condition band neutrophils constitute:",
+    "options": [
+      {
+        "id": "A",
+        "text": "20%"
+      },
+      {
+        "id": "B",
+        "text": "12%"
+      },
+      {
+        "id": "C",
+        "text": "10%"
+      },
+      {
+        "id": "D",
+        "text": "5%"
+      },
+      {
+        "id": "E",
+        "text": "2%"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: 2%",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "4",
+        "question": "20",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_021",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The nuclei of band neutrophils appear as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multilobed."
+      },
+      {
+        "id": "B",
+        "text": "Bilobed."
+      },
+      {
+        "id": "C",
+        "text": "Rounded indented."
+      },
+      {
+        "id": "D",
+        "text": "Horse-shoe."
+      },
+      {
+        "id": "E",
+        "text": "Flattened."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Horse-shoe.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "21",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_022",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the followings are true about Barr Body EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are present in some mature neutrophils."
+      },
+      {
+        "id": "B",
+        "text": "They are seen in human female."
+      },
+      {
+        "id": "C",
+        "text": "They appear as drum stick appendages."
+      },
+      {
+        "id": "D",
+        "text": "They are inactive X chromosome."
+      },
+      {
+        "id": "E",
+        "text": "They appear as fine cytoplasmic granules."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: They appear as fine cytoplasmic granules.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "22",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_023",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Leukocytes differ from erythrocytes in which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are smaller."
+      },
+      {
+        "id": "B",
+        "text": "They are true cells."
+      },
+      {
+        "id": "C",
+        "text": "They are more numerous."
+      },
+      {
+        "id": "D",
+        "text": "They have longer life span."
+      },
+      {
+        "id": "E",
+        "text": "They have highly plastic cell membrane."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: They are true cells.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "23",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_024",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Azurophilic granules are considered:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ribosomes."
+      },
+      {
+        "id": "B",
+        "text": "Peroxisomes."
+      },
+      {
+        "id": "C",
+        "text": "Endosomes."
+      },
+      {
+        "id": "D",
+        "text": "Lysosomes."
+      },
+      {
+        "id": "E",
+        "text": "Proteasomes."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Lysosomes.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "24",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_025",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Neutrophilic granules differ than azurophilic granules in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constitute 80% of the granules."
+      },
+      {
+        "id": "B",
+        "text": "They represent lysosomes."
+      },
+      {
+        "id": "C",
+        "text": "They contain proteolytic enzymes."
+      },
+      {
+        "id": "D",
+        "text": "They are considered tertiary granules."
+      },
+      {
+        "id": "E",
+        "text": "They are present in all granular leukocytes."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Constitute 80% of the granules.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "25",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_026",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which is TRUE about tertiary granules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constitute 80% of the granules."
+      },
+      {
+        "id": "B",
+        "text": "They represent lysosomes."
+      },
+      {
+        "id": "C",
+        "text": "They contain proteolytic enzymes."
+      },
+      {
+        "id": "D",
+        "text": "They are present in all granular leukocytes."
+      },
+      {
+        "id": "E",
+        "text": "They contain glycoproteins."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: They contain glycoproteins.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "5",
+        "question": "26",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_027",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "During acute pyogenic infection bacteria are phagocytosed within:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phagosomes."
+      },
+      {
+        "id": "B",
+        "text": "Peroxisomes."
+      },
+      {
+        "id": "C",
+        "text": "Early endosomes."
+      },
+      {
+        "id": "D",
+        "text": "Late endosomes."
+      },
+      {
+        "id": "E",
+        "text": "Proteasomes."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Phagosomes.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "27",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_028",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following blood elements are considered the first line of defense against invasion of bacteria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythrocytes."
+      },
+      {
+        "id": "B",
+        "text": "Platelets."
+      },
+      {
+        "id": "C",
+        "text": "Neutrophils."
+      },
+      {
+        "id": "D",
+        "text": "Eosinophils."
+      },
+      {
+        "id": "E",
+        "text": "Lymphocytes."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Neutrophils.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "28",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_029",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "During bacterial invasion, margination and diapedesis are characteristic of which of the following leukocytes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eosinophils."
+      },
+      {
+        "id": "B",
+        "text": "Neutrophils."
+      },
+      {
+        "id": "C",
+        "text": "Basophils."
+      },
+      {
+        "id": "D",
+        "text": "Lymphocytes."
+      },
+      {
+        "id": "E",
+        "text": "Monocytes."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Neutrophils.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "29",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_030",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Elongated membrane bounded granules with crystalline electron dense core is a characteristic of which of the following leukocytes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eosinophils."
+      },
+      {
+        "id": "B",
+        "text": "Neutrophils."
+      },
+      {
+        "id": "C",
+        "text": "Basophils."
+      },
+      {
+        "id": "D",
+        "text": "Lymphocytes."
+      },
+      {
+        "id": "E",
+        "text": "Monocytes."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Eosinophils.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "30",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_031",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the following are characteristic for the internum of the membrane bounded granules of eosinophils EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They electron dense."
+      },
+      {
+        "id": "B",
+        "text": "They are external in position."
+      },
+      {
+        "id": "C",
+        "text": "They contain major basic protein."
+      },
+      {
+        "id": "D",
+        "text": "They contain cationic protein."
+      },
+      {
+        "id": "E",
+        "text": "They contain neurotoxin."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: They are external in position.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "6",
+        "question": "31",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_032",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The externum of the membrane bounded granules differs than the internum in which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are less electron dense."
+      },
+      {
+        "id": "B",
+        "text": "They are present in the core."
+      },
+      {
+        "id": "C",
+        "text": "They contain major basic protein."
+      },
+      {
+        "id": "D",
+        "text": "They contain cationic protein."
+      },
+      {
+        "id": "E",
+        "text": "They contain neurotoxin."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: They are less electron dense.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "32",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_033",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "During hypersensitive reaction which of the following cells produces histaminases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mast."
+      },
+      {
+        "id": "B",
+        "text": "Plasma."
+      },
+      {
+        "id": "C",
+        "text": "Eosinophils."
+      },
+      {
+        "id": "D",
+        "text": "Basophils."
+      },
+      {
+        "id": "E",
+        "text": "Macrophages."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Eosinophils.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "33",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_034",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following cells are characteristically increased in parasitic infections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eosinophils."
+      },
+      {
+        "id": "B",
+        "text": "Neutrophils."
+      },
+      {
+        "id": "C",
+        "text": "Basophils."
+      },
+      {
+        "id": "D",
+        "text": "Lymphocytes."
+      },
+      {
+        "id": "E",
+        "text": "Monocytes."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Eosinophils.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "34",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_035",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following characterize the nuclei of eosinophils?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multi-lobed deeply stained."
+      },
+      {
+        "id": "B",
+        "text": "Bi-lobed faintly stained."
+      },
+      {
+        "id": "C",
+        "text": "S shaped faintly stained."
+      },
+      {
+        "id": "D",
+        "text": "Rounded indented deeply stained."
+      },
+      {
+        "id": "E",
+        "text": "Rounded indented lightly stained."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Bi-lobed faintly stained.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "35",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_036",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following leukocytes are metachromatically stained?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eosinophils."
+      },
+      {
+        "id": "B",
+        "text": "Neutrophils."
+      },
+      {
+        "id": "C",
+        "text": "Basophils."
+      },
+      {
+        "id": "D",
+        "text": "Lymphocytes."
+      },
+      {
+        "id": "E",
+        "text": "Monocytes."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Basophils.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "7",
+        "question": "36",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_037",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following characterizes the basophilic specific granules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are not surrounded by a membrane."
+      },
+      {
+        "id": "B",
+        "text": "They mask the nuclei."
+      },
+      {
+        "id": "C",
+        "text": "They are electron lucent."
+      },
+      {
+        "id": "D",
+        "text": "They have electron dense core."
+      },
+      {
+        "id": "E",
+        "text": "They contain hydrolytic enzymes."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: They mask the nuclei.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "37",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_038",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Basophils are similar to which of the following connective tissue cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mast."
+      },
+      {
+        "id": "B",
+        "text": "Plasma."
+      },
+      {
+        "id": "C",
+        "text": "Pericytes."
+      },
+      {
+        "id": "D",
+        "text": "Fibroblasts."
+      },
+      {
+        "id": "E",
+        "text": "Macrophages."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Mast.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "38",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_039",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Basophils are resembling mast-cells in which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They contain heparin and histamine."
+      },
+      {
+        "id": "B",
+        "text": "They contain few azurophilic granules."
+      },
+      {
+        "id": "C",
+        "text": "They have weak phagocytic activity."
+      },
+      {
+        "id": "D",
+        "text": "They are components of loose connective tissues."
+      },
+      {
+        "id": "E",
+        "text": "They contain hydrolytic enzymes."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: They contain heparin and histamine.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "39",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_040",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following leukocytes have receptors for Ig E?",
+    "options": [
+      {
+        "id": "A",
+        "text": "T lymphocytes."
+      },
+      {
+        "id": "B",
+        "text": "B lymphocytes."
+      },
+      {
+        "id": "C",
+        "text": "Neutrophils."
+      },
+      {
+        "id": "D",
+        "text": "Basophils."
+      },
+      {
+        "id": "E",
+        "text": "Monocytes."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Basophils.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "40",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_041",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Medium lymphocytes differ than small lymphocytes in which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They constitute 92% of circulating lymphocytes."
+      },
+      {
+        "id": "B",
+        "text": "Their size range from 6-8 um."
+      },
+      {
+        "id": "C",
+        "text": "They have rounded indented nuclei."
+      },
+      {
+        "id": "D",
+        "text": "They have abundant rER and well developed Golgi complex."
+      },
+      {
+        "id": "E",
+        "text": "They contain few mitochondria."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: They have abundant rER and well developed Golgi complex.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "41",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_042",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Killer cells are considered:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Small lymphocytes."
+      },
+      {
+        "id": "B",
+        "text": "Medium lymphocytes."
+      },
+      {
+        "id": "C",
+        "text": "Large lymphocytes."
+      },
+      {
+        "id": "D",
+        "text": "T lymphocytes."
+      },
+      {
+        "id": "E",
+        "text": "B lymphocytes."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Large lymphocytes.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "8",
+        "question": "42",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_043",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a characteristic for small lymphocytes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Presence of specific surface markers."
+      },
+      {
+        "id": "B",
+        "text": "Few free ribosomes."
+      },
+      {
+        "id": "C",
+        "text": "Many azurophilic granules."
+      },
+      {
+        "id": "D",
+        "text": "Absence of surface microvilli."
+      },
+      {
+        "id": "E",
+        "text": "Abundant rER and well developed Golgi complex."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Presence of specific surface markers.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "43",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_044",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "T lymphocytes differ from B lymphocytes in which of the followings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They constitute 15% of small lymphocytes."
+      },
+      {
+        "id": "B",
+        "text": "They develop in bone marrow."
+      },
+      {
+        "id": "C",
+        "text": "They live for about 3 months."
+      },
+      {
+        "id": "D",
+        "text": "They have surface markers for immunoglobulin receptors."
+      },
+      {
+        "id": "E",
+        "text": "They are located in thymus dependent zones."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: They are located in thymus dependent zones.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "44",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_045",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the followings are characteristic for antigen presenting cells EXCEPT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are derived from the thymus."
+      },
+      {
+        "id": "B",
+        "text": "They have the capacity to partially digest antigens."
+      },
+      {
+        "id": "C",
+        "text": "They break the Ag into small peptides."
+      },
+      {
+        "id": "D",
+        "text": "They are necessary for antigen processing."
+      },
+      {
+        "id": "E",
+        "text": "They are necessary for activation of T lymphocytes."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: They are derived from the thymus.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "45",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_046",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the followings is a function of T cytotoxic cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suppressing the activity of immuno-competent cells."
+      },
+      {
+        "id": "B",
+        "text": "Releasing cytokines."
+      },
+      {
+        "id": "C",
+        "text": "Facilitating secondary response to the same antigen."
+      },
+      {
+        "id": "D",
+        "text": "Destroying foreign cells by direct contact."
+      },
+      {
+        "id": "E",
+        "text": "Activating T and B lymphocytes."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Destroying foreign cells by direct contact.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "46",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_047",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the followings is a function of T helper cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suppressing the activity of immuno-competent cells."
+      },
+      {
+        "id": "B",
+        "text": "Releasing cytokines."
+      },
+      {
+        "id": "C",
+        "text": "Facilitating secondary response to the same antigen."
+      },
+      {
+        "id": "D",
+        "text": "Destroying foreign cells by direct contact."
+      },
+      {
+        "id": "E",
+        "text": "Digesting the antigen partially."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Releasing cytokines.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "9",
+        "question": "47",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_049",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the followings are characters of monocytes EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are the largest leukocytes."
+      },
+      {
+        "id": "B",
+        "text": "Their nuclei are large and kidney shaped."
+      },
+      {
+        "id": "C",
+        "text": "Their cytoplasm show frosted glass appearance."
+      },
+      {
+        "id": "D",
+        "text": "Their cell membranes show pseudopodia."
+      },
+      {
+        "id": "E",
+        "text": "They contain few lysosomes."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: They contain few lysosomes.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "49",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_050",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of following cells migrate from the peripheral blood, change and activated in the connective tissue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pericytes."
+      },
+      {
+        "id": "B",
+        "text": "Macrophages."
+      },
+      {
+        "id": "C",
+        "text": "Mast cells."
+      },
+      {
+        "id": "D",
+        "text": "Monocytes."
+      },
+      {
+        "id": "E",
+        "text": "Basophils."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Monocytes.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "50",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_051",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Abnormal increase in the leukocyte precursors in the bone marrow is described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thalassemia."
+      },
+      {
+        "id": "B",
+        "text": "Sickle cell anemia."
+      },
+      {
+        "id": "C",
+        "text": "Hemolytic anemia."
+      },
+      {
+        "id": "D",
+        "text": "Leukemia."
+      },
+      {
+        "id": "E",
+        "text": "Thrombocytopenic purpura."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Leukemia.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "10",
+        "question": "51",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_053",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the followings is a content of Hyalomere of blood platelets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actin and myosin filaments."
+      },
+      {
+        "id": "B",
+        "text": "Alpha granules."
+      },
+      {
+        "id": "C",
+        "text": "Dense bodies."
+      },
+      {
+        "id": "D",
+        "text": "Lambda granules."
+      },
+      {
+        "id": "E",
+        "text": "Mitochondria."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Actin and myosin filaments.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "11",
+        "question": "53",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_055",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following structures are involved in platelet adhesion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actin and myosin filaments."
+      },
+      {
+        "id": "B",
+        "text": "Dense bodies."
+      },
+      {
+        "id": "C",
+        "text": "Microtubules."
+      },
+      {
+        "id": "D",
+        "text": "Two tubular systems."
+      },
+      {
+        "id": "E",
+        "text": "Glycocalyx."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Glycocalyx.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "11",
+        "question": "55",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_056",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Blood platelets resemble erythrocytes in which of the followings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They contain mitochondria."
+      },
+      {
+        "id": "B",
+        "text": "Their outer surface is covered by glycocalyx."
+      },
+      {
+        "id": "C",
+        "text": "They have granular cytoplasm."
+      },
+      {
+        "id": "D",
+        "text": "They have two tubular systems."
+      },
+      {
+        "id": "E",
+        "text": "They contain lysosomes."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Their outer surface is covered by glycocalyx.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "11",
+        "question": "56",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_057",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Red bone marrow differs from yellow marrow in which of the followings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High content of fat cells."
+      },
+      {
+        "id": "B",
+        "text": "An inactive type."
+      },
+      {
+        "id": "C",
+        "text": "Present in diaphysis of long bone."
+      },
+      {
+        "id": "D",
+        "text": "Can change to yellow bone marrow."
+      },
+      {
+        "id": "E",
+        "text": "They are responsible for production of blood cells."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: They are responsible for production of blood cells.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "11",
+        "question": "57",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_058",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Yellow bone marrow differs from red marrow in which of the followings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High content of hemoglobin."
+      },
+      {
+        "id": "B",
+        "text": "Present in epiphysis of long bone."
+      },
+      {
+        "id": "C",
+        "text": "An inactive type."
+      },
+      {
+        "id": "D",
+        "text": "Site for destruction of old RBCs."
+      },
+      {
+        "id": "E",
+        "text": "Most of the fetal marrow."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: An inactive type.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "58",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_059",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Fixed elements of bone marrow include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoblasts."
+      },
+      {
+        "id": "B",
+        "text": "Developing blood cells."
+      },
+      {
+        "id": "C",
+        "text": "Fibroblasts."
+      },
+      {
+        "id": "D",
+        "text": "Fat cells."
+      },
+      {
+        "id": "E",
+        "text": "Macrophages."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Developing blood cells.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "59",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_060",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the followings is a characteristic of pluripotent stem cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are self-renewing."
+      },
+      {
+        "id": "B",
+        "text": "They are relatively abundant."
+      },
+      {
+        "id": "C",
+        "text": "They high mitotic activity."
+      },
+      {
+        "id": "D",
+        "text": "They are differentiated cells."
+      },
+      {
+        "id": "E",
+        "text": "They divide and give rise to totipotent series."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: They are self-renewing.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "60",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_061",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Reticulocytes differ from RBCs in which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are smaller."
+      },
+      {
+        "id": "B",
+        "text": "They are biconcave disc shaped."
+      },
+      {
+        "id": "C",
+        "text": "They constitute 15% of total erythrocytes."
+      },
+      {
+        "id": "D",
+        "text": "They retain some polyribosomes."
+      },
+      {
+        "id": "E",
+        "text": "They complete their maturation after one week."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: They retain some polyribosomes.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "61",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_062",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Endomitosis is defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytoplasmic fragmentation into small vesicles."
+      },
+      {
+        "id": "B",
+        "text": "Multiplication of DNA without nuclear division."
+      },
+      {
+        "id": "C",
+        "text": "Shrinkage of nuclear material."
+      },
+      {
+        "id": "D",
+        "text": "Nuclear disintegration."
+      },
+      {
+        "id": "E",
+        "text": "Nuclear disappearance."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Multiplication of DNA without nuclear division.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "62",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_063",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the followings is NOT a character of megakaryocytes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their nuclei are large and lobulated."
+      },
+      {
+        "id": "B",
+        "text": "They have acidophilic cytoplasm."
+      },
+      {
+        "id": "C",
+        "text": "They have well developed Golgi apparatus."
+      },
+      {
+        "id": "D",
+        "text": "Their cytoplasm is divided into small areas surrounded by a cell membrane."
+      },
+      {
+        "id": "E",
+        "text": "They extend their processes between endothelial cells."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: They have acidophilic cytoplasm.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "12",
+        "question": "63",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_064",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the followings describe the condition of placing RBCs in hypertonic solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Crenation."
+      },
+      {
+        "id": "B",
+        "text": "Spherocytosis."
+      },
+      {
+        "id": "C",
+        "text": "Poikilocytosis."
+      },
+      {
+        "id": "D",
+        "text": "Macrocytosis."
+      },
+      {
+        "id": "E",
+        "text": "Microcytosis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Crenation.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "13",
+        "question": "64",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
+  },
+  {
+    "id": "must201_him_201_HIS_T02B_066",
+    "moduleId": "him",
+    "lectureIds": [],
+    "topic": "Histology - Histology - Blood (Training 02)",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Presence of enzymes for glycolysis within the RBCs replaces which of the following structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nucleus."
+      },
+      {
+        "id": "B",
+        "text": "Mitochondria."
+      },
+      {
+        "id": "C",
+        "text": "Spectrin."
+      },
+      {
+        "id": "D",
+        "text": "Ankyrin."
+      },
+      {
+        "id": "E",
+        "text": "Hemoglobin."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Mitochondria.",
+    "sources": [
+      {
+        "file": "Training - 02 - Histology - Blood - Scanned MCQs.pdf",
+        "page": "13",
+        "question": "66",
+        "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ]
   }
 ];
