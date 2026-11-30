@@ -25061,12 +25061,18 @@ window.practiceQuestions = [
         "text": "Change of enzyme concentration"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Change of substrate concertation",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 1",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 1",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25095,12 +25101,18 @@ window.practiceQuestions = [
         "text": "Different temperatures"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Non-competitive inhibition",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 2",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 2",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25129,12 +25141,18 @@ window.practiceQuestions = [
         "text": "CK-MB"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Amylase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 3",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 3",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25163,12 +25181,18 @@ window.practiceQuestions = [
         "text": "None of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vmax is decreased",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 4",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 4",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25197,12 +25221,18 @@ window.practiceQuestions = [
         "text": "CK-MB"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Troponin I and T",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 5",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 5",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25231,12 +25261,18 @@ window.practiceQuestions = [
         "text": "glucokinase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): streptokinase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 6",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 6",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25265,12 +25301,18 @@ window.practiceQuestions = [
         "text": "Fe++"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Fe++",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 7",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 7",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25299,12 +25341,18 @@ window.practiceQuestions = [
         "text": "The can bind to the effectors which may be activators or inhibitors"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): The can bind to the effectors which may be activators or inhibitors",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 8",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 8",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25333,12 +25381,18 @@ window.practiceQuestions = [
         "text": "All the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Autoactivation",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 9",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 9",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25367,12 +25421,18 @@ window.practiceQuestions = [
         "text": "Vitamin K and dicumarol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Succinate and pyruvate",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 10",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 10",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25401,12 +25461,18 @@ window.practiceQuestions = [
         "text": "Isomerases"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Oxidoreductase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 11",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 11",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25435,12 +25501,18 @@ window.practiceQuestions = [
         "text": "Holoenzymes"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Isozymes",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 12",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 12",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25469,12 +25541,18 @@ window.practiceQuestions = [
         "text": "Stereochemical specificity"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Stereochemical specificity",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 13",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 13",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25503,12 +25581,18 @@ window.practiceQuestions = [
         "text": "All of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): All of the above",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 14",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 14",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25537,12 +25621,18 @@ window.practiceQuestions = [
         "text": "Lyases"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Hydrolases",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 15",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 15",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25571,12 +25661,18 @@ window.practiceQuestions = [
         "text": "Decreases Vmax without affecting Km"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Increase Km without affecting Vmax",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 16",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 16",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25605,12 +25701,18 @@ window.practiceQuestions = [
         "text": "Having the same quaternary structures like the enzymes"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Catalyzing different reactions",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 17",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 17",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25639,12 +25741,18 @@ window.practiceQuestions = [
         "text": "Having the same quaternary structures like the enzymes"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Chemically, immunologically and electrophoretically different forms of an enzymes",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 18",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 18",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25673,12 +25781,18 @@ window.practiceQuestions = [
         "text": "Occur as monomers"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Exist in 5 forms depending on M and H monomer content",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 19",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 19",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25707,12 +25821,18 @@ window.practiceQuestions = [
         "text": "They all have the same quaternary structures"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): They are chemically, immunologically and electrophoretically different forms of an enzyme",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 20",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 20",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25741,12 +25861,18 @@ window.practiceQuestions = [
         "text": "The shape of catalytic site"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): The shape of catalytic site",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 21",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 21",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25775,12 +25901,18 @@ window.practiceQuestions = [
         "text": "lipase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): lipase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 22",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 22",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25809,12 +25941,18 @@ window.practiceQuestions = [
         "text": "All of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): All of the above",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 23",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 23",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25843,12 +25981,18 @@ window.practiceQuestions = [
         "text": "The intercept on the I/V axis of a line waver Burk transform"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): The substrate concentration at ½ Vmax",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 24",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 24",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25877,12 +26021,18 @@ window.practiceQuestions = [
         "text": "All of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Xanthine oxidase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 25",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 25",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25911,12 +26061,18 @@ window.practiceQuestions = [
         "text": "CK MB"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): ALT(GPT)",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 26",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 26",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25945,12 +26101,18 @@ window.practiceQuestions = [
         "text": "competitive irreversible inhibitor"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Non competitive reversible inhibitor",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 27",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 27",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -25979,12 +26141,18 @@ window.practiceQuestions = [
         "text": "myocardial disease"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Acute pancreatitis",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 28",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 28",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26013,12 +26181,18 @@ window.practiceQuestions = [
         "text": "They are protein in nature"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): They help absorption",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 29",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 29",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26047,12 +26221,18 @@ window.practiceQuestions = [
         "text": "Pepsinogen"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Pepsinogen",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 30",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 30",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26081,12 +26261,18 @@ window.practiceQuestions = [
         "text": "All of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): All of the above",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 31",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 31",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26115,12 +26301,18 @@ window.practiceQuestions = [
         "text": "All of these"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): All of these",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 32",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 32",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26149,12 +26341,18 @@ window.practiceQuestions = [
         "text": "Enzyme solubility"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Enzyme solubility",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 33",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 33",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26183,12 +26381,18 @@ window.practiceQuestions = [
         "text": "Inhibitor decreases Vmax without affecting Km"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): The structure of inhibitor generally resembles that of the substrate",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 34",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 34",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26217,12 +26421,18 @@ window.practiceQuestions = [
         "text": "Lactate dehydrogenase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Lipoprotein lipase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 35",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 35",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26251,12 +26461,18 @@ window.practiceQuestions = [
         "text": "Stereochemical specificity"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Group specificity",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 36",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 36",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26285,12 +26501,18 @@ window.practiceQuestions = [
         "text": "zymogens"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): zymogens",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 37",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 37",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26319,12 +26541,18 @@ window.practiceQuestions = [
         "text": "Hormonal regulation"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Oxidizing agents",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 38",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 38",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26353,12 +26581,18 @@ window.practiceQuestions = [
         "text": "b& c"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Catalase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 39",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 39",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26387,12 +26621,18 @@ window.practiceQuestions = [
         "text": "Creatine kinase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Troponin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 40",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 40",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26421,12 +26661,18 @@ window.practiceQuestions = [
         "text": "Creatine kinase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Lactate dehydrogenase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 41",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 41",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26455,12 +26701,18 @@ window.practiceQuestions = [
         "text": "A& B"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): A& B",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 42",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 42",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26489,12 +26741,18 @@ window.practiceQuestions = [
         "text": "malonate and vitamin K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Dicumarol and vitamin K",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 43",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 43",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26523,12 +26781,18 @@ window.practiceQuestions = [
         "text": "Can only decrease enzyme activity"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Can increase or decrease enzyme activity",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 44",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 44",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26557,12 +26821,18 @@ window.practiceQuestions = [
         "text": "Increases the Km"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Can increase or decrease enzyme activity",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 45",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 45",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26591,12 +26861,18 @@ window.practiceQuestions = [
         "text": "Are found in serum of healthy people"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Very specific for cardiac injury",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 46",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 46",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26625,12 +26901,18 @@ window.practiceQuestions = [
         "text": "lipoprotein lipase is a non -functional plasma enzyme"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): They are increased in blood when there is tissue damage",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 47",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 47",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26659,12 +26941,18 @@ window.practiceQuestions = [
         "text": "The enzyme is saturated with substrate"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Denaturation of the enzyme",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 48",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 48",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26693,12 +26981,18 @@ window.practiceQuestions = [
         "text": "Alkaline phosphatase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Alkaline phosphatase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 49",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 49",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26727,12 +27021,18 @@ window.practiceQuestions = [
         "text": "Brain"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Liver",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 50",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 50",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26761,12 +27061,18 @@ window.practiceQuestions = [
         "text": "Competitive inhibition"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Non-competitive inhibition",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 51",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 51",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26795,12 +27101,18 @@ window.practiceQuestions = [
         "text": "it is activated by trypsin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): it is activated by trypsin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 52",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 52",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26829,12 +27141,18 @@ window.practiceQuestions = [
         "text": "All of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): All of the above",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 53",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 53",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26863,12 +27181,18 @@ window.practiceQuestions = [
         "text": "Lipoprotein lipase is one of them"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Are increased in blood when there is damage in their target organs",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 54",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 54",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26897,12 +27221,18 @@ window.practiceQuestions = [
         "text": "Metals."
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Proteins in nature.",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 55",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 55",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26931,12 +27261,18 @@ window.practiceQuestions = [
         "text": "Bond forming distance catalysis"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Covalent catalysis",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 56",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 56",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26965,12 +27301,18 @@ window.practiceQuestions = [
         "text": "They include digestive enzymes, phosphatases, and esterases"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): They include digestive enzymes, phosphatases, and esterases",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 57",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 57",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -26999,12 +27341,18 @@ window.practiceQuestions = [
         "text": "Amylase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Fumarase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 58",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 58",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27033,12 +27381,18 @@ window.practiceQuestions = [
         "text": "Hydroxy-proline residue"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Serine residue",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 59",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 59",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27067,12 +27421,18 @@ window.practiceQuestions = [
         "text": "Phosphorylation of a serine hydroxyl on the enzyme"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Phosphorylation of a serine hydroxyl on the enzyme",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 60",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 60",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27101,12 +27461,18 @@ window.practiceQuestions = [
         "text": "Its isozymes differ in chemical structure, immunological and electrophoretic pattern"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): It has 3 isozymes which can be distinguished from each other by electrophoresis",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 61",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 61",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27135,12 +27501,18 @@ window.practiceQuestions = [
         "text": "Acid phosphatase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Serum levels of amylase and lipase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 62",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 62",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27169,12 +27541,18 @@ window.practiceQuestions = [
         "text": "Product of the pathway"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Product of the pathway",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 63",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 63",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27203,12 +27581,18 @@ window.practiceQuestions = [
         "text": "Heavy metals"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Heavy metals",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 64",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 64",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27237,12 +27621,18 @@ window.practiceQuestions = [
         "text": "Hormonal regulation"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Oxidizing agents",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 65",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 65",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27271,12 +27661,18 @@ window.practiceQuestions = [
         "text": "L-amino acid oxidase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Catalase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 66",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 66",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27305,12 +27701,18 @@ window.practiceQuestions = [
         "text": "It’s an exopeptidase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): It’s an exopeptidase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 67",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 67",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27339,12 +27741,18 @@ window.practiceQuestions = [
         "text": "it is activated by trypsin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): it is activated by trypsin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 68",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 68",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27373,12 +27781,18 @@ window.practiceQuestions = [
         "text": "it is activated by trypsin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): it is activated by trypsin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 69",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 69",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27407,12 +27821,18 @@ window.practiceQuestions = [
         "text": "Competitive inhibitors"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Non-competitive inhibitors",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 70",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 70",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27441,12 +27861,18 @@ window.practiceQuestions = [
         "text": "Amylase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Alkaline phosphatase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 71",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 71",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27475,12 +27901,18 @@ window.practiceQuestions = [
         "text": "SGOT"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Alkaline phosphatase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 72",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 72",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27509,12 +27941,18 @@ window.practiceQuestions = [
         "text": "Amylase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Amylase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 73",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 73",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27543,12 +27981,18 @@ window.practiceQuestions = [
         "text": "MB fraction only"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): MB fraction only",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 74",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 74",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27577,12 +28021,18 @@ window.practiceQuestions = [
         "text": "All of the above."
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): All of the above.",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 75",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 75",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27611,12 +28061,18 @@ window.practiceQuestions = [
         "text": "Enzyme specificity."
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Enzyme specificity.",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 76",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 76",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27645,12 +28101,18 @@ window.practiceQuestions = [
         "text": "Lactate dehydrogenase LDH (MMMM)."
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Troponin T and I.",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 77",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 77",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27679,12 +28141,18 @@ window.practiceQuestions = [
         "text": "Not affected by increasing the concentration of the substrate."
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): The inhibitor binds the enzyme at its active site.",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 78",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 78",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27713,12 +28181,18 @@ window.practiceQuestions = [
         "text": "All of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): All of the above",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 79",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 79",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27747,12 +28221,18 @@ window.practiceQuestions = [
         "text": "isomerases"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): isomerases",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 80",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 80",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27781,12 +28261,18 @@ window.practiceQuestions = [
         "text": "Changing the specificity of the enzyme for its substrate"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Binding to a site on the enzyme molecule far from the catalytic site",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 81",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 81",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27815,12 +28301,18 @@ window.practiceQuestions = [
         "text": "The inhibitor binds to a site on the enzyme other than the catalytic site"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): The inhibitor binds to a site on the enzyme other than the catalytic site",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 82",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 82",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27849,12 +28341,18 @@ window.practiceQuestions = [
         "text": "none of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): OH group of serine residue",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 83",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 83",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27883,12 +28381,18 @@ window.practiceQuestions = [
         "text": "none of them"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): allosteric site",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 84",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 84",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27917,12 +28421,18 @@ window.practiceQuestions = [
         "text": "none of them"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): pepsinogen & trypsinogen",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 85",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 85",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27951,12 +28461,18 @@ window.practiceQuestions = [
         "text": "Isomerases"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Oxidoreductases",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 86",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 86",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -27985,12 +28501,18 @@ window.practiceQuestions = [
         "text": "Non of above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vmax is not changed",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 87",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 87",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28019,12 +28541,18 @@ window.practiceQuestions = [
         "text": "Calcitriol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): B6",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 88",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 88",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28053,12 +28581,18 @@ window.practiceQuestions = [
         "text": "Hypervitaminosis A"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin A deficiency",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 89",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 89",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28087,12 +28621,18 @@ window.practiceQuestions = [
         "text": "None of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin D deficiency",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 90",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 90",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28121,12 +28661,18 @@ window.practiceQuestions = [
         "text": "Increased blood phosphate level"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): De- mineralization of bone",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 91",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 91",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28155,12 +28701,18 @@ window.practiceQuestions = [
         "text": "Removal of egg from diet"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Milk and sunlight exposure",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 92",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 92",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28189,12 +28741,18 @@ window.practiceQuestions = [
         "text": "Hydroxylation of proline"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Formation of gamma carboxy glutamate",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 93",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 93",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28223,12 +28781,18 @@ window.practiceQuestions = [
         "text": "Vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin A",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 94",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 94",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28257,12 +28821,18 @@ window.practiceQuestions = [
         "text": "Vitamin K injections"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin A supplement",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 95",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 95",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28291,12 +28861,18 @@ window.practiceQuestions = [
         "text": "Vitamin K& B6"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin D& E",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 96",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 96",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28325,12 +28901,18 @@ window.practiceQuestions = [
         "text": "Vitamin K injections"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin K injections",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 97",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 97",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28359,12 +28941,18 @@ window.practiceQuestions = [
         "text": "Deficiency of vitamin E due to maternal malabsorption during pregnancy"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Deficiency of vitamin K because infant intestines are sterile",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 98",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 98",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28393,12 +28981,18 @@ window.practiceQuestions = [
         "text": "Stope dicumarol and give him vitamin K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Stope dicumarol and give him vitamin K",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 99",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 99",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28427,12 +29021,18 @@ window.practiceQuestions = [
         "text": "Non competitive inhibition of vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Dicumarol competitively inhibits vitamin K",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 100",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 100",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28465,12 +29065,18 @@ window.practiceQuestions = [
         "text": "Both a & c"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Rickets",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 101",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 101",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28499,12 +29105,18 @@ window.practiceQuestions = [
         "text": "Its deficiency results in hypercalcemia"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Its deficiency results in hypercalcemia",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 102",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 102",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28533,12 +29145,18 @@ window.practiceQuestions = [
         "text": "Biotin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Calcitriol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 103",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 103",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28567,12 +29185,18 @@ window.practiceQuestions = [
         "text": "Pancreas"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Kidneys",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 104",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 104",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28601,12 +29225,18 @@ window.practiceQuestions = [
         "text": "Pancreas"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Kidneys",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 105",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 105",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28635,12 +29265,18 @@ window.practiceQuestions = [
         "text": "Pancreas"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Liver",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 106",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 106",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28669,12 +29305,18 @@ window.practiceQuestions = [
         "text": "Carbon no.24 & 25"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Carbon no.1",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 107",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 107",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28703,12 +29345,18 @@ window.practiceQuestions = [
         "text": "Insulin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Parathyroid hormone",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 108",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 108",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28737,12 +29385,18 @@ window.practiceQuestions = [
         "text": "One carbon transfer by tetra hydrofolate"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Carboxylase for the formation of ɣ-carboxy glutamate",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 109",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 109",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28771,12 +29425,18 @@ window.practiceQuestions = [
         "text": "Starch"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Cholesterol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 110",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 110",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28805,12 +29465,18 @@ window.practiceQuestions = [
         "text": "25-Hydroxycholecalciferol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived: lecture 'ENZ+VIT+NPN+XB' (BIO102 Biochemistry): vitamin D3 is formed in the skin from 7-dehydrocholesterol on exposure to sunlight. The source answer file underlines Cholecalciferol, which conflicts with the lecture.",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 111",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 111",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28839,12 +29505,18 @@ window.practiceQuestions = [
         "text": "Niacin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Menaquinone",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 112",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 112",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28873,12 +29545,18 @@ window.practiceQuestions = [
         "text": "Vitamin E"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Biotin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 113",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 113",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28907,12 +29585,18 @@ window.practiceQuestions = [
         "text": "Transferase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): β-Carotene dioxygenase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 114",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 114",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28941,12 +29625,18 @@ window.practiceQuestions = [
         "text": "NADH + H+"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): NADH + H+",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 115",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 115",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -28975,12 +29665,18 @@ window.practiceQuestions = [
         "text": "FAD"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): NADH + H+",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 116",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 116",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29009,12 +29705,18 @@ window.practiceQuestions = [
         "text": "Albumin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Apo retinol binding protein",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 117",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 117",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29043,12 +29745,18 @@ window.practiceQuestions = [
         "text": "Thickening of long bones"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Night blindness",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 118",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 118",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29077,12 +29785,18 @@ window.practiceQuestions = [
         "text": "Pernicious anemia"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Xeropthalmia",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 119",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 119",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29111,12 +29825,18 @@ window.practiceQuestions = [
         "text": "To maintain the integrity of epithelial tissue"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): To maintain the integrity of epithelial tissue",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 120",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 120",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29145,12 +29865,18 @@ window.practiceQuestions = [
         "text": "Glycoproteins"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Rhodopsin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 121",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 121",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29179,12 +29905,18 @@ window.practiceQuestions = [
         "text": "Retinoic acid"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): All trans-retinal",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 122",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 122",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29213,12 +29945,18 @@ window.practiceQuestions = [
         "text": "Vitamin K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin E",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 123",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 123",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29247,12 +29985,18 @@ window.practiceQuestions = [
         "text": "7-Dehydrocholesterol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): 1,25-Dihydroxycholecalciferol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 124",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 124",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29281,12 +30025,18 @@ window.practiceQuestions = [
         "text": "Butter"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Egg yolk",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 125",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 125",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29315,12 +30065,18 @@ window.practiceQuestions = [
         "text": "Muscle"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Both liver and kidney",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 126",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 126",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29349,12 +30105,18 @@ window.practiceQuestions = [
         "text": "Being a new born infant"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Total lack of red meat in the diet",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 127",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 127",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29383,12 +30145,18 @@ window.practiceQuestions = [
         "text": "K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): K",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 128",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 128",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29417,12 +30185,18 @@ window.practiceQuestions = [
         "text": "Oxidase"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Carboxylase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 129",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 129",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29451,12 +30225,18 @@ window.practiceQuestions = [
         "text": "Tocopherol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Menadione",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 130",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 130",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29485,12 +30265,18 @@ window.practiceQuestions = [
         "text": "All of these"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): β-Carotene",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 131",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 131",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29519,12 +30305,18 @@ window.practiceQuestions = [
         "text": "11-cis-retinal is converted into all-trans-retinal"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): 11-cis-retinal is converted into all-trans-retinal",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 132",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 132",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29553,12 +30345,18 @@ window.practiceQuestions = [
         "text": "All of these"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): β-Carotene",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 133",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 133",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29587,12 +30385,18 @@ window.practiceQuestions = [
         "text": "None of these"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Hypervitaminosis D",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 134",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 134",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29621,12 +30425,18 @@ window.practiceQuestions = [
         "text": "Malanin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Rhodopsin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 135",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 135",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29655,12 +30465,18 @@ window.practiceQuestions = [
         "text": "Vitamin A"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin A",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 136",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 136",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29693,12 +30509,18 @@ window.practiceQuestions = [
         "text": "Calbindin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Calcitriol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 137",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 137",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29727,12 +30549,18 @@ window.practiceQuestions = [
         "text": "β-Carotenes"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): α-tocopherol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 138",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 138",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29765,12 +30593,18 @@ window.practiceQuestions = [
         "text": "Anti -pernicious anemia"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Antioxidant",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 139",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 139",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29799,12 +30633,18 @@ window.practiceQuestions = [
         "text": "Increased susceptibility to infections"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Prolonged dark adaptation time",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 140",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 140",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29833,12 +30673,18 @@ window.practiceQuestions = [
         "text": "All trans-retinal"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): 11-cis-retinal",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 141",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 141",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29871,12 +30717,18 @@ window.practiceQuestions = [
         "text": "Biotin deficiency"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin K deficiency",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 142",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 142",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29905,12 +30757,18 @@ window.practiceQuestions = [
         "text": "All of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vit A",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 143",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 143",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29939,12 +30797,18 @@ window.practiceQuestions = [
         "text": "Both (A) and (B)"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Both (A) and (B)",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 144",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 144",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -29977,12 +30841,18 @@ window.practiceQuestions = [
         "text": "loss of sensitivity to green light"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Osteomalacia",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 145",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 145",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30011,12 +30881,18 @@ window.practiceQuestions = [
         "text": "Vitamin B12 deficiency"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin D deficiency",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 146",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 146",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30045,12 +30921,18 @@ window.practiceQuestions = [
         "text": "Cholesterol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Cholesterol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 147",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 147",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30079,12 +30961,18 @@ window.practiceQuestions = [
         "text": "Cholesterol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Cholesterol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 148",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 148",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30113,12 +31001,18 @@ window.practiceQuestions = [
         "text": "Menadione"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Menaquinone",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 149",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 149",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30147,12 +31041,18 @@ window.practiceQuestions = [
         "text": "Menadione"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Menaquinone",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 150",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 150",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30181,12 +31081,18 @@ window.practiceQuestions = [
         "text": "1,25-di OH cholecalciferol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): 1,25-di OH cholecalciferol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 151",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 151",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30215,12 +31121,18 @@ window.practiceQuestions = [
         "text": "None of these"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin D",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 152",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 152",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30249,12 +31161,18 @@ window.practiceQuestions = [
         "text": "III, VI, VII"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): II, VII, IX, X",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 153",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 153",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30283,12 +31201,18 @@ window.practiceQuestions = [
         "text": "One carbon transfer by tetra hydrofolate"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Carboxylase for the formation of γ-carboxy glutamate",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 154",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 154",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30317,12 +31241,18 @@ window.practiceQuestions = [
         "text": "None of them"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Retinol binding protein",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 155",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 155",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30351,12 +31281,18 @@ window.practiceQuestions = [
         "text": "Niacine"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vit E",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 156",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 156",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30385,12 +31321,18 @@ window.practiceQuestions = [
         "text": "Anemia"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Both A & B",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 157",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 157",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30419,12 +31361,18 @@ window.practiceQuestions = [
         "text": "Both a & b"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin K deficiency",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 158",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 158",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30453,12 +31401,18 @@ window.practiceQuestions = [
         "text": "Menaquinone"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): calcitriol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 159",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 159",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30487,12 +31441,18 @@ window.practiceQuestions = [
         "text": "skin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): liver",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 160",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 160",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30521,12 +31481,18 @@ window.practiceQuestions = [
         "text": "tocopherol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Menadione",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 161",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 161",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30555,12 +31521,18 @@ window.practiceQuestions = [
         "text": "it is a hyperactive"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): it is completely inactive",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 162",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 162",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30589,12 +31561,18 @@ window.practiceQuestions = [
         "text": "Vit. K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vit. D",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 163",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 163",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30623,12 +31601,18 @@ window.practiceQuestions = [
         "text": "Vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin E",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 164",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 164",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30657,12 +31641,18 @@ window.practiceQuestions = [
         "text": "All trans retinol & opsin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): 11 cis retinal & opsin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 165",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 165",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30691,12 +31681,18 @@ window.practiceQuestions = [
         "text": "Electron transport"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): The biosynthesis of prothrombin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 166",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 166",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30725,12 +31721,18 @@ window.practiceQuestions = [
         "text": "Vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin C",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 167",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 167",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30759,12 +31761,18 @@ window.practiceQuestions = [
         "text": "Spleen"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Intestine",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 168",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 168",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30793,12 +31801,18 @@ window.practiceQuestions = [
         "text": "Vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin A",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 169",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 169",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30827,12 +31841,18 @@ window.practiceQuestions = [
         "text": "Vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin D",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 170",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 170",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30861,12 +31881,18 @@ window.practiceQuestions = [
         "text": "It is also known as opsin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): It is a component of rhodopsin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 171",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 171",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30895,12 +31921,18 @@ window.practiceQuestions = [
         "text": "Vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin A",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 172",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 172",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30929,12 +31961,18 @@ window.practiceQuestions = [
         "text": "Inhibit blood clotting by inactivating clotting factors"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): It enhances Ca ion binding of clotting factors",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 173",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 173",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30963,12 +32001,18 @@ window.practiceQuestions = [
         "text": "It is a form of calciferol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): It promotes maintenance of epithelial tissue",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 174",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 174",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -30997,12 +32041,18 @@ window.practiceQuestions = [
         "text": "It is quinone derivative"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): It suppresses the formation of hydroperoxidase & free radical",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 175",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 175",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31031,12 +32081,18 @@ window.practiceQuestions = [
         "text": "Vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin D",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 176",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 176",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31065,12 +32121,18 @@ window.practiceQuestions = [
         "text": "Vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin K",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 177",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 177",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31099,12 +32161,18 @@ window.practiceQuestions = [
         "text": "Vitamin C"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin K",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 178",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 178",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31133,12 +32201,18 @@ window.practiceQuestions = [
         "text": "A coenzyme"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): An antioxidant",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 179",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 179",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31167,12 +32241,18 @@ window.practiceQuestions = [
         "text": "Vision"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Absorption of Ca",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 180",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 180",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31201,12 +32281,18 @@ window.practiceQuestions = [
         "text": "Hemorrhage"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Insufficient exposure to sun light",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 181",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 181",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31235,12 +32321,18 @@ window.practiceQuestions = [
         "text": "Vitamin D deficiency"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin B6 deficiency",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 182",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 182",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31269,12 +32361,18 @@ window.practiceQuestions = [
         "text": "Retinal to retinol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): 11-cis-retinal to all-trans retinal",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 183",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 183",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31303,12 +32401,18 @@ window.practiceQuestions = [
         "text": "None of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin A,D,E and K",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 184",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 184",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31337,12 +32441,18 @@ window.practiceQuestions = [
         "text": "cryptoxanthines"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): β-carotene",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 185",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 185",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31371,12 +32481,18 @@ window.practiceQuestions = [
         "text": "None of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Reductase",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 186",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 186",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31405,12 +32521,18 @@ window.practiceQuestions = [
         "text": "Vitamin D"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin A",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 187",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 187",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31439,12 +32561,18 @@ window.practiceQuestions = [
         "text": "None of the above"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Retinoic acid",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 188",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 188",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31473,12 +32601,18 @@ window.practiceQuestions = [
         "text": "Vitamin D & Vitamin K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): β-carotenes & Vitamin E",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 189",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 189",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31507,12 +32641,18 @@ window.practiceQuestions = [
         "text": "α-tocopherol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Cholecalciferol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 190",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 190",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31541,12 +32681,18 @@ window.practiceQuestions = [
         "text": "Osteoporosis"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Osteomalacia",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 191",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 191",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31575,12 +32721,18 @@ window.practiceQuestions = [
         "text": "24,25-dihydroxy-cholecalciferol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): 1,25-dihydroxy-cholecalciferol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 192",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 192",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31609,12 +32761,18 @@ window.practiceQuestions = [
         "text": "Decrease Fe++ level in blood"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Decrease Ca++ level in blood",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 193",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 193",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31643,12 +32801,18 @@ window.practiceQuestions = [
         "text": "Vitamin k is essential for γ-carboxylation of glutamate"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin k is essential for γ-carboxylation of glutamate",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 194",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 194",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31677,12 +32841,18 @@ window.practiceQuestions = [
         "text": "Their need is much smaller than CHO, liquid & proteins"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): They yield energy",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 195",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 195",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31711,12 +32881,18 @@ window.practiceQuestions = [
         "text": "Vitamin K prevents thrombosis"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin K is required for liver synthesis of prothrombin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 196",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 196",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31730,7 +32906,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "DDicumarol therapy to prevent thrombosis in patients prone to clot formation"
+        "text": "Dicumarol therapy to prevent thrombosis in patients prone to clot formation"
       },
       {
         "id": "B",
@@ -31745,12 +32921,18 @@ window.practiceQuestions = [
         "text": "Lack of citrus fruits in the diet"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): DDicumarol therapy to prevent thrombosis in patients prone to clot formation",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 197",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 197",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31779,12 +32961,18 @@ window.practiceQuestions = [
         "text": "It helps absorption of calcium"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Its action is not related to synthesis of Ca++ binding protein",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 198",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 198",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31813,12 +33001,18 @@ window.practiceQuestions = [
         "text": "Cases of anemia"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Cases of rickets",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 199",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 199",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31847,12 +33041,18 @@ window.practiceQuestions = [
         "text": "V itamin A"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): V itamin A",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 200",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 200",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31881,12 +33081,18 @@ window.practiceQuestions = [
         "text": "Vitamin D is stored in kidney"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Hydroxylation reaction is taking place in kidney which activates vitamin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 201",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 201",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31915,12 +33121,18 @@ window.practiceQuestions = [
         "text": "Microcytic anemia"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Rickets",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 202",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 202",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31949,12 +33161,18 @@ window.practiceQuestions = [
         "text": "Intestinal mucosa"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Skin",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 203",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 203",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -31983,12 +33201,18 @@ window.practiceQuestions = [
         "text": "Antioxidant"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Antioxidant",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 204",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 204",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -32017,12 +33241,18 @@ window.practiceQuestions = [
         "text": "Administration of dicoumarol"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Following gastrectomy",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 205",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 205",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -32051,12 +33281,18 @@ window.practiceQuestions = [
         "text": "Inhibition of lipid peroxidationin biomembranes"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Gamma carboxylation of clotting factors",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 206",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 206",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -32085,12 +33321,18 @@ window.practiceQuestions = [
         "text": "Avidin"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Dicoumarol",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 207",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 207",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -32119,12 +33361,18 @@ window.practiceQuestions = [
         "text": "25- hydroxylation in the kidney followed by dehydrogenation in the kidney."
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): 25- hydroxylation in the liver followed by 1- hydroxylation in the kidney.",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 208",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 208",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -32153,12 +33401,18 @@ window.practiceQuestions = [
         "text": "Vitamin K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin D",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 209",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 209",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -32187,12 +33441,18 @@ window.practiceQuestions = [
         "text": "Vitamin K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin E",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 210",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 210",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -32225,12 +33485,18 @@ window.practiceQuestions = [
         "text": "Vitamin K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin A",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 211",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 211",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
@@ -32263,12 +33529,18 @@ window.practiceQuestions = [
         "text": "Vitamin K"
       }
     ],
-    "explanation": "No answer is marked on the source file.",
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer (underlined option in Multiple choice 102 enzymes & fat sol. vit answer.pdf): Vitamin K",
     "sources": [
       {
         "file": "mid bio no answers.pdf",
         "question": "question 212",
         "driveId": "1u-cc6EYcZ1oIXQNviG8rVAPOwHaAwbj-"
+      },
+      {
+        "file": "Multiple choice 102 enzymes & fat sol. vit answer.pdf",
+        "question": "question 212",
+        "driveId": "1LQfeqUr_P_mEPmBsv3q7J1SHAGhmT1qs"
       }
     ]
   },
