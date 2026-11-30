@@ -15924,6 +15924,8172 @@ window.practiceQuestions = [
     ]
   },
   {
+    "id": "must201_met_met201_bioc02_001",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The tissues with the highest total glycogen content are",
+    "options": [
+      {
+        "id": "A",
+        "text": "Muscle and kidneys"
+      },
+      {
+        "id": "B",
+        "text": "Kidneys and liver"
+      },
+      {
+        "id": "C",
+        "text": "Liver and muscle"
+      },
+      {
+        "id": "D",
+        "text": "Brain and Liver"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Liver and muscle",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_002",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "____ is the key enzyme of glycogenesis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycogen lyase"
+      },
+      {
+        "id": "B",
+        "text": "Glycogen synthase"
+      },
+      {
+        "id": "C",
+        "text": "Glycogen phosphorylase"
+      },
+      {
+        "id": "D",
+        "text": "Glucose-6-phosphate dehydrogenase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Glycogen synthase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_003",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Gluconeogenesis occurs in the liver and ____",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidney"
+      },
+      {
+        "id": "B",
+        "text": "Muscle"
+      },
+      {
+        "id": "C",
+        "text": "Heart"
+      },
+      {
+        "id": "D",
+        "text": "Fat"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Kidney",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_004",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Blood glucose level is decreased by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insulin"
+      },
+      {
+        "id": "B",
+        "text": "Glucagone"
+      },
+      {
+        "id": "C",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Glucocorticoid hormones"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Insulin",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_005",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is not a source of oxaloacetate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Citric acid"
+      },
+      {
+        "id": "B",
+        "text": "Aspartic acid"
+      },
+      {
+        "id": "C",
+        "text": "Pyruvic acid"
+      },
+      {
+        "id": "D",
+        "text": "Acetyl CoA"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Acetyl CoA",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "2",
+        "question": "5",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_006",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Oxidation of one mole of pyruvate in kreb's cycle gives:",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 ATP"
+      },
+      {
+        "id": "B",
+        "text": "12 ATP"
+      },
+      {
+        "id": "C",
+        "text": "8 ATP"
+      },
+      {
+        "id": "D",
+        "text": "2 ATP"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: 15 ATP",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "2",
+        "question": "6",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_007",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following agent interferes with oxidative phosphorylation:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyanide inhibits NADH-dehydrogenase"
+      },
+      {
+        "id": "B",
+        "text": "Carbon monoxide inhibits Coenzyme Q"
+      },
+      {
+        "id": "C",
+        "text": "Rotenone enhances electron transfer"
+      },
+      {
+        "id": "D",
+        "text": "Oligomycin stimulate electron transfer"
+      },
+      {
+        "id": "E",
+        "text": "Dintrophenol uncouples phosphorylation from electron transfer"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Dintrophenol uncouples phosphorylation from electron transfer",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "2",
+        "question": "7",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_008",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Physiological glycosuria is met with in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Renal glycosuria"
+      },
+      {
+        "id": "B",
+        "text": "Alimentary glycosuria"
+      },
+      {
+        "id": "C",
+        "text": "Diabetes Mellitus"
+      },
+      {
+        "id": "D",
+        "text": "Pregnancy"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Pregnancy",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_009",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is not true about anti-insulin hormones.",
+    "options": [
+      {
+        "id": "A",
+        "text": "They lower blood glucose after carbohydrate feeding"
+      },
+      {
+        "id": "B",
+        "text": "Growth hormone acts by inhibiting glucokinase enzyme"
+      },
+      {
+        "id": "C",
+        "text": "Cortisone converts amino acids to glucose"
+      },
+      {
+        "id": "D",
+        "text": "Epinephrine stimulates glycogenolysis in liver and muscle"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: They lower blood glucose after carbohydrate feeding",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_011",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Muscle glycogen cannot be used as a direct source of blood glucose because muscles:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can not convert glucose-6-phosphate to glucose-1-phosphate"
+      },
+      {
+        "id": "B",
+        "text": "Lack glucose-6-phosphatase"
+      },
+      {
+        "id": "C",
+        "text": "Lack glucose 6-phosphate"
+      },
+      {
+        "id": "D",
+        "text": "Use all of its glucose-1-Phosphate in glycolysis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Lack glucose-6-phosphatase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "3",
+        "question": "11",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_012",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Phlorizin cause glucosuria through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Destruction of beta-cells of pancreas"
+      },
+      {
+        "id": "B",
+        "text": "Increasing renal threshold of glucose"
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of insulin release"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of renal tubular reabsorption of glucose"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Inhibition of renal tubular reabsorption of glucose",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "3",
+        "question": "12",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_013",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following reactions is unique to gluconeogenesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose-6-P to Fructose-6-P"
+      },
+      {
+        "id": "B",
+        "text": "Lactate to Pyruvate"
+      },
+      {
+        "id": "C",
+        "text": "Oxaloacetate to phosphoenol pyruvate"
+      },
+      {
+        "id": "D",
+        "text": "Phosphoenol pyruvate to pyruvate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Oxaloacetate to phosphoenol pyruvate",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "3",
+        "question": "13",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_014",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Flavins of respiratory chain are present in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Complexes I, II"
+      },
+      {
+        "id": "B",
+        "text": "Complexes I, III"
+      },
+      {
+        "id": "C",
+        "text": "Complexes II, III"
+      },
+      {
+        "id": "D",
+        "text": "Complexes III, IV"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Complexes I, II",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "3",
+        "question": "14",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_015",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following molecules is essential for converting Glucose to Glycogen in Liver?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lactic acid"
+      },
+      {
+        "id": "B",
+        "text": "GTP"
+      },
+      {
+        "id": "C",
+        "text": "CTP"
+      },
+      {
+        "id": "D",
+        "text": "UTP"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: UTP",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_016",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following inhibits glyceraldehyde-3-p dehydrogenase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arsenite"
+      },
+      {
+        "id": "B",
+        "text": "Fluoride"
+      },
+      {
+        "id": "C",
+        "text": "Fluroacetate"
+      },
+      {
+        "id": "D",
+        "text": "Iodoacetate"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Iodoacetate",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_017",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Glucose enters the erythrocyte via a transport type characterized by being:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple diffusion"
+      },
+      {
+        "id": "B",
+        "text": "Stimulated by insulin"
+      },
+      {
+        "id": "C",
+        "text": "Facilitated by GLUT 1"
+      },
+      {
+        "id": "D",
+        "text": "Dependent on the supply of ATP"
+      },
+      {
+        "id": "E",
+        "text": "Facilitated by a sodium ion co-transporter"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Facilitated by GLUT 1",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "4",
+        "question": "17",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_018",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In anaerobic conditions, NADH produced in glycolysis is re-oxidized through the following reaction:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fructose1,6-bisphosphate to glyceraldehyde-3P + dihydroxyacetone-P"
+      },
+      {
+        "id": "B",
+        "text": "Glyceraldehyde-3P to 1,3-BPG"
+      },
+      {
+        "id": "C",
+        "text": "Pyruvate to lactate"
+      },
+      {
+        "id": "D",
+        "text": "Dihydroxyacetone-P to glyceraldehyde-3P"
+      },
+      {
+        "id": "E",
+        "text": "Malate to oxaloacetate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pyruvate to lactate",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "4",
+        "question": "18",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_019",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following statements best describes galactosemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cataract results from accumulation of sorbitol in the lens of the eye"
+      },
+      {
+        "id": "B",
+        "text": "Children suffering from galactosemias do not develop mental retardation"
+      },
+      {
+        "id": "C",
+        "text": "Defect in uridyl transferase enzyme is a severe form of the disease due to liver failure"
+      },
+      {
+        "id": "D",
+        "text": "These are groups of genetic disorders with abnormal accumulation of liver glycogen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Defect in uridyl transferase enzyme is a severe form of the disease due to liver failure",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "4",
+        "question": "19",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_021",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which statement is true regarding 2,4 dinitrophenol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Causes an increase in oxidation process"
+      },
+      {
+        "id": "B",
+        "text": "Causes an increase in phosphorylation"
+      },
+      {
+        "id": "C",
+        "text": "Transports protons through the inner mitochondrial membrane"
+      },
+      {
+        "id": "D",
+        "text": "Is not an uncoupler"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Transports protons through the inner mitochondrial membrane",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "4",
+        "question": "21",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_022",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Sources of Acetyl CoA include.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pyruvate, fatty acids, and amino acids"
+      },
+      {
+        "id": "B",
+        "text": "Cholesterol, pyruvate, and ketone bodies"
+      },
+      {
+        "id": "C",
+        "text": "Oxaloacetate, pyruvate, and ketone bodies"
+      },
+      {
+        "id": "D",
+        "text": "Detoxification of sulfa drugs"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Pyruvate, fatty acids, and amino acids",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "5",
+        "question": "22",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_023",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Fructose can be utilized in diabetic persons because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fructokinase is activated by low insulin level"
+      },
+      {
+        "id": "B",
+        "text": "Fructokinase is insulin independent"
+      },
+      {
+        "id": "C",
+        "text": "Hyperglycemia activates fructokinase"
+      },
+      {
+        "id": "D",
+        "text": "Phosphofructokinase is activated by insulin deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Fructokinase is insulin independent",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "5",
+        "question": "23",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_024",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following genetic defects can precipitate red cell hemolysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Galactokinase deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Glucokinase deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Lactate dehydrogenase deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Pyruvate kinase deficiency"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Pyruvate kinase deficiency",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "5",
+        "question": "24",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_025",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Von gierk's disease caused by deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose-6-phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "Liver Phosphorylase"
+      },
+      {
+        "id": "C",
+        "text": "Muscle phosphorylase"
+      },
+      {
+        "id": "D",
+        "text": "Liver debranching enzyme"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Glucose-6-phosphatase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "5",
+        "question": "25",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_026",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A diabetic patient who is under regular insulin therapy was transferred to hospital in a confused state. Coma is most probably.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperglycemia"
+      },
+      {
+        "id": "B",
+        "text": "Hypoglycemia"
+      },
+      {
+        "id": "C",
+        "text": "Ketoacidosis"
+      },
+      {
+        "id": "D",
+        "text": "Lactic acidosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Hypoglycemia",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "5",
+        "question": "26",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_027",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Essential pentosuria is characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Excretion of excess L-xylulose in urine"
+      },
+      {
+        "id": "B",
+        "text": "Genetic defect of fructokinase enzyme"
+      },
+      {
+        "id": "C",
+        "text": "Accumulation of galactitol in the eye lens"
+      },
+      {
+        "id": "D",
+        "text": "Hemolysis of red cells on aspirin intake"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Excretion of excess L-xylulose in urine",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "5",
+        "question": "27",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_028",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "GLUT 4 is responsible for insulin stimulated glucose uptake in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Small intestine"
+      },
+      {
+        "id": "B",
+        "text": "Liver, Pancreas, Kidney"
+      },
+      {
+        "id": "C",
+        "text": "Heart, Skeletal muscles & adipose tissue"
+      },
+      {
+        "id": "D",
+        "text": "Brain, Kidney & Colon"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Heart, Skeletal muscles & adipose tissue",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "5",
+        "question": "28",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_029",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Substrate level phosphorylation in TCA cycle is in step:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isocitrate dehydrogenase"
+      },
+      {
+        "id": "B",
+        "text": "Malate dehydrogenase"
+      },
+      {
+        "id": "C",
+        "text": "Aconitase"
+      },
+      {
+        "id": "D",
+        "text": "Succinate thiokinase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Succinate thiokinase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "6",
+        "question": "29",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_030",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Lysosomal glucosidase is absent in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pompe's disease"
+      },
+      {
+        "id": "B",
+        "text": "Von Gierke's disease"
+      },
+      {
+        "id": "C",
+        "text": "Her's disease"
+      },
+      {
+        "id": "D",
+        "text": "McArdle's Syndrome"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Pompe's disease",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "6",
+        "question": "30",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_031",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Fluoride inhibits glycolysis at step of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glyceraldehyde-3-phosphate dehydrogenase"
+      },
+      {
+        "id": "B",
+        "text": "Aconitase"
+      },
+      {
+        "id": "C",
+        "text": "Enolase"
+      },
+      {
+        "id": "D",
+        "text": "Succinate dehydrogenase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Enolase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "6",
+        "question": "31",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_032",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Cori cycle is best described as",
+    "options": [
+      {
+        "id": "A",
+        "text": "The transfer of reducing equivalents from cytosol to mitochondrial matrix"
+      },
+      {
+        "id": "B",
+        "text": "The movement of ammonia in the form of glutamine from muscle to liver"
+      },
+      {
+        "id": "C",
+        "text": "The transfer of lactate from muscle to liver resulting in the formation of glucose"
+      },
+      {
+        "id": "D",
+        "text": "The transfer of alanine formed from pyruvate to the liver where it is converted to glucose"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The transfer of lactate from muscle to liver resulting in the formation of glucose",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "6",
+        "question": "32",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_033",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is not true about Favism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is due to Glucose 6-phosphate dehydrogenase deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Hemolytic attack is precipitated by intake of sulfa drugs"
+      },
+      {
+        "id": "C",
+        "text": "NADPH needed for glutathione peroxidase enzyme, is defective"
+      },
+      {
+        "id": "D",
+        "text": "Glucose 6-phosphatase is the defective enzyme"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Glucose 6-phosphatase is the defective enzyme",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "6",
+        "question": "33",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_034",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is not an important fate of succinyl CoA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synthesis of heme"
+      },
+      {
+        "id": "B",
+        "text": "Activation of ketone bodies"
+      },
+      {
+        "id": "C",
+        "text": "Oxidation in kreb's cycle"
+      },
+      {
+        "id": "D",
+        "text": "Synthesis of cholesterol"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Synthesis of cholesterol",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "6",
+        "question": "34",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_035",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following statements is true regarding the mechanism of action of cAMP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It activates nitrogen monoxide synthesis"
+      },
+      {
+        "id": "B",
+        "text": "It acts as an allosteric effector of protein kinase A"
+      },
+      {
+        "id": "C",
+        "text": "It acts as an allosteric effector of protein kinase G"
+      },
+      {
+        "id": "D",
+        "text": "It mediates signal transduction initiated by insulin receptor"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It acts as an allosteric effector of protein kinase A",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "7",
+        "question": "35",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_036",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following second messengers affects intracellular calcium release?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrogen monoxide"
+      },
+      {
+        "id": "B",
+        "text": "Cyclic GMP"
+      },
+      {
+        "id": "C",
+        "text": "DAG"
+      },
+      {
+        "id": "D",
+        "text": "Inositol 1,4,5-triphosphate"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Inositol 1,4,5-triphosphate",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "7",
+        "question": "36",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_037",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding glycogenin molecule, which of the following statements is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is an uncoupler of oxidative phosphorylation"
+      },
+      {
+        "id": "B",
+        "text": "It is a polymer of glycogen molecules"
+      },
+      {
+        "id": "C",
+        "text": "It represents a protein primer for glycogen synthesis"
+      },
+      {
+        "id": "D",
+        "text": "It is an intermediate in glycogen breakdown"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It represents a protein primer for glycogen synthesis",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "7",
+        "question": "37",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_038",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following statements is true about citric acid cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It oxidizes acetyl CoA derived from fatty acids"
+      },
+      {
+        "id": "B",
+        "text": "It produces most of the ATP under anaerobic conditions"
+      },
+      {
+        "id": "C",
+        "text": "It provides ATP mainly by substrate phosphorylation"
+      },
+      {
+        "id": "D",
+        "text": "It slows down when the energy is low"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: It oxidizes acetyl CoA derived from fatty acids",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "7",
+        "question": "38",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_039",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is not true about Diabetes Mellitus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is diagnosed by one fasting blood glucose test >=126 mg%"
+      },
+      {
+        "id": "B",
+        "text": "Diabetic patients can have drug induced hypoglycemia"
+      },
+      {
+        "id": "C",
+        "text": "Insulin resistance predisposes to type II DM"
+      },
+      {
+        "id": "D",
+        "text": "Type I must be treated with insulin injections"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: It is diagnosed by one fasting blood glucose test >=126 mg%",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "8",
+        "question": "39",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_040",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "During the fasting state:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycogen synthase enzyme is phosphorylated"
+      },
+      {
+        "id": "B",
+        "text": "cAMP is hydrolyzed by phosphodiesterase"
+      },
+      {
+        "id": "C",
+        "text": "Glycogen phosphorylase is inactive"
+      },
+      {
+        "id": "D",
+        "text": "Insulin is released to regulate blood glucose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Glycogen synthase enzyme is phosphorylated",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "8",
+        "question": "40",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_041",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which statement describes the metabolic action of insulin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It stimulates glycogenolysis"
+      },
+      {
+        "id": "B",
+        "text": "It inhibits gluconeogenesis"
+      },
+      {
+        "id": "C",
+        "text": "It inhibits protein synthesis"
+      },
+      {
+        "id": "D",
+        "text": "It raises blood glucose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It inhibits gluconeogenesis",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "8",
+        "question": "41",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_042",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An allosteric inhibitor of phosphofructokinase I is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fructose 1,6 bisphosphate"
+      },
+      {
+        "id": "B",
+        "text": "ATP"
+      },
+      {
+        "id": "C",
+        "text": "Fructose"
+      },
+      {
+        "id": "D",
+        "text": "Glucagon"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: ATP",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "8",
+        "question": "42",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_043",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "NADPH is not used for synthesis of which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycogen"
+      },
+      {
+        "id": "B",
+        "text": "Fatty acids"
+      },
+      {
+        "id": "C",
+        "text": "Adrenocortical hormones"
+      },
+      {
+        "id": "D",
+        "text": "Cholesterol"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Glycogen",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "8",
+        "question": "43",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_044",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Glycogen is converted to glucose-1-phosphate by",
+    "options": [
+      {
+        "id": "A",
+        "text": "UDPG transferase"
+      },
+      {
+        "id": "B",
+        "text": "Branching enzyme"
+      },
+      {
+        "id": "C",
+        "text": "Phosphorylase"
+      },
+      {
+        "id": "D",
+        "text": "Phosphatase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Phosphorylase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "8",
+        "question": "44",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_045",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pentose phosphate pathway",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is an energy producing pathway for glucose oxidation"
+      },
+      {
+        "id": "B",
+        "text": "Produces NADPH and Pentose sugars"
+      },
+      {
+        "id": "C",
+        "text": "Defects in this pathway lead to Von Geirke's disease"
+      },
+      {
+        "id": "D",
+        "text": "Produces reducing equivalents that oxidize in respiratory chain"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Produces NADPH and Pentose sugars",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "8",
+        "question": "45",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_046",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Dehydrogenation of succinic acid to fumaric acid requires?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NAD+"
+      },
+      {
+        "id": "B",
+        "text": "NADP+"
+      },
+      {
+        "id": "C",
+        "text": "FAD"
+      },
+      {
+        "id": "D",
+        "text": "Glutathione"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: FAD",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "8",
+        "question": "46",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_048",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "G-proteins act as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hormone carriers"
+      },
+      {
+        "id": "B",
+        "text": "Hormone receptors"
+      },
+      {
+        "id": "C",
+        "text": "Second messengers"
+      },
+      {
+        "id": "D",
+        "text": "Signal transducers"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Signal transducers",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "9",
+        "question": "48",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_049",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The degradation of C-AMP to AMP is done through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphodiesterase"
+      },
+      {
+        "id": "B",
+        "text": "Phospholipase"
+      },
+      {
+        "id": "C",
+        "text": "Protein kinase"
+      },
+      {
+        "id": "D",
+        "text": "Protein phosphatase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Phosphodiesterase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "9",
+        "question": "49",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_051",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Activated phospholipase C acts on",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidyl inositol-4,5-biphosphate"
+      },
+      {
+        "id": "B",
+        "text": "Inositol-1,4,5-triphosphate"
+      },
+      {
+        "id": "C",
+        "text": "Protein kinase C"
+      },
+      {
+        "id": "D",
+        "text": "Pl-3 kinase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Phosphatidyl inositol-4,5-biphosphate",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "9",
+        "question": "51",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_054",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Synthesis of ATP from reduced NAD and FAD is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An oxidative phosphorylation process"
+      },
+      {
+        "id": "B",
+        "text": "A substrate level phosphorylation"
+      },
+      {
+        "id": "C",
+        "text": "An oxidation reduction process"
+      },
+      {
+        "id": "D",
+        "text": "An oxidative process"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: An oxidative phosphorylation process",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "10",
+        "question": "54",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_062",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Glucose-6-phosphatase is absent or deficient in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Von Gierke's disease"
+      },
+      {
+        "id": "B",
+        "text": "Pompe's disease"
+      },
+      {
+        "id": "C",
+        "text": "Cori's disease"
+      },
+      {
+        "id": "D",
+        "text": "McArdle's disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Von Gierke's disease",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "13",
+        "question": "62",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_064",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Two examples of substrate level phosphorylation in glycolysis of glucose are in the reactions of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,3 bisphosphoglycerate and phosphoenolpyruvate"
+      },
+      {
+        "id": "B",
+        "text": "Glucose-6-phosphate and Fructo-6-phosphate"
+      },
+      {
+        "id": "C",
+        "text": "3 phosphoglyceraldehyde and phosphoenolpyruvate"
+      },
+      {
+        "id": "D",
+        "text": "1,3 diphosphoglycerate and 2-phosphoglycerate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: 1,3 bisphosphoglycerate and phosphoenolpyruvate",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "13",
+        "question": "64",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_065",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The major metabolic product produced under normal circumstances by erythrocytes and by muscle cells during intense exercise is recycled through liver in the Cori cycle. The metabolite is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alanine"
+      },
+      {
+        "id": "B",
+        "text": "Glycerol"
+      },
+      {
+        "id": "C",
+        "text": "Lactate"
+      },
+      {
+        "id": "D",
+        "text": "Oxaloacetate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Lactate",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "13",
+        "question": "65",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_068",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 50-year-old man eats a very poor diet and consumes a lot of alcohol daily. He was admitted to hospital in a coma. Laboratory tests showed that he is suffering from thiamin B1 deficiency. Which of the following enzymes is most likely affected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lactate dehydrogenase"
+      },
+      {
+        "id": "B",
+        "text": "Pyruvate carboxylase"
+      },
+      {
+        "id": "C",
+        "text": "Pyruvate dehydrogenase"
+      },
+      {
+        "id": "D",
+        "text": "Pyruvate kinase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pyruvate dehydrogenase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "16",
+        "question": "68",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_069",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Serum glucose of 1083 mg/dl is most suggestive of which of the following conditions in a 65-year-old female?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperlipidemia"
+      },
+      {
+        "id": "B",
+        "text": "Hyperglycemic coma"
+      },
+      {
+        "id": "C",
+        "text": "Insulin resistance"
+      },
+      {
+        "id": "D",
+        "text": "Ketoacidosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Hyperglycemic coma",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "17",
+        "question": "69",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_071",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Dihydroxyacetone phosphate and glyceraldehyde-3-phosphate are interconverted by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Triose isomerase"
+      },
+      {
+        "id": "B",
+        "text": "Phosphotriose isomerase"
+      },
+      {
+        "id": "C",
+        "text": "Diphosphotriose isomerase"
+      },
+      {
+        "id": "D",
+        "text": "Dihydroxyacetone phosphorylase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Phosphotriose isomerase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "17",
+        "question": "71",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_072",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pyruvate dehydrogenase complex and alpha-ketoglutarate dehydrogenase complex require the following for their oxidative decarboxylation:",
+    "options": [
+      {
+        "id": "A",
+        "text": "COASH and Lipoic acid"
+      },
+      {
+        "id": "B",
+        "text": "NAD+ and FAD"
+      },
+      {
+        "id": "C",
+        "text": "COASH and TP"
+      },
+      {
+        "id": "D",
+        "text": "COASH, TPP, NAD+, FAD, Lipoic acid"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: COASH, TPP, NAD+, FAD, Lipoic acid",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "17",
+        "question": "72",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_078",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "For glycogenesis, Glucose should be converted to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucuronic acid"
+      },
+      {
+        "id": "B",
+        "text": "Pyruvic acid"
+      },
+      {
+        "id": "C",
+        "text": "UDP glucose"
+      },
+      {
+        "id": "D",
+        "text": "Sorbitol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: UDP glucose",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "18",
+        "question": "78",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_082",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following transporters is needed specifically for absorption of glucose in small intestine:",
+    "options": [
+      {
+        "id": "A",
+        "text": "GLUT 5"
+      },
+      {
+        "id": "B",
+        "text": "GLUT 4"
+      },
+      {
+        "id": "C",
+        "text": "GLUT 3"
+      },
+      {
+        "id": "D",
+        "text": "GLUT 1"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: GLUT 1",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "18",
+        "question": "82",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_098",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is a substrate for aldolase activity in Glycolytic pathway?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glyceraldehyde-3-phosphate"
+      },
+      {
+        "id": "B",
+        "text": "Glucose-6-phosphate"
+      },
+      {
+        "id": "C",
+        "text": "Fructose-6-phosphate"
+      },
+      {
+        "id": "D",
+        "text": "Fructose1,6-bisphosphate"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Fructose1,6-bisphosphate",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "21",
+        "question": "98",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_102",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In the pathway diagram (below) represents glycogenesis, the enzyme X representing (Glucose-1-P + UTP -> UDP-Glucose + PPi).",
+    "options": [
+      {
+        "id": "A",
+        "text": "UTP-glucose pyrophosphorylase"
+      },
+      {
+        "id": "B",
+        "text": "UDP-glucose pyrophosphorylase"
+      },
+      {
+        "id": "C",
+        "text": "UTP-glucose phosphorylase"
+      },
+      {
+        "id": "D",
+        "text": "UDP-glucose phosphorylase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: UDP-glucose pyrophosphorylase",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "22",
+        "question": "102",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_104",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Glycogen synthase catalyzes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The transference of glucose from UDP-glucose to a glycogen chain residue"
+      },
+      {
+        "id": "B",
+        "text": "The joining of free glucose residues to UDP"
+      },
+      {
+        "id": "C",
+        "text": "The joining of free glucose molecules to a glycogen chain residue"
+      },
+      {
+        "id": "D",
+        "text": "The formation of UDP-glucose + PPi"
+      },
+      {
+        "id": "E",
+        "text": "The branching of the glycogen chain with alfa 1-6 bonds"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: The transference of glucose from UDP-glucose to a glycogen chain residue",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "22",
+        "question": "104",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_108",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pyruvate dehydrogenase and pyruvate carboxylase have as a common feature that they are regulated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphorylation/dephosphorylation"
+      },
+      {
+        "id": "B",
+        "text": "The concentration of pyruvate"
+      },
+      {
+        "id": "C",
+        "text": "The concentration of acetyl CoA"
+      },
+      {
+        "id": "D",
+        "text": "The ratio ATP/ADP"
+      },
+      {
+        "id": "E",
+        "text": "The ratio NADH/NAD"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The concentration of acetyl CoA",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "23",
+        "question": "108",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_110",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Referring to the oxidative phase of the pentose phosphate pathway it is correct to assert that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "For every mol of glucose oxidized two moles of ATPs are consumed"
+      },
+      {
+        "id": "B",
+        "text": "Ribose-5-P is oxidized to CO2 and H2O"
+      },
+      {
+        "id": "C",
+        "text": "For every mol of pentose completely oxidized 2 moles of ATP are formed"
+      },
+      {
+        "id": "D",
+        "text": "It produces NADPH + CO2 + ribulose-5P"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: It produces NADPH + CO2 + ribulose-5P",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "23",
+        "question": "110",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_112",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In the TCA cycle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 ATP's are produced by substrate-level phosphorylation"
+      },
+      {
+        "id": "B",
+        "text": "Oxygen is directly involved"
+      },
+      {
+        "id": "C",
+        "text": "All reactions are reversible"
+      },
+      {
+        "id": "D",
+        "text": "Succinyl CoA from TCA is the precursor for Heme synthesis"
+      },
+      {
+        "id": "E",
+        "text": "Oxaloacetate is converted to pyruvate"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Succinyl CoA from TCA is the precursor for Heme synthesis",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "24",
+        "question": "112",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_113",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In galactosemia:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treatment involves restriction of glucose in diet"
+      },
+      {
+        "id": "B",
+        "text": "Liver failure may have occurred"
+      },
+      {
+        "id": "C",
+        "text": "Galactitol is accumulated in the liver"
+      },
+      {
+        "id": "D",
+        "text": "Galactose is readily converted to glucose"
+      },
+      {
+        "id": "E",
+        "text": "Galactosuria is the most serious manifestation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Galactitol is accumulated in the liver",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "24",
+        "question": "113",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_115",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Glucose-6-phosphate dehydrogenase:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is the key enzyme in glycogenesis"
+      },
+      {
+        "id": "B",
+        "text": "Deficiency can cause hemolytic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Catalyses conversion of G6P to fructose-6-phosphate"
+      },
+      {
+        "id": "D",
+        "text": "Is important for muscles during exercise"
+      },
+      {
+        "id": "E",
+        "text": "Is not found in RBC's"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Deficiency can cause hemolytic anemia",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "24",
+        "question": "115",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_116",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Phosphofructokinase-1:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is activated by high level of ATP"
+      },
+      {
+        "id": "B",
+        "text": "Catalyzes the only irreversible reaction in glycolysis"
+      },
+      {
+        "id": "C",
+        "text": "Is activated by the high level of AMP"
+      },
+      {
+        "id": "D",
+        "text": "Converts fructose 1-phosphate to fructose 1,6-bisphosphate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Is activated by the high level of AMP",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "24",
+        "question": "116",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_118",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One the following coenzymes are not part of the pyruvate dehydrogenase complex:",
+    "options": [
+      {
+        "id": "A",
+        "text": "TPP"
+      },
+      {
+        "id": "B",
+        "text": "Lipoic acid"
+      },
+      {
+        "id": "C",
+        "text": "Biotin"
+      },
+      {
+        "id": "D",
+        "text": "FAD"
+      },
+      {
+        "id": "E",
+        "text": "NAD+"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Biotin",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "25",
+        "question": "118",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc02_122",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following does not take place during the well-fed state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucagon stimulates adenylyl cyclase enzyme"
+      },
+      {
+        "id": "B",
+        "text": "Insulin decreases the level of cAMP"
+      },
+      {
+        "id": "C",
+        "text": "Glucose is stored as glycogen in the liver"
+      },
+      {
+        "id": "D",
+        "text": "Insulin is released from beta-cells of pancreas"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Glucagon stimulates adenylyl cyclase enzyme",
+    "sources": [
+      {
+        "file": "⭐️ - 02 - Biochemistry - Glycogen and Oxidative Phosphorylation - MCQs.pdf",
+        "page": "26",
+        "question": "122",
+        "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_002",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Nitric oxide is a short-lived radical that functions as a locally acting mediator. It arises from",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arginine"
+      },
+      {
+        "id": "B",
+        "text": "Lysine"
+      },
+      {
+        "id": "C",
+        "text": "Tryptophane"
+      },
+      {
+        "id": "D",
+        "text": "Histidine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Arginine",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_004",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "An enzyme required for the synthesis of thyroid hormones is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iodinase"
+      },
+      {
+        "id": "B",
+        "text": "Deiodinase"
+      },
+      {
+        "id": "C",
+        "text": "Thyroperoxidase"
+      },
+      {
+        "id": "D",
+        "text": "Thyroxine synthetase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thyroperoxidase",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_005",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The degradation of cAMP to AMP is catalyzed by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyco-oxygenase"
+      },
+      {
+        "id": "B",
+        "text": "Adenyl cyclase amp"
+      },
+      {
+        "id": "C",
+        "text": "Phosphodiesterases"
+      },
+      {
+        "id": "D",
+        "text": "Phosphatase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Phosphodiesterases",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_006",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "cAMP is an allosteric activator of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protein kinase A"
+      },
+      {
+        "id": "B",
+        "text": "Protein kinase H"
+      },
+      {
+        "id": "C",
+        "text": "Protein kinase C"
+      },
+      {
+        "id": "D",
+        "text": "Protein kinase D"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Protein kinase A",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_007",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Acetylsalicylic acid (aspirin) irreversibly acetylates serine near the active site of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostaglandin synthase"
+      },
+      {
+        "id": "B",
+        "text": "Prostacyclin synthase"
+      },
+      {
+        "id": "C",
+        "text": "Thromboxane synthase"
+      },
+      {
+        "id": "D",
+        "text": "Leukotriene synthase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Prostaglandin synthase",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_008",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Adrenocorticotropic hormone (ACTH) is a single polypeptide containing",
+    "options": [
+      {
+        "id": "A",
+        "text": "25 amino acids"
+      },
+      {
+        "id": "B",
+        "text": "39 amino acids"
+      },
+      {
+        "id": "C",
+        "text": "49 amino acids"
+      },
+      {
+        "id": "D",
+        "text": "52 amino acids"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: 39 amino acids",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_009",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Interferons (IFN), used medically in the treatment of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypertension"
+      },
+      {
+        "id": "B",
+        "text": "Diabetes mellitus"
+      },
+      {
+        "id": "C",
+        "text": "Bacterial infections"
+      },
+      {
+        "id": "D",
+        "text": "Viral infections"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Viral infections",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_010",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cytokines are hydrophilic signaling substances that act by binding to receptors located",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the nucleus"
+      },
+      {
+        "id": "B",
+        "text": "In cytoplasm"
+      },
+      {
+        "id": "C",
+        "text": "On the cell surface"
+      },
+      {
+        "id": "D",
+        "text": "In the cytoplasm and the nucleus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: On the cell surface",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_011",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A hormone that binds to intracellular receptor is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adrenocorticotropic hormone"
+      },
+      {
+        "id": "B",
+        "text": "Thyroxine"
+      },
+      {
+        "id": "C",
+        "text": "Follicle stimulating hormone"
+      },
+      {
+        "id": "D",
+        "text": "Glucagon"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Thyroxine",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_012",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Binding of Thyroxine to its receptors",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activates Adenylate cyclase"
+      },
+      {
+        "id": "B",
+        "text": "Activates guanylate cyclase"
+      },
+      {
+        "id": "C",
+        "text": "Activates a stimulatory G-protein"
+      },
+      {
+        "id": "D",
+        "text": "Increases transcription"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Increases transcription",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_013",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is not true about nitric monoxide (NO)",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a locally active mediator"
+      },
+      {
+        "id": "B",
+        "text": "It arises from arginine in the endothelial cells of blood vessels"
+      },
+      {
+        "id": "C",
+        "text": "It is a long lived radical"
+      },
+      {
+        "id": "D",
+        "text": "Its trigger is Ca-Calmodulin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It is a long lived radical",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_014",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cyclic GMP acts as the second messenger for",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nerve growth factor (NGF)"
+      },
+      {
+        "id": "B",
+        "text": "Atrial natriuretic factor (ANF) + NO"
+      },
+      {
+        "id": "C",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Norepinephrine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Atrial natriuretic factor (ANF) + NO",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_015",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Tyrosine kinase activity is present in",
+    "options": [
+      {
+        "id": "A",
+        "text": "α"
+      },
+      {
+        "id": "B",
+        "text": "β"
+      },
+      {
+        "id": "C",
+        "text": "Cholinergic receptors"
+      },
+      {
+        "id": "D",
+        "text": "Insulin receptor"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Insulin receptor",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_016",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "One of the following is not used as a second messenger by hormones",
+    "options": [
+      {
+        "id": "A",
+        "text": "mRNA"
+      },
+      {
+        "id": "B",
+        "text": "cAMP"
+      },
+      {
+        "id": "C",
+        "text": "Calcium ions"
+      },
+      {
+        "id": "D",
+        "text": "Inisotol 1, 4, 5 triphosphate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: mRNA",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_017",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The predominant glucocorticoid is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cortisol"
+      },
+      {
+        "id": "B",
+        "text": "Aldosterone"
+      },
+      {
+        "id": "C",
+        "text": "Dehydroepiandrosterone"
+      },
+      {
+        "id": "D",
+        "text": "Androstenedione"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Cortisol",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "3",
+        "question": "17",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_018",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In hyperparathyroidism there is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypocalcemia"
+      },
+      {
+        "id": "B",
+        "text": "Hypophosphatemia"
+      },
+      {
+        "id": "C",
+        "text": "Hypokalemia"
+      },
+      {
+        "id": "D",
+        "text": "Hyperkalemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Hypophosphatemia",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "3",
+        "question": "18",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_019",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Aspirin blocks the synthesis of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipoxins"
+      },
+      {
+        "id": "B",
+        "text": "Prostacyclins"
+      },
+      {
+        "id": "C",
+        "text": "Thromboxane"
+      },
+      {
+        "id": "D",
+        "text": "Leukotrienes"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thromboxane",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "3",
+        "question": "19",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_020",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Prostaglandins are synthesized from",
+    "options": [
+      {
+        "id": "A",
+        "text": "C20 unsaturated fatty acids"
+      },
+      {
+        "id": "B",
+        "text": "C27 saturated alcohols"
+      },
+      {
+        "id": "C",
+        "text": "C20 saturated fatty acids"
+      },
+      {
+        "id": "D",
+        "text": "C20 saturated alcohols"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: C20 unsaturated fatty acids",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "3",
+        "question": "20",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_021",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Insulin characteristically inhibits cAMP through",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of adenylyl cyclase"
+      },
+      {
+        "id": "B",
+        "text": "Stimulation of phospho-diesterase enzyme"
+      },
+      {
+        "id": "C",
+        "text": "Stimulation of adenylyl cyclase"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of Phospho-diesterase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Stimulation of phospho-diesterase enzyme",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "3",
+        "question": "21",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_022",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "POMC is a precursor specific for synthesis of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Small peptides with signaling functions"
+      },
+      {
+        "id": "B",
+        "text": "Catecholamines"
+      },
+      {
+        "id": "C",
+        "text": "Steroid hormones"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Small peptides with signaling functions",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "4",
+        "question": "22",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_023",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Activated phospholipase C acts on",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidyl inositol-4, 5-biphosphate"
+      },
+      {
+        "id": "B",
+        "text": "Inositol-1, 4, 5-triphosphate"
+      },
+      {
+        "id": "C",
+        "text": "Protein kinase C"
+      },
+      {
+        "id": "D",
+        "text": "PI-3 kinase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Phosphatidyl inositol-4, 5-biphosphate",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "4",
+        "question": "23",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_024",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following hormones binds to seven α -helix receptors",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucagon"
+      },
+      {
+        "id": "B",
+        "text": "Insulin"
+      },
+      {
+        "id": "C",
+        "text": "Growth factors"
+      },
+      {
+        "id": "D",
+        "text": "Cytokines"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Glucagon",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_025",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In adrenogenital syndrome there is defect in",
+    "options": [
+      {
+        "id": "A",
+        "text": "21-hydroxylase enzyme"
+      },
+      {
+        "id": "B",
+        "text": "Aromatase enzyme"
+      },
+      {
+        "id": "C",
+        "text": "18 α"
+      },
+      {
+        "id": "D",
+        "text": "17 α"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: 21-hydroxylase enzyme",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "4",
+        "question": "25",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_026",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Steroid hormones are mainly inactivated in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidney"
+      },
+      {
+        "id": "B",
+        "text": "Liver"
+      },
+      {
+        "id": "C",
+        "text": "Kidney and liver"
+      },
+      {
+        "id": "D",
+        "text": "Brain"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Liver",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "4",
+        "question": "26",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_027",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The only correct statement about hormone receptors is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Receptors for peptide hormones are present in cytosol"
+      },
+      {
+        "id": "B",
+        "text": "Receptors for steroid hormones are membrane bound"
+      },
+      {
+        "id": "C",
+        "text": "Hormone-receptor binding is irreversible"
+      },
+      {
+        "id": "D",
+        "text": "Receptors can undergo down regulation and up regulation"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Receptors can undergo down regulation and up regulation",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "4",
+        "question": "27",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_028",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Insulin hormone",
+    "options": [
+      {
+        "id": "A",
+        "text": "Traverses the cell membrane"
+      },
+      {
+        "id": "B",
+        "text": "Encounters its receptor intracellular"
+      },
+      {
+        "id": "C",
+        "text": "Its receptor auto-phosphorylates on tyrosine residues"
+      },
+      {
+        "id": "D",
+        "text": "Binds to seven α"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Its receptor auto-phosphorylates on tyrosine residues",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "4",
+        "question": "28",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_029",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Release of cortisol into the circulation is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Periodic"
+      },
+      {
+        "id": "B",
+        "text": "Event dependent"
+      },
+      {
+        "id": "C",
+        "text": "Episodic"
+      },
+      {
+        "id": "D",
+        "text": "circadian rhythm"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: circadian rhythm",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "5",
+        "question": "29",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_030",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following hormone is responsible for proliferation, growth and development",
+    "options": [
+      {
+        "id": "A",
+        "text": "Growth factors"
+      },
+      {
+        "id": "B",
+        "text": "Glucagon"
+      },
+      {
+        "id": "C",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Thyroxine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Growth factors",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "5",
+        "question": "30",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_031",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following does not act as second messengers for hydrophilic hormones",
+    "options": [
+      {
+        "id": "A",
+        "text": "cAMP"
+      },
+      {
+        "id": "B",
+        "text": "Calcium ions"
+      },
+      {
+        "id": "C",
+        "text": "Inositol triphosphate"
+      },
+      {
+        "id": "D",
+        "text": "Heat shock proteins"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Heat shock proteins",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "5",
+        "question": "31",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_032",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following hormones is inactivated by cleavage of disulfide bonds",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cortisol"
+      },
+      {
+        "id": "B",
+        "text": "Cytokines"
+      },
+      {
+        "id": "C",
+        "text": "Glucagon"
+      },
+      {
+        "id": "D",
+        "text": "Insulin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "[merge note: copies mark different option letters but the same answer text (Insulin); option order differs between printings]",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "5",
+        "question": "32",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_033",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which statement about steroid hormones is not true",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are all hydrophobic"
+      },
+      {
+        "id": "B",
+        "text": "They require carriers to transport them in circulation"
+      },
+      {
+        "id": "C",
+        "text": "Their receptors are intracellular"
+      },
+      {
+        "id": "D",
+        "text": "They require cyclic AMP as second messenger"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: They require cyclic AMP as second messenger",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "5",
+        "question": "33",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_034",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "This pancreatic hormone increases the blood-sugar level",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insulin"
+      },
+      {
+        "id": "B",
+        "text": "Glucagon"
+      },
+      {
+        "id": "C",
+        "text": "Pancreozymin"
+      },
+      {
+        "id": "D",
+        "text": "Cholecystokinin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Glucagon",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "5",
+        "question": "34",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_035",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is not considered a cytokine",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interleukins"
+      },
+      {
+        "id": "B",
+        "text": "Interferons"
+      },
+      {
+        "id": "C",
+        "text": "Chemokines"
+      },
+      {
+        "id": "D",
+        "text": "Prostaglandins"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Prostaglandins",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "5",
+        "question": "35",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_036",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A cup of strong coffee would be expected to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interfere with the synthesis of prostaglandins"
+      },
+      {
+        "id": "B",
+        "text": "Decrease the effect of glucagon"
+      },
+      {
+        "id": "C",
+        "text": "Increase the effect of epinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Inhibits cAMP"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Increase the effect of epinephrine",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "6",
+        "question": "36",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_037",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Hormone receptors possess all the following properties EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "All of them are proteins"
+      },
+      {
+        "id": "B",
+        "text": "They can recognize hormones"
+      },
+      {
+        "id": "C",
+        "text": "They bind hormones with a high degree of specificity"
+      },
+      {
+        "id": "D",
+        "text": "Number of receptors in a target cell is constant"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Number of receptors in a target cell is constant",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "6",
+        "question": "37",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_038",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Insufficient free T3 and T4 results in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Grave's disease"
+      },
+      {
+        "id": "B",
+        "text": "Myxoedema"
+      },
+      {
+        "id": "C",
+        "text": "Cushing syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Gigantism"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Myxoedema",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "6",
+        "question": "38",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_039",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Placenta secretes all of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "FSH"
+      },
+      {
+        "id": "B",
+        "text": "Progesterone"
+      },
+      {
+        "id": "C",
+        "text": "Estrogen"
+      },
+      {
+        "id": "D",
+        "text": "Chorionic gonadotropin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: FSH",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "6",
+        "question": "39",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_040",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A young mother presented to the pediatric doctor with her female child. The child had thick hair on her face and her voice was harsh it is expected to find that she has",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adrenogenital syndrome"
+      },
+      {
+        "id": "B",
+        "text": "21-hydroxylase enzyme deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Addison's disease"
+      },
+      {
+        "id": "D",
+        "text": "Both A & B"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Both A & B",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "6",
+        "question": "40",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_041",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Release of insulin to the circulation is considered",
+    "options": [
+      {
+        "id": "A",
+        "text": "Periodic"
+      },
+      {
+        "id": "B",
+        "text": "Event dependent"
+      },
+      {
+        "id": "C",
+        "text": "Episodic"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Event dependent",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "6",
+        "question": "41",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_042",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the following are biogenic amines EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Histamine"
+      },
+      {
+        "id": "B",
+        "text": "Serotonin"
+      },
+      {
+        "id": "C",
+        "text": "Thyroxine"
+      },
+      {
+        "id": "D",
+        "text": "Dopa"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thyroxine",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "6",
+        "question": "42",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_043",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All of the following hormones are glycoproteins EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "TSH"
+      },
+      {
+        "id": "B",
+        "text": "LH"
+      },
+      {
+        "id": "C",
+        "text": "ACTH"
+      },
+      {
+        "id": "D",
+        "text": "FSH"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: ACTH",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "7",
+        "question": "43",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_044",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Glucagon is a peptide formed of",
+    "options": [
+      {
+        "id": "A",
+        "text": "29 amino acids"
+      },
+      {
+        "id": "B",
+        "text": "51 amino acids"
+      },
+      {
+        "id": "C",
+        "text": "39 amino acids"
+      },
+      {
+        "id": "D",
+        "text": "8 amino acids"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: 29 amino acids",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "7",
+        "question": "44",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_045",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following signaling molecules are derived from amino acids",
+    "options": [
+      {
+        "id": "A",
+        "text": "Histamine"
+      },
+      {
+        "id": "B",
+        "text": "Melatonin"
+      },
+      {
+        "id": "C",
+        "text": "Glucagon"
+      },
+      {
+        "id": "D",
+        "text": "Both a & b"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Both a & b",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "7",
+        "question": "45",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_046",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The figure represents the metabolism of cAMP, the enzyme (2) is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tyrosine kinase"
+      },
+      {
+        "id": "B",
+        "text": "Adenyl cyclase"
+      },
+      {
+        "id": "C",
+        "text": "Phospholipase C"
+      },
+      {
+        "id": "D",
+        "text": "Phosphodiesterase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Phosphodiesterase",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "7",
+        "question": "46",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_047",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A hormone secreted from posterior pituitary is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vasopressin"
+      },
+      {
+        "id": "B",
+        "text": "Thyrotropic hormone"
+      },
+      {
+        "id": "C",
+        "text": "Prolactin"
+      },
+      {
+        "id": "D",
+        "text": "Adrenocorticotropic hormone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Vasopressin",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "7",
+        "question": "47",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_052",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In the adrenogenital syndrome (AGS), there is increased formation of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cortisol"
+      },
+      {
+        "id": "B",
+        "text": "Testosterone"
+      },
+      {
+        "id": "C",
+        "text": "Estradiol"
+      },
+      {
+        "id": "D",
+        "text": "Aldosterone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Testosterone",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "8",
+        "question": "52",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_053",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Prostaglandins are formed from arachidonate, which enzyme is responsible for synthesis of PGI2 from PGH2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peroxidase"
+      },
+      {
+        "id": "B",
+        "text": "Isomerase"
+      },
+      {
+        "id": "C",
+        "text": "Reductase"
+      },
+      {
+        "id": "D",
+        "text": "Prostacyclin synthase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Prostacyclin synthase",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "8",
+        "question": "53",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_054",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The enzyme catalyzing conversion of androstenedione to testosterone is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygenase"
+      },
+      {
+        "id": "B",
+        "text": "Dehydrogenase"
+      },
+      {
+        "id": "C",
+        "text": "Isomerase"
+      },
+      {
+        "id": "D",
+        "text": "Decarboxylase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Dehydrogenase",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "8",
+        "question": "54",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_055",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Two Cyt P450- dependent hydroxylations produce Calcitriol. Which carbons are hydroxylated",
+    "options": [
+      {
+        "id": "A",
+        "text": "C1 and C24"
+      },
+      {
+        "id": "B",
+        "text": "C3 and C24"
+      },
+      {
+        "id": "C",
+        "text": "C3 and C25"
+      },
+      {
+        "id": "D",
+        "text": "C1 and C25"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: C1 and C25",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "8",
+        "question": "55",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_057",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Eicosanoids are inactivated within",
+    "options": [
+      {
+        "id": "A",
+        "text": "Seconds to minutes"
+      },
+      {
+        "id": "B",
+        "text": "Minutes to hours"
+      },
+      {
+        "id": "C",
+        "text": "Hours to days"
+      },
+      {
+        "id": "D",
+        "text": "Days to weeks"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Seconds to minutes",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "9",
+        "question": "57",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_058",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The defect in adrenogenital syndrome responsible for lack of glucocorticoids and mineralocorticoids is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Androstenedione deficiency"
+      },
+      {
+        "id": "B",
+        "text": "17 a -OH progesterone deficiency"
+      },
+      {
+        "id": "C",
+        "text": "C-21 hydroxylase deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Testosterone deficiency"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: C-21 hydroxylase deficiency",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "9",
+        "question": "58",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_059",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Catecholamine hormones are synthesized in the",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adrenal medulla"
+      },
+      {
+        "id": "B",
+        "text": "Adrenal cortex"
+      },
+      {
+        "id": "C",
+        "text": "Both adrenal cortex and medulla"
+      },
+      {
+        "id": "D",
+        "text": "Thyroid gland"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Adrenal medulla",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "9",
+        "question": "59",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_bioc05t_060",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Biochemistry - MET201 Extra MCQs",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "TSH stimulates the synthesis of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thyroxine"
+      },
+      {
+        "id": "B",
+        "text": "Adrenocorticoids"
+      },
+      {
+        "id": "C",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Insulin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Thyroxine",
+    "sources": [
+      {
+        "file": "Training - 05 - Biochemistry - MET201 Extra MCQs.pdf",
+        "page": "9",
+        "question": "60",
+        "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_001",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What do all hormones have in common?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are made from amino acids."
+      },
+      {
+        "id": "B",
+        "text": "They are bound to transport molecules in the blood."
+      },
+      {
+        "id": "C",
+        "text": "They bind to and interact with receptors of target cells."
+      },
+      {
+        "id": "D",
+        "text": "They use the second messenger mechanism to control the target cell."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: They bind to and interact with receptors of target cells.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_002",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which one of the following hormones is responsible for growth and differentiation of cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Somatotropin"
+      },
+      {
+        "id": "B",
+        "text": "Thyroxin"
+      },
+      {
+        "id": "C",
+        "text": "Glucagon"
+      },
+      {
+        "id": "D",
+        "text": "Insulin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Somatotropin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_003",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following statements is INCORRECT concerning mediators?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They don't bind to receptors."
+      },
+      {
+        "id": "B",
+        "text": "They can be produced by many cell types."
+      },
+      {
+        "id": "C",
+        "text": "They are signaling molecules."
+      },
+      {
+        "id": "D",
+        "text": "They include histamine and prostaglandins."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: They don't bind to receptors.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_004",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "How do hormones like luteinizing hormone (LH) typically get released into the bloodstream?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continuously"
+      },
+      {
+        "id": "B",
+        "text": "In a constant manner"
+      },
+      {
+        "id": "C",
+        "text": "Episodically or pulsatile"
+      },
+      {
+        "id": "D",
+        "text": "Only at night"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Episodically or pulsatile",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_005",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which hormone is NOT derived from POMC (proopiomelanocortin)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "B-Endorphin"
+      },
+      {
+        "id": "B",
+        "text": "Met-enkephalin"
+      },
+      {
+        "id": "C",
+        "text": "Follicle-Stimulating Hormone (FSH)"
+      },
+      {
+        "id": "D",
+        "text": "Melanocyte-Stimulating Hormone (MSH)"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Follicle-Stimulating Hormone (FSH)",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_006",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "How do hydrophilic hormones transmit their signal inside the cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Directly through DNA binding"
+      },
+      {
+        "id": "B",
+        "text": "Through intracellular receptors in the cytoplasm"
+      },
+      {
+        "id": "C",
+        "text": "Via generation of intracellular second messengers"
+      },
+      {
+        "id": "D",
+        "text": "By entering the nucleus and altering transcription"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Via generation of intracellular second messengers",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_007",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following effects is caused by insulin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stimulation of lipolysis"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of gluconeogenesis"
+      },
+      {
+        "id": "C",
+        "text": "Stimulation of glycogenolysis"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of glucose uptake"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Inhibition of gluconeogenesis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_008",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following is NOT true about biogenic amines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are derived from amino acids."
+      },
+      {
+        "id": "B",
+        "text": "They are formed by decarboxylation reactions."
+      },
+      {
+        "id": "C",
+        "text": "Thyroxin (T4) is a classic example."
+      },
+      {
+        "id": "D",
+        "text": "They can act as both hormones and neurotransmitters."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thyroxin (T4) is a classic example.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_009",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "How does glucagon mainly exert its effects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By direct activation of gene transcription"
+      },
+      {
+        "id": "B",
+        "text": "Through the second messenger cAMP"
+      },
+      {
+        "id": "C",
+        "text": "By increasing insulin secretion"
+      },
+      {
+        "id": "D",
+        "text": "By activating tyrosine kinase receptors"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Through the second messenger cAMP",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_010",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "From which amino acid is epinephrine synthesized?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tryptophan"
+      },
+      {
+        "id": "B",
+        "text": "Histidine"
+      },
+      {
+        "id": "C",
+        "text": "Tyrosine"
+      },
+      {
+        "id": "D",
+        "text": "Glutamine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Tyrosine",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_011",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A patient is diagnosed with a condition affecting the synthesis of estradiol. Which enzyme is crucial for this process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "21-hydroxylase"
+      },
+      {
+        "id": "B",
+        "text": "5-alpha-reductase"
+      },
+      {
+        "id": "C",
+        "text": "Aromatase"
+      },
+      {
+        "id": "D",
+        "text": "Lyase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Aromatase",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_012",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What happens when cortisol binds to its receptor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The receptor is immediately degraded."
+      },
+      {
+        "id": "B",
+        "text": "It causes an allosteric change and release from hsp90."
+      },
+      {
+        "id": "C",
+        "text": "The hormone-receptor complex enters the bloodstream."
+      },
+      {
+        "id": "D",
+        "text": "It directly inhibits DNA transcription."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It causes an allosteric change and release from hsp90.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_013",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What is the fate of steroid metabolites after inactivation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are stored in bone tissue."
+      },
+      {
+        "id": "B",
+        "text": "They are recirculated to endocrine glands."
+      },
+      {
+        "id": "C",
+        "text": "They are excreted in urine and bile."
+      },
+      {
+        "id": "D",
+        "text": "They are converted into new active hormones."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: They are excreted in urine and bile.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_014",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What is the result of hydroxylation at C-17 in steroid synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of aldosterone"
+      },
+      {
+        "id": "B",
+        "text": "Synthesis of cortisol"
+      },
+      {
+        "id": "C",
+        "text": "Production of testosterone"
+      },
+      {
+        "id": "D",
+        "text": "Inactivation of progesterone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Synthesis of cortisol",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_015",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What is the primary function of progesterone in the menstrual cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To stimulate follicle development"
+      },
+      {
+        "id": "B",
+        "text": "To trigger ovulation"
+      },
+      {
+        "id": "C",
+        "text": "To prepare the uterus for pregnancy"
+      },
+      {
+        "id": "D",
+        "text": "To initiate menstruation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: To prepare the uterus for pregnancy",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_016",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which family of enzymes catalyzes hydroxylation in steroid biosynthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kinases"
+      },
+      {
+        "id": "B",
+        "text": "Cytochrome P450"
+      },
+      {
+        "id": "C",
+        "text": "Dehydrogenases"
+      },
+      {
+        "id": "D",
+        "text": "Phosphatases"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Cytochrome P450",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_017",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A patient is diagnosed with Cushing's disease. What is the primary hormonal imbalance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreased production of epinephrine"
+      },
+      {
+        "id": "B",
+        "text": "Increased production of aldosterone"
+      },
+      {
+        "id": "C",
+        "text": "Decreased production of ACTH"
+      },
+      {
+        "id": "D",
+        "text": "Increased production of ACTH"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Increased production of ACTH",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "3",
+        "question": "17",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_018",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Anewborn baby is diagnosed with congenital hypothyroidism. What is the precursor amino acid for thyroid hormone synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycine"
+      },
+      {
+        "id": "B",
+        "text": "Tryptophan"
+      },
+      {
+        "id": "C",
+        "text": "Tyrosine"
+      },
+      {
+        "id": "D",
+        "text": "Cysteine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Tyrosine",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "3",
+        "question": "18",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_019",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A patient presents with high blood pressure and fluid retention. Which hormone is UNLIKELY responsible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aldosterone"
+      },
+      {
+        "id": "B",
+        "text": "Cortisol"
+      },
+      {
+        "id": "C",
+        "text": "Glucagon"
+      },
+      {
+        "id": "D",
+        "text": "Thyroxine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Aldosterone",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "3",
+        "question": "19",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_020",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What are synthetic glucocorticoids primarily used for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enhancing wound healing"
+      },
+      {
+        "id": "B",
+        "text": "Immunosuppression and anti-inflammation"
+      },
+      {
+        "id": "C",
+        "text": "Treating diabetes"
+      },
+      {
+        "id": "D",
+        "text": "Stimulating bone growth"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Immunosuppression and anti-inflammation",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "3",
+        "question": "20",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_021",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What physiological process does cortisol primarily activate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycogenesis"
+      },
+      {
+        "id": "B",
+        "text": "Lipogenesis"
+      },
+      {
+        "id": "C",
+        "text": "Gluconeogenesis"
+      },
+      {
+        "id": "D",
+        "text": "Glycolysis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Gluconeogenesis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "3",
+        "question": "21",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_022",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following is a known effect of estradiol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deepening of the voice"
+      },
+      {
+        "id": "B",
+        "text": "Development of male pattern baldness"
+      },
+      {
+        "id": "C",
+        "text": "Development of female secondary sexual characteristics"
+      },
+      {
+        "id": "D",
+        "text": "Promotion of spermatogenesis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Development of female secondary sexual characteristics",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "4",
+        "question": "22",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_023",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Insulin release is regulated by closed-loop feedback control. What is the primary stimulus for insulin release?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low blood fatty acid levels"
+      },
+      {
+        "id": "B",
+        "text": "High blood glucose levels"
+      },
+      {
+        "id": "C",
+        "text": "Increased glucagon levels"
+      },
+      {
+        "id": "D",
+        "text": "Low amino acid concentrations"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: High blood glucose levels",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "4",
+        "question": "23",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_024",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Hydrogenations and dehydrogenations in the biosynthesis of steroids are typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "FAD-dependent"
+      },
+      {
+        "id": "B",
+        "text": "NADPH dependent"
+      },
+      {
+        "id": "C",
+        "text": "ATP-dependent"
+      },
+      {
+        "id": "D",
+        "text": "Cytochrome P450 dependent"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: NADPH dependent",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_025",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Cortisol synthesis from progesterone is achieved by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aromatization of the A ring"
+      },
+      {
+        "id": "B",
+        "text": "Hydroxylation at C17, C21, and C11"
+      },
+      {
+        "id": "C",
+        "text": "Removal of the side chain at C17"
+      },
+      {
+        "id": "D",
+        "text": "Hydroxylation only at C18"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Hydroxylation at C17, C21, and C11",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "4",
+        "question": "25",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_026",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What is the primary precursor for all steroid hormones?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pregnenolone"
+      },
+      {
+        "id": "B",
+        "text": "Progesterone"
+      },
+      {
+        "id": "C",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "D",
+        "text": "Corticosterone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Cholesterol",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "4",
+        "question": "26",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_027",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A patient has symptoms of increased metabolic rate and oxygen consumption. Which hormone is most likely responsible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcitonin"
+      },
+      {
+        "id": "B",
+        "text": "Insulin"
+      },
+      {
+        "id": "C",
+        "text": "Thyroxin"
+      },
+      {
+        "id": "D",
+        "text": "Cortisol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thyroxin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "4",
+        "question": "27",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_028",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "During late pregnancy, what is the major source of progesterone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The adrenal cortex"
+      },
+      {
+        "id": "B",
+        "text": "The corpus luteum"
+      },
+      {
+        "id": "C",
+        "text": "The placenta"
+      },
+      {
+        "id": "D",
+        "text": "The maternal ovaries"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The placenta",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "4",
+        "question": "28",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_029",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What type of receptors are involved in G-protein signal transduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-Helix receptors"
+      },
+      {
+        "id": "B",
+        "text": "Ligand-gated ion channels"
+      },
+      {
+        "id": "C",
+        "text": "7-Helix receptors"
+      },
+      {
+        "id": "D",
+        "text": "Intracellular nuclear receptors"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: 7-Helix receptors",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "5",
+        "question": "29",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_031",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A decrease in iodine intake will most affect the synthesis of which hormone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cortisol"
+      },
+      {
+        "id": "B",
+        "text": "Estradiol"
+      },
+      {
+        "id": "C",
+        "text": "Thyroxin"
+      },
+      {
+        "id": "D",
+        "text": "Testosterone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thyroxin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "5",
+        "question": "31",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_032",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Steroid hormones are mainly inactivated in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidneys"
+      },
+      {
+        "id": "B",
+        "text": "Liver"
+      },
+      {
+        "id": "C",
+        "text": "Bloodstream"
+      },
+      {
+        "id": "D",
+        "text": "Target tissues"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Liver",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "5",
+        "question": "32",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_033",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "How do insulin receptors typically function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They activate phospholipase C."
+      },
+      {
+        "id": "B",
+        "text": "The receptor auto-phosphorylates on tyrosine residues."
+      },
+      {
+        "id": "C",
+        "text": "They open sodium channels."
+      },
+      {
+        "id": "D",
+        "text": "They inhibit adenylate cyclase."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The receptor auto-phosphorylates on tyrosine residues.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "5",
+        "question": "33",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_034",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "The ligands involved in opening ion channels include which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insulin and Glucagon"
+      },
+      {
+        "id": "B",
+        "text": "Acetylcholine (ACh) & GABA"
+      },
+      {
+        "id": "C",
+        "text": "Cortisol and Aldosterone"
+      },
+      {
+        "id": "D",
+        "text": "TSH and ACTH"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Acetylcholine (ACh) & GABA",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "5",
+        "question": "34",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_035",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What is the primary mechanism of action of cAMP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a substrate for glycolysis."
+      },
+      {
+        "id": "B",
+        "text": "It acts as an allosteric effector of Protein Kinase A."
+      },
+      {
+        "id": "C",
+        "text": "It directly binds to DNA."
+      },
+      {
+        "id": "D",
+        "text": "It opens calcium channels in the ER."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It acts as an allosteric effector of Protein Kinase A.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "5",
+        "question": "35",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_036",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which enzyme is responsible for the degradation of cyclic AMP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenylate cyclase"
+      },
+      {
+        "id": "B",
+        "text": "Protein Kinase A"
+      },
+      {
+        "id": "C",
+        "text": "Phosphodiesterase"
+      },
+      {
+        "id": "D",
+        "text": "ATP synthase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Phosphodiesterase",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "5",
+        "question": "36",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_037",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A cup of strong coffee would be expected to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease the effect of glucagon."
+      },
+      {
+        "id": "B",
+        "text": "Have no effect on hormone action."
+      },
+      {
+        "id": "C",
+        "text": "Increase the effect of epinephrine."
+      },
+      {
+        "id": "D",
+        "text": "Increase phosphodiesterase activity."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Increase the effect of epinephrine.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "6",
+        "question": "37",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_039",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Activated phospholipase C acts on which membrane phospholipid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidylcholine"
+      },
+      {
+        "id": "B",
+        "text": "Phosphatidylinositol 4,5-bisphosphate (PiInsP,)"
+      },
+      {
+        "id": "C",
+        "text": "Phosphatidylethanolamine"
+      },
+      {
+        "id": "D",
+        "text": "Sphingomyelin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Phosphatidylinositol 4,5-bisphosphate (PiInsP,)",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "6",
+        "question": "39",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_040",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which second messenger is primarily involved in calcium release from the ER?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diacylglycerol (DAG)"
+      },
+      {
+        "id": "B",
+        "text": "Cyclic AMP (cAMP)"
+      },
+      {
+        "id": "C",
+        "text": "Inositol trisphosphate (InsP)"
+      },
+      {
+        "id": "D",
+        "text": "Cyclic GMP (cGMP)"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Inositol trisphosphate (InsP)",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "6",
+        "question": "40",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_041",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What is the primary effect of nitric oxide (NO)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Causes vasoconstriction."
+      },
+      {
+        "id": "B",
+        "text": "Inhibits guanylate cyclase."
+      },
+      {
+        "id": "C",
+        "text": "Causes vasodilation."
+      },
+      {
+        "id": "D",
+        "text": "Stimulates platelet aggregation."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Causes vasodilation.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "6",
+        "question": "41",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_042",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following is NOT considered a cytokine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interleukin"
+      },
+      {
+        "id": "B",
+        "text": "Interferon"
+      },
+      {
+        "id": "C",
+        "text": "Prostaglandin"
+      },
+      {
+        "id": "D",
+        "text": "Tumor Necrosis Factor (TNF)"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Prostaglandin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "6",
+        "question": "42",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_043",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which type of hormone mainly acts on transcription by binding to intracellular receptors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrophilic hormones"
+      },
+      {
+        "id": "B",
+        "text": "Catecholamines"
+      },
+      {
+        "id": "C",
+        "text": "Lipophilic hormones"
+      },
+      {
+        "id": "D",
+        "text": "Peptide hormones"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Lipophilic hormones",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "6",
+        "question": "43",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_044",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "The receptors for lipophilic hormones have a modular structure. Starting from the N-terminal, the domain order is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA-binding domain, Regulatory domain, Hormone-binding domain"
+      },
+      {
+        "id": "B",
+        "text": "Regulatory domain, DNA-binding domain, Hormone-binding domain"
+      },
+      {
+        "id": "C",
+        "text": "Hormone-binding domain, Regulatory domain, DNA-binding domain"
+      },
+      {
+        "id": "D",
+        "text": "Regulatory domain, Hormone-binding domain, DNA-binding domain"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Regulatory domain, DNA-binding domain, Hormone-binding domain",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "7",
+        "question": "44",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_045",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A condition characterized by masculinization of female fetuses due to a defect in 21-hydroxylase is known as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cushing's syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Adrenogenital syndrome (AGS)"
+      },
+      {
+        "id": "C",
+        "text": "Addison's disease"
+      },
+      {
+        "id": "D",
+        "text": "Conn's syndrome"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Adrenogenital syndrome (AGS)",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "7",
+        "question": "45",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_047",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What effect does DAG (diacylglycerol) have on signal transduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It activates Protein Kinase A."
+      },
+      {
+        "id": "B",
+        "text": "It releases calcium from the ER."
+      },
+      {
+        "id": "C",
+        "text": "It activates Protein Kinase C."
+      },
+      {
+        "id": "D",
+        "text": "It stimulates the production of cAMP."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It activates Protein Kinase C.",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "7",
+        "question": "47",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_048",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A 30-year-old female presents with excessive hair growth and deepening of voice. What is the diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polycystic ovary syndrome (PCOS)"
+      },
+      {
+        "id": "B",
+        "text": "Adrenogenital syndrome (AGS)"
+      },
+      {
+        "id": "C",
+        "text": "Cushing's syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Hypothyroidism"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Adrenogenital syndrome (AGS)",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "7",
+        "question": "48",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_049",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "With the exception of calcitriol, all steroid hormones are derived from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "B",
+        "text": "Cortisol"
+      },
+      {
+        "id": "C",
+        "text": "Progesterone"
+      },
+      {
+        "id": "D",
+        "text": "Thyroxin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Progesterone",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "8",
+        "question": "1",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_052",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "All of the following can be formed from pro-opiomelanocortin EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a- and B-MSH"
+      },
+      {
+        "id": "B",
+        "text": "B- and y-LPH"
+      },
+      {
+        "id": "C",
+        "text": "B-Endorphins"
+      },
+      {
+        "id": "D",
+        "text": "FSH"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: FSH",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "8",
+        "question": "4",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_053",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Tyrosine is required for the synthesis of all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Melatonin"
+      },
+      {
+        "id": "B",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "C",
+        "text": "Norepinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Thyroxine 1 2 3 ¢ Sem. PE o @ \\s9 op _! ” y . y. e ton concentration Second messenger * strate BPE Na"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Melatonin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "8",
+        "question": "5",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_056",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Protein kinase C is activated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyclic AMP"
+      },
+      {
+        "id": "B",
+        "text": "Cyclic GMP"
+      },
+      {
+        "id": "C",
+        "text": "Diacyl glycerol (DAG)"
+      },
+      {
+        "id": "D",
+        "text": "Inositol triphosphate 7 Helix receptors Cw H 7 (- Gproteins E>) G ( r \\)ci Caffeine ATP Sac cAMP ae .-@ Frateeription zymes PP} a H20 ion channels t ATP ~ factors & >) Protein kinase A ADP <7 “> eo,"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Diacyl glycerol (DAG)",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "9",
+        "question": "8",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_059",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Ahormone secreted from posterior pituitary is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vasopressin (ADH) / oxytocin"
+      },
+      {
+        "id": "B",
+        "text": "Thyrotropic hormone"
+      },
+      {
+        "id": "C",
+        "text": "Prolactin"
+      },
+      {
+        "id": "D",
+        "text": "Adrenocorticotropic hormone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Vasopressin (ADH) / oxytocin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "9",
+        "question": "11",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_061",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "In the biosynthesis of cortisol from pregnenolone, the sequence of enzymes involved is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydroxylase-dehydrogenase or isomerase-hydroxylase and hydroxylase"
+      },
+      {
+        "id": "B",
+        "text": "Dehydrogenase-hydroxylase-isomerase and hydroxylase"
+      },
+      {
+        "id": "C",
+        "text": "Hydroxylase-lyase-dehydrogenase isomerase and hydroxylase"
+      },
+      {
+        "id": "D",
+        "text": "lsomerase-lyase-hydroxylase-dehydrogenase and hydroxylase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Hydroxylase-dehydrogenase or isomerase-hydroxylase and hydroxylase",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "10",
+        "question": "13",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_063",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which is NOT true regarding zinc fingers or zinc clusters; their function in steroid receptors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stabilize the domain"
+      },
+      {
+        "id": "B",
+        "text": "Support their dimerization"
+      },
+      {
+        "id": "C",
+        "text": "Take part in DNA binding directly"
+      },
+      {
+        "id": "D",
+        "text": "Both AandB"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Take part in DNA binding directly",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "10",
+        "question": "15",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_066",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Thyroid hormones are synthesized by the iodination of the amino acid:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycine"
+      },
+      {
+        "id": "B",
+        "text": "Phenylalanine"
+      },
+      {
+        "id": "C",
+        "text": "Alanine"
+      },
+      {
+        "id": "D",
+        "text": "Tyrosine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Tyrosine",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "10",
+        "question": "18",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_069",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "The primary stimulus for insulin secretion is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased blood level of glucagon"
+      },
+      {
+        "id": "B",
+        "text": "Decreased blood level of glucagon"
+      },
+      {
+        "id": "C",
+        "text": "Increased blood level of glucose"
+      },
+      {
+        "id": "D",
+        "text": "Decreased blood level of glucose"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Increased blood level of glucose",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "11",
+        "question": "21",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_070",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Two Cyt P450-dependent hydroxylations in the liver and kidneys produce Calcitriol. Which carbons are hydroxylated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C1 and C24"
+      },
+      {
+        "id": "B",
+        "text": "C3 and C24"
+      },
+      {
+        "id": "C",
+        "text": "C3 and C25"
+      },
+      {
+        "id": "D",
+        "text": "C1 and C25"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: C1 and C25",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "11",
+        "question": "22",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_071",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Conversion of testosterone to estradiol requires the enzyme:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aromatase"
+      },
+      {
+        "id": "B",
+        "text": "Dehydrogenase"
+      },
+      {
+        "id": "C",
+        "text": "Lyase"
+      },
+      {
+        "id": "D",
+        "text": "Isomerase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Aromatase",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "11",
+        "question": "23",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_080",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Second messenger for glucagon is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyclic AMP"
+      },
+      {
+        "id": "B",
+        "text": "Diacyl glycerol"
+      },
+      {
+        "id": "C",
+        "text": "Cyclic GMP"
+      },
+      {
+        "id": "D",
+        "text": "Inositol triphosphate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Cyclic AMP",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "12",
+        "question": "32",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_084",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "One of the following hormones NOT responsible for growth and differentiation of cells:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sexual hormones"
+      },
+      {
+        "id": "B",
+        "text": "Retinoic acid"
+      },
+      {
+        "id": "C",
+        "text": "Insulin"
+      },
+      {
+        "id": "D",
+        "text": "Cytokines"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Insulin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "13",
+        "question": "36",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_086",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "An important intermediate in the biosynthesis of most steroid hormones is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pregnenolone"
+      },
+      {
+        "id": "B",
+        "text": "17-Hydroxypregnenolone"
+      },
+      {
+        "id": "C",
+        "text": "Corticosterone"
+      },
+      {
+        "id": "D",
+        "text": "Progesterone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Pregnenolone",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "13",
+        "question": "38",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_089",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following is true regarding hydrophilic hormone:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are hydrophobic"
+      },
+      {
+        "id": "B",
+        "text": "They require carriers to transport them in circulation"
+      },
+      {
+        "id": "C",
+        "text": "Their receptors are intracellular"
+      },
+      {
+        "id": "D",
+        "text": "Some of them require cyclic AMP as second messenger"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Some of them require cyclic AMP as second messenger",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "14",
+        "question": "41",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_093",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "During late pregnancy, the major source of progesterone is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adrenal cortex"
+      },
+      {
+        "id": "B",
+        "text": "Placenta"
+      },
+      {
+        "id": "C",
+        "text": "Corpus luteum"
+      },
+      {
+        "id": "D",
+        "text": "Graafian follicles"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Placenta",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "14",
+        "question": "45",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_097",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Aldosterone synthesis is achieved by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydroxylation of progesterone at C17,21 and 11"
+      },
+      {
+        "id": "B",
+        "text": "Removal of side chain and hydroxylation at C17"
+      },
+      {
+        "id": "C",
+        "text": "Hydroxylation of progesterone at C11, 21 AND oxidation at C18"
+      },
+      {
+        "id": "D",
+        "text": "Aromatization of the A ring"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Hydroxylation of progesterone at C11, 21 AND oxidation at C18",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "15",
+        "question": "49",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_106",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following is responsible for development of the female secondary sexual characteristics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Progesterone"
+      },
+      {
+        "id": "B",
+        "text": "Estradiol"
+      },
+      {
+        "id": "C",
+        "text": "LH"
+      },
+      {
+        "id": "D",
+        "text": "Prolactin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Estradiol",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "16",
+        "question": "58",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_107",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Insulin hormone:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Traverses the cell membrane"
+      },
+      {
+        "id": "B",
+        "text": "Encounters its receptor intracellular"
+      },
+      {
+        "id": "C",
+        "text": "Its receptor auto-phosphorylates on tyrosine residues"
+      },
+      {
+        "id": "D",
+        "text": "Binds to seven a-helix receptors"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Its receptor auto-phosphorylates on tyrosine residues",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "16",
+        "question": "59",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_108",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following is NOT true concerning Biogenic Amines:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are produced by carboxylation of amino acids"
+      },
+      {
+        "id": "B",
+        "text": "They include: histamine, serotonin, melatonin"
+      },
+      {
+        "id": "C",
+        "text": "They are formed by decarboxylation reactions"
+      },
+      {
+        "id": "D",
+        "text": "They act as both hormones and neurotransmitters"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: They are produced by carboxylation of amino acids",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "16",
+        "question": "60",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_112",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Excessive secretion of ACTH causes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cushing's syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Addison's disease"
+      },
+      {
+        "id": "C",
+        "text": "Myxoedema"
+      },
+      {
+        "id": "D",
+        "text": "Thyrotoxicosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Cushing's syndrome",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "17",
+        "question": "64",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_116",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "The figure represents the dynamics of the plasma level of hormone:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cortisol"
+      },
+      {
+        "id": "B",
+        "text": "Luteinizing hormone mg-t -1"
+      },
+      {
+        "id": "C",
+        "text": "Estradiol 200"
+      },
+      {
+        "id": "D",
+        "text": "Insulin 100 12 #18 24 G6 12 18 24 Time of day"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Cortisol",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "17",
+        "question": "68",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_117",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Hormone known to increase blood metabolic rate and O, consumption:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aldosterone"
+      },
+      {
+        "id": "B",
+        "text": "Cortisol"
+      },
+      {
+        "id": "C",
+        "text": "Thyroxine"
+      },
+      {
+        "id": "D",
+        "text": "Insulin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thyroxine",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "18",
+        "question": "69",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_118",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Action of estradiol includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Development of female secondary sexual characters"
+      },
+      {
+        "id": "B",
+        "text": "Maintenance of pregnancy"
+      },
+      {
+        "id": "C",
+        "text": "Increase protein synthesis"
+      },
+      {
+        "id": "D",
+        "text": "Development of the mammary glands"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Development of female secondary sexual characters",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "18",
+        "question": "70",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_119",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Calcitriol is the active Vit. D, which promotes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resorption of Ca” in the intestine and increases Ca”* level in blood"
+      },
+      {
+        "id": "B",
+        "text": "Fetal development"
+      },
+      {
+        "id": "C",
+        "text": "Inhibits the activity of the immune system"
+      },
+      {
+        "id": "D",
+        "text": "Increase protein synthesis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Resorption of Ca” in the intestine and increases Ca”* level in blood",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "18",
+        "question": "71",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_120",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following is noted in Cushing's disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease production of epinephrine"
+      },
+      {
+        "id": "B",
+        "text": "Increase production of epinephrine"
+      },
+      {
+        "id": "C",
+        "text": "Decrease production of cortisol"
+      },
+      {
+        "id": "D",
+        "text": "Increase production of ACTH"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Increase production of ACTH",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "18",
+        "question": "72",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_121",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What is the primary effect of phosphodiesterase inhibitors like caffeine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase cAMP levels"
+      },
+      {
+        "id": "B",
+        "text": "Decrease cAMP levels"
+      },
+      {
+        "id": "C",
+        "text": "Increase calcium levels"
+      },
+      {
+        "id": "D",
+        "text": "Decrease calcium levels"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Increase cAMP levels",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "18",
+        "question": "73",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_122",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What is the primary mechanism of action for insulin's effects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenylate cyclase activation"
+      },
+      {
+        "id": "B",
+        "text": "Tyrosine kinase activation"
+      },
+      {
+        "id": "C",
+        "text": "lon channel opening"
+      },
+      {
+        "id": "D",
+        "text": "Phospholipase C activation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Tyrosine kinase activation",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "18",
+        "question": "74",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_123",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What effect does DAG have on signal transduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activates phospholipase A2"
+      },
+      {
+        "id": "B",
+        "text": "Activates protein kinase G"
+      },
+      {
+        "id": "C",
+        "text": "Inhibits adenylate cyclase"
+      },
+      {
+        "id": "D",
+        "text": "Activates protein kinase C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Activates protein kinase C",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "18",
+        "question": "75",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_124",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "The figure represents the synthesis of Prostaglandins from arachidonic acid. The enzyme (X) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyclo-oxygenase"
+      },
+      {
+        "id": "B",
+        "text": "Peroxidase"
+      },
+      {
+        "id": "C",
+        "text": "Thromboxane synthase"
+      },
+      {
+        "id": "D",
+        "text": "Prostacyclin synthase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thromboxane synthase",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "19",
+        "question": "76",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_125",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Hydrogenations and Dehydrogenations in biosynthesis of steroids are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "NADH dependent"
+      },
+      {
+        "id": "B",
+        "text": "NADPH dependent"
+      },
+      {
+        "id": "C",
+        "text": "FADH2 dependent"
+      },
+      {
+        "id": "D",
+        "text": "FMN dependent"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: NADPH dependent",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "19",
+        "question": "77",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_126",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Pregnenolone synthesis is achieved by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Three steps by 2 hydroxylation and cleavage in the side chain of progesterone"
+      },
+      {
+        "id": "B",
+        "text": "Three steps by 2 hydroxylation and cleavage in the side chain of cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Three steps by 2 oxidation and cleavage in the side chain of progesterone"
+      },
+      {
+        "id": "D",
+        "text": "Three steps by 2 oxidation and cleavage in the side chain of cholesterol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Three steps by 2 hydroxylation and cleavage in the side chain of cholesterol",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "19",
+        "question": "78",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_127",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Ayoung mother presented to the pediatric doctor with her female child. The child had thick hair on her face and her voice was harsh. On investigation, she likely has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adrenogenital syndrome (AGS)"
+      },
+      {
+        "id": "B",
+        "text": "Addison's disease"
+      },
+      {
+        "id": "C",
+        "text": "11-hydroxylase enzyme deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Cushing's disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Adrenogenital syndrome (AGS)",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "19",
+        "question": "79",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_128",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "What are hormone response elements (HREs)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The amino acid residues in the DNA-binding domain"
+      },
+      {
+        "id": "B",
+        "text": "Nucleotide sequences that bind to the hormone-receptor complex"
+      },
+      {
+        "id": "C",
+        "text": "Binding of hormone to the receptor leads to conformational change"
+      },
+      {
+        "id": "D",
+        "text": "Hormone receptor can recognize many HREs"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Nucleotide sequences that bind to the hormone-receptor complex",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "20",
+        "question": "80",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_129",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "The hormone required for uterine muscle contraction for child birth is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Progesterone"
+      },
+      {
+        "id": "B",
+        "text": "Estrogen"
+      },
+      {
+        "id": "C",
+        "text": "Oxytocin"
+      },
+      {
+        "id": "D",
+        "text": "Vasopressin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Oxytocin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "20",
+        "question": "81",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_130",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "B-cells of islets of Langerhans of the pancreas secrete:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insulin"
+      },
+      {
+        "id": "B",
+        "text": "Glucagon"
+      },
+      {
+        "id": "C",
+        "text": "Somatostatin"
+      },
+      {
+        "id": "D",
+        "text": "Pancreatic polypeptide"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Insulin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "20",
+        "question": "82",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_133",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Cyclic AMP plays an important role in signal transduction. Which statement is true regarding its mechanism of action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a second messenger that activates nitrogen monoxide synthesis"
+      },
+      {
+        "id": "B",
+        "text": "It acts as an allosteric effector of protein kinase A"
+      },
+      {
+        "id": "C",
+        "text": "It acts as an allosteric effector of protein kinase G"
+      },
+      {
+        "id": "D",
+        "text": "It mediates signal transduction initiated by insulin receptor"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It acts as an allosteric effector of protein kinase A",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "20",
+        "question": "85",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_134",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following second messengers does NOT affect intracellular calcium release?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrogen monoxide"
+      },
+      {
+        "id": "B",
+        "text": "Cyclic GMP"
+      },
+      {
+        "id": "C",
+        "text": "Inositol trisphosphate"
+      },
+      {
+        "id": "D",
+        "text": "Diacylglycerol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Cyclic GMP",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "20",
+        "question": "86",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_135",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A short-lived radical that functions as a locally acting mediator & causes relaxation of smooth muscle fibers is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrogen monoxide"
+      },
+      {
+        "id": "B",
+        "text": "Histamine"
+      },
+      {
+        "id": "C",
+        "text": "Serotonin"
+      },
+      {
+        "id": "D",
+        "text": "Melatonin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Nitrogen monoxide",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "21",
+        "question": "87",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_136",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A 30-year-old woman presents with symptoms of excessive hair growth and deepening of the voice. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adrenogenital syndrome"
+      },
+      {
+        "id": "B",
+        "text": "11-hydroxylase enzyme deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Addison's disease"
+      },
+      {
+        "id": "D",
+        "text": "Cushing's disease"
+      },
+      {
+        "id": "E",
+        "text": "Polycystic Ovary Syndrome (PCOS)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Adrenogenital syndrome",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "21",
+        "question": "88",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_137",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Glucocorticoids can increase blood glucose level through stimulation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gluconeogenesis"
+      },
+      {
+        "id": "B",
+        "text": "Glycogenolysis"
+      },
+      {
+        "id": "C",
+        "text": "Increase glucose absorption"
+      },
+      {
+        "id": "D",
+        "text": "Decrease glucose oxidation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Gluconeogenesis",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "21",
+        "question": "89",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_138",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A decrease in iodine intake will affect synthesis of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Corticosterone"
+      },
+      {
+        "id": "B",
+        "text": "Progesterone"
+      },
+      {
+        "id": "C",
+        "text": "Thyroxin"
+      },
+      {
+        "id": "D",
+        "text": "Testosterone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thyroxin",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "21",
+        "question": "90",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_139",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "Which of the following is NOT the function of zinc fingers in lipophilic hormone receptors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stabilize the receptor domains"
+      },
+      {
+        "id": "B",
+        "text": "Take part in DNA binding directly"
+      },
+      {
+        "id": "C",
+        "text": "Support the dimerization of receptors"
+      },
+      {
+        "id": "D",
+        "text": "Cysteine coordinatively bind zinc ions"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Take part in DNA binding directly",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "21",
+        "question": "91",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
+    "id": "must201_met_met201_phys01_140",
+    "moduleId": "met",
+    "lectureIds": [],
+    "topic": "Physiology - Hormones - Past Exam MCQs",
+    "showInExamPractice": true,
+    "priority": "high",
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    },
+    "question": "A 40-year-old woman reports chronic fatigue and weight gain. Laboratory findings indicate elevated TSH. Which best describes TSH function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stimulates the release of calcitonin from the thyroid"
+      },
+      {
+        "id": "B",
+        "text": "Promotes the synthesis and secretion of thyroxine"
+      },
+      {
+        "id": "C",
+        "text": "Inhibits the release of iodine from thyroglobulin"
+      },
+      {
+        "id": "D",
+        "text": "Activates the synthesis of parathyroid hormone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Promotes the synthesis and secretion of thyroxine",
+    "sources": [
+      {
+        "file": "👑 - 01 - Physiology - Hormones - Past Exam MCQs.pdf",
+        "page": "21",
+        "question": "92",
+        "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ]
+  },
+  {
     "id": "must201_him_201_MIC_FILARIAS_001",
     "moduleId": "him",
     "lectureIds": [],
