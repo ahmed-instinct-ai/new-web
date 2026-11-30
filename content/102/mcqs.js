@@ -20135,6 +20135,4906 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2
+  },
+  {
+    "id": "fhb1022_tadreeb_001",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "The penicillin G preparation with the longest duration of action is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzathine penicillin"
+      },
+      {
+        "id": "B",
+        "text": "Sodium penicillin"
+      },
+      {
+        "id": "C",
+        "text": "Potassium penicillin"
+      },
+      {
+        "id": "D",
+        "text": "Procaine penicillin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Benzathine penicillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "1",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_002",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following drugs is penicillinase-resistant and given orally?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methicillin."
+      },
+      {
+        "id": "B",
+        "text": "Carbenicillin."
+      },
+      {
+        "id": "C",
+        "text": "Penicillin V."
+      },
+      {
+        "id": "D",
+        "text": "Augmentin."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Augmentin.",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "2",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_003",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "All the following are true about penicillins EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Safe in pregnancy despite crossing placenta"
+      },
+      {
+        "id": "B",
+        "text": "Can cross BBB in meningitis"
+      },
+      {
+        "id": "C",
+        "text": "Concomitant administration of probenecid can prolong their action"
+      },
+      {
+        "id": "D",
+        "text": "Injected with aminoglycoside as one single IV bolus in bacterial endocarditis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Injected with aminoglycoside as one single IV bolus in bacterial endocarditis",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "3",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_004",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following is the best drug for biliary infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefazolin."
+      },
+      {
+        "id": "B",
+        "text": "Ampicillin."
+      },
+      {
+        "id": "C",
+        "text": "Cefoperazone."
+      },
+      {
+        "id": "D",
+        "text": "Gentamycin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Cefoperazone.",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "4",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_005",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "A man with a history of multiple antibiotic resistance is given a prophylactic IV dose of antibiotic before surgery. As the antibiotic is being infused, the patient becomes flushed over most of his body. Which of the following antibiotics is most likely responsible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythromycin."
+      },
+      {
+        "id": "B",
+        "text": "Gentamycin."
+      },
+      {
+        "id": "C",
+        "text": "Vancomycin."
+      },
+      {
+        "id": "D",
+        "text": "Tetracycline."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Vancomycin.",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "5",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_006",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "In the previous case, this adverse effect can be avoided by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giving the drug orally."
+      },
+      {
+        "id": "B",
+        "text": "Pretreating the patient with antihistamine."
+      },
+      {
+        "id": "C",
+        "text": "Giving the drug combined with aminoglycosides."
+      },
+      {
+        "id": "D",
+        "text": "Giving the drug with clindamycin."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Pretreating the patient with antihistamine.",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "6",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_007",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Antibiotic associated-pseudomembranous colitis is most likely to be due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vancomycin."
+      },
+      {
+        "id": "B",
+        "text": "Azithromycin."
+      },
+      {
+        "id": "C",
+        "text": "Clindamycin."
+      },
+      {
+        "id": "D",
+        "text": "Metronidazole."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Clindamycin.",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "7",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_008",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Regarding Aztreonam, which of the following is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Broadest spectrum B-lactam antibiotic"
+      },
+      {
+        "id": "B",
+        "text": "Effective mainly against aerobic gram-ve organisms"
+      },
+      {
+        "id": "C",
+        "text": "Can be used in patient allergic to penicillins"
+      },
+      {
+        "id": "D",
+        "text": "Resistant to B-lactamase enzyme"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Broadest spectrum B-lactam antibiotic",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "8",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_010",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Regarding concentration-Dependent Antibiotics, which is WRONG?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Large infrequent doses are superior to small frequent doses"
+      },
+      {
+        "id": "B",
+        "text": "Bactericidal effect is increased in higher drug concentration"
+      },
+      {
+        "id": "C",
+        "text": "Optimum effect is achieved with concentrations 10 times the MIC"
+      },
+      {
+        "id": "D",
+        "text": "Small frequent doses are superior to large infrequent doses"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Small frequent doses are superior to large infrequent doses",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "10",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_011",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Regarding Time Dependent Antibiotics, which is WRONG",
+    "options": [
+      {
+        "id": "A",
+        "text": "Large infrequent doses are superior to small frequent doses"
+      },
+      {
+        "id": "B",
+        "text": "Bactericidal effect is not increased in higher drug concentration"
+      },
+      {
+        "id": "C",
+        "text": "Optimum effect is achieved with conc. above 2 4 times the MIC"
+      },
+      {
+        "id": "D",
+        "text": "Small frequent doses are superior to large infrequent doses"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Large infrequent doses are superior to small frequent doses",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "11",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_012",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "The following is not a time-dependent antibiotic:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vancomycin"
+      },
+      {
+        "id": "B",
+        "text": "Penicillins"
+      },
+      {
+        "id": "C",
+        "text": "Cephalosporins"
+      },
+      {
+        "id": "D",
+        "text": "Quinolones"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Quinolones",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "12",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_013",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Bactericidal effect is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of bacterial cell division"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of young bacterial cell growth"
+      },
+      {
+        "id": "C",
+        "text": "Destroying of bacterial cells"
+      },
+      {
+        "id": "D",
+        "text": "Formation of bacterial L-form"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Destroying of bacterial cells",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "13",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_014",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following groups of antibiotics demonstrates a bactericidal effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tetracyclines"
+      },
+      {
+        "id": "B",
+        "text": "Macrolides"
+      },
+      {
+        "id": "C",
+        "text": "Penicillins"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Penicillins",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "14",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_015",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Bacteristatic effect is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of bacterial cell division"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of young bacterial cells growth"
+      },
+      {
+        "id": "C",
+        "text": "Destroying of bacterial cells"
+      },
+      {
+        "id": "D",
+        "text": "Formation of bacterial L-form"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Inhibition of bacterial cell division",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "15",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_016",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following antibiotics contains a beta-lactam ring in their chemical structure :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillins"
+      },
+      {
+        "id": "B",
+        "text": "Cephalosporins"
+      },
+      {
+        "id": "C",
+        "text": "Carbapenems and monobactams"
+      },
+      {
+        "id": "D",
+        "text": "All groups"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: All groups",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "16",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_017",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Tick the drug belonging to antibiotics-carbapenems:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aztreonam"
+      },
+      {
+        "id": "B",
+        "text": "Amoxacillin"
+      },
+      {
+        "id": "C",
+        "text": "Imipinem"
+      },
+      {
+        "id": "D",
+        "text": "Clarithromycin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Imipinem",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "17",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_018",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Tick the drug belonging to antibiotics-monobactams:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ampicillin"
+      },
+      {
+        "id": "B",
+        "text": "Bicillin-5"
+      },
+      {
+        "id": "C",
+        "text": "Aztreonam"
+      },
+      {
+        "id": "D",
+        "text": "Imipinem"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Aztreonam",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "18",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_019",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Tick the drug belongs to antibiotics-cephalosporins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "B",
+        "text": "Cefaclor"
+      },
+      {
+        "id": "C",
+        "text": "Phenoxymethilpenicillin"
+      },
+      {
+        "id": "D",
+        "text": "Erythromycin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Cefaclor",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "19",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_020",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Tick the drug belonging to glycopeptides:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vancomycin"
+      },
+      {
+        "id": "B",
+        "text": "Lincomycin"
+      },
+      {
+        "id": "C",
+        "text": "Neomycin"
+      },
+      {
+        "id": "D",
+        "text": "Carbenicillin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Vancomycin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "20",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_021",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Antibiotics inhibiting the bacterial cell wall synthesis are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Beta-lactam antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Tetracyclines"
+      },
+      {
+        "id": "C",
+        "text": "Aminoglycosides"
+      },
+      {
+        "id": "D",
+        "text": "Macrolides"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Beta-lactam antibiotics",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "21",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_022",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "The drug of choice in patients allergic to penicillin is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Imipenem."
+      },
+      {
+        "id": "B",
+        "text": "Cefradin."
+      },
+      {
+        "id": "C",
+        "text": "Aztreonam."
+      },
+      {
+        "id": "D",
+        "text": "Erythromycin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Aztreonam.",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "22",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_024",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following drugs is a gastric acid resistant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin G"
+      },
+      {
+        "id": "B",
+        "text": "Penicillin V"
+      },
+      {
+        "id": "C",
+        "text": "Carbenicillin"
+      },
+      {
+        "id": "D",
+        "text": "Procain penicillin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Penicillin V",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "24",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_025",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following drugs is penicillinase resistant:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxacillin"
+      },
+      {
+        "id": "B",
+        "text": "Amoxacillin"
+      },
+      {
+        "id": "C",
+        "text": "Bicillin-5"
+      },
+      {
+        "id": "D",
+        "text": "Penicillin G"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Oxacillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "25",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_026",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "All of the following drugs demonstrate a prolonged effect, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin G"
+      },
+      {
+        "id": "B",
+        "text": "Procain penicillin"
+      },
+      {
+        "id": "C",
+        "text": "Bicillin-1"
+      },
+      {
+        "id": "D",
+        "text": "Bicillin-5"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Penicillin G",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "26",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_027",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Mechanism of penicillins’ antibacterial effect is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of transpeptidation in the bacterial cell wall"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of beta-lactamase in the bacterial cell"
+      },
+      {
+        "id": "C",
+        "text": "Activation of endogenous proteases, that destroy bacterial cell wall"
+      },
+      {
+        "id": "D",
+        "text": "Activation of endogenous phospholipases, which leads to alteration of cell membrane permeability"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Inhibition of transpeptidation in the bacterial cell wall",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "27",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_028",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Pick out the beta-lactamase inhibitor for co-administration with penicillins:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clavulanic acid"
+      },
+      {
+        "id": "B",
+        "text": "Sulbactam"
+      },
+      {
+        "id": "C",
+        "text": "Tazobactam"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: All of the above",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "28",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_029",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "A patient develops severe, watery diarrhea, fever & abdominal pain. Clostridium difficile infection in the gut is confirmed. The antimicrobial therapy for this antibiotic-associated pseudomembranous colitis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin."
+      },
+      {
+        "id": "B",
+        "text": "Metronidazole."
+      },
+      {
+        "id": "C",
+        "text": "Vancomycin"
+      },
+      {
+        "id": "D",
+        "text": "B or C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: B or C",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "29",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_030",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "A patient with a Pseudomonas aeruginosa infection is receiving IV gentamycin, but the clinical response is not satisfactory. If penicillin is administered in a separate IV line to avoid physical interaction, which of the following will occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "chemical neutralization & abolishment of effects of penicillin."
+      },
+      {
+        "id": "B",
+        "text": "Colitis due to superinfection with Clostridium difficile may develop."
+      },
+      {
+        "id": "C",
+        "text": "The penicillin will enhance the bacterial response to the aminoglycoside."
+      },
+      {
+        "id": "D",
+        "text": "The penicillin will increase the risk of aminoglycoside nephrotoxicity."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: The penicillin will enhance the bacterial response to the aminoglycoside.",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "30",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_031",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Cephalosporines are drugs of choice for treatment of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gram-positive microorganism infections"
+      },
+      {
+        "id": "B",
+        "text": "Gram-negative microorganism infections"
+      },
+      {
+        "id": "C",
+        "text": "Gram-negative and gram-positive microorganism infections, if penicillins have no effect"
+      },
+      {
+        "id": "D",
+        "text": "Only bacteroide infections"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Gram-negative and gram-positive microorganism infections, if penicillins have no effect",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "31",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_032",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Carbapenems are effective against:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gram-positive microorganisms"
+      },
+      {
+        "id": "B",
+        "text": "Gram-negative microorganisms"
+      },
+      {
+        "id": "C",
+        "text": "Only Bacteroide infections"
+      },
+      {
+        "id": "D",
+        "text": "Broad spectrum"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Broad spectrum",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "32",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_034",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Regarding imipenem, which of the following is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Broadest spectrum B-lactam antibiotic"
+      },
+      {
+        "id": "B",
+        "text": "Preferred to meropenem in patients with meningitis and allergic to penicillin"
+      },
+      {
+        "id": "C",
+        "text": "Cilastatin can guard against its renal toxic metabolites"
+      },
+      {
+        "id": "D",
+        "text": "Resistant to B-lactamase enzyme"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Preferred to meropenem in patients with meningitis and allergic to penicillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "34",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_035",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "The following are used in treatment of pseudomemberaneous Colitis EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clindamycin"
+      },
+      {
+        "id": "B",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "C",
+        "text": "Vancomycin"
+      },
+      {
+        "id": "D",
+        "text": "Cholestyramine e. Broad-spectum"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Clindamycin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "35",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_036",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Choose the characteristics of vancomicin:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a glycopeptide, inhibits cell wall synthesis active only against Gram-negative bacteria"
+      },
+      {
+        "id": "B",
+        "text": "It is a glycopeptide, that alters permeability of cell membrane and is active against anaerobic bacteria"
+      },
+      {
+        "id": "C",
+        "text": "It is a beta-lactam antibiotic, inhibits cell wall synthesis active only against Pseudomonas aeruginosa"
+      },
+      {
+        "id": "D",
+        "text": "It is a glycopeptide, inhibits cell wall synthesis and is active only against Gram-positive bacteria."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: It is a glycopeptide, inhibits cell wall synthesis and is active only against Gram-positive bacteria.",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "36",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_037",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Vancomycin has the following unwanted effects:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pseudomembranous colitis"
+      },
+      {
+        "id": "B",
+        "text": "Hepatotoxicity"
+      },
+      {
+        "id": "C",
+        "text": "“Red neck” syndrome, phlebitis"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: “Red neck” syndrome, phlebitis",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "37",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_038",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Antimicrobial agent acting by inhibition of cell wall synthesis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythromycin"
+      },
+      {
+        "id": "B",
+        "text": "Tetracycline"
+      },
+      {
+        "id": "C",
+        "text": "Lomefloxacin"
+      },
+      {
+        "id": "D",
+        "text": "Cefepime"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Cefepime",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "38",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_039",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "All of the following antibacterial agents act by inhibiting cell wall synthesis EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbapenems"
+      },
+      {
+        "id": "B",
+        "text": "Monobactams"
+      },
+      {
+        "id": "C",
+        "text": "Cephalosporins"
+      },
+      {
+        "id": "D",
+        "text": "Nitrofurantoin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Nitrofurantoin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "39",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_040",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Bacitracin acts on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell wall"
+      },
+      {
+        "id": "B",
+        "text": "Cell membrane"
+      },
+      {
+        "id": "C",
+        "text": "Nucleic acid"
+      },
+      {
+        "id": "D",
+        "text": "Ribosome"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Cell wall",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "40",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_041",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "The persistent suppression of bacterial growth that may occur after limited exposure to some antimicrobial drug is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Time dependent killing"
+      },
+      {
+        "id": "B",
+        "text": "Post antibiotic effect"
+      },
+      {
+        "id": "C",
+        "text": "Concentration dependent killing"
+      },
+      {
+        "id": "D",
+        "text": "Sequential blockade"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Post antibiotic effect",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "41",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_042",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "A bactericidal drug would be preferred over a bacteriostatic drug in a patient with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neutropenia"
+      },
+      {
+        "id": "B",
+        "text": "Cirrhosis"
+      },
+      {
+        "id": "C",
+        "text": "Pneumonia"
+      },
+      {
+        "id": "D",
+        "text": "Heart disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Neutropenia",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "42",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_043",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following antibiotic acts by inhibiting cell wall synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chloramphenicol"
+      },
+      {
+        "id": "B",
+        "text": "Gentamicin"
+      },
+      {
+        "id": "C",
+        "text": "Erythromycin"
+      },
+      {
+        "id": "D",
+        "text": "Penicillin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Penicillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "43",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_044",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following drugs acts by inhibiting cell wall synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythromycin"
+      },
+      {
+        "id": "B",
+        "text": "Cephalosporins"
+      },
+      {
+        "id": "C",
+        "text": "Chloramphenicol"
+      },
+      {
+        "id": "D",
+        "text": "Sulfonamides"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Cephalosporins",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "44",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_045",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Superinfection is common in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Narrow spectrum antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Immunocompromised host"
+      },
+      {
+        "id": "C",
+        "text": "Low spectrum antibiotics"
+      },
+      {
+        "id": "D",
+        "text": "Nutritional deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Immunocompromised host",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "45",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_046",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following is a broad spectrum antibiotic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythromycin"
+      },
+      {
+        "id": "B",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "C",
+        "text": "Tetracycline"
+      },
+      {
+        "id": "D",
+        "text": "All"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Tetracycline",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "46",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_047",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following antibiotic does not act by inhibiting protein synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vancomycin"
+      },
+      {
+        "id": "B",
+        "text": "Tetracycline"
+      },
+      {
+        "id": "C",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "D",
+        "text": "Azithromycin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Vancomycin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "47",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_048",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following antimicrobial is effective against an organism producing extended spectrum beta lactamase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin–Clavulinic acid"
+      },
+      {
+        "id": "B",
+        "text": "Cefepime"
+      },
+      {
+        "id": "C",
+        "text": "Piperacillin-Tazobactam"
+      },
+      {
+        "id": "D",
+        "text": "Ceftriaxone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Piperacillin-Tazobactam",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "48",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_049",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following beta-lactam antibiotics can be safely used in a patient with a history of allergy to penicillins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aztreonam"
+      },
+      {
+        "id": "B",
+        "text": "Cefepime"
+      },
+      {
+        "id": "C",
+        "text": "Loracarbef"
+      },
+      {
+        "id": "D",
+        "text": "Ceftriaxone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Aztreonam",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "49",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_050",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "All of the following statements about penicillin binding proteins are true except :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Present on cell surface"
+      },
+      {
+        "id": "B",
+        "text": "Mutation in PBPs gives rise to resistance"
+      },
+      {
+        "id": "C",
+        "text": "These are target site of vancomycin"
+      },
+      {
+        "id": "D",
+        "text": "These are targeted by imipenem"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: These are target site of vancomycin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "50",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_051",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "All are true about cephalosporins, except :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ceftazidime is a 3rd generation cephalosporin."
+      },
+      {
+        "id": "B",
+        "text": "Cefoperazone has got antipseudomonal effect."
+      },
+      {
+        "id": "C",
+        "text": "Cefoxitin has got no activity against anaerobes."
+      },
+      {
+        "id": "D",
+        "text": "Cephalosporins act by inhibiting cell wall synthesis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Cefoxitin has got no activity against anaerobes.",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "51",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_052",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Cephalosporin that does not require dose reduction in patient with any degree of renal impairment is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefuroxime"
+      },
+      {
+        "id": "B",
+        "text": "Cefoperazone"
+      },
+      {
+        "id": "C",
+        "text": "Ceftazidime"
+      },
+      {
+        "id": "D",
+        "text": "Cefotaxime"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Cefoperazone",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "52",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_053",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "All of the following statements about penicillin G are true EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is actively secreted in tubules"
+      },
+      {
+        "id": "B",
+        "text": "It is never administered orally"
+      },
+      {
+        "id": "C",
+        "text": "It is effective against gram positive as well as some gram negative bacteria"
+      },
+      {
+        "id": "D",
+        "text": "It acts by inhibiting cell wall synthesis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: It is effective against gram positive as well as some gram negative bacteria",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "53",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_054",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which one of the following drugs is an antipseudomonal penicillin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cephalexin"
+      },
+      {
+        "id": "B",
+        "text": "Cloxacillin"
+      },
+      {
+        "id": "C",
+        "text": "Piperacillin"
+      },
+      {
+        "id": "D",
+        "text": "Dicloxacillin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Piperacillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "54",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_055",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "One of the following is not penicillinase susceptible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "B",
+        "text": "Penicillin G"
+      },
+      {
+        "id": "C",
+        "text": "Piperacillin"
+      },
+      {
+        "id": "D",
+        "text": "Cloxacillin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Cloxacillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "55",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_056",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Penicillinase resistant penicllin is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methicillin"
+      },
+      {
+        "id": "B",
+        "text": "Ampicillin"
+      },
+      {
+        "id": "C",
+        "text": "Carbenicillin"
+      },
+      {
+        "id": "D",
+        "text": "Ticarcillin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Methicillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "56",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_057",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following antimicrobials has antipseudomonal action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefpodoxime"
+      },
+      {
+        "id": "B",
+        "text": "Cephradine"
+      },
+      {
+        "id": "C",
+        "text": "Cefotetan"
+      },
+      {
+        "id": "D",
+        "text": "Cefoperazone"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Cefoperazone",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "57",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_058",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following is a fourth generation cephalosporin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ceftriaxone"
+      },
+      {
+        "id": "B",
+        "text": "Cefaclor"
+      },
+      {
+        "id": "C",
+        "text": "Cefepime"
+      },
+      {
+        "id": "D",
+        "text": "Cefuroxime"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Cefepime",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "58",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_059",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "All of the following cephalosporins have good activity against Pseudomonas aeruginosa EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cephadroxil"
+      },
+      {
+        "id": "B",
+        "text": "Cefepime"
+      },
+      {
+        "id": "C",
+        "text": "Cefoperazone"
+      },
+      {
+        "id": "D",
+        "text": "Ceftazidime"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Cephadroxil",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "59",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_060",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "The mechanism of antibacterial action of cephalosporins involves:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of the synthesis of precursors of peptidoglycan"
+      },
+      {
+        "id": "B",
+        "text": "Interference with the synthesis of ergosterol"
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of transpeptidation reaction"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of beta-lactamase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Inhibition of transpeptidation reaction",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "60",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_061",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following statements about imipenem is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The drug has a narrow spectrum of antibacterial action"
+      },
+      {
+        "id": "B",
+        "text": "It is used in fixed dose combination with sulbactam"
+      },
+      {
+        "id": "C",
+        "text": "In renal dysfunction, dosage reductions are necessary to avoid seizures"
+      },
+      {
+        "id": "D",
+        "text": "Imipenem is active against methicillin-resistant staphylococci"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: In renal dysfunction, dosage reductions are necessary to avoid seizures",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "61",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_063",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Amoxicillin + clavulanic acid is active against the following organisms EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methicillin resistant Staph. aureus"
+      },
+      {
+        "id": "B",
+        "text": "Penicillinase producing Staph. aureus"
+      },
+      {
+        "id": "C",
+        "text": "Penicillinase producing N. gonorrhoea"
+      },
+      {
+        "id": "D",
+        "text": "β-lactamase producing E. coli"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Methicillin resistant Staph. aureus",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "63",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_064",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "The following is true of vancomycin EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a bactericidal antibiotic active primarily against gram positive bacteria"
+      },
+      {
+        "id": "B",
+        "text": "It acts by inhibiting bacterial protein synthesis"
+      },
+      {
+        "id": "C",
+        "text": "It is an alternative to penicillin for enterococcal endocarditis"
+      },
+      {
+        "id": "D",
+        "text": "It can cause deafness as a dose related toxicity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: It acts by inhibiting bacterial protein synthesis",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "64",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_065",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following is beta-lactamase resistant and acid stable",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbenicillin"
+      },
+      {
+        "id": "B",
+        "text": "Augmentin"
+      },
+      {
+        "id": "C",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "D",
+        "text": "Penicillin V"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Augmentin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "65",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_066",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following statement about Penicillin G is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is commonly administered orally"
+      },
+      {
+        "id": "B",
+        "text": "It has a broad spectrum of antibacterial activity"
+      },
+      {
+        "id": "C",
+        "text": "It can be used for the treatment of rat bite fever"
+      },
+      {
+        "id": "D",
+        "text": "Concomitant probenecid decreases its duration of Action"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: It can be used for the treatment of rat bite fever",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "66",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_067",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Superinfections are common with",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use of narrow spectrum antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Short course of antibiotics"
+      },
+      {
+        "id": "C",
+        "text": "Use of penicillins that are completely absorbed from intestines"
+      },
+      {
+        "id": "D",
+        "text": "Use of antibiotic combinations covering both G+ve and G-ve"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Use of antibiotic combinations covering both G+ve and G-ve",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "67",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_068",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "True statement regarding vancomycin is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is bacteriostatic"
+      },
+      {
+        "id": "B",
+        "text": "It has the advantage of high oral bioavailability"
+      },
+      {
+        "id": "C",
+        "text": "It is not susceptible to penicillinases"
+      },
+      {
+        "id": "D",
+        "text": "Staphylococcal enterocolits occurs commonly with its use"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: It is not susceptible to penicillinases",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "68",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_069",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "This drug has activity against many strains of P. aeruginosa. However, when it is used alone, resistance has emerged during the course of treatment. The drug should not be used in penicillin-allergic patients. Its activity against gram-negative rods is enhanced if it is given in combination with tazobactam. Which of the following drugs is being described?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "B",
+        "text": "Aztreonam"
+      },
+      {
+        "id": "C",
+        "text": "Piperacillin"
+      },
+      {
+        "id": "D",
+        "text": "Vancomycin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Piperacillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "69",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_070",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "A 36 years old woman recently treated for leukemia is admitted to the hospital with malaise, chills and high fever. Gram stain of blood reveals the presence of gram negative bacilli. The initial diagnosis is bacteremia and parenteral antibiotics are indicated. The record of the patient reveals that she had severe urticarial rash, hypotension and respiratory difficulty after oral pencillin V about 6 months ago. The most appropriate drug should be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ampicillin plus sulbactum"
+      },
+      {
+        "id": "B",
+        "text": "Aztreonam"
+      },
+      {
+        "id": "C",
+        "text": "Cefazolin"
+      },
+      {
+        "id": "D",
+        "text": "Imipenem plus cilastatin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Aztreonam",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "70",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_071",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Not true about cefepime is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "4th generation cephalosporin"
+      },
+      {
+        "id": "B",
+        "text": "Useful in hospital acquired infection"
+      },
+      {
+        "id": "C",
+        "text": "Inhibits transpeptidase"
+      },
+      {
+        "id": "D",
+        "text": "Given twice daily orally"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Given twice daily orally",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "71",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_072",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Antipseudomonals are all, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cephalexin"
+      },
+      {
+        "id": "B",
+        "text": "Carbenicillin"
+      },
+      {
+        "id": "C",
+        "text": "Piperacillin"
+      },
+      {
+        "id": "D",
+        "text": "Ceftazidime"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Cephalexin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "72",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_073",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Cilastatin is given along with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Imipenem"
+      },
+      {
+        "id": "B",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "C",
+        "text": "Erythromycin"
+      },
+      {
+        "id": "D",
+        "text": "Ampicillin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Imipenem",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "73",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_074",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following cephalosporins is active against Pseudomonas aeruginosa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ceftriaxone"
+      },
+      {
+        "id": "B",
+        "text": "Cephalothin"
+      },
+      {
+        "id": "C",
+        "text": "Ceftazidime"
+      },
+      {
+        "id": "D",
+        "text": "Cefotaxime"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Ceftazidime",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "74",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_075",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following is not true about penicillins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin V is absorbed orally"
+      },
+      {
+        "id": "B",
+        "text": "Benzathine penicillin is short acting penicillin"
+      },
+      {
+        "id": "C",
+        "text": "Cloxacillin is b-lactamase and acid resistant"
+      },
+      {
+        "id": "D",
+        "text": "Ampicillin is not resistant to b-lactamases"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Benzathine penicillin is short acting penicillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "75",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_076",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Mechanism of action of vancomycin is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of cell wall synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of protein synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Leakage from cell membrane"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of DNA gyrase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Inhibition of cell wall synthesis",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "76",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_077",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Carbenicillin:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is effective in pseudomonas infection"
+      },
+      {
+        "id": "B",
+        "text": "Has no effect in Proteus infection"
+      },
+      {
+        "id": "C",
+        "text": "Is a macrolide antibiotic"
+      },
+      {
+        "id": "D",
+        "text": "Is administered orally"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Is effective in pseudomonas infection",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "77",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_078",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "A potent inhibitor of beta-lactamase is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbenicillin"
+      },
+      {
+        "id": "B",
+        "text": "Clavulanic acid"
+      },
+      {
+        "id": "C",
+        "text": "Cefamandole"
+      },
+      {
+        "id": "D",
+        "text": "Idoxuridine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Clavulanic acid",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "78",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_079",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "All are true about cefuroxime Except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibit cell wall synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Third generation cephalosporin"
+      },
+      {
+        "id": "C",
+        "text": "Some acquired resistance with penicillin"
+      },
+      {
+        "id": "D",
+        "text": "More active against gram negative organisms"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Third generation cephalosporin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "79",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_080",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Amoxycillin is better than ampicillin due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Better bioavailability if taken with food"
+      },
+      {
+        "id": "B",
+        "text": "Lesser bioavailability if taken with food"
+      },
+      {
+        "id": "C",
+        "text": "Incidence of diarrhea is higher"
+      },
+      {
+        "id": "D",
+        "text": "More active against Shigella and H. influenza"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Better bioavailability if taken with food",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "80",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_081",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Mechanism of action of penicillins and cephalosporins is to inhibit:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell wall synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Leakage from cell membrane"
+      },
+      {
+        "id": "C",
+        "text": "Protein synthesis"
+      },
+      {
+        "id": "D",
+        "text": "DNA gyrase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Cell wall synthesis",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "81",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_082",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Ceftriaxone is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "2nd generation short acting cephalosporin"
+      },
+      {
+        "id": "B",
+        "text": "Has activity against beta lactamase producing bacteria"
+      },
+      {
+        "id": "C",
+        "text": "4th generation long acting cephalosporin"
+      },
+      {
+        "id": "D",
+        "text": "I3d generation long acting cephalosporin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: I3d generation long acting cephalosporin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "82",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_083",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Acid susceptible penicillin is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methicillin"
+      },
+      {
+        "id": "B",
+        "text": "Ampicillin"
+      },
+      {
+        "id": "C",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "D",
+        "text": "Cloxacillin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Methicillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "83",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_084",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "All are first generation cephalosporins except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefadroxil"
+      },
+      {
+        "id": "B",
+        "text": "Cefazolin"
+      },
+      {
+        "id": "C",
+        "text": "Cephalexin"
+      },
+      {
+        "id": "D",
+        "text": "Cefaclor"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Cefaclor",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "84",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_085",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which is not a beta lactam antibiotic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin"
+      },
+      {
+        "id": "B",
+        "text": "Carbapenem"
+      },
+      {
+        "id": "C",
+        "text": "Monobactam"
+      },
+      {
+        "id": "D",
+        "text": "Azithromycin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: Azithromycin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "85",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_086",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Second generation cephalosporin that can be used orally is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefepime"
+      },
+      {
+        "id": "B",
+        "text": "Cephalothin"
+      },
+      {
+        "id": "C",
+        "text": "Cefaclor"
+      },
+      {
+        "id": "D",
+        "text": "Cefadroxil"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Cefaclor",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "86",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_087",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Third generation cephalosporin that can be given orally is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefixime"
+      },
+      {
+        "id": "B",
+        "text": "Cefpirome"
+      },
+      {
+        "id": "C",
+        "text": "Cefaclor"
+      },
+      {
+        "id": "D",
+        "text": "Cefadroxil"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Cefixime",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "87",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_088",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which among the following is not a beta lactamase inhibitor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sulbactam"
+      },
+      {
+        "id": "B",
+        "text": "Clavulanic acid"
+      },
+      {
+        "id": "C",
+        "text": "Piperacillin"
+      },
+      {
+        "id": "D",
+        "text": "None"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Piperacillin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "88",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_089",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Oral cephalosporin among these is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefatoxime"
+      },
+      {
+        "id": "B",
+        "text": "Ceftriaxone"
+      },
+      {
+        "id": "C",
+        "text": "Cefaclor"
+      },
+      {
+        "id": "D",
+        "text": "Ceftazidime"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Cefaclor",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "89",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_090",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Beta lactam antibiotics act by inhibiting",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell wall synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Protein synthesis"
+      },
+      {
+        "id": "C",
+        "text": "RNA synthesis"
+      },
+      {
+        "id": "D",
+        "text": "DNA synthesis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's printed answer table: Cell wall synthesis",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "90",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_091",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which one of the following is a fourth generation cephalosporin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefuroxime"
+      },
+      {
+        "id": "B",
+        "text": "Ceftazidime"
+      },
+      {
+        "id": "C",
+        "text": "Cefepime"
+      },
+      {
+        "id": "D",
+        "text": "Cefamandole"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Cefepime",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "91",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_092",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Third-generation cephalosporins include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ceftizoxime"
+      },
+      {
+        "id": "B",
+        "text": "Cefoperazone"
+      },
+      {
+        "id": "C",
+        "text": "Cefoxitin"
+      },
+      {
+        "id": "D",
+        "text": "Cefixime"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's printed answer table: Cefoxitin",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "92",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_093",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which one of the following statement about imipenem is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The drug has a narrow spectrum of anti-bacterial action"
+      },
+      {
+        "id": "B",
+        "text": "It is used in fixed combination with sulbactam"
+      },
+      {
+        "id": "C",
+        "text": "Imipenem is highly susceptible to beta lactamase produced by enterobacteriaciae"
+      },
+      {
+        "id": "D",
+        "text": "In renal dysfunction, dosage reduction are necessary to avoid seizures"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's printed answer table: In renal dysfunction, dosage reduction are necessary to avoid seizures",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "93",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "fhb1022_tadreeb_094",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Antibacterial drugs: beta-lactams and cell wall inhibitors",
+    "showInExamPractice": true,
+    "question": "Which of the following is fourth generation cephalosporin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cefamandole"
+      },
+      {
+        "id": "B",
+        "text": "Cefpirome"
+      },
+      {
+        "id": "C",
+        "text": "Cephalexin"
+      },
+      {
+        "id": "D",
+        "text": "Cefuroxime"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's printed answer table: Cefpirome",
+    "sources": [
+      {
+        "file": "Training FHB102-2 (تدريب).pdf",
+        "question": "94",
+        "driveId": "1OGwPtolLkvaaJ5G-C8TqCDraz6lyAVBj"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 28-year-old man presents with painful vesicular lesions around his lips. He reports frequent occurrences of these lesions, especially during periods of stress. Which virus is most likely responsible for his condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "HSV-2"
+      },
+      {
+        "id": "C",
+        "text": "VZV"
+      },
+      {
+        "id": "D",
+        "text": "CMV"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own printed answer list: HSV-1",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V1",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 6-year-old child is brought to the clinic with a fever and vesicular lesions on the trunk and face. The mother reports that the child had a runny nose and cough a few days before the rash appeared. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1 infection"
+      },
+      {
+        "id": "B",
+        "text": "Chickenpox (Varicella)"
+      },
+      {
+        "id": "C",
+        "text": "Smallpox"
+      },
+      {
+        "id": "D",
+        "text": "Molluscum contagiosum"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Chickenpox (Varicella)",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V2",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 32-year-old woman in her third trimester presents with painful genital ulcers. She is diagnosed with HSV-2. What is the recommended preventive measure to avoid neonatal herpes during delivery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antibiotic prophylaxis"
+      },
+      {
+        "id": "B",
+        "text": "Cesarean section"
+      },
+      {
+        "id": "C",
+        "text": "Antiviral therapy postpartum"
+      },
+      {
+        "id": "D",
+        "text": "No special precautions needed"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Cesarean section",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V3",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "An elderly patient presents with a painful rash along the thoracic dermatome. Vesicular lesions are noted, and the patient mentions a history of chickenpox in childhood. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1 infection"
+      },
+      {
+        "id": "B",
+        "text": "Herpes Zoster"
+      },
+      {
+        "id": "C",
+        "text": "CMV infection"
+      },
+      {
+        "id": "D",
+        "text": "Molluscum contagiosum"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Herpes Zoster",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V4",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A healthcare worker presents with a pustular lesion on the finger after treating a patient with oral vesicular lesions. Which condition is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Herpes labialis"
+      },
+      {
+        "id": "B",
+        "text": "Herpetic whitlow"
+      },
+      {
+        "id": "C",
+        "text": "Molluscum contagiosum"
+      },
+      {
+        "id": "D",
+        "text": "Kaposi sarcoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Herpetic whitlow",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V5",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 45-year-old HIV-positive male presents with purple, vascular lesions on his skin. He is diagnosed with Kaposi sarcoma. Which virus is associated with this malignancy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "HHV-8"
+      },
+      {
+        "id": "C",
+        "text": "EBV"
+      },
+      {
+        "id": "D",
+        "text": "CMV"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: HHV-8",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V6",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A newborn develops disseminated vesicular lesions shortly after birth. The mother had active genital lesions during labor. Which virus is the likely cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-2"
+      },
+      {
+        "id": "B",
+        "text": "VZV"
+      },
+      {
+        "id": "C",
+        "text": "HHV-6"
+      },
+      {
+        "id": "D",
+        "text": "CMV"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own printed answer list: HSV-2",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V7",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 23-year-old man presents with a painless, dome-shaped, umbilicated nodule on his genital area. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-2"
+      },
+      {
+        "id": "B",
+        "text": "Molluscum contagiosum"
+      },
+      {
+        "id": "C",
+        "text": "Varicella-Zoster Virus"
+      },
+      {
+        "id": "D",
+        "text": "Epstein-Barr Virus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Molluscum contagiosum",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V8",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A patient presents with fever, swollen lymph nodes, and a maculopapular rash. Lab tests reveal high levels of HHV- 6. What is the likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Herpes Zoster"
+      },
+      {
+        "id": "B",
+        "text": "Roseola infantum"
+      },
+      {
+        "id": "C",
+        "text": "Chickenpox"
+      },
+      {
+        "id": "D",
+        "text": "Smallpox"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Roseola infantum",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V9",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 60-year-old immunocompromised patient develops a disseminated infection characterized by pneumonia. Lab results indicate HSV-1. What is the most likely reason for this severe manifestation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary infection"
+      },
+      {
+        "id": "B",
+        "text": "Reactivation of latent infection"
+      },
+      {
+        "id": "C",
+        "text": "Coinfection with another virus"
+      },
+      {
+        "id": "D",
+        "text": "Bacterial superinfection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Reactivation of latent infection",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V10",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A patient with a history of multiple blood transfusions develops hepatitis and joint pain. Serology indicates an infection with a virus known to cause arthritis in up to 20% of adults. Which virus is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "Epstein-Barr Virus"
+      },
+      {
+        "id": "C",
+        "text": "Hepatitis C Virus"
+      },
+      {
+        "id": "D",
+        "text": "Human T-lymphotropic virus type-1"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Hepatitis C Virus",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V11",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 5-year-old child presents with fever and vesicular lesions in the mouth and on the palms and soles. The child is diagnosed with hand, foot, and mouth disease. Which virus is typically responsible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "Coxsackievirus"
+      },
+      {
+        "id": "C",
+        "text": "CMV"
+      },
+      {
+        "id": "D",
+        "text": "EBV"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Coxsackievirus",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V12",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A young woman presents with a rash that started on her lung and spread to her trunk. She mentions recent travel to Africa and a history of contact with wild animals. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smallpox"
+      },
+      {
+        "id": "B",
+        "text": "Chickenpox"
+      },
+      {
+        "id": "C",
+        "text": "Monkeypox"
+      },
+      {
+        "id": "D",
+        "text": "Molluscum contagiosum"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Monkeypox",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V13",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A patient presents with a high fever, vomiting, and a widespread rash that progresses to fluid-filled blisters. There are characteristic Guarnieri bodies found in the cytoplasm of infected cells. What is the diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chickenpox"
+      },
+      {
+        "id": "B",
+        "text": "Smallpox"
+      },
+      {
+        "id": "C",
+        "text": "Herpes Zoster"
+      },
+      {
+        "id": "D",
+        "text": "Molluscum contagiosum"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Smallpox",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V14",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 35-year-old woman presents with fever, sore throat, and swollen lymph nodes. Serology confirms a primary EBV infection. What disease is this presentation consistent with?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Herpes Zoster"
+      },
+      {
+        "id": "B",
+        "text": "Infectious Mononucleosis"
+      },
+      {
+        "id": "C",
+        "text": "Roseola Infantum"
+      },
+      {
+        "id": "D",
+        "text": "Kaposi Sarcoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Infectious Mononucleosis",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V15",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 2-year-old child presents with high fever followed by a sudden appearance of a rash as the fever subsides. What is the likely causative agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "HHV-6"
+      },
+      {
+        "id": "C",
+        "text": "VZV"
+      },
+      {
+        "id": "D",
+        "text": "CMV"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: HHV-6",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V16",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "Immunocompromised woman contracts chickenpox. In the first trimester What is the most appropriate action to prevent severe disease in her fetus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administer Varicella-Zoster immune globulins (VZIG)"
+      },
+      {
+        "id": "B",
+        "text": "Administer live attenuated vaccine"
+      },
+      {
+        "id": "C",
+        "text": "Perform Cesarean section"
+      },
+      {
+        "id": "D",
+        "text": "No action needed, as there is no risk to the fetus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own printed answer list: Administer Varicella-Zoster immune globulins (VZIG)",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V17",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A child with HIV presents with widespread vesicular lesions. Laboratory diagnosis reveals multinucleated giant cells in a Tzanck smear. Which virus is likely causing the symptoms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "CMV"
+      },
+      {
+        "id": "C",
+        "text": "VZV"
+      },
+      {
+        "id": "D",
+        "text": "HHV-7"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: VZV",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V18",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A 50-year-old man presents with a painful, vesicular rash on one side of his forehead and scalp. The patient has a history of chickenpox. What condition is he most likely experiencing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Herpes labialis"
+      },
+      {
+        "id": "B",
+        "text": "Herpes Zoster Ophthalmicus"
+      },
+      {
+        "id": "C",
+        "text": "Molluscum contagiosum"
+      },
+      {
+        "id": "D",
+        "text": "Kaposi sarcoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Herpes Zoster Ophthalmicus",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V19",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "A healthcare worker accidentally pricks their finger while treating a patient with HSV-1. What condition is the healthcare worker at risk for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Herpetic whitlow"
+      },
+      {
+        "id": "B",
+        "text": "Genital herpes"
+      },
+      {
+        "id": "C",
+        "text": "Neonatal herpes"
+      },
+      {
+        "id": "D",
+        "text": "Encephalitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own printed answer list: Herpetic whitlow",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V20",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "Which of the following herpesviruses is associated with causing Kaposi sarcoma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "HHV-8"
+      },
+      {
+        "id": "C",
+        "text": "EBV"
+      },
+      {
+        "id": "D",
+        "text": "CMV"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: HHV-8",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V21",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "What is the common mode of transmission for HSV-1?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sexual intercourse"
+      },
+      {
+        "id": "B",
+        "text": "Saliva"
+      },
+      {
+        "id": "C",
+        "text": "Blood transfusion"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory droplets"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Saliva",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V22",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "Which of the following herpesviruses is known to cause encephalitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "HSV-2"
+      },
+      {
+        "id": "C",
+        "text": "VZV"
+      },
+      {
+        "id": "D",
+        "text": "CMV"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own printed answer list: HSV-1",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V23",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "What laboratory method is used for the rapid diagnosis of herpesvirus infection through the presence of multinucleated giant cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ELISA"
+      },
+      {
+        "id": "B",
+        "text": "PCR"
+      },
+      {
+        "id": "C",
+        "text": "Tzanck smear"
+      },
+      {
+        "id": "D",
+        "text": "Serology"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Tzanck smear",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V24",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "Which herpesvirus is primarily associated with infectious mononucleosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "HSV-2"
+      },
+      {
+        "id": "C",
+        "text": "EBV"
+      },
+      {
+        "id": "D",
+        "text": "HHV-6"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: EBV",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V25",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "Which virus is responsible for causing roseola infantum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "HHV-6"
+      },
+      {
+        "id": "C",
+        "text": "VZV"
+      },
+      {
+        "id": "D",
+        "text": "EBV"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: HHV-6",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V26",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "What is the primary method of prevention for Varicella-Zoster Virus (VZV) infections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antibiotic prophylaxis"
+      },
+      {
+        "id": "B",
+        "text": "Live attenuated vaccine"
+      },
+      {
+        "id": "C",
+        "text": "Antiviral drugs"
+      },
+      {
+        "id": "D",
+        "text": "Immune globulins"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Live attenuated vaccine",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V27",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "Which virus is linked to causing neonatal herpes through transmission during labor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "HSV-2"
+      },
+      {
+        "id": "C",
+        "text": "VZV"
+      },
+      {
+        "id": "D",
+        "text": "HHV-6"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: HSV-2",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V28",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "Which virus is known for causing a primary infection followed by a latent infection in the sensory ganglia that can reactivate later in life?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HSV-1"
+      },
+      {
+        "id": "B",
+        "text": "HSV-2"
+      },
+      {
+        "id": "C",
+        "text": "VZV"
+      },
+      {
+        "id": "D",
+        "text": "EBV"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: VZV",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V29",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01v_030",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Herpesviruses and viral skin infections",
+    "showInExamPractice": true,
+    "question": "What type of virus is the Smallpox virus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RNA virus"
+      },
+      {
+        "id": "B",
+        "text": "Single-stranded DNA virus"
+      },
+      {
+        "id": "C",
+        "text": "Double-stranded DNA virus"
+      },
+      {
+        "id": "D",
+        "text": "Retrovirus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Double-stranded DNA virus",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "V30",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A 32-year-old diabetic woman presents with red, weeping vesicles in her axilla and groin. She also complains of itching. A KOH preparation of skin scrapings reveals budding yeast cells and hyphae. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tinea pedis"
+      },
+      {
+        "id": "B",
+        "text": "Cutaneous candidiasis"
+      },
+      {
+        "id": "C",
+        "text": "Tinea cruris"
+      },
+      {
+        "id": "D",
+        "text": "Oral thrush"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Cutaneous candidiasis",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M1",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A 5-year-old child presents with whitish pseudomembrane lesions on the tongue, lips, and palate. The child has a history of prolonged antibiotic therapy. What is the likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tinea capitis"
+      },
+      {
+        "id": "B",
+        "text": "Oral thrush"
+      },
+      {
+        "id": "C",
+        "text": "Tinea corporis"
+      },
+      {
+        "id": "D",
+        "text": "Tinea barbae"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Oral thrush",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M2",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A 45-year-old immunocompromised patient with an indwelling catheter develops a urinary tract infection. Culture of the urine reveals Gram-positive budding cells, pseudohyphae, and true hyphae. Which organism is likely responsible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trichophyton rubrum"
+      },
+      {
+        "id": "B",
+        "text": "Malassezia furfur"
+      },
+      {
+        "id": "C",
+        "text": "Candida albicans"
+      },
+      {
+        "id": "D",
+        "text": "Aspergillus fumigatus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Candida albicans",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M3",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A 28-year-old woman in her third trimester of pregnancy presents with itching and thick, white vaginal discharge. Microscopic examination shows budding yeast cells. Which of the following treatments is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical miconazole"
+      },
+      {
+        "id": "B",
+        "text": "Oral fluconazole"
+      },
+      {
+        "id": "C",
+        "text": "Oral terbinafine"
+      },
+      {
+        "id": "D",
+        "text": "Intravenous amphotericin B"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own printed answer list: Topical miconazole",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M4",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A 65-year-old man with poorly controlled diabetes presents with a painful, erythematous swelling around his fingernail. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tinea unguium"
+      },
+      {
+        "id": "B",
+        "text": "Paronychia due to Candida"
+      },
+      {
+        "id": "C",
+        "text": "Herpetic whitlow"
+      },
+      {
+        "id": "D",
+        "text": "Onychomycosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Paronychia due to Candida",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M5",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A patient with AIDS presents with white plaques on the tongue and inner cheeks. The plaques can be scraped off, leaving a red base. What is the recommended treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral ketoconazole"
+      },
+      {
+        "id": "B",
+        "text": "Topical nystatin"
+      },
+      {
+        "id": "C",
+        "text": "Oral terbinafine"
+      },
+      {
+        "id": "D",
+        "text": "Topical miconazole"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Topical nystatin",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M6",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A 35-year-old obese woman presents with erythematous, itchy lesions under her breasts. KOH preparation shows pseudohyphae. What is the first-line treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral itraconazole"
+      },
+      {
+        "id": "B",
+        "text": "Topical miconazole"
+      },
+      {
+        "id": "C",
+        "text": "Oral fluconazole"
+      },
+      {
+        "id": "D",
+        "text": "Topical terbinafine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Topical miconazole",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M7",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A 40-year-old man who underwent recent abdominal surgery develops fever and signs of infection. Blood cultures reveal Candida species. What is the most appropriate treatment for this systemic infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical nystatin"
+      },
+      {
+        "id": "B",
+        "text": "Oral fluconazole"
+      },
+      {
+        "id": "C",
+        "text": "Intravenous amphotericin B"
+      },
+      {
+        "id": "D",
+        "text": "Topical miconazole"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Intravenous amphotericin B",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M8",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A 50-year-old man presents with thickened, lusterless, discolored toenails. He also has chronic itching and scaling between his toes. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tinea capitis"
+      },
+      {
+        "id": "B",
+        "text": "Tinea unguium with Tinea pedis"
+      },
+      {
+        "id": "C",
+        "text": "Tinea corporis"
+      },
+      {
+        "id": "D",
+        "text": "Tinea cruris"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Tinea unguium with Tinea pedis",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M9",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "A 38-year-old woman presents with red, scaly patches on her inner thighs. She mentions that the rash started as small red spots and gradually expanded with a red, vesiculated border and central scaling. Which organism is most likely responsible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Candida albicans"
+      },
+      {
+        "id": "B",
+        "text": "Trichophyton rubrum"
+      },
+      {
+        "id": "C",
+        "text": "Malassezia furfur"
+      },
+      {
+        "id": "D",
+        "text": "Aspergillus fumigatus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Trichophyton rubrum",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M10",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "Which of the following fungal infections is typically associated with hot, humid weather?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tinea capitis"
+      },
+      {
+        "id": "B",
+        "text": "Tinea corporis"
+      },
+      {
+        "id": "C",
+        "text": "Tinea versicolor"
+      },
+      {
+        "id": "D",
+        "text": "Tinea cruris"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Tinea versicolor",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M11",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "Which of the following is a key diagnostic feature of Candida albicans in tissue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyaline hyphae"
+      },
+      {
+        "id": "B",
+        "text": "Pseudohyphae and true hyphae"
+      },
+      {
+        "id": "C",
+        "text": "Arthroconidia"
+      },
+      {
+        "id": "D",
+        "text": "Macroconidia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Pseudohyphae and true hyphae",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M12",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "What is the main predisposing factor for systemic Candida infections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use of topical antifungals"
+      },
+      {
+        "id": "B",
+        "text": "Indwelling catheters and immunocompromised state"
+      },
+      {
+        "id": "C",
+        "text": "Exposure to moist environments"
+      },
+      {
+        "id": "D",
+        "text": "Presence of cutaneous lesions"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Indwelling catheters and immunocompromised state",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M13",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "Which of the following is the primary treatment for oral thrush?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical terbinafine"
+      },
+      {
+        "id": "B",
+        "text": "Oral nystatin"
+      },
+      {
+        "id": "C",
+        "text": "Oral ketoconazole"
+      },
+      {
+        "id": "D",
+        "text": "Topical miconazole"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Oral nystatin",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M14",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "Which test is specific for identifying Candida albicans?",
+    "options": [
+      {
+        "id": "A",
+        "text": "KOH preparation"
+      },
+      {
+        "id": "B",
+        "text": "Germ tube test"
+      },
+      {
+        "id": "C",
+        "text": "Gram stain"
+      },
+      {
+        "id": "D",
+        "text": "Culture on Sabouraud’s dextrose agar"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Germ tube test",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M15",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "Which of the following is an appropriate treatment for chronic mucocutaneous candidiasis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral fluconazole"
+      },
+      {
+        "id": "B",
+        "text": "Oral ketoconazole"
+      },
+      {
+        "id": "C",
+        "text": "Topical nystatin"
+      },
+      {
+        "id": "D",
+        "text": "Topical miconazole"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Oral ketoconazole",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M16",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "What is a common characteristic of tinea infections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Budding yeast cells"
+      },
+      {
+        "id": "B",
+        "text": "Circular patches with red, vesicular borders and central scaling"
+      },
+      {
+        "id": "C",
+        "text": "Presence of pseudohyphae"
+      },
+      {
+        "id": "D",
+        "text": "Formation of arthroconidia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own printed answer list: Circular patches with red, vesicular borders and central scaling",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M17",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "Which type of mycosis affects the deeper layers of the skin, muscles, and connective tissue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superficial mycosis"
+      },
+      {
+        "id": "B",
+        "text": "Cutaneous mycosis"
+      },
+      {
+        "id": "C",
+        "text": "Subcutaneous mycosis"
+      },
+      {
+        "id": "D",
+        "text": "Systemic mycosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Subcutaneous mycosis",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M18",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "What is the main causative agent of tinea versicolor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Candida albicans"
+      },
+      {
+        "id": "B",
+        "text": "Trichophyton rubrum"
+      },
+      {
+        "id": "C",
+        "text": "Malassezia furfur"
+      },
+      {
+        "id": "D",
+        "text": "Aspergillus fumigatus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Malassezia furfur",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M19",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_microprac01m_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [],
+    "topic": "Candida and superficial fungal infections",
+    "showInExamPractice": true,
+    "question": "Which antifungal drug is commonly used for treating systemic Candida infections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical miconazole"
+      },
+      {
+        "id": "B",
+        "text": "Oral nystatin"
+      },
+      {
+        "id": "C",
+        "text": "Intravenous amphotericin B"
+      },
+      {
+        "id": "D",
+        "text": "Topical terbinafine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own printed answer list: Intravenous amphotericin B",
+    "sources": [
+      {
+        "file": "Training - 01 - Microbiology - Practice MCQs.pdf",
+        "question": "M20",
+        "driveId": "1ly-8s3ClMOHBP5rNyye8wsImER17aw7i"
+      }
+    ]
   }
 ];
 
