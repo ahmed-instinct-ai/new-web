@@ -45062,6 +45062,430 @@ window.practiceQuestions = [
         "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
       }
     ]
+  },
+  {
+    "id": "bio102_hl_030",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following vitamin deficiencies is manifested as delayed wound healing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Folate"
+      },
+      {
+        "id": "B",
+        "text": "Thiamin"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Vitamin C",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 12",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_031",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "THFA is coenzyme for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transport of amino group"
+      },
+      {
+        "id": "B",
+        "text": "CO2 fixation"
+      },
+      {
+        "id": "C",
+        "text": "Transport of methyl group"
+      },
+      {
+        "id": "D",
+        "text": "Transport of oxygen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Transport of methyl group",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 12",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_032",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "One of the following is not a non-protein nitrogenous substance in blood:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urea"
+      },
+      {
+        "id": "B",
+        "text": "Uric acid"
+      },
+      {
+        "id": "C",
+        "text": "Creatinine"
+      },
+      {
+        "id": "D",
+        "text": "Inositol"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Inositol",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 11",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_033",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "In humans, NH3 is detoxified in the liver as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creatinine"
+      },
+      {
+        "id": "B",
+        "text": "Uric acid"
+      },
+      {
+        "id": "C",
+        "text": "Urea"
+      },
+      {
+        "id": "D",
+        "text": "Uronic acid"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Urea",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 11",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_034",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Gout is characterized by increased plasma levels of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urea"
+      },
+      {
+        "id": "B",
+        "text": "Uric acid"
+      },
+      {
+        "id": "C",
+        "text": "Creatine"
+      },
+      {
+        "id": "D",
+        "text": "Creatinine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Uric acid",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 11",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_035",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "The amino acids required for creatine formation are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycine"
+      },
+      {
+        "id": "B",
+        "text": "Arginine"
+      },
+      {
+        "id": "C",
+        "text": "Methionine"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): All of these",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 11",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_036",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Oncofetal antigen is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "CEA"
+      },
+      {
+        "id": "B",
+        "text": "AFP"
+      },
+      {
+        "id": "C",
+        "text": "CA-125"
+      },
+      {
+        "id": "D",
+        "text": "A and C"
+      },
+      {
+        "id": "E",
+        "text": "A and B"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): A and B",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 11",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_037",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which one of the following is one of the mechanisms for detoxification of ammonia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binding with glycine to form hippuric acid"
+      },
+      {
+        "id": "B",
+        "text": "Conjugating with glutamic acid forming glutamine"
+      },
+      {
+        "id": "C",
+        "text": "Conjugation with glycine to give glutamine"
+      },
+      {
+        "id": "D",
+        "text": "Conjugation with acetyl-CoA to give acetyl-sulfanilamide"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Conjugating with glutamic acid forming glutamine",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 13",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_038",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Our body is continuously being exposed to environmental toxins, which can be converted to more reactive metabolites by cytochrome p450. Which of the following detoxifying agents is essential for prevention of tissue damage that can be caused by such metabolites?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Active acetate"
+      },
+      {
+        "id": "B",
+        "text": "Glucuronic acid"
+      },
+      {
+        "id": "C",
+        "text": "Glutathione"
+      },
+      {
+        "id": "D",
+        "text": "Glycine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Glutathione",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 13",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_039",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following statements is true regarding ras genes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ras proto-oncogenes are associated with cancer"
+      },
+      {
+        "id": "B",
+        "text": "They are considered tumor suppressor genes"
+      },
+      {
+        "id": "C",
+        "text": "They are genes coding for tyrosine kinase"
+      },
+      {
+        "id": "D",
+        "text": "They stimulate apoptosis of abnormal cells"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): They are genes coding for tyrosine kinase",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 14",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_040",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "A 50-year-old man eats a very poor diet and drinks much alcohol daily. He was admitted to hospital in a coma. Lab tests showed that he suffers from thiamin deficiency. Which of the following enzymes is mostly affected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lactate dehydrogenase"
+      },
+      {
+        "id": "B",
+        "text": "Pyruvate carboxylase"
+      },
+      {
+        "id": "C",
+        "text": "Pyruvate dehydrogenase"
+      },
+      {
+        "id": "D",
+        "text": "Pyruvate kinase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Pyruvate dehydrogenase",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 14",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_041",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Which of the following is an important function of glutathione?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acting as an oxidant"
+      },
+      {
+        "id": "B",
+        "text": "Decomposes hydrogen peroxide"
+      },
+      {
+        "id": "C",
+        "text": "It helps binding of toxic xenobiotics to DNA"
+      },
+      {
+        "id": "D",
+        "text": "Transport of fatty acids across kidney membranes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Decomposes hydrogen peroxide",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 14",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
   }
 ];
 
