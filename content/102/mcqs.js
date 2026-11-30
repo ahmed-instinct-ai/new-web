@@ -10648,5 +10648,1180 @@ window.practiceQuestions = [
         "driveId": "1nccFs6t-hmRIlFxt-toqa_sOzXDn8iZZ"
       }
     ]
+  },
+  {
+    "id": "msk1022_patho03lec_001",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Enlargement of costo-chondral junction leads to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Craniotabes"
+      },
+      {
+        "id": "B",
+        "text": "Pigeon chest"
+      },
+      {
+        "id": "C",
+        "text": "Rickety rosary"
+      },
+      {
+        "id": "D",
+        "text": "Harrison sulcus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Rickety rosary = expansion of anterior rib ends at the costochondral junction.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p1",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_002",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "The excessive formation of osteoid matrix deficient in calcium in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paget's disease"
+      },
+      {
+        "id": "B",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "C",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "D",
+        "text": "Osteomalacia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Osteomalacia = same problem as rickets after growth: deficient calcification of the osteoid matrix. Rickets is not an option.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p1",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_003",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "The bone cortex becomes spongy and fibrosis of bone marrow in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paget's disease"
+      },
+      {
+        "id": "B",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "C",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "D",
+        "text": "Osteomalacia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Osteitis fibrosa cystica: bone replaced by vascular fibrous connective tissue with cysts.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p1",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_004",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "The commonest causative organism is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "C",
+        "text": "E. coli"
+      },
+      {
+        "id": "D",
+        "text": "Pseudomonas"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Suppurative osteomyelitis cause: Staphylococcus aureus.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p1",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_005",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Bone hardens and thickens by new bone formation but is porous in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paget's disease"
+      },
+      {
+        "id": "B",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "C",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "D",
+        "text": "Osteomalacia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Paget: final osteosclerotic phase, thick trabeculae of abnormal disordered bone.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p2",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_006",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Bone trabeculae decrease in number and thickness but are completely calcified in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paget's disease"
+      },
+      {
+        "id": "B",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "C",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "D",
+        "text": "Osteomalacia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Senile osteoporosis: trabeculae decrease in number but completely calcified.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p2",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_007",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Bone trabeculae decrease in number and thickness but are completely calcified in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rheumatoid arthritis"
+      },
+      {
+        "id": "C",
+        "text": "Gout"
+      },
+      {
+        "id": "D",
+        "text": "Rickets"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Same lecture statement as above.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p8",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_008",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-ii-e1a47040"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Pannus leading to complete destruction of articular cartilage in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gout"
+      },
+      {
+        "id": "B",
+        "text": "Rheumatoid arthritis"
+      },
+      {
+        "id": "C",
+        "text": "Rickets"
+      },
+      {
+        "id": "D",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders II. Pannus: granulation tissue from synovial lining that destroys cartilage in rheumatoid arthritis.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p2",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_009",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Most common site of acute hematogenous osteomyelitis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metaphysis"
+      },
+      {
+        "id": "B",
+        "text": "Epiphysis"
+      },
+      {
+        "id": "C",
+        "text": "Diaphysis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Site: metaphysis of long bones.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p2",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_010",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Increased estrogen level may lead to osteoporosis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Decreased estrogen (after menopause) lowers osteoblast function. Increased estrogen is not a cause.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p2",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_011",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "In acute osteomyelitis the nearby joint is rarely affected in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hip joint"
+      },
+      {
+        "id": "B",
+        "text": "Shoulder joint"
+      },
+      {
+        "id": "C",
+        "text": "Knee joint"
+      },
+      {
+        "id": "D",
+        "text": "In children below 1 year"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Joints that are affected: hip (adults), shoulder, children below 1 year. Knee is not listed.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p2",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_012",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Transverse groove in ribs corresponding to insertion of diaphragm is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Craniotabes"
+      },
+      {
+        "id": "B",
+        "text": "Pigeon chest"
+      },
+      {
+        "id": "C",
+        "text": "Rickety rosary"
+      },
+      {
+        "id": "D",
+        "text": "Harrison sulcus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Harrison sulcus.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p2",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_013",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Acute suppurative osteomyelitis if untreated may lead to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Secondary amyloidosis"
+      },
+      {
+        "id": "B",
+        "text": "Pathological fracture"
+      },
+      {
+        "id": "C",
+        "text": "Suppurative arthritis"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Complications list: chronic, secondary amyloidosis, pathologic fracture, suppurative arthritis.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p3",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_014",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Involucrum is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dead bone"
+      },
+      {
+        "id": "B",
+        "text": "New bone"
+      },
+      {
+        "id": "C",
+        "text": "Syphilitic bone"
+      },
+      {
+        "id": "D",
+        "text": "Neoplastic bone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Involucrum = new bone formation.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p3",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_015",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Saddle nose is seen in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute abscess"
+      },
+      {
+        "id": "B",
+        "text": "Brodie's abscess"
+      },
+      {
+        "id": "C",
+        "text": "Pott's disease"
+      },
+      {
+        "id": "D",
+        "text": "Syphilis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Congenital syphilis: saddle nose.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p3",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_016",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Cold abscess is seen in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute abscess"
+      },
+      {
+        "id": "B",
+        "text": "Brodie's abscess"
+      },
+      {
+        "id": "C",
+        "text": "Pott's disease"
+      },
+      {
+        "id": "D",
+        "text": "Syphilis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Cold abscess is due to tuberculosis of bone (Pott's disease).",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p3",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_017",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Central cavity contains sterile pus and is lined by granulation tissue:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute abscess"
+      },
+      {
+        "id": "B",
+        "text": "Brodie's abscess"
+      },
+      {
+        "id": "C",
+        "text": "Pott's disease"
+      },
+      {
+        "id": "D",
+        "text": "Saber tibia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Brodie's abscess: sterile pus, lined by granulation tissue.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p3",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_018",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Sequestrum is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dead bone"
+      },
+      {
+        "id": "B",
+        "text": "New bone"
+      },
+      {
+        "id": "C",
+        "text": "Reactive bone"
+      },
+      {
+        "id": "D",
+        "text": "Neoplastic bone"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Sequestrum = necrotic bone.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p3",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_019",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-ii-e1a47040"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Tophi are multiple firm subcutaneous nodules formed in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rheumatoid arthritis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "D",
+        "text": "Gout"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders II. Tophi form in gout.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "p7",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_020",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "The commonest site of haematogenous osteomyelitis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epiphysis of long bones"
+      },
+      {
+        "id": "B",
+        "text": "Metaphysis of long bones"
+      },
+      {
+        "id": "C",
+        "text": "Short bones"
+      },
+      {
+        "id": "D",
+        "text": "Flat bones"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Metaphysis of long bones.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1293",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_021",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Sequestrum is a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Newly formed bone"
+      },
+      {
+        "id": "B",
+        "text": "Dead bone"
+      },
+      {
+        "id": "C",
+        "text": "Dead soft tissue"
+      },
+      {
+        "id": "D",
+        "text": "Newly formed soft tissue"
+      },
+      {
+        "id": "E",
+        "text": "Granulation tissue"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Sequestrum = necrotic bone.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1294",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_022",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Involucrum is a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Newly formed bone"
+      },
+      {
+        "id": "B",
+        "text": "Dead bone"
+      },
+      {
+        "id": "C",
+        "text": "Dead soft tissue"
+      },
+      {
+        "id": "D",
+        "text": "Newly formed soft tissue"
+      },
+      {
+        "id": "E",
+        "text": "Granulation tissue"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Involucrum = new bone formation.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1295",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_023",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Osteoporosis is a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Congenital disease"
+      },
+      {
+        "id": "B",
+        "text": "Inflammatory disease"
+      },
+      {
+        "id": "C",
+        "text": "Metabolic disorder"
+      },
+      {
+        "id": "D",
+        "text": "Inherited disorder"
+      },
+      {
+        "id": "E",
+        "text": "Neoplastic disorder"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Lecture lists osteoporosis under metabolic (dystrophic) bone diseases.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1300",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_024",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Rickets is a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Congenital disease"
+      },
+      {
+        "id": "B",
+        "text": "Inflammatory disease"
+      },
+      {
+        "id": "C",
+        "text": "Metabolic disorder"
+      },
+      {
+        "id": "D",
+        "text": "Inherited disorder"
+      },
+      {
+        "id": "E",
+        "text": "Neoplastic disorder"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Rickets is listed under metabolic (dystrophic) bone diseases.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1301",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_025",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Rickets is characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defective bone formation"
+      },
+      {
+        "id": "B",
+        "text": "Decrease in total mass of bone without other structural abnormalities"
+      },
+      {
+        "id": "C",
+        "text": "Decrease in total mass of bone together with other structural abnormalities"
+      },
+      {
+        "id": "D",
+        "text": "Deficient mineralisation of bone"
+      },
+      {
+        "id": "E",
+        "text": "Disturbance of the architecture of bone"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Rickets: osteoid forms but is not properly calcified.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1302",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_026",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "The cause of rickets is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immobilization of bones"
+      },
+      {
+        "id": "B",
+        "text": "Endocrine disorders"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin D deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Primary biliary cirrhosis"
+      },
+      {
+        "id": "E",
+        "text": "Hyperparathyroidism"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Rickets is due to vitamin D deficiency.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1303",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_027",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Osteitis fibrosa cystica occurs in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperthyroidism"
+      },
+      {
+        "id": "B",
+        "text": "Hypothyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Hyperparathyroidism"
+      },
+      {
+        "id": "D",
+        "text": "Hypoparathyroidism"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Caused by increased PTH from overactive parathyroid glands.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1305",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_028",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Craniotabes is a characteristic feature of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "D",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "E",
+        "text": "Paget's disease"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Craniotabes is listed under rickets of the skull.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1307",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_029",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Paget's disease is characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease in the total mass of bone"
+      },
+      {
+        "id": "B",
+        "text": "Deficient mineralisation of bone"
+      },
+      {
+        "id": "C",
+        "text": "Decreased bone density"
+      },
+      {
+        "id": "D",
+        "text": "Marked thickening of bone"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Paget: enlarged bone, thick trabeculae of abnormal bone.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1312",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_030",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Mosaic pattern of bone trabeculae is a characteristic histologic feature of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Rickets"
+      },
+      {
+        "id": "C",
+        "text": "Osteomalacia"
+      },
+      {
+        "id": "D",
+        "text": "Osteitis fibrosa cystica"
+      },
+      {
+        "id": "E",
+        "text": "Osteitis deformans (Paget's disease)"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Paget's: mosaic or jigsaw appearance.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1313",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
+  },
+  {
+    "id": "msk1022_patho03lec_031",
+    "moduleId": "msk102-2",
+    "lectureIds": [
+      "102-msk102-2-bone-disorders-i-cec26119"
+    ],
+    "topic": "Bone disorders (answer from lecture)",
+    "showInExamPractice": true,
+    "question": "Paget's disease is characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased osteoclastic activity only"
+      },
+      {
+        "id": "B",
+        "text": "Increased osteoblastic activity only"
+      },
+      {
+        "id": "C",
+        "text": "Increased osteoclastic activity followed by increased osteoblastic activity"
+      },
+      {
+        "id": "D",
+        "text": "Increased osteoblastic activity followed by increased osteoclastic activity"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Lecture-derived answer (the source file has no answer key). Lecture: Bone Disorders I. Triphasic: exaggerated osteoclastic activity first, then mixed, then osteosclerotic.",
+    "sources": [
+      {
+        "file": "03 - Pathology - MSK Questions - MCQs.pdf",
+        "question": "1316",
+        "driveId": "1nmkLJqxgSvnakxn54oQMZ_nSHxo7KmBE"
+      }
+    ]
   }
 ];
