@@ -779,7 +779,9 @@ window.practiceQuestions = [
   {
     "id": "must201_cvs_cvs201_loose01_010",
     "moduleId": "cvs",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-cvs-pharmacology-2-heart-failure-drugs-d6b0f87a"
+    ],
     "topic": "Pharmacology - Cardiovascular Drugs - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -818,6 +820,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "2",
         "driveId": null
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-cvs-pharmacology-2-heart-failure-drugs-d6b0f87a",
+        "lectureTitle": "2. Heart failure Drugs",
+        "blockIndex": 591,
+        "excerpt": "Uses of ACEIs Hypertension (see hypertension) in 1st 24 hrs + aspirin + fibrinolytics + ẞBs hypokalemia & sympathetic overactivity) Nephropathy: diabetic or non-diabetic Classification of ACEIs Class I Captopril *Not prodrug Class II Ramipril, Perindopril Prodrugs: activated in the liver Class III Lisinopril *Short acting Long duration (Long acting metabolite) $(t\\frac{1}{2}<2~h)$ * Fosino: highly lipid soluble, dual elimin. (used in Renal Dis.) Enalaprilat: It is the only ACEI used"
       }
     ]
   },
@@ -1119,7 +1129,9 @@ window.practiceQuestions = [
   {
     "id": "must201_cvs_cvs201_loose01_033",
     "moduleId": "cvs",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-cvs-pharmacology-angina-pectoris-mohamed-eissa-3e46d71c"
+    ],
     "topic": "Pharmacology - Cardiovascular Drugs - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -1158,6 +1170,20 @@ window.practiceQuestions = [
         "page": "4",
         "question": "7",
         "driveId": null
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-cvs-pharmacology-angina-pectoris-mohamed-eissa-3e46d71c",
+        "lectureTitle": "Angina Pectoris {Mohamed Eissa}",
+        "blockIndex": 79,
+        "excerpt": "In addition to well-established uses in angina, hypertension, and supraventricular tachycardia, some of these agents are used in migraine, preterm labor, stroke, and Raynaud's phenomenon Toxicity of CCBs + CCBs cause constipation, pretibial edema, nausea, flushing, and dizziness. More serious adverse effects include heart failure, AV blockade, and sinus node depression These are most common with verapamil and least common with the dihydropyridines"
+      },
+      {
+        "lectureId": "201-cvs-pharmacology-angina-pectoris-mohamed-eissa-3e46d71c",
+        "lectureTitle": "Angina Pectoris {Mohamed Eissa}",
+        "blockIndex": 64,
+        "excerpt": "(supraventricular arrhythmia \"A.F.\") (But contraindicated in Heart failure, myocardial infarction, Ventricular arrhythmia) From Adverse effects of Verapamil causing Constipation, Also may lead to Heart block in large doses"
       }
     ]
   },
@@ -4625,7 +4651,9 @@ window.practiceQuestions = [
   {
     "id": "must201_cvs_cvs201_patho01_017",
     "moduleId": "cvs",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-cvs-microbiology-cardiovascular-bacterial-infections-3b6c9a5e"
+    ],
     "topic": "Pathology - CVS201 Midterm Questions - 50 Questions",
     "showInExamPractice": true,
     "priority": "high",
@@ -4660,6 +4688,14 @@ window.practiceQuestions = [
         "page": "5",
         "question": "17",
         "driveId": "1x-J0s7kpPvQy-LjMo2XcZohyNfKyf5Zj"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-cvs-microbiology-cardiovascular-bacterial-infections-3b6c9a5e",
+        "lectureTitle": "Cardiovascular bacterial infections",
+        "blockIndex": 457,
+        "excerpt": "ting S. epidermidis). Catalase test (positive) Coagulase test (negative) Prevention: Prophylactic antibiotics amoxicillin prior to dental work for individuals with damaged heart valve. Good daily dental hygiene. B- Myocarditis Definition of the heart muscle (myocardium) MISK UNIVERSITY www.medin et Myocarditis Myocardium (Inflammation of the Heart Muscle) TING CATEGORY KEY CHARACTERISTICS & NOTES ORGANISM VIRAL Replicate within cardiomyocytes, triggering cytopathic effects and an immune- BACTERIAL Coxsackie virus ("
       }
     ]
   },
@@ -11379,7 +11415,9 @@ window.practiceQuestions = [
   {
     "id": "must201_cvs_cvs201_phys02_003",
     "moduleId": "cvs",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-cvs-junqueira-histology-cvs-book-e33133578b"
+    ],
     "topic": "Physiology - Cardiac - Scanned MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -11410,6 +11448,14 @@ window.practiceQuestions = [
         "page": "1",
         "question": "3",
         "driveId": "1zKLYjtlq8EMRmnvJUYjqyFyfsKHfHqps"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-cvs-junqueira-histology-cvs-book-e33133578b",
+        "lectureTitle": "Junqueira Histology - CVS Book",
+        "blockIndex": 316,
+        "excerpt": "■ The cardiac conducting system stimulates rhythmic contractions and consists of modified cardiac muscle fibers forming the sinoatrial (SA) and atrioventricular (AV) nodes, the atrioventricular bundle (of His), left and right bundle branches, and Purkinje fibers."
       }
     ]
   },
@@ -11736,7 +11782,10 @@ window.practiceQuestions = [
   {
     "id": "must201_cvs_cvs201_phys02_012",
     "moduleId": "cvs",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-cvs-physiology-1-cardiac-properities-i-58f216d6",
+      "201-cvs-physiology-1-introduction-and-properities-1-821ee209"
+    ],
     "topic": "Physiology - Cardiac - Scanned MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -11767,6 +11816,20 @@ window.practiceQuestions = [
         "page": "3",
         "question": "12",
         "driveId": "1zKLYjtlq8EMRmnvJUYjqyFyfsKHfHqps"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-cvs-physiology-1-cardiac-properities-i-58f216d6",
+        "lectureTitle": "1. Cardiac properities I",
+        "blockIndex": 63,
+        "excerpt": "This duration is called absolute refractory period. It coincides with the phase of rapid depolarization and plateau (phase"
+      },
+      {
+        "lectureId": "201-cvs-physiology-1-introduction-and-properities-1-821ee209",
+        "lectureTitle": "1. Introduction and properities 1",
+        "blockIndex": 62,
+        "excerpt": "This duration is called absolute refractory period. It coincides with the phase of rapid depolarization and plateau (phase 0,1,2 and part of phase 3). i.e. during all period of systole of the heart. Significance of long A.R.P. of the"
       }
     ]
   },
@@ -15392,7 +15455,9 @@ window.practiceQuestions = [
   {
     "id": "must201_cvs_cvs201_phys03t_056",
     "moduleId": "cvs",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-cvs-physiology-5-blood-flow-f4456701"
+    ],
     "topic": "Physiology - Cardiac Efficiency, Shock and Blood Flow - Scanned MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -15423,6 +15488,14 @@ window.practiceQuestions = [
         "page": "9",
         "question": "8",
         "driveId": null
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-cvs-physiology-5-blood-flow-f4456701",
+        "lectureTitle": "5. Blood flow",
+        "blockIndex": 25,
+        "excerpt": "Velocity of Blood Flow $cm/sec$ Inversely related to BV cross-sectional area Flow is slowest where cross- sectional area is highest Velocity decreases from: aorta → arteries capillaries Velocity increases from: veins → right atrium Aorta Arteries Cross-sectional area Velocity + Arterioles capilaries Venules veins verneve cavae Regulation of arteriolar diameter Local regulation Systemic regulation Systemic (central) regulation of diameter of arterioles Neuronal regulatory mechanisms Circulating vasoactive substances"
       }
     ]
   },
@@ -15503,7 +15576,9 @@ window.practiceQuestions = [
   {
     "id": "must201_cvs_cvs201_phys03t_059",
     "moduleId": "cvs",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-cvs-physiology-cvs-5-arterial-blood-pressure-pptx-7d14ce0a"
+    ],
     "topic": "Physiology - Cardiac Efficiency, Shock and Blood Flow - Scanned MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -15534,6 +15609,14 @@ window.practiceQuestions = [
         "page": "9",
         "question": "11",
         "driveId": null
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-cvs-physiology-cvs-5-arterial-blood-pressure-pptx-7d14ce0a",
+        "lectureTitle": "CVS-5 arterial blood pressure",
+        "blockIndex": 20,
+        "excerpt": "Capillaries t Veins Venae cavae Critical closing pressure When intraluminal pressure falls below tissue pressure The vessel closes and flow through it stops"
       }
     ]
   },
@@ -16222,7 +16305,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_anat02_009",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-histology-histo-by-dr-kandeel-rsp-69ddf5e5",
+      "201-res-junqueira-histology-res-book-57c1a26bf7"
+    ],
     "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -16253,6 +16339,20 @@ window.practiceQuestions = [
         "page": "2",
         "question": "9",
         "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-histology-histo-by-dr-kandeel-rsp-69ddf5e5",
+        "lectureTitle": "Histo by Dr.Kandeel [RSP]",
+        "blockIndex": 36,
+        "excerpt": "They push the mucus with trapped bacteria and dust in 2- Mucous goblet cells The next most numerous Their apical portions are filled with mucin granules secrete mucus that covers the epithelium and traps bacteria and dust particles 3- Brush cells -columnar cells abundant apical microvilli They have basal afferent nerve endings"
+      },
+      {
+        "lectureId": "201-res-junqueira-histology-res-book-57c1a26bf7",
+        "lectureTitle": "Junqueira Histology - RES Book",
+        "blockIndex": 41,
+        "excerpt": "■ Brush cells represent a much less numerous, columnar cell type, in which the small apical surfaces bear sparse, blunt microvilli (Figure 17–2c). Brush cells are chemosensory receptors resembling gustatory cells, with similar signal transduction components and synaptic contact with afferent nerve endings on their basal surfaces."
       }
     ]
   },
@@ -16333,7 +16433,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_anat02_012",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-physiology-res-201-lec-1-e7d80999"
+    ],
     "topic": "Anatomy - Anatomy practical past exam (respiratory block)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -16364,6 +16466,14 @@ window.practiceQuestions = [
         "page": "3",
         "question": "12",
         "driveId": "1No_Q3j1nuPuI-q2nwjgiOniPpuSOapW-"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-physiology-res-201-lec-1-e7d80999",
+        "lectureTitle": "Physiology RES 201 LEC 1",
+        "blockIndex": 86,
+        "excerpt": "Intra-alveolar pressure drops during inspiration to –1 cmH2O. This is due to expansion of the alveoli. 3 2- Intra-alveolar pressure returns to zero at the end of inspiration. This is due to inflow of air filling the expanded alveoli. Intra-alveolar pressure increases to +1 cmH2O during expiration. This is due to compression of the alveoli during recoil of the lung. Intra-alveolar pressure returns to zero again at the end of expiration. This is due to the outflow of air from the alveoli."
       }
     ]
   },
@@ -16814,7 +16924,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_anat03_003",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-thorax-kasry-ainy-department-book-39caef2ed7"
+    ],
     "topic": "Anatomy - Thoracic Wall and Intercostal Spaces",
     "showInExamPractice": true,
     "priority": "normal",
@@ -16845,6 +16957,20 @@ window.practiceQuestions = [
         "page": "1",
         "question": "3",
         "driveId": "1mLMYH_JaZpEF6rrS3bTGIbgjjQNHQE7T"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-thorax-kasry-ainy-department-book-39caef2ed7",
+        "lectureTitle": "THORAX - Kasry Ainy Department book",
+        "blockIndex": 498,
+        "excerpt": "parietal pleura (in front) and the posterior intercostal membrane (behind). In the costal groove (lateral to the angle of the rib): the nerve runs forwards undercover of the lower border of the rib in the neurovascular plane between the internal intercostal muscle (to the outside) and the innermost intercostal muscle (to the inside). There, it lies within the neurovascular bundle, below the intercostal vessels. In the anterior part of the"
+      },
+      {
+        "lectureId": "201-res-thorax-kasry-ainy-department-book-39caef2ed7",
+        "lectureTitle": "THORAX - Kasry Ainy Department book",
+        "blockIndex": 759,
+        "excerpt": "a- The external intercostal muscle is continuous as anterior intercostal membrane b- The internal intercostal muscle is continuous as anterior intercostal membrane c- The external intercostal muscle is continuous as posterior intercostal membrane d- The neurovascular bundle lies between the external and innermost intercostal membrane 4-"
       }
     ]
   },
@@ -17813,7 +17939,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_anat04_004",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-1-mechanics-of-respiration-7ccc34d6",
+      "201-res-physiology-1-respiratory-mechanics-and-pressures-3864dac1"
+    ],
     "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -17845,12 +17974,28 @@ window.practiceQuestions = [
         "question": "4",
         "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-1-mechanics-of-respiration-7ccc34d6",
+        "lectureTitle": "1. Mechanics of Respiration",
+        "blockIndex": 10,
+        "excerpt": "External intercostal muscles: These muscles run obliquely downward and forward from one rib to the rib below. They are supplied by intercostal nerves. Contraction of these muscles elevates the ribs and pushes the sternum forward. Thus the transverse and antero-posterior diameters of the thorax are increased. More forceful contraction of the external intercostal muscles can occur when deeper inspiration is needed. 3- Accessory inspiratory muscles: These muscle contract when more"
+      },
+      {
+        "lectureId": "201-res-physiology-1-respiratory-mechanics-and-pressures-3864dac1",
+        "lectureTitle": "1. Respiratory mechanics and pressures",
+        "blockIndex": 24,
+        "excerpt": "During forced inspiration, there is stronger contraction of the diaphragm and external intercostal muscles beside contraction of accessory inspiratory muscles. Sternocleidomastoid muscle Scalene muscles Pectoralis minor muscle (cut) Transversus thoracis muscle Serratus anterior muscle intals of Anatomy & Physiology, 7e ric H. Martini, Ph.D. Copyright 2006 Pearson Education, Inc.. publishing as Benjamin Cummings. (b)"
+      }
     ]
   },
   {
     "id": "must201_res_res201_anat04_005",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-thorax-kasry-ainy-department-book-39caef2ed7"
+    ],
     "topic": "Anatomy - RES anatomy MCQs (thoracic wall, mediastinum)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -17881,6 +18026,14 @@ window.practiceQuestions = [
         "page": "None",
         "question": "5",
         "driveId": "1c-9fHqJTcMBrC4A1jPdXiwv08X6kakht"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-thorax-kasry-ainy-department-book-39caef2ed7",
+        "lectureTitle": "THORAX - Kasry Ainy Department book",
+        "blockIndex": 510,
+        "excerpt": "5- Anterior cutaneous branch: it is the termination of the intercostal nerve. It divides into medial and lateral branches which supply skin over front of thorax."
       }
     ]
   },
@@ -18775,7 +18928,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_histo01_011",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-histology-2-nasopharynx-larynx-and-bronchi-ppt-db7ac174",
+      "201-res-histology-histo-by-dr-kandeel-rsp-69ddf5e5"
+    ],
     "topic": "Histology - Respiratory Epithelium",
     "showInExamPractice": true,
     "priority": "normal",
@@ -18807,12 +18963,28 @@ window.practiceQuestions = [
         "question": "11",
         "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-histology-2-nasopharynx-larynx-and-bronchi-ppt-db7ac174",
+        "lectureTitle": "[2] Nasopharynx, larynx and bronchi",
+        "blockIndex": 24,
+        "excerpt": "hyoid bone thyroid cart. vestibular fold vocal fold OBig ones are hyaline(thyroid, cricoid and arytenoid cartilage). OSmall ones are elastic (epiglottis, corniculate and cuneiform cartilage)."
+      },
+      {
+        "lectureId": "201-res-histology-histo-by-dr-kandeel-rsp-69ddf5e5",
+        "lectureTitle": "Histo by Dr.Kandeel [RSP]",
+        "blockIndex": 85,
+        "excerpt": "They may calcify with age. b- Small cartilages (epiglottis, cuneiform, corniculate and the tip of the arytenoids) are elastic cartilages: don't undergo calcification Hyoid Bone Epiglottis Thyrohyoid Membrane r L Vestibule False Vocal Cords True Vocal Ventricle"
+      }
     ]
   },
   {
     "id": "must201_res_res201_histo01_013",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-histology-2-nasopharynx-larynx-and-bronchi-ppt-db7ac174"
+    ],
     "topic": "Histology - Respiratory Epithelium",
     "showInExamPractice": true,
     "priority": "normal",
@@ -18843,6 +19015,14 @@ window.practiceQuestions = [
         "page": "13",
         "question": "13",
         "driveId": "1d4ho139rcW-ufUB7ezupz9ITXjwPMvpW"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-histology-2-nasopharynx-larynx-and-bronchi-ppt-db7ac174",
+        "lectureTitle": "[2] Nasopharynx, larynx and bronchi",
+        "blockIndex": 26,
+        "excerpt": "vocal ligament vocalis muscle cricoid cart. -infraglottic space THE LARYNX trachea Lining epithelium respiratory epithelium but the true vocal cords and lingual surface of epiglottis are lined with non-keratinized stratified squamous epithelium. Functions Voice production. Regulation of swallowing and breathing. Normel vocal cordis Contect cers Folyp Nodules Examination of Vocal Cords Cne-sided paralysis Cancer"
       }
     ]
   },
@@ -19665,7 +19845,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_histo02_020",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-histology-3-bronchi-and-bronchioles-26eb9d6b",
+      "201-res-histology-3-bronchi-and-bronchioles-pptx-456a6ecc"
+    ],
     "topic": "Histology - Respiratory System",
     "showInExamPractice": true,
     "priority": "normal",
@@ -19700,6 +19883,20 @@ window.practiceQuestions = [
         "page": "3",
         "question": "20",
         "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-histology-3-bronchi-and-bronchioles-pptx-456a6ecc",
+        "lectureTitle": "[3] Bronchi and bronchioles",
+        "blockIndex": 39,
+        "excerpt": "Dome-shaped non-ciliated cells. Their cytoplasm contains basal rER, apical sER and many mitochondria and glycogen granules. secretory vesicles Golgi apparatus junctional complex SER nucleus ER -mitochondrion Clara cells SM basal lamina Capillary B Ci L 0000 Functions"
+      },
+      {
+        "lectureId": "201-res-histology-3-bronchi-and-bronchioles-26eb9d6b",
+        "lectureTitle": "3. Bronchi and Bronchioles",
+        "blockIndex": 37,
+        "excerpt": "Dome-shaped non-ciliated cells. Their cytoplasm contains basal rER, apical sER and many mitochondria and glycogen granules. secretory vesicles Golgi apparatus junctional complex SER nucleus ER -mitochondrion Clara cells SM basal lamina Capillary B Ci L 0000 Functions"
       }
     ]
   },
@@ -19952,7 +20149,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_histo02_027",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-histology-1-introduction-and-nasal-cavity-8ec65a35",
+      "201-res-histology-1-nasal-cavity-05a1cfdd"
+    ],
     "topic": "Histology - Respiratory System",
     "showInExamPractice": true,
     "priority": "normal",
@@ -19987,6 +20187,20 @@ window.practiceQuestions = [
         "page": "4",
         "question": "27",
         "driveId": "1zHyIybYde9uSUcVkMi3RXZsI6xtQSzFs"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-histology-1-introduction-and-nasal-cavity-8ec65a35",
+        "lectureTitle": "[1] Introduction and nasal cavity",
+        "blockIndex": 80,
+        "excerpt": "They are bipolar nerve cells. Their nuclei have intermediate level. Their dendrites extend downwards and end in olfactory vesicle (swelling) with many cilia."
+      },
+      {
+        "lectureId": "201-res-histology-1-nasal-cavity-05a1cfdd",
+        "lectureTitle": "1. Nasal Cavity",
+        "blockIndex": 102,
+        "excerpt": "They are bipolar nerve cells. Their nuclei have intermediate level. Their dendrites extend downwards and end in olfactory vesicle (swelling) with many cilia."
       }
     ]
   },
@@ -21024,7 +21238,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_micro01_003",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-microbiology-upper-respiratory-tract-2023-ca7046f1"
+    ],
     "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -21055,6 +21271,14 @@ window.practiceQuestions = [
         "page": "None",
         "question": "3",
         "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-microbiology-upper-respiratory-tract-2023-ca7046f1",
+        "lectureTitle": "upper respiratory tract 2023",
+        "blockIndex": 29,
+        "excerpt": "Scarlet fever caused by certain strains of streptococcus pyogenes that produce erythrogenic toxin."
       }
     ]
   },
@@ -21468,7 +21692,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_micro01_015",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6"
+    ],
     "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -21499,6 +21725,14 @@ window.practiceQuestions = [
         "page": "None",
         "question": "15",
         "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6",
+        "lectureTitle": "Bacterial Diseases of the Respiratory System (2)",
+        "blockIndex": 124,
+        "excerpt": "Mycoplasma pneumoniae (Walking pneumonia): - Definition It is a pathogen only for humans. It is the most frequent cause of pneumonia in children and young adults (accounts for about 5% to 10% of all community acquired pneumonia). Mode of transmission: respiratory droplets. Virulence factors"
       }
     ]
   },
@@ -22356,7 +22590,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_micro01_039",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-microbiology-1-upper-and-lower-respiratory-tract-fall-2025-3d7655a5",
+      "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6"
+    ],
     "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -22387,6 +22624,20 @@ window.practiceQuestions = [
         "page": "None",
         "question": "39",
         "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-microbiology-1-upper-and-lower-respiratory-tract-fall-2025-3d7655a5",
+        "lectureTitle": "1. Upper and lower respiratory tract Fall 2025",
+        "blockIndex": 157,
+        "excerpt": "(Hospital-acquired pneumonia is mostly caused by antimicrobial resistant organisms) Typical Pneumonia $C/P$: Sudden onset, fever, chills, malaise, productive cough-bloody or brown 'rusty' color, chest pain, Lobar infiltrate on chest X-ray. Streptococcus pneumoniae_ Pseudomonas: Occurs primarily in neutropenic pts, burn pts, chronic granulomatous disease, cystic fibrosis. Source:?? (most common cause of ventilator associated pneumonia) Klebsiella pneumoniae -Common cause of ventilator-associated pneumonia and is als"
+      },
+      {
+        "lectureId": "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6",
+        "lectureTitle": "Bacterial Diseases of the Respiratory System (2)",
+        "blockIndex": 102,
+        "excerpt": "Klebsiella pneumoniae: Common cause of ventilator-associated pneumonia and is also associated with alcoholism and aspiration. Lobar pneumonia with a high incidence of abscesses"
       }
     ]
   },
@@ -22837,7 +23088,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_micro01_052",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6",
+      "201-res-microbiology-upper-respiratory-tract-2023-ca7046f1"
+    ],
     "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -22868,6 +23122,20 @@ window.practiceQuestions = [
         "page": "None",
         "question": "52",
         "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6",
+        "lectureTitle": "Bacterial Diseases of the Respiratory System (2)",
+        "blockIndex": 18,
+        "excerpt": "$C/P$ Laryngitis Dry cough, Hoarseness of voice and inability to speak (aphonia) Diphtheria $C/P$: Bronchitis Cough is the most prominent symptom, other symptoms of URTI: nasal Respiratory viruses are the most common cause. Bacteria include: S. pyogenes, M. catarrhalis,"
+      },
+      {
+        "lectureId": "201-res-microbiology-upper-respiratory-tract-2023-ca7046f1",
+        "lectureTitle": "upper respiratory tract 2023",
+        "blockIndex": 15,
+        "excerpt": "$C/P$ sore throat and odynophagia (pain on swallowing) S.pneumoniae, S. pyogenes, and S. aureus or dysphagia (difficulty in swallowing). Airway obstruction can occur in severe cases. Laryngitis -Respiratory viruses are the most common $C/P$: cause. -Bacteria : S. pyogenes, M. catarrhalis, H.influenzae, (less common) Diphtheria Corynebacterium diphtheriae"
       }
     ]
   },
@@ -22911,7 +23179,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_micro01_054",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6"
+    ],
     "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -22942,6 +23212,14 @@ window.practiceQuestions = [
         "page": "None",
         "question": "54",
         "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6",
+        "lectureTitle": "Bacterial Diseases of the Respiratory System (2)",
+        "blockIndex": 71,
+        "excerpt": "at 1 and 6 years of age. Because immunity wanes, a DT booster every 10 years is recommended. Moraxella catarrhalis: - ☐ They are Gram-negative diplococci, oxidase positive. The genus Moraxella differs Π antigenically, in DNA base content, from Neisseria. It is a member of the normal flora of the upper respiratory tract. It can cause sinusitis, otitis media, bronchitis, and pneumonia, especially in immunocompromised patients (opportunistic infection)."
       }
     ]
   },
@@ -23466,7 +23744,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_micro01_069",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6"
+    ],
     "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -23498,12 +23778,22 @@ window.practiceQuestions = [
         "question": "69",
         "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-microbiology-bacterial-diseases-of-the-respiratory-system-2-c020e5f6",
+        "lectureTitle": "Bacterial Diseases of the Respiratory System (2)",
+        "blockIndex": 194,
+        "excerpt": "NB| In newborn: C. trachomatis serotypes D-K is primarily transmitted to newborns through birth canal of infected mother. It is usually presenting as neonatal conjunctivitis and/or pneumonia. Other diseases caused by Chlamydia trachomatis. Types D-K: causes in adults genital infection & inclusion conjunctivitis. Types A, B, C: cause Trachoma. Types L1-L3: cause Lymphogranuloma venereum."
+      }
     ]
   },
   {
     "id": "must201_res_res201_micro01_070",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-microbiology-upper-respiratory-tract-2023-ca7046f1"
+    ],
     "topic": "Microbiology - Upper & Lower Bacterial Respiratory Tract Infections (midterm)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -23534,6 +23824,14 @@ window.practiceQuestions = [
         "page": "None",
         "question": "70",
         "driveId": "1ITk0468bzujyzW8i1oO4GgvRiVurKhVc"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-microbiology-upper-respiratory-tract-2023-ca7046f1",
+        "lectureTitle": "upper respiratory tract 2023",
+        "blockIndex": 84,
+        "excerpt": "Tonsillar diphtheria thick, gray, adherent pseudomembrane over the tonsils and throat, fever, sore throat, and cervical adenopathy (bull neck)."
       }
     ]
   },
@@ -25162,7 +25460,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_patho01_008",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-pathology-respiratory-1-3335b586",
+      "201-res-respiratory-system-1-midterm-402dacb891"
+    ],
     "topic": "Pathology - Respiratory pathology (midterm)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -25193,6 +25494,20 @@ window.practiceQuestions = [
         "page": "None",
         "question": "8",
         "driveId": "1tsQBh_0fz1hZOHxk6UlZ8WNpNZBYaL2G"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-pathology-respiratory-1-3335b586",
+        "lectureTitle": "Respiratory 1",
+        "blockIndex": 13,
+        "excerpt": "Squamous cell carcinoma Cancer larynx DR MURRA Cancer larynx Bronchial asthma Definition: Allergic disease characterized by attacks of expiratory dyspnea and wheeze due to spasmodic contraction of the bronchioles."
+      },
+      {
+        "lectureId": "201-res-respiratory-system-1-midterm-402dacb891",
+        "lectureTitle": "Respiratory system-1 (Midterm)",
+        "blockIndex": 31,
+        "excerpt": "Definition: Allergic disease characterized by attacks of expiratory dyspnea and wheeze due to spasmodic contraction of the bronchioles. Types of Bronchial asthma: Extrinsic asthma Intrinsic asthma"
       }
     ]
   },
@@ -28866,7 +29181,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys01_040",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-2-surfactant-compliance-work-of-breathing-3d72d50f"
+    ],
     "topic": "Physiology - Expiration and Inspiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -28897,6 +29214,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "40",
         "driveId": "1qXtAg8cIks11fRehIxi_gpz0tKCasj5p"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-2-surfactant-compliance-work-of-breathing-3d72d50f",
+        "lectureTitle": "2. Surfactant, compliance & work of breathing",
+        "blockIndex": 12,
+        "excerpt": "Surfactant → decrease surface tension of fluid lining alveoli, → opposes filtering force of blood → helping to prevent pulmonary edema. १११ P1 P2 Surfactant molecules Expiration Inspiration Surfactant deficiency occurs in the following conditions:"
       }
     ]
   },
@@ -29503,7 +29828,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys02t_002",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-1-mechanics-of-respiration-7ccc34d6"
+    ],
     "topic": "Physiology - Respiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -29534,6 +29861,14 @@ window.practiceQuestions = [
         "page": "1",
         "question": "2",
         "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-1-mechanics-of-respiration-7ccc34d6",
+        "lectureTitle": "1. Mechanics of Respiration",
+        "blockIndex": 10,
+        "excerpt": "1- Diaphragm: It is supplied by the phrenic nerve that arises from $3^{rd}$ $4^{th}$ and $5^{th}$ cervical segments of spinal cord. The diaphragm is dome shaped. When it contracts it descends leading to increase of the vertical diameter of the thorax. It is responsible for about 75% of the increase in thoracic volume during quiet respiration. More forceful contraction of the diaphragm can occur when deeper inspiration is needed. 2-"
       }
     ]
   },
@@ -30321,7 +30656,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys02t_025",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-physiology-res-201-lec-3-c20629d3"
+    ],
     "topic": "Physiology - Respiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -30352,6 +30689,14 @@ window.practiceQuestions = [
         "page": "5",
         "question": "25",
         "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-physiology-res-201-lec-3-c20629d3",
+        "lectureTitle": "Physiology RES 201 LEC 3",
+        "blockIndex": 37,
+        "excerpt": "Residual volume What is Residual volume? Not measured directly by spirometer (measured by helium dilution method)."
       }
     ]
   },
@@ -30691,7 +31036,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys02t_035",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-dead-space-diffusion-of-gases-pptx-a55eda49"
+    ],
     "topic": "Physiology - Respiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -30722,6 +31069,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "35",
         "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-dead-space-diffusion-of-gases-pptx-a55eda49",
+        "lectureTitle": "dead space - diffusion of gases",
+        "blockIndex": 36,
+        "excerpt": "There is continuous exchange of gases Epithelial basement Alveolar epithelium Fluid and surfactant layer Interstitial space Capillary basement Capillary endothelium Red blood cell Alveolus Capillary Oxygen Carbon dioxide capillary blood across the between alveoli & resp. membrane. It occurs by simple diffusion. Diffusion of a gas in gaseous medium :depends on the following factors Pressure difference (4P)"
       }
     ]
   },
@@ -31320,7 +31675,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys02t_052",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-control-of-respiration-pptx-92ae5980"
+    ],
     "topic": "Physiology - Respiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -31351,6 +31708,14 @@ window.practiceQuestions = [
         "page": "10",
         "question": "52",
         "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-control-of-respiration-pptx-92ae5980",
+        "lectureTitle": "Control of respiration",
+        "blockIndex": 15,
+        "excerpt": "External intercostal muscle Diaphragm Pontine centers :Pneumotaxic center .Site: upper pons Function: sends inhibitory impulses to apneustic .and inspirtory centers (switch off) :Apneustic center .Site: lower pons Function: sends tonic excitatory impulses to .medullary DRG This center receives inhibitory inputs from pneumotaxic .center and vagus nerve Genesis of normal respiratory rhythm"
       }
     ]
   },
@@ -31949,7 +32314,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys02t_069",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-hphy-res-924dc067b1",
+      "201-res-physiology-hypoxia-cyanosis-pptx-35f3fc81"
+    ],
     "topic": "Physiology - Respiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -31980,6 +32348,20 @@ window.practiceQuestions = [
         "page": "14",
         "question": "69",
         "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-hypoxia-cyanosis-pptx-35f3fc81",
+        "lectureTitle": "hypoxia cyanosis",
+        "blockIndex": 3,
+        "excerpt": "1- Hypoxic Hypoxia: deficient oxygenation of arterial blood. (chronic lung diseases, congenital heart diseases, high altitudes) 2- Anemic Hypoxia: deficiency of Hb capable of carrying O2.(Anemia, CO poisoning) 3- Stagnant Hypoxia: reduced O2 delivery to the tissues due to deficient blood flow. (Generalized in CHF, Localized in vessel diseases) 4- Histotoxic Hypoxia: decreased O2 utilization by the tissues due to poisoning of intracellular respiratory enzymes. (Cyanide poisoning)"
+      },
+      {
+        "lectureId": "201-res-hphy-res-924dc067b1",
+        "lectureTitle": "HPHY- RES (كتاب القسم)",
+        "blockIndex": 809,
+        "excerpt": "3- O; therapy is of limited value in anemic and stagnant hypoxia and in cases of venous to arterial shunt of blood. In carbon monoxide poisoning, therapy helps to the d"
       }
     ]
   },
@@ -32356,7 +32738,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys02t_085",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-1-mechanics-of-respiration-7ccc34d6",
+      "201-res-physiology-1-respiratory-mechanics-and-pressures-3864dac1"
+    ],
     "topic": "Physiology - Respiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -32387,6 +32772,20 @@ window.practiceQuestions = [
         "page": "17",
         "question": "85",
         "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-1-mechanics-of-respiration-7ccc34d6",
+        "lectureTitle": "1. Mechanics of Respiration",
+        "blockIndex": 10,
+        "excerpt": "the vertical diameter of the thorax. It is responsible for about 75% of the increase in thoracic volume during quiet respiration. More forceful contraction of the diaphragm can occur when deeper inspiration is needed. 2- External intercostal muscles: These muscles run obliquely downward and forward from one rib to the rib below. They are supplied by intercostal nerves. Contraction of these muscles elevates the ribs and pushes the sternum forward."
+      },
+      {
+        "lectureId": "201-res-physiology-1-respiratory-mechanics-and-pressures-3864dac1",
+        "lectureTitle": "1. Respiratory mechanics and pressures",
+        "blockIndex": 24,
+        "excerpt": "During forced inspiration, there is stronger contraction of the diaphragm and external intercostal muscles beside contraction of accessory inspiratory muscles. Sternocleidomastoid muscle Scalene muscles Pectoralis minor muscle (cut) Transversus thoracis muscle Serratus anterior muscle intals of Anatomy & Physiology, 7e ric H. Martini, Ph.D. Copyright 2006 Pearson Education, Inc.. publishing as Benjamin Cummings. (b)"
       }
     ]
   },
@@ -32541,7 +32940,10 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys02t_090",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-junqueira-histology-res-book-57c1a26bf7",
+      "201-res-physiology-2-surfactant-567b4127"
+    ],
     "topic": "Physiology - Respiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -32572,6 +32974,20 @@ window.practiceQuestions = [
         "page": "18",
         "question": "90",
         "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-junqueira-histology-res-book-57c1a26bf7",
+        "lectureTitle": "Junqueira Histology - RES Book",
+        "blockIndex": 343,
+        "excerpt": "■ The surfactant material secreted by exocrine club cells and type II alveolar cells is an oily mixture of cholesterol, phospholipids, and surfactant proteins, which forms a film and lowers surface tension in alveoli."
+      },
+      {
+        "lectureId": "201-res-physiology-2-surfactant-567b4127",
+        "lectureTitle": "2. Surfactant",
+        "blockIndex": 2,
+        "excerpt": "Surfactant is a substance secreted by type II alveolar epithelial cells."
       }
     ]
   },
@@ -32948,7 +33364,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys02t_102",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-physiology-res-201-lec-3-c20629d3"
+    ],
     "topic": "Physiology - Respiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -32979,6 +33397,20 @@ window.practiceQuestions = [
         "page": "20",
         "question": "102",
         "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-physiology-res-201-lec-3-c20629d3",
+        "lectureTitle": "Physiology RES 201 LEC 3",
+        "blockIndex": 12,
+        "excerpt": "Tidal volume Functional residual capacity Expiratory reserve volume Vital capacity"
+      },
+      {
+        "lectureId": "201-res-physiology-physiology-res-201-lec-3-c20629d3",
+        "lectureTitle": "Physiology RES 201 LEC 3",
+        "blockIndex": 16,
+        "excerpt": "Tidal volume Functional residual capacity Expiratory reserve volume Vital capacity"
       }
     ]
   },
@@ -34798,7 +35230,9 @@ window.practiceQuestions = [
   {
     "id": "must201_res_res201_phys02t_178",
     "moduleId": "res",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-res-physiology-hypoxia-cyanosis-pptx-35f3fc81"
+    ],
     "topic": "Physiology - Respiration",
     "showInExamPractice": true,
     "priority": "normal",
@@ -34829,6 +35263,14 @@ window.practiceQuestions = [
         "page": "36",
         "question": "178",
         "driveId": "1mRvQOtE10pQNKGeZ8NqTQ5PTqDyqMqa_"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-res-physiology-hypoxia-cyanosis-pptx-35f3fc81",
+        "lectureTitle": "hypoxia cyanosis",
+        "blockIndex": 3,
+        "excerpt": "1- Hypoxic Hypoxia: deficient oxygenation of arterial blood. (chronic lung diseases, congenital heart diseases, high altitudes) 2- Anemic Hypoxia: deficiency of Hb capable of carrying O2.(Anemia, CO poisoning) 3- Stagnant Hypoxia: reduced O2 delivery to the tissues due to deficient blood flow. (Generalized in CHF, Localized in vessel diseases) 4- Histotoxic Hypoxia: decreased O2 utilization by the tissues due to poisoning of intracellular respiratory enzymes. (Cyanide poisoning)"
       }
     ]
   },
@@ -35957,7 +36399,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc02_002",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -35988,6 +36432,20 @@ window.practiceQuestions = [
         "page": "1",
         "question": "2",
         "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 501,
+        "excerpt": "Glycogen synthase is the key enzyme controlling glycogenesis."
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "form straight chain of glycogen When the chain becomes elongated to at least 11 glucose units; Branching enzyme transfers a part of the 1-4 chain to form 1-6 linkage at the branch point to form glycogen fully formed molecule Glycogen synthase is the key enzyme controlling glycogenesis. The enzyme is regulated by:- Allosteric activation mechanisms (by glucose-6-Phosphate) Covalent modification due to reversible phosphorylation and dephosphorylation of enzyme protein in response"
       }
     ]
   },
@@ -36368,7 +36826,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc02_014",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -36399,6 +36859,14 @@ window.practiceQuestions = [
         "page": "3",
         "question": "14",
         "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "high energy phosphate bond for conversion of ADP to ATP) Components of the respiratory chain ETC the inner mitochondrial membrane to the respiratory chain as complex involved in electron transport All of the complexes in the respiratory chain are made up of numerous polypeptides and contain a series of different protein bound redox coenzymes; These include flavins (FMN or FAD in complexes I and II), iron-sulfur clusters (in I, II,"
       }
     ]
   },
@@ -36442,7 +36910,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc02_016",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -36473,6 +36943,20 @@ window.practiceQuestions = [
         "page": "3",
         "question": "16",
         "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 572,
+        "excerpt": " Inhibition of glycolysis a) Iodoacetate inhibit glyceraldehyde-3-(p) dehydrogenase b) Fluoride inhibit enolase"
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1016,
+        "excerpt": "Iodoacetate inhibit glyceraldehyde-3-(p) dehydrogenase Fluoride inhibit enolase"
       }
     ]
   },
@@ -36931,7 +37415,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc02_030",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -36962,6 +37448,20 @@ window.practiceQuestions = [
         "page": "6",
         "question": "30",
         "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 543,
+        "excerpt": "Type II: Pompe's disease due to deficiency of lysosomal glucosidase enzyme"
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 987,
+        "excerpt": "Type II: Pompe's disease due to deficiency of lysosomal glucosidase enzyme It is a fatal disease, due to accumulation of glycogen in lysosomes juvenile onset:- muscle hypotonia, death from heart failure by age 2 adult onset:- muscle dystrophy"
       }
     ]
   },
@@ -37375,7 +37875,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc02_042",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - Glycogen and Oxidative Phosphorylation - Scanned MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -37406,6 +37908,14 @@ window.practiceQuestions = [
         "page": "8",
         "question": "42",
         "driveId": "15N_glObJaXeb5vREhVsvIdHuP0kHLghn"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 713,
+        "excerpt": "The most potent positive allosteric activator of phosphos-fructokinase-1 and inhibitor of fructose 1,6-bisphosphatase in liver is fructose 2,6-bisphosphate. It relieves inhibition of phosphofructokinase-1 by ATP and increases the affinity for fructose 6-phosphate. It inhibits fructose 1,6-bisphosphatase by increasing the Km for fructose 1,6bisphosphate. Hence gluconeogenesis is stimulated by a decrease in the concentration of fructose 2,6-bisphosphate, which inactivates phospho-fructokinase-1 and relieves the inhib"
       }
     ]
   },
@@ -38546,7 +39056,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc05t_005",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -38578,12 +39090,23 @@ window.practiceQuestions = [
         "question": "5",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 321,
+        "excerpt": "The degradation of cAMP to AMP is catalyzed by phosphodiesterases, which are inhibited by methylxanthines such as caffeine, and activated by insulin"
+      }
     ]
   },
   {
     "id": "must201_met_met201_bioc05t_006",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-hormones-in-a-nutshell-57b48098",
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -38614,6 +39137,20 @@ window.practiceQuestions = [
         "page": "1",
         "question": "6",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-hormones-in-a-nutshell-57b48098",
+        "lectureTitle": "Hormones in a nutshell",
+        "blockIndex": 24,
+        "excerpt": "cAMP is an allosteric activator of protein kinase A cGMP is involved in the signal transduction of Nitrogen monoxide (NO)"
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 322,
+        "excerpt": "Adenylate cyclase activity is regulated by G proteins (Gs and Gi) Action cAMP is an allosteric activator of protein kinase A (PK-A)"
       }
     ]
   },
@@ -38916,7 +39453,10 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc05t_015",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-hormones-met-benahmed-4ea539b6",
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -38947,6 +39487,20 @@ window.practiceQuestions = [
         "page": "3",
         "question": "15",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-hormones-met-benahmed-4ea539b6",
+        "lectureTitle": "Hormones MET_BenAhmed",
+        "blockIndex": 266,
+        "excerpt": "Receptor: The insulin receptor is a dimer with intrinsic tyrosine kinase activity in its intracellular domains."
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 346,
+        "excerpt": "The insulin receptor is a dimer with subunits that have activatable tyrosine kinase domains in the interior of the cell. Binding of the hormone increases the tyrosine kinase activity of the receptor, which then phosphorylates itself and other proteins (receptor substrates) at various tyrosine residues. Adaptor proteins, which conduct the signal further, bind to the phosphotyrosine residues."
       }
     ]
   },
@@ -39175,7 +39729,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc05t_022",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -39206,6 +39762,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "22",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 261,
+        "excerpt": "The protein proopiomelanocortin (POMC) is a precursor for synthesis of small peptide with signaling function"
       }
     ]
   },
@@ -39323,7 +39887,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc05t_026",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -39354,6 +39920,20 @@ window.practiceQuestions = [
         "page": "4",
         "question": "26",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 170,
+        "excerpt": "The steroid hormones are mainly inactivated in the liver, where they are either reduced or further hydroxylated and then conjugated with glucuronic acid or sulfate for excretion"
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 902,
+        "excerpt": "Inactivation of steroid hormones The steroid hormones are mainly inactivated in the liver, where they are either"
       }
     ]
   },
@@ -39397,7 +39977,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc05t_028",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -39428,6 +40010,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "28",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "activatable enzyme activity. In most cases, these are tyrosine kinases II. Hormones act via 1-helix receptors: Insulin, growth factors and cytokines Binding of the signaling substance leads to activation of internal kinase activity. Ο The activated kinase phosphorylates itself using ATP (auto- phosphorylation), Also phosphorylates tyrosine residues of other proteins (known as receptor substrates). Adaptor proteins that recognize the phosphotyrosine residues bind to the phosphorylated proteins. They pass the signal"
       }
     ]
   },
@@ -39545,7 +40135,10 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc05t_032",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-hormones-met-benahmed-4ea539b6",
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -39576,6 +40169,20 @@ window.practiceQuestions = [
         "page": "5",
         "question": "32",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-hormones-met-benahmed-4ea539b6",
+        "lectureTitle": "Hormones MET_BenAhmed",
+        "blockIndex": 190,
+        "excerpt": "➤ Reduction: Hormones with disulfide bonds (e.g., insulin) can be inactivated by reductive cleavage By reductase."
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "Several peptides that contain disulfide bonds (e. g., insulin) can be inactivated by reductive cleavage of the disulfide bonds by reductase Peptides and proteins are cleaved by peptidases starting from one end of the peptide by exopeptidases middle II. Intracellular degradation Extracellular degradation disulfide bonds by reductases exopeptidases proteinases Intracellular degradation receptors Endocytosis Degradation in lysosomes Disulfide bond Mechanisms of action of hydrophilic hormones The messages transmitted b"
       }
     ]
   },
@@ -40137,7 +40744,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc05t_052",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -40169,12 +40778,22 @@ window.practiceQuestions = [
         "question": "52",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "of steroid hormones can lead to severe developmental disturbances ✓ In the adrenogenital syndrome (AGS), which is relatively common, there is usually a defect in 21-hydroxylase, which is needed for synthesis of cortisol and aldosterone from progesterone ✓ Reduced synthesis of this hormone leads to increased formation of testosterone, resulting in masculinization of female fetuses ✓ With early diagnosis, this condition can be avoided by providing the mother with hormone"
+      }
     ]
   },
   {
     "id": "must201_met_met201_bioc05t_053",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -40205,6 +40824,14 @@ window.practiceQuestions = [
         "page": "8",
         "question": "53",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "to minutes dehydrogenation of hydroxyl groups As a result of this rapid degradation, their range is very limited Lipoxygenase Leukotrienes Arachidonate PGI2 prostacyclin Prostacyclin synthase Aspirin inhibit Cyclo-oxygenase PGG2 PGE2 isomerase PGH2 Peroxidase reductase PGD2 PGF2α Thromboxane synthase TXA2 thromboxane TXB2 Acetylsalicylic acid (Aspirin) and related non-steroidal anti-inflammatory drugs (NSAIDs) selectively inhibit the cyclooxygenase activity of prostaglandin synthase and consequently the synthesis o"
       }
     ]
   },
@@ -40285,7 +40912,10 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_bioc05t_057",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-hormones-met-benahmed-4ea539b6",
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Biochemistry - MET201 Extra MCQs",
     "showInExamPractice": true,
     "priority": "normal",
@@ -40316,6 +40946,20 @@ window.practiceQuestions = [
         "page": "9",
         "question": "57",
         "driveId": "1gIZZSH8JXnE9nTk3LjVnlzL9KcedLpmd"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-hormones-met-benahmed-4ea539b6",
+        "lectureTitle": "Hormones MET_BenAhmed",
+        "blockIndex": 303,
+        "excerpt": "Eicosanoids are inactivated within seconds to minutes."
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 372,
+        "excerpt": "Eicosanoids are inactivated within a period of seconds to minutes This takes place by enzymatic reduction of double bonds and dehydrogenation of hydroxyl groups"
       }
     ]
   },
@@ -41007,7 +41651,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_015",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-hormones-met-benahmed-4ea539b6"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -41042,6 +41688,14 @@ window.practiceQuestions = [
         "page": "3",
         "question": "15",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-hormones-met-benahmed-4ea539b6",
+        "lectureTitle": "Hormones MET_BenAhmed",
+        "blockIndex": 92,
+        "excerpt": "Primary Key Actions Formation Progesterone Corpus Uterus Prepares uterus for pregnancy; (21 carbons) Luteum, promotes implantation; development Placenta of mammary gland during pregnancy Estradiol Ovaries, Uterus, Controls menstrual cycle; develops (18 carbons) Placenta other female secondary sex characteristics; organs stimulates endometrial proliferation; duct system & development of the nipples of the memory glands; bone(maintain of development Calcium levels) 6|Page Testosterone Testes Testes, Male sexual diffe"
       }
     ]
   },
@@ -41458,7 +42112,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_026",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-hormones-met-benahmed-4ea539b6"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -41493,6 +42149,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "26",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-hormones-met-benahmed-4ea539b6",
+        "lectureTitle": "Hormones MET_BenAhmed",
+        "blockIndex": 96,
+        "excerpt": "Universal Precursor: All steroid hormones are synthesized from Cholesterol."
       }
     ]
   },
@@ -41663,7 +42327,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_032",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -41698,6 +42364,20 @@ window.practiceQuestions = [
         "page": "5",
         "question": "32",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 170,
+        "excerpt": "The steroid hormones are mainly inactivated in the liver, where they are either reduced or further hydroxylated and then conjugated with glucuronic acid or sulfate for excretion"
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 902,
+        "excerpt": "Inactivation of steroid hormones The steroid hormones are mainly inactivated in the liver, where they are either"
       }
     ]
   },
@@ -42155,7 +42835,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_045",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -42190,6 +42872,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "45",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "of steroid hormones can lead to severe developmental disturbances ✓ In the adrenogenital syndrome (AGS), which is relatively common, there is usually a defect in 21-hydroxylase, which is needed for synthesis of cortisol and aldosterone from progesterone ✓ Reduced synthesis of this hormone leads to increased formation of testosterone, resulting in masculinization of female fetuses ✓ With early diagnosis, this condition can be avoided by providing the mother with hormone"
       }
     ]
   },
@@ -42278,7 +42968,10 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_049",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-hormones-in-a-nutshell-57b48098",
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -42313,6 +43006,20 @@ window.practiceQuestions = [
         "page": "8",
         "question": "1",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-hormones-in-a-nutshell-57b48098",
+        "lectureTitle": "Hormones in a nutshell",
+        "blockIndex": 75,
+        "excerpt": "With the exception of Calcitriol, all steroid hormones are derived from progesterone. All steroid hormones are synthesized from cholesterol. Thyroxine is the only non-biogenic amine among the signaling amino acids. Must-know Pathways... Must-know Pathways..."
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 158,
+        "excerpt": "With the exception of calcitriol, all steroid hormones are derived from progesterone"
       }
     ]
   },
@@ -42811,7 +43518,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_086",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -42846,6 +43555,20 @@ window.practiceQuestions = [
         "page": "13",
         "question": "38",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 159,
+        "excerpt": "Pregnenolone is an important intermediate in the biosynthesis of most steroid hormones. It is identical to cholesterol with the exception of a shortened and oxidized side chain. Pregnenolone is produced in three steps by 2 hydroxylation and cleavage in the side chain"
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "are synthesized from cholesterol The cholesterol required for biosynthesis of the steroid hormones is obtained from various sources:- Hydrolysis allows rapid mobilization of the cholesterol from this reserve again Biosynthetic pathways progesterone Pregnenolone is an important intermediate in the biosynthesis of most steroid hormones. It is identical to cholesterol with the exception of a shortened and oxidized side chain. Pregnenolone is produced in three steps by 2 hydroxylation and cleavage"
       }
     ]
   },
@@ -43016,7 +43739,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_107",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -43051,6 +43776,14 @@ window.practiceQuestions = [
         "page": "16",
         "question": "59",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "activatable enzyme activity. In most cases, these are tyrosine kinases II. Hormones act via 1-helix receptors: Insulin, growth factors and cytokines Binding of the signaling substance leads to activation of internal kinase activity. Ο The activated kinase phosphorylates itself using ATP (auto- phosphorylation), Also phosphorylates tyrosine residues of other proteins (known as receptor substrates). Adaptor proteins that recognize the phosphotyrosine residues bind to the phosphorylated proteins. They pass the signal"
       }
     ]
   },
@@ -43262,7 +43995,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_119",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -43298,12 +44033,22 @@ window.practiceQuestions = [
         "question": "71",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "Increase K+ excretion Calcitriol (27 carbons) Vit. D3 Kidneys Gut & Bones Increase Blood pressure Promotes the resorption of calcium from the intestine Increase $Ca^{2+}$ level in blood Increase $Ca^{2+}$ and phosphate resorption from the kidney Increase $Ca^{2+}$ metabolism of bones Iodothyronines thyroxine Thyroid gland Embryo Iodothyronines are the only organic molecules in the animal (tetraiodothyronine, T4) organism that contain iodine and its active form Increase Fetal development, (triiodothyronine,T3) are"
+      }
     ]
   },
   {
     "id": "must201_met_met201_phys01_120",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -43338,6 +44083,14 @@ window.practiceQuestions = [
         "page": "18",
         "question": "72",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 132,
+        "excerpt": "N.B Increase ACTH lead increase production of cortisol is noted in Cushing disease protein degradation and the conversion of amino acids into glucose (catabolic)"
       }
     ]
   },
@@ -43426,7 +44179,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_123",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -43461,6 +44216,14 @@ window.practiceQuestions = [
         "page": "18",
         "question": "75",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "NH2 N N=CH Protein kinase A 2.7.1.37 ΘΟ Caffeine PP H2O OH Enzymes Transcription factors Ion channels AMP 3 Protein kinase A P channels that allow Ca2+ to flow into the cytoplasm DAG which is lipophilic, remains in the membrane, where it activates type C protein kinases Calmodulin is a relatively small protein that occurs in all animal cells pumps Signal cascades The signal transduction pathways that mediate the effects"
       }
     ]
   },
@@ -43631,7 +44394,9 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_128",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -43666,6 +44431,20 @@ window.practiceQuestions = [
         "page": "20",
         "question": "80",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 195,
+        "excerpt": "In the nucleus, the hormone–receptor complex binds to nucleotide sequences known as hormone response elements (HREs). These are short DNA segments that usually promote transcription as enhancer elements"
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "directly. Binding of hormone to the receptor leads to an allosteric conformational change heterodimers to control the promoters of specific genes, from where they can cause the transcription of the affected genes-i. e., they act as transcription factors In the nucleus, the hormone-receptor complex binds to nucleotide sequences known as hormone response elements (HREs). These are short DNA segments that usually promote transcription as enhancer elements influences the transcription of"
       }
     ]
   },
@@ -43713,7 +44492,10 @@ window.practiceQuestions = [
   {
     "id": "must201_met_met201_phys01_130",
     "moduleId": "met",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-met-course-material-hormones-met-benahmed-4ea539b6",
+      "201-met-course-material-met-201-bef21553"
+    ],
     "topic": "Physiology - Hormones - Past Exam MCQs",
     "showInExamPractice": true,
     "priority": "high",
@@ -43748,6 +44530,20 @@ window.practiceQuestions = [
         "page": "20",
         "question": "82",
         "driveId": "1UzBkmGgF-VpHHi198UvJbsF-ciV4EFgh"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-met-course-material-hormones-met-benahmed-4ea539b6",
+        "lectureTitle": "Hormones MET_BenAhmed",
+        "blockIndex": 161,
+        "excerpt": "A dimeric glycoprotein (α & β chains). Insulin (51 AA) -cells of Pancreas (Islets of Langerhans) All Body Tissues"
+      },
+      {
+        "lectureId": "201-met-course-material-met-201-bef21553",
+        "lectureTitle": "MET 201",
+        "blockIndex": 1118,
+        "excerpt": "It stimulates the synthesis and secretion of thyroxin (Secretion of TSH from pituitary gland is stimulated by TRH from hypothalamus) (51 Α.Α) Insulin from all species is formed from 2 ẞ cells of the pancreas from islets of Langerhans All body tissue Secreted in response to increase blood glucose level Insulin reduces the blood glucose level \"the only cause hypoglycemia\" Increase glucose uptake by the cells polypeptide chains A chain"
       }
     ]
   },
@@ -44824,7 +45620,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_FILARIAS_019",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-parasitology-4-american-trypanosoma-dr-heba-19f82d9c",
+      "201-him-parasitology-trypanosoma-cruzi-pptx-37de33e0"
+    ],
     "topic": "Microbiology - Parasitology - Filariasis and blood parasites",
     "showInExamPractice": true,
     "priority": "high",
@@ -44859,6 +45658,20 @@ window.practiceQuestions = [
         "page": "9",
         "question": "19",
         "driveId": "15ybrV0fncGGkkvuHg6aS-4oLC1TROs3O"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-parasitology-4-american-trypanosoma-dr-heba-19f82d9c",
+        "lectureTitle": "4. American Trypanosoma (Dr. Heba)",
+        "blockIndex": 321,
+        "excerpt": "is facilitated (contaminative, stercorerian transmission, posterior station development) Blood transfusions Mother-to-baby (congenital) Organ transplanted from an infected donor Needle prick Trypanosoma cruzi developmental stages Monomorphic in human blood Trypomastigote Inside vector midgut and in culture media Epimastigote Intracellular N Amastigote inside cells of human host The parasite Trypomastigote Slender shaped (20μ) C or U-shaped, one form (monomorphic), central nucleus, free flagellum $1/3$ body, large p"
+      },
+      {
+        "lectureId": "201-him-parasitology-trypanosoma-cruzi-pptx-37de33e0",
+        "lectureTitle": "Trypanosoma cruzi",
+        "blockIndex": 27,
+        "excerpt": "facilitated (contaminative, stercorerian transmission, posterior station development) ➤ Blood transfusions Mother-to-baby (congenital) Organ transplanted from an infected donor Trypanosoma cruzi developmental stages Monomorphic in human blood Inside vector midgut and in culture media Trypomastigote Epimastigote Intracellular inside cells of human host N Amastigote The parasite Trypomastigote Slender shaped (20μ) – C or U-shaped, one form (monomorphic), central nucleus, free flagellum $1/3$ body, large peripheral ki"
       }
     ]
   },
@@ -45144,7 +45957,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_IMMUNOLO_003",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-histology-4-haemopoiesis-0eafbbb1",
+      "201-him-histology-haemopoiesis-fall-23-24-2ccbe2c7"
+    ],
     "topic": "Microbiology - Immunology",
     "showInExamPractice": true,
     "priority": "normal",
@@ -45175,6 +45991,20 @@ window.practiceQuestions = [
         "page": "3",
         "question": "3",
         "driveId": "1FREN15mHj_ZdWDHpiUw5_7YDifRQOh43"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-histology-4-haemopoiesis-0eafbbb1",
+        "lectureTitle": "4. Haemopoiesis",
+        "blockIndex": 65,
+        "excerpt": "Common myeloid stem • cell (CFU-GEMM) & common lymphiod stem cells (CFU-lymphocyte). Precursors cells Myeloblast, lymphoblast & thromboblasts"
+      },
+      {
+        "lectureId": "201-him-histology-haemopoiesis-fall-23-24-2ccbe2c7",
+        "lectureTitle": "HAEMOPOIESIS fall 23-24",
+        "blockIndex": 61,
+        "excerpt": "Progenitor cells Haematopoietic stem cells Common myeloid stem cell (CFU-GEMM) & common lymphiod stem cells (CFU-lymphocyte). Precursors cells Myeloblast, lymphoblast & thromboblasts"
       }
     ]
   },
@@ -45329,7 +46159,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_IMMUNOLO_009",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-histology-lec-2-blood-leucocytes-aaed4f99"
+    ],
     "topic": "Microbiology - Immunology",
     "showInExamPractice": true,
     "priority": "normal",
@@ -45360,6 +46192,14 @@ window.practiceQuestions = [
         "page": "9",
         "question": "9",
         "driveId": "1FREN15mHj_ZdWDHpiUw5_7YDifRQOh43"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-histology-lec-2-blood-leucocytes-aaed4f99",
+        "lectureTitle": "LEC 2 Blood leucocytes",
+        "blockIndex": 117,
+        "excerpt": "B-lymphocyte secrets interleukin II causing their proliferation and differentiation to either •plasmablasts then plasma cells (antibody secretion). •B-memory cells responsible for the rapid response on re-exposure to the same antigen which is a life-long response. Natural Killer (NK) cells •Identify transformed body cells (virus-infected and cancerous) and destroy them. •Secrete interferon (universal antiviral). T-lymphocytes B-lymphocytes Natural killers Percentage 60-80% 20-30% 5-10% Life span Years days up to Fe"
       }
     ]
   },
@@ -46158,7 +46998,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_HIS_BLOOD_006",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-junqueira-histology-him-book-c0f142dd0a"
+    ],
     "topic": "Histology - Blood",
     "showInExamPractice": true,
     "priority": "normal",
@@ -46193,6 +47035,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "6",
         "driveId": "1nvAfvok1edOnI9ZDbEDwGM0chpOG-FVG"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureTitle": "Junqueira Histology - HIM Book",
+        "blockIndex": 173,
+        "excerpt": "These and other types of lymphocytes have diverse roles in immune defenses against invading microorganisms, certain parasites, and abnormal cells. T lymphocytes, unlike B cells and all other circulating leukocytes, differentiate outside the bone marrow in the thymus. Discussion of the immune system in"
       }
     ]
   },
@@ -48659,7 +49509,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_PARASITO_001_2",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
+      "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1"
+    ],
     "topic": "Microbiology - Parasitology",
     "showInExamPractice": true,
     "priority": "normal",
@@ -48690,6 +49543,20 @@ window.practiceQuestions = [
         "page": "None",
         "question": "1",
         "driveId": "1bnt0j1B1fMYXhBP_kKSmIZP_JAKrQaob"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
+        "lectureTitle": "8. Parasites causing anaemia",
+        "blockIndex": 109,
+        "excerpt": "Fe deficiency anaemia (Hb 5gm/dl, decreased MCV, decreased MCHC) when the patient walks barefooted in infected soil? Ancylostoma duodenale Leishmania donovani Diphyllobothrium latum Babesia microti Which parasite causes Vitamin B12 deficiency anaemia (decreased RBCs count and Hb level, increased MCV and MCHC) after imported infected fish consumption (sushi and sashimi)? Ancylostoma duodenale Leishmania donovani Diphyllobothrium latum Babesia microti Which gold standard laboratory test you choose in a case of anaemi"
+      },
+      {
+        "lectureId": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
+        "lectureTitle": "parasites causing anaemia 201",
+        "blockIndex": 23,
+        "excerpt": "Babesia microti Which parasite causes Vitamin B12 deficiency anaemia (decreased RBCs count and Hb level, increased MCV and MCHC) after imported infected fish consumption (sushi and sashimi)? Ancylostoma duodenale Leishmania donovani Diphyllobothrium latum Babesia microti Which gold standard laboratory test you choose in a case of anaemia to exclude ancylostomiasis? Complete blood cout Stool examination Rapid diagnostic test (antigen) Polymerase chain reaction What is the feasible method you choose to"
       }
     ]
   },
@@ -48955,7 +49822,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_PARASITO_009_2",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
+      "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1"
+    ],
     "topic": "Microbiology - Parasitology",
     "showInExamPractice": true,
     "priority": "normal",
@@ -48986,6 +49856,20 @@ window.practiceQuestions = [
         "page": "None",
         "question": "9",
         "driveId": "1bnt0j1B1fMYXhBP_kKSmIZP_JAKrQaob"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
+        "lectureTitle": "8. Parasites causing anaemia",
+        "blockIndex": 104,
+        "excerpt": "of blood elements of RBCs, WBCs and platelets If $1^{st}$ CBC done to this patient showed decreased erythrocytic count and Hb with normal MCV and MCHC (normocytic normochromic) and increased reticulocytic count. What is the most probable type of anaemia? Acute haemolytic anaemia Iron deficiency anaemia Hypoplastic anaemia Vitamin B12 deficiency anaemia If RDT (Antigen) revealed underlying parasitic aetiology in this patient, what is the underlying parasite? Plasmodium falciparum Plasmodium"
+      },
+      {
+        "lectureId": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
+        "lectureTitle": "parasites causing anaemia 201",
+        "blockIndex": 22,
+        "excerpt": "If $1^{st}$ CBC done to this patient showed decreased erythrocytic count and Hb with normal MCV and MCHC (normocytic normochromic) and increased reticulocytic count. What is the most probable type of anaemia? Acute haemolytic anaemia Iron deficiency anaemia Hypoplastic anaemia Vitamin B12 deficiency anaemia If RDT (Antigen) revealed underlying parasitic aetiology in this patient, what is the underlying parasite? Plasmodium falciparum Plasmodium vivax Plasmodium ovale Plasmodium malariae Which parasite causes"
       }
     ]
   },
@@ -49062,7 +49946,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_PARASITO_012",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
+      "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1"
+    ],
     "topic": "Microbiology - Parasitology",
     "showInExamPractice": true,
     "priority": "normal",
@@ -49093,6 +49980,20 @@ window.practiceQuestions = [
         "page": "None",
         "question": "12",
         "driveId": "1bnt0j1B1fMYXhBP_kKSmIZP_JAKrQaob"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
+        "lectureTitle": "8. Parasites causing anaemia",
+        "blockIndex": 104,
+        "excerpt": "of blood elements of RBCs, WBCs and platelets If $1^{st}$ CBC done to this patient showed decreased erythrocytic count and Hb with normal MCV and MCHC (normocytic normochromic) and increased reticulocytic count. What is the most probable type of anaemia? Acute haemolytic anaemia Iron deficiency anaemia Hypoplastic anaemia Vitamin B12 deficiency anaemia If RDT (Antigen) revealed underlying parasitic aetiology in this patient, what is the underlying parasite? Plasmodium falciparum Plasmodium"
+      },
+      {
+        "lectureId": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
+        "lectureTitle": "parasites causing anaemia 201",
+        "blockIndex": 22,
+        "excerpt": "If $1^{st}$ CBC done to this patient showed decreased erythrocytic count and Hb with normal MCV and MCHC (normocytic normochromic) and increased reticulocytic count. What is the most probable type of anaemia? Acute haemolytic anaemia Iron deficiency anaemia Hypoplastic anaemia Vitamin B12 deficiency anaemia If RDT (Antigen) revealed underlying parasitic aetiology in this patient, what is the underlying parasite? Plasmodium falciparum Plasmodium vivax Plasmodium ovale Plasmodium malariae Which parasite causes"
       }
     ]
   },
@@ -49132,7 +50033,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_PARASITO_014",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
+      "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1"
+    ],
     "topic": "Microbiology - Parasitology",
     "showInExamPractice": true,
     "priority": "normal",
@@ -49163,6 +50067,20 @@ window.practiceQuestions = [
         "page": "None",
         "question": "14",
         "driveId": "1bnt0j1B1fMYXhBP_kKSmIZP_JAKrQaob"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
+        "lectureTitle": "8. Parasites causing anaemia",
+        "blockIndex": 109,
+        "excerpt": "to exclude ancylostomiasis? Complete blood cout Stool examination Rapid diagnostic test (antigen) Polymerase chain reaction What is the feasible method you choose to avoid malaria infection on a long stay trip in an endemic area of malaria? Chemoprophylaxis Impregnated mosquito nets Integrated vector control Anti- mosquito Repellents Which parasite drastically cause pancytopenia? Leishmania donovani complex Plasmodium falciparum Ancylostoma duodenale Babesia bovis Hypersplenism and pancytopenia happens with which p"
+      },
+      {
+        "lectureId": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
+        "lectureTitle": "parasites causing anaemia 201",
+        "blockIndex": 24,
+        "excerpt": "Which parasite drastically cause pancytopenia? Leishmania donovani complex Plasmodium falciparum Ancylostoma duodenale Babesia bovis Hypersplenism and pancytopenia happens with which parasite? Schistosoma mansoni Diphyllobothrium latum Ancylostoma dodenale Trypanosoma b. rhodesiense Mention another parasite causing hypersplenism?"
       }
     ]
   },
@@ -50858,7 +51776,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_HIS_LYMPHNOD_004",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb"
+    ],
     "topic": "Histology - Lymph Nodes & Spleen",
     "showInExamPractice": true,
     "priority": "high",
@@ -50893,6 +51813,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "4",
         "driveId": "1Y2J7s_SjyaQTrHRKvmxtLCjryM-2OmNs"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb",
+        "lectureTitle": "LEC 5 THE LYMPHATIC SYSTEM Lymph node & Spleen",
+        "blockIndex": 51,
+        "excerpt": "Secondary follicle: where its peripheral part is dark and similar to the primary follicle in structure. The center is pale (germinal center) and contains in addition activated B-lymphocytes, plasma blasts and plasma cells. This change takes place after exposure to antigens or infection."
       }
     ]
   },
@@ -51309,7 +52237,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_HIS_LYMPHNOD_015",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb"
+    ],
     "topic": "Histology - Lymph Nodes & Spleen",
     "showInExamPractice": true,
     "priority": "high",
@@ -51345,12 +52275,22 @@ window.practiceQuestions = [
         "question": "15",
         "driveId": "1Y2J7s_SjyaQTrHRKvmxtLCjryM-2OmNs"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb",
+        "lectureTitle": "LEC 5 THE LYMPHATIC SYSTEM Lymph node & Spleen",
+        "blockIndex": 82,
+        "excerpt": "Marginal zone: the most peripheral zone of white pulp and formed of all lymphoid tissue cells. Red Pulp (contains large number of RBCs)"
+      }
     ]
   },
   {
     "id": "must201_him_201_HIS_LYMPHNOD_016",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-junqueira-histology-him-book-c0f142dd0a"
+    ],
     "topic": "Histology - Lymph Nodes & Spleen",
     "showInExamPractice": true,
     "priority": "high",
@@ -51385,6 +52325,20 @@ window.practiceQuestions = [
         "page": "5",
         "question": "16",
         "driveId": "1Y2J7s_SjyaQTrHRKvmxtLCjryM-2OmNs"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureTitle": "Junqueira Histology - HIM Book",
+        "blockIndex": 910,
+        "excerpt": "The red pulp is composed almost entirely of splenic cords (of Billroth) and splenic sinusoids and is the site where effete RBCs in blood are removed (Figure 14–24). The splenic cords contain a network of reticular cells and fibers filled with T and B lymphocytes, macrophages, other leukocytes, and red blood cells. The splenic cords are separated by the sinusoids (Figure 14–25). Unusual elongated endothelial cells called stave cells line"
+      },
+      {
+        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureTitle": "Junqueira Histology - HIM Book",
+        "blockIndex": 923,
+        "excerpt": "(a) The splenic red pulp is composed entirely of sinusoids (S) and splenic cords (C), both of which contain blood cells of all types. The cords, often called cords of Billroth, are reticular tissue rich in macrophages and lymphocytes. (×140; H&E)"
       }
     ]
   },
@@ -51719,7 +52673,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_HIS_LYMPHNOD_025",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb"
+    ],
     "topic": "Histology - Lymph Nodes & Spleen",
     "showInExamPractice": true,
     "priority": "high",
@@ -51755,12 +52711,22 @@ window.practiceQuestions = [
         "question": "25",
         "driveId": "1Y2J7s_SjyaQTrHRKvmxtLCjryM-2OmNs"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb",
+        "lectureTitle": "LEC 5 THE LYMPHATIC SYSTEM Lymph node & Spleen",
+        "blockIndex": 21,
+        "excerpt": "Diffuse lymphoid tissue: accumulations of unencapsulated lymphocytes in the lamina of various organs,"
+      }
     ]
   },
   {
     "id": "must201_him_201_HIS_LYMPHNOD_026",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb"
+    ],
     "topic": "Histology - Lymph Nodes & Spleen",
     "showInExamPractice": true,
     "priority": "high",
@@ -51795,6 +52761,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "26",
         "driveId": "1Y2J7s_SjyaQTrHRKvmxtLCjryM-2OmNs"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb",
+        "lectureTitle": "LEC 5 THE LYMPHATIC SYSTEM Lymph node & Spleen",
+        "blockIndex": 22,
+        "excerpt": "2.Aggregated lymphoid tissue: in the form of non-capsulated nodules as (GALT) or (BALT). They represent the first line of defense against antigens or microorganisms passing the epithelium which have a constant close relationship to an epithelium including the tonsils, gut, respiratory tract,"
       }
     ]
   },
@@ -52047,7 +53021,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_HIS_LYMPHNOD_033",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb",
+      "201-him-junqueira-histology-him-book-c0f142dd0a"
+    ],
     "topic": "Histology - Lymph Nodes & Spleen",
     "showInExamPractice": true,
     "priority": "high",
@@ -52082,6 +53059,20 @@ window.practiceQuestions = [
         "page": "9",
         "question": "33",
         "driveId": "1Y2J7s_SjyaQTrHRKvmxtLCjryM-2OmNs"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureTitle": "Junqueira Histology - HIM Book",
+        "blockIndex": 825,
+        "excerpt": "Embedded in loose connective tissue, a lymph node has a convex surface where afferent lymphatics enter and a concave depression, the hilum, where an efferent lymphatic leaves and where an artery, vein, and nerve penetrate the organ (Figure 14–15). A dense connective tissue capsule surrounds the lymph node, extending trabeculae internally through which the blood vessels branch. Valves in the lymphatics ensure unidirectional lymph flow."
+      },
+      {
+        "lectureId": "201-him-histology-lec-5-the-lymphatic-system-lymph-node-spleen-6c68ffeb",
+        "lectureTitle": "LEC 5 THE LYMPHATIC SYSTEM Lymph node & Spleen",
+        "blockIndex": 55,
+        "excerpt": "Medullary sinuses: They are the spaces between the cords and trabeculae. They are lined by endothelial cells and macrophages. Lymph passes from cortical sinuses to medullary sinuses. Blood supply: Arteries enters the lymph node through its hilum and branch till reaching the cortex. Capillaries drain blood into the post capillary venules that collect and leave the lymph node through its hilum again."
       }
     ]
   },
@@ -52785,7 +53776,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_HIS_THYMUSGL_011",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-junqueira-histology-him-book-c0f142dd0a"
+    ],
     "topic": "Histology - Thymus Gland & Tonsils",
     "showInExamPractice": true,
     "priority": "high",
@@ -52820,6 +53813,14 @@ window.practiceQuestions = [
         "page": "14",
         "question": "11",
         "driveId": "1Y2J7s_SjyaQTrHRKvmxtLCjryM-2OmNs"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureTitle": "Junqueira Histology - HIM Book",
+        "blockIndex": 741,
+        "excerpt": "FIGURE 14–10 Medulla of the thymus with Hassall corpuscles."
       }
     ]
   },
@@ -52990,7 +53991,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_HIS_THYMUSGL_016",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-junqueira-histology-him-book-c0f142dd0a"
+    ],
     "topic": "Histology - Thymus Gland & Tonsils",
     "showInExamPractice": true,
     "priority": "high",
@@ -53025,6 +54028,14 @@ window.practiceQuestions = [
         "page": "15",
         "question": "16",
         "driveId": "1Y2J7s_SjyaQTrHRKvmxtLCjryM-2OmNs"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureTitle": "Junqueira Histology - HIM Book",
+        "blockIndex": 774,
+        "excerpt": "■ Palatine tonsils, located posteriorly on the soft palate, are covered by stratified squamous epithelium. The surface area of each is enlarged with 10–20 deep invaginations or tonsillar crypts in which the epithelial lining is densely infiltrated with lymphocytes and other leukocytes (Figure 14–12). The lymphoid tissue is filled diffusely with lymphocytes, with many secondary lymphoid nodules around the crypts."
       }
     ]
   },
@@ -54876,7 +55887,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_BLOODSTR_002",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+      "201-him-microbiology-2-bacterial-infections-of-blood-fall-2025-e4e53768"
+    ],
     "topic": "Microbiology - Blood Stream Infections",
     "showInExamPractice": true,
     "priority": "high",
@@ -54911,6 +55925,20 @@ window.practiceQuestions = [
         "page": "1",
         "question": "2",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-2-bacterial-infections-of-blood-fall-2025-e4e53768",
+        "lectureTitle": "2. Bacterial Infections of blood Fall 2025",
+        "blockIndex": 11,
+        "excerpt": "When bacteria remain fixed at a site of infection but release toxins into the blood, the condition is toxemia Toxic sock the Greek word for \"blood\" (haima). Greek word, sepsin, which literally means \"poison in blood.\" Septic shock is different from toxic shock. In septic shock, the bacteria are in the bloodstream, whereas in toxic shock, it is the toxin that is circulating in the blood"
+      },
+      {
+        "lectureId": "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+        "lectureTitle": "1. Bacterial & Fungal Infections of blood",
+        "blockIndex": 588,
+        "excerpt": "blood Transient presence, self-limiting, usually harmless Septicemia (Blood Poisoning) Rapidly multiplying, highly pathogenic bacteria circulating Systemic infection Septic Shock (Organ Failure, Hypotension). Toxemia Bacteria remain fixed at a local site of infection (e.g., abscess) Bacteria release toxins into the he blood Toxic Shock (Syndrome, high fever, rash). Septicemia Pathway (Circulating Bacteria) Septic Shock Toxic Shock Toxic Site Pathway Pathogenic Bacteria (e.g., S. aureus, E. coll) Toxemia Pathway (To"
       }
     ]
   },
@@ -55778,7 +56806,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_BLOODSTR_024",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-2-bacterial-infections-of-blood-fall-2025-e4e53768"
+    ],
     "topic": "Microbiology - Blood Stream Infections",
     "showInExamPractice": true,
     "priority": "high",
@@ -55813,6 +56843,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "24",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-2-bacterial-infections-of-blood-fall-2025-e4e53768",
+        "lectureTitle": "2. Bacterial Infections of blood Fall 2025",
+        "blockIndex": 75,
+        "excerpt": "Brucellosis is a true zoonotic disease. It is primarily pathogens of animals and transmitted from animals to humans. Brucellae are shed in large numbers in the animal's urine, milk, placental fluid, and other body fluids. ► The three major human pathogens and their animal reservoirs are Brucella melitensis (goats and sheep), Brucella abortus (cattle), and Brucella suis (pigs)."
       }
     ]
   },
@@ -56024,7 +57062,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_BLOODSTR_030",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746"
+    ],
     "topic": "Microbiology - Blood Stream Infections",
     "showInExamPractice": true,
     "priority": "high",
@@ -56060,12 +57100,28 @@ window.practiceQuestions = [
         "question": "30",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+        "lectureTitle": "1. Bacterial & Fungal Infections of blood",
+        "blockIndex": 391,
+        "excerpt": "Human anthrax vaccines: cell-free vaccine containing purified protective antigen (B –subunit of anthrax toxin ) as immunogen."
+      },
+      {
+        "lectureId": "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+        "lectureTitle": "1. Bacterial & Fungal Infections of blood",
+        "blockIndex": 588,
+        "excerpt": "Detects specific organism DNA DIAGNOSTIC CONFIRMATION Blood Blood (Serum) ELISA (Enzyme-Linked Immunosorbent Assay): Detects patient antibodies to B. anthracis CARS OF EXCE Treatment: Prevention of anthrax: Destroy animal carcasses by incineration or deep burial in quick lime. Active immunization of animals by live attenuated vaccine. Human anthrax vaccines: cell-free vaccine containing purified protective antigen (B -subunit of anthrax toxin ) as immunogen. 2- Brucellosis (undulant fever- Malta fever) Causative ag"
+      }
     ]
   },
   {
     "id": "must201_him_201_MIC_BLOODSTR_031",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746"
+    ],
     "topic": "Microbiology - Blood Stream Infections",
     "showInExamPractice": true,
     "priority": "high",
@@ -56101,12 +57157,23 @@ window.practiceQuestions = [
         "question": "31",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+        "lectureTitle": "1. Bacterial & Fungal Infections of blood",
+        "blockIndex": 588,
+        "excerpt": "tumor necrosis factor (TNF), Inflammation Complement activation: C3a and C5a Disseminated intravascular Coagulation activating tissue factor EARS OF EXCELLENCI SIGNS & SYMPTOMS OF SEPTICEMIA ?? KEY CHARACTERISTICS OF SEPTICEMIA 1 Fever (over $38^{\\circ}C$, Chills, Malaise 2 Nausea, Vomiting, Diarrhea 3 Shortness of Breath 4 Petechiae (Minute Hemorrhagic Skin Lesions): 25 Changes in Mental Status (Confusion, Anxiety): Petechiae Minute Hemorrhagic Lesions WARNING: CAN PROGRESS RAPIDLY TO SEPTIC SHOCK Low Blood Pressu"
+      }
     ]
   },
   {
     "id": "must201_him_201_MIC_BLOODSTR_032",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+      "201-him-microbiology-2-bacterial-infections-of-blood-fall-2025-e4e53768"
+    ],
     "topic": "Microbiology - Blood Stream Infections",
     "showInExamPractice": true,
     "priority": "high",
@@ -56142,12 +57209,28 @@ window.practiceQuestions = [
         "question": "32",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-2-bacterial-infections-of-blood-fall-2025-e4e53768",
+        "lectureTitle": "2. Bacterial Infections of blood Fall 2025",
+        "blockIndex": 36,
+        "excerpt": "Leaking blood vessels Septicemia can lead to an infection of the lymphatic system in which inflamed lymphatic vessels become visible as red streaks under the skin, a condition known as lymphangitis. Lymphocytes, particularly in lymph nodes, act to limit infection of lymphatic vessels and lymph nodes. Signs & symptoms"
+      },
+      {
+        "lectureId": "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+        "lectureTitle": "1. Bacterial & Fungal Infections of blood",
+        "blockIndex": 186,
+        "excerpt": "Septicemia can lead to an infection of the lymphatic system in which inflamed lymphatic vessels become visible as red streaks under the skin, a condition known as lymphangitis."
+      }
     ]
   },
   {
     "id": "must201_him_201_MIC_BLOODSTR_033",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746"
+    ],
     "topic": "Microbiology - Blood Stream Infections",
     "showInExamPractice": true,
     "priority": "high",
@@ -56182,6 +57265,14 @@ window.practiceQuestions = [
         "page": "9",
         "question": "33",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+        "lectureTitle": "1. Bacterial & Fungal Infections of blood",
+        "blockIndex": 588,
+        "excerpt": "INGESTION MUSH UNIVERCITE DESCRIPTION: DESCRIPTION: RESULTING DISEASE STATES Inhalation Anthrax (Pulmonary) Cutaneous Anthrax Gastrointestinal Anthrax Consuming undercooked or contaminated with apores DESCRIPTION: Consuming undercooked or raw meat from an animal infected with anthrax. A zoonotic disease. Virulence factors of Bacillus anthracis Capsule (formed of polypeptides) A-B Toxin Complex (Heptameric $PA+EF+LF)$ -A subunit: formed of two toxins: has enzymatic activity. Macrophage A-Subunit Encapsulated B. anth"
       }
     ]
   },
@@ -56270,7 +57361,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_BLOODSTR_037",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+      "201-him-microbiology-2-bacterial-infections-of-blood-fall-2025-e4e53768"
+    ],
     "topic": "Microbiology - Blood Stream Infections",
     "showInExamPractice": true,
     "priority": "high",
@@ -56305,6 +57399,20 @@ window.practiceQuestions = [
         "page": "10",
         "question": "37",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-2-bacterial-infections-of-blood-fall-2025-e4e53768",
+        "lectureTitle": "2. Bacterial Infections of blood Fall 2025",
+        "blockIndex": 60,
+        "excerpt": "intracellular cAMP, this causes an outpouring of fluid from the cell into the extracellular space, resulting in severe edema. -B-subunit: binding subunit; protective antigen Clinical forms of anthrax Cutaneous anthrax (malignant pustule). Inhalational anthrax (Wool sorters disease):begins with nonspecific respiratory tract influenza -like symptoms, especially fever, a dry cough, chest discomfort."
+      },
+      {
+        "lectureId": "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+        "lectureTitle": "1. Bacterial & Fungal Infections of blood",
+        "blockIndex": 306,
+        "excerpt": "¢ Inhalational anthrax (Wool sorters disease)"
       }
     ]
   },
@@ -56352,7 +57460,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_BLOODSTR_039",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746"
+    ],
     "topic": "Microbiology - Blood Stream Infections",
     "showInExamPractice": true,
     "priority": "high",
@@ -56387,6 +57497,14 @@ window.practiceQuestions = [
         "page": "10",
         "question": "39",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-1-bacterial-fungal-infections-of-blood-988fd746",
+        "lectureTitle": "1. Bacterial & Fungal Infections of blood",
+        "blockIndex": 588,
+        "excerpt": "Weight loss Malaise, Weight loss zz Trough (morning) Time (Days) Undulating (rising-and-falling) fever pattern (ike a wave) ORGAN ENLARGEMENT Enlarged Lymph Nodes FREQUENT COMPLICATION Hepatomegaly (Enlarged Liver) Splenomegaly (Enlarged Spleen) Osteomyelitis: Most frequent complication 2 مصر University Years of Laboratory Diagnosis of Brucellosis Brucella is difficult to culture in a laboratory. Diagnosis is confirmed by serological tests showing a rising level of antibodies against Brucella antigens. Laboratory D"
       }
     ]
   },
@@ -56639,7 +57757,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_IMMUNOLO_006_3",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-chapter-1-immunology-lecture-one-2025-9fc18a4c"
+    ],
     "topic": "Microbiology - Immunology",
     "showInExamPractice": true,
     "priority": "high",
@@ -56674,6 +57794,14 @@ window.practiceQuestions = [
         "page": "13",
         "question": "6",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-chapter-1-immunology-lecture-one-2025-9fc18a4c",
+        "lectureTitle": "Chapter 1: Immunology lecture one 2025",
+        "blockIndex": 24,
+        "excerpt": "Acidic PH (urine, stomach, vagina): No colonization of microbes. Organic acids (e.g. in sebaceous secretions). Fatty acids: affecting cell membrane of microbes. Lysozyme:in tears, nasal secretions and saliva. Acid in gastric juice. Interferons (IFNs). Lactoferrin and transferrin (iron-binding proteins). Defensins secreted by epithelia and some leukocytes have EEE antimicrobial properties. The protective action of defensins includes direct toxicity to microbes and activation of cells involved in inflammatory respons"
       }
     ]
   },
@@ -56762,7 +57890,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_IMMUNOLO_009_3",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-2-innate-immune-response-16b9bbda"
+    ],
     "topic": "Microbiology - Immunology",
     "showInExamPractice": true,
     "priority": "high",
@@ -56797,6 +57927,14 @@ window.practiceQuestions = [
         "page": "14",
         "question": "9",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-2-innate-immune-response-16b9bbda",
+        "lectureTitle": "2. Innate immune response",
+        "blockIndex": 515,
+        "excerpt": "markers recruit protective proteins. 2. Inactivation of convertase complexes Cells of the innate immune system sense microbes through specialized receptors called Pattern recognition receptors (PRRs) Receptors are expressed on macrophages, neutrophils, and dendritic cells. These receptors recognize various microbial structures (PAMPs) or molecules that arise from damaged host cells (DAMPs) PAMPs and DAMPs Pathogen-Associated Molecular Patterns (PAMPs): These are unique, uniform molecular structures shared by variou"
       }
     ]
   },
@@ -57213,7 +58351,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_IMMUNOLO_020_2",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-chapter-1-immunology-lecture-one-2025-9fc18a4c"
+    ],
     "topic": "Microbiology - Immunology",
     "showInExamPractice": true,
     "priority": "high",
@@ -57248,6 +58388,14 @@ window.practiceQuestions = [
         "page": "16",
         "question": "20",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-chapter-1-immunology-lecture-one-2025-9fc18a4c",
+        "lectureTitle": "Chapter 1: Immunology lecture one 2025",
+        "blockIndex": 73,
+        "excerpt": "are macrophages, B-lymphocytes, and dendritic •Macrophages ingest antigen by phagocytosis, degrade it, (Ag processing), then present fragments of the antigen at their surface to T&B cells (Ag presentation). •When these lymphocytes (T & B cells) encounter microbial antigens, the antigen specific lymphocytes proliferate and differentiate into effector and memory cells. MHC Class II protein CD4 protein Cytotoxic Tcell APC (macrophage) + Helper Interleukin 2 and other cytokines Cell-mediated (attack on"
       }
     ]
   },
@@ -57336,7 +58484,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_IMMUNOLO_023_2",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-chapter-1-immunology-lecture-one-2025-9fc18a4c",
+      "201-him-microbiology-immunology-lecture-one-2023-2b8f7903"
+    ],
     "topic": "Microbiology - Immunology",
     "showInExamPractice": true,
     "priority": "high",
@@ -57371,6 +58522,20 @@ window.practiceQuestions = [
         "page": "17",
         "question": "23",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-chapter-1-immunology-lecture-one-2025-9fc18a4c",
+        "lectureTitle": "Chapter 1: Immunology lecture one 2025",
+        "blockIndex": 93,
+        "excerpt": "The activation of NK cells is determined by a balance between engagement of activating and inhibitory receptors expressed on the surface of NK cells."
+      },
+      {
+        "lectureId": "201-him-microbiology-immunology-lecture-one-2023-2b8f7903",
+        "lectureTitle": "Immunology lecture one 2023",
+        "blockIndex": 102,
+        "excerpt": "The activation of NK cells is determined by a balance between engagement of activating and inhibitory receptors expressed on the surface of NK cells."
       }
     ]
   },
@@ -57500,7 +58665,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_IMMUNOLO_027",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-chapter-1-immunology-lecture-one-2025-9fc18a4c",
+      "201-him-microbiology-immunology-lecture-one-2023-2b8f7903"
+    ],
     "topic": "Microbiology - Immunology",
     "showInExamPractice": true,
     "priority": "high",
@@ -57535,6 +58703,20 @@ window.practiceQuestions = [
         "page": "18",
         "question": "27",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-chapter-1-immunology-lecture-one-2025-9fc18a4c",
+        "lectureTitle": "Chapter 1: Immunology lecture one 2025",
+        "blockIndex": 99,
+        "excerpt": "Class I MHC expression protects healthy cells from destruction by NK cells Killer- activating Ubiquitous molecule Natural killer cell Killer- inhibitory Natural killer cell No attack MHC class I molecule M Kill Perforin and granzymes Normal cell Abnormal cell lacking MHC class I molecules What are opsonin's? Definition Substances that bind to the foreign particles (e.g. microbes) making them more susceptible to phagocytosis."
+      },
+      {
+        "lectureId": "201-him-microbiology-immunology-lecture-one-2023-2b8f7903",
+        "lectureTitle": "Immunology lecture one 2023",
+        "blockIndex": 25,
+        "excerpt": "pathogen-associated molecular pattern bacterium pattern recognition receptor lysosome phagosome DNA phagolysosome ↓ RNA nucleus Macrophage pro-inflammatory cytokines What are opsonin's? Definition Substances that bind to the foreign particles (e.g. microbes) making them more susceptible to phagocytosis. Specific immune response characteristics Specific immune response has 4 essential"
       }
     ]
   },
@@ -58484,7 +59666,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_IMMUNOLO_053",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-microbiology-immunology-lecture-one-2023-2b8f7903"
+    ],
     "topic": "Microbiology - Immunology",
     "showInExamPractice": true,
     "priority": "high",
@@ -58519,6 +59703,14 @@ window.practiceQuestions = [
         "page": "25",
         "question": "53",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-microbiology-immunology-lecture-one-2023-2b8f7903",
+        "lectureTitle": "Immunology lecture one 2023",
+        "blockIndex": 60,
+        "excerpt": "Cell surface markers; (1) Ag- receptor (T cell receptor TCR ) It consists of 2 non- identical polypeptide chains linked by disulfide bonds. (heterodimers) Called alpha & beta chains"
       }
     ]
   },
@@ -58771,7 +59963,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_MIC_IMMUNOLO_060",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-histology-4-haemopoiesis-0eafbbb1",
+      "201-him-histology-haemopoiesis-fall-23-24-2ccbe2c7"
+    ],
     "topic": "Microbiology - Immunology",
     "showInExamPractice": true,
     "priority": "high",
@@ -58806,6 +60001,20 @@ window.practiceQuestions = [
         "page": "26",
         "question": "60",
         "driveId": "1y2i5QLvmgFf5_54NEg6veAHpyfTbk9e7"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-histology-4-haemopoiesis-0eafbbb1",
+        "lectureTitle": "4. Haemopoiesis",
+        "blockIndex": 65,
+        "excerpt": "Common myeloid stem • cell (CFU-GEMM) & common lymphiod stem cells (CFU-lymphocyte). Precursors cells Myeloblast, lymphoblast & thromboblasts"
+      },
+      {
+        "lectureId": "201-him-histology-haemopoiesis-fall-23-24-2ccbe2c7",
+        "lectureTitle": "HAEMOPOIESIS fall 23-24",
+        "blockIndex": 61,
+        "excerpt": "Progenitor cells Haematopoietic stem cells Common myeloid stem cell (CFU-GEMM) & common lymphiod stem cells (CFU-lymphocyte). Precursors cells Myeloblast, lymphoblast & thromboblasts"
       }
     ]
   },
@@ -59181,7 +60390,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PAT_HIM201_010",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529"
+    ],
     "topic": "Pathology - HIM201",
     "showInExamPractice": true,
     "priority": "high",
@@ -59216,6 +60427,14 @@ window.practiceQuestions = [
         "page": "3",
         "question": "10",
         "driveId": "1SoeLb7HYFNX84vJsj6jnoBP5-LXez-cg"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529",
+        "lectureTitle": "Lymphatic system 1 Dr Nafessa",
+        "blockIndex": 16,
+        "excerpt": "TB lymphadenitis is a common cause of lymph node enlargement. It is usually a primary infection in children."
       }
     ]
   },
@@ -59714,7 +60933,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PAT_HIM201_023",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529"
+    ],
     "topic": "Pathology - HIM201",
     "showInExamPractice": true,
     "priority": "high",
@@ -59750,12 +60971,22 @@ window.practiceQuestions = [
         "question": "23",
         "driveId": "1SoeLb7HYFNX84vJsj6jnoBP5-LXez-cg"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529",
+        "lectureTitle": "Lymphatic system 1 Dr Nafessa",
+        "blockIndex": 29,
+        "excerpt": "Cat scratch disease (CSD) is an illness caused by the bacterium Bartonella henselae. Almost half of all cats carry the infection at some point. The infection does not make cats sick. However, the scratch or bite of an infected cat can cause symptoms in people, including swollen lymph nodes forming stellate abscess."
+      }
     ]
   },
   {
     "id": "must201_him_201_PAT_HIM201_024",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529"
+    ],
     "topic": "Pathology - HIM201",
     "showInExamPractice": true,
     "priority": "high",
@@ -59790,6 +61021,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "24",
         "driveId": "1SoeLb7HYFNX84vJsj6jnoBP5-LXez-cg"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529",
+        "lectureTitle": "Lymphatic system 1 Dr Nafessa",
+        "blockIndex": 29,
+        "excerpt": "Cat scratch disease (CSD) is an illness caused by the bacterium Bartonella henselae. Almost half of all cats carry the infection at some point. The infection does not make cats sick. However, the scratch or bite of an infected cat can cause symptoms in people, including swollen lymph nodes forming stellate abscess."
       }
     ]
   },
@@ -59878,7 +61117,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PAT_HIM201_027",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-lymphatic-system-1-midterm-0a6ff79395",
+      "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529"
+    ],
     "topic": "Pathology - HIM201",
     "showInExamPractice": true,
     "priority": "high",
@@ -59913,6 +61155,20 @@ window.practiceQuestions = [
         "page": "7",
         "question": "27",
         "driveId": "1SoeLb7HYFNX84vJsj6jnoBP5-LXez-cg"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529",
+        "lectureTitle": "Lymphatic system 1 Dr Nafessa",
+        "blockIndex": 25,
+        "excerpt": "Microscopically: non-caseating, well-circumscribed epithelioid granulomata with giant cells surrounded by lymphocytes. Two characteristic inclusions are seen inside giant cells: Schaumann bodies (laminated calcified bodies) and Astroid bodies (star-shaped inclusions). Diagram label: fibrosis; lymph node, sarcoidosis."
+      },
+      {
+        "lectureId": "201-him-lymphatic-system-1-midterm-0a6ff79395",
+        "lectureTitle": "Lymphatic system-1 (Midterm)",
+        "blockIndex": 82,
+        "excerpt": "Astroid bodies (star shaped inclusions) ......Fibrosis"
       }
     ]
   },
@@ -59960,7 +61216,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PAT_HIM201_029",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-lymphatic-system-1-midterm-0a6ff79395",
+      "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529"
+    ],
     "topic": "Pathology - HIM201",
     "showInExamPractice": true,
     "priority": "high",
@@ -59995,6 +61254,20 @@ window.practiceQuestions = [
         "page": "8",
         "question": "29",
         "driveId": "1SoeLb7HYFNX84vJsj6jnoBP5-LXez-cg"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pathology-lymphatic-system-1-dr-nafessa-pptx-803ea529",
+        "lectureTitle": "Lymphatic system 1 Dr Nafessa",
+        "blockIndex": 25,
+        "excerpt": "Microscopically: non-caseating, well-circumscribed epithelioid granulomata with giant cells surrounded by lymphocytes. Two characteristic inclusions are seen inside giant cells: Schaumann bodies (laminated calcified bodies) and Astroid bodies (star-shaped inclusions). Diagram label: fibrosis; lymph node, sarcoidosis."
+      },
+      {
+        "lectureId": "201-him-lymphatic-system-1-midterm-0a6ff79395",
+        "lectureTitle": "Lymphatic system-1 (Midterm)",
+        "blockIndex": 81,
+        "excerpt": "Schaumann bodies (laminated calcified bodies)"
       }
     ]
   },
@@ -60841,7 +62114,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PHA_FIBRINOL_001",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pharmacology-1-anticoagulants-0da8a8ae",
+      "201-him-pharmacology-3-fibrinolytics-6e1c81fb"
+    ],
     "topic": "Pharmacology - Fibrinolytics",
     "showInExamPractice": true,
     "priority": "high",
@@ -60876,6 +62152,20 @@ window.practiceQuestions = [
         "page": "17",
         "question": "1",
         "driveId": "1jJQ3EqZCCSrZzUc4myXWvJsluN_1Supx"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pharmacology-3-fibrinolytics-6e1c81fb",
+        "lectureTitle": "3. Fibrinolytics",
+        "blockIndex": 95,
+        "excerpt": "3. Fibrinolytics Pharmacology of Blood (HIM 201), Chapter (I): Pharmacology of Thrombus. Intended learning objectives: identify the 3 major groups (anticoagulants, fibrinolytics, and antiplatelets) involved in management of thrombotic diseases and compare utility in venous and arterial thrombosis; differentiate between the main groups of anticoagulants, their mechanisms, adverse effects, follow up and antidotes; explain the delayed onset of action of warfarin; explain problems of warfarin therapy and how other drug"
+      },
+      {
+        "lectureId": "201-him-pharmacology-1-anticoagulants-0da8a8ae",
+        "lectureTitle": "1. Anticoagulants",
+        "blockIndex": 16,
+        "excerpt": "Identify the 3 major groups (the anticoagulants, the fibrinolytics and the antiplatelets) involved in the management of thrombotic diseases and compare their utility in venous & arterial thrombosis."
       }
     ]
   },
@@ -61251,7 +62541,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PHA_FIBRINOL_011",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pharmacology-3-fibrinolytics-6e1c81fb"
+    ],
     "topic": "Pharmacology - Fibrinolytics",
     "showInExamPractice": true,
     "priority": "high",
@@ -61286,6 +62578,14 @@ window.practiceQuestions = [
         "page": "19",
         "question": "11",
         "driveId": "1jJQ3EqZCCSrZzUc4myXWvJsluN_1Supx"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pharmacology-3-fibrinolytics-6e1c81fb",
+        "lectureTitle": "3. Fibrinolytics",
+        "blockIndex": 95,
+        "excerpt": "antiplatelet drugs. Fibrinolytics (thrombolytics) Mechanism: plasminogen activators (PA) used IV. Diagram labels: plasminogen (natural plasma glycoprotein); fibrin; proteolysis; PA; plasmin; fibrin degradation products. Plasmin digests fibrin, fibrinogen, and factors V and VIII. Excess plasmin in plasma → bleeding. Ideal fibrinolytic activates fibrin-bound plasminogen (fibrin-specific) and not free plasminogen in plasma. Types of fibrinolytics (PA) Streptokinase (SK) Urokinase (UK) Tissue plasminogen activators Sou"
       }
     ]
   },
@@ -61579,7 +62879,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PHA_FIBRINOL_020",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pharmacology-1-anticoagulants-0da8a8ae"
+    ],
     "topic": "Pharmacology - Fibrinolytics",
     "showInExamPractice": true,
     "priority": "high",
@@ -61614,6 +62916,14 @@ window.practiceQuestions = [
         "page": "21",
         "question": "20",
         "driveId": "1jJQ3EqZCCSrZzUc4myXWvJsluN_1Supx"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pharmacology-1-anticoagulants-0da8a8ae",
+        "lectureTitle": "1. Anticoagulants",
+        "blockIndex": 357,
+        "excerpt": "If a fibrinolytic drug is used for treatment of this man's acute myocardial infarction, which of the following adverse drug effects is most likely to occur? (A) Acute renal failure (B) Development of antiplatelet antibodies (C) Encephalitis secondary to liver dysfunction (D) Hemorrhagic stroke (E) Neutropenia"
       }
     ]
   },
@@ -61842,7 +63152,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PHA_ANTICOAG_003_2",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pharmacology-1-anticoagulants-0da8a8ae",
+      "201-him-pharmacology-anticoagulants-2-2-06e94887"
+    ],
     "topic": "Pharmacology - Anticoagulants",
     "showInExamPractice": true,
     "priority": "high",
@@ -61873,6 +63186,20 @@ window.practiceQuestions = [
         "page": "3",
         "question": "3",
         "driveId": "1sH1oY2phaV3sOqdjfN5maOOzi2Ab1a94"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pharmacology-1-anticoagulants-0da8a8ae",
+        "lectureTitle": "1. Anticoagulants",
+        "blockIndex": 392,
+        "excerpt": "4-hydroxycoumarin Karl P. Link Ph warfarin Oral anticoagulant (IN –VIVO) Block y-carboxylation of several glutamate residues in prothrombin (II) and factors VII, IX and X as well as the endogenous anticoagulant proteins C and S The blockade results in incomplete molecules that are biologically inactive in coagulation FOOTPISTHAND TECHNOLOGY Coumarin Anticoagulation VII Vitamin K y-carboxylation FOOTPISHAND TECHNOLOGY IX X Elimination Half-Lives of Vitamin K-dependent clotting factors: • $x\\rightarrow21-30~hours$ IN"
+      },
+      {
+        "lectureId": "201-him-pharmacology-anticoagulants-2-2-06e94887",
+        "lectureTitle": "ANTICOAGULANTS 2-2",
+        "blockIndex": 3,
+        "excerpt": "Mechanism: inhibits vitamin K activation by inhibition of epoxide and reductase enzyme, so it inhibits synthesis of vitamin K-dependent clotting factors in the liver (factor II (prothrombin), VII, IX, X)."
       }
     ]
   },
@@ -61916,7 +63243,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PHA_ANTICOAG_005_2",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pharmacology-1-anticoagulants-0da8a8ae",
+      "201-him-pharmacology-anticoagulants-2-2-06e94887"
+    ],
     "topic": "Pharmacology - Anticoagulants",
     "showInExamPractice": true,
     "priority": "high",
@@ -61947,6 +63277,20 @@ window.practiceQuestions = [
         "page": "5",
         "question": "5",
         "driveId": "1sH1oY2phaV3sOqdjfN5maOOzi2Ab1a94"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pharmacology-1-anticoagulants-0da8a8ae",
+        "lectureTitle": "1. Anticoagulants",
+        "blockIndex": 392,
+        "excerpt": "4-hydroxycoumarin Karl P. Link Ph warfarin Oral anticoagulant (IN –VIVO) Block y-carboxylation of several glutamate residues in prothrombin (II) and factors VII, IX and X as well as the endogenous anticoagulant proteins C and S The blockade results in incomplete molecules that are biologically inactive in coagulation FOOTPISTHAND TECHNOLOGY Coumarin Anticoagulation VII Vitamin K y-carboxylation FOOTPISHAND TECHNOLOGY IX X Elimination Half-Lives of Vitamin K-dependent clotting factors: • $x\\rightarrow21-30~hours$ IN"
+      },
+      {
+        "lectureId": "201-him-pharmacology-anticoagulants-2-2-06e94887",
+        "lectureTitle": "ANTICOAGULANTS 2-2",
+        "blockIndex": 3,
+        "excerpt": "Mechanism: inhibits vitamin K activation by inhibition of epoxide and reductase enzyme, so it inhibits synthesis of vitamin K-dependent clotting factors in the liver (factor II (prothrombin), VII, IX, X)."
       }
     ]
   },
@@ -62508,7 +63852,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PHA_ANTICOAG_028_2",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pharmacology-1-anticoagulants-0da8a8ae"
+    ],
     "topic": "Pharmacology - Anticoagulants",
     "showInExamPractice": true,
     "priority": "high",
@@ -62539,6 +63885,14 @@ window.practiceQuestions = [
         "page": "28",
         "question": "28",
         "driveId": "1sH1oY2phaV3sOqdjfN5maOOzi2Ab1a94"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pharmacology-1-anticoagulants-0da8a8ae",
+        "lectureTitle": "1. Anticoagulants",
+        "blockIndex": 392,
+        "excerpt": "4-hydroxycoumarin Karl P. Link Ph warfarin Oral anticoagulant (IN –VIVO) Block y-carboxylation of several glutamate residues in prothrombin (II) and factors VII, IX and X as well as the endogenous anticoagulant proteins C and S The blockade results in incomplete molecules that are biologically inactive in coagulation FOOTPISTHAND TECHNOLOGY Coumarin Anticoagulation VII Vitamin K y-carboxylation FOOTPISHAND TECHNOLOGY IX X Elimination Half-Lives of Vitamin K-dependent clotting factors: • $x\\rightarrow21-30~hours$ IN"
       }
     ]
   },
@@ -63433,7 +64787,9 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_PHA_BLDPHARM_012",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-pharmacology-fibrinolytics-1-2698d83e"
+    ],
     "topic": "Pharmacology - Pharmacology - Blood pharmacology (anticoagulants, hypolipidemics, iron, vitamins)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -63464,6 +64820,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "12",
         "driveId": "1AFzYcLrp1DzBYwqRIYBQiXOElZndxElM"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-pharmacology-fibrinolytics-1-2698d83e",
+        "lectureTitle": "fibrinolytics-1",
+        "blockIndex": 10,
+        "excerpt": "Alteplase (tPA): tissue plasminogen activator; moderate fibrin specificity; derived from endothelium; has ultra-short half-life (3–4 min); given by IV infusion. Reteplase: recombinant plasminogen activator; less fibrin-specific. Tenecteplase: highest fibrin specificity. Source note: “Both b and c has long half life permit single IV bolus injection.”"
       }
     ]
   },
@@ -66431,7 +67795,10 @@ window.practiceQuestions = [
   {
     "id": "must201_him_201_HIS_T02B_055",
     "moduleId": "him",
-    "lectureIds": [],
+    "lectureIds": [
+      "201-him-histology-3-platelets-bone-marrow-76e0e6e5",
+      "201-him-junqueira-histology-him-book-c0f142dd0a"
+    ],
     "topic": "Histology - Histology - Blood (Training 02)",
     "showInExamPractice": true,
     "priority": "normal",
@@ -66466,6 +67833,20 @@ window.practiceQuestions = [
         "page": "11",
         "question": "55",
         "driveId": "1TIPR3QR_g1wGUdxUuIaQHkAY-ZJQ_IrO"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "201-him-histology-3-platelets-bone-marrow-76e0e6e5",
+        "lectureTitle": "3. Platelets & Bone Marrow",
+        "blockIndex": 37,
+        "excerpt": "Dense granules (8-granules) serotonin Lysosomal granules Hydrolytic enzymes (λ-granules) (e.g. acid hydrolases) Adhesion, aggregation, coagulation, vessel repair (growth factors) Platelet activation and recruitment Remodeling of clot Plasma membrane with glycocalyx (receptors for adhesion and activation) Open canalicular system (OCS): invaginations for secretion and membrane exchange Dense tubular system (DTS): stores $Ca^{2+}$ and involved in thromboxane $A_{2}$ synthesis Alpha granules: fibrinogen, vWF, PF4, grow"
+      },
+      {
+        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureTitle": "Junqueira Histology - HIM Book",
+        "blockIndex": 220,
+        "excerpt": "In stained blood smears, platelets often appear in clumps. Each individual platelet is generally discoid, with a very lightly stained peripheral zone, the hyalomere, and a darker-staining central zone rich in granules, called the granulomere. A sparse glycocalyx surrounding the platelet plasmalemma is involved in adhesion and activation during blood coagulation."
       }
     ]
   },
