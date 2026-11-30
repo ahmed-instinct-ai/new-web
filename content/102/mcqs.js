@@ -44568,6 +44568,500 @@ window.practiceQuestions = [
         "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
       }
     ]
+  },
+  {
+    "id": "bio102_hl_013",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "A deficiency of vitamin B12 causes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Beri-Beri"
+      },
+      {
+        "id": "B",
+        "text": "Scurvy"
+      },
+      {
+        "id": "C",
+        "text": "Pernicious anemia"
+      },
+      {
+        "id": "D",
+        "text": "Ricket"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Pernicious anemia",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 7",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_014",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Laboratory diagnosis of vitamin B12 deficiency can be made by measuring the urinary excretion of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xanthurenic acid"
+      },
+      {
+        "id": "B",
+        "text": "Formiminoglutamic acid"
+      },
+      {
+        "id": "C",
+        "text": "Methylmalonic acid"
+      },
+      {
+        "id": "D",
+        "text": "Homogentisic acid"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Methylmalonic acid",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 7",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_015",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Consumption of raw eggs can cause deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biotin"
+      },
+      {
+        "id": "B",
+        "text": "Pantothenic acid"
+      },
+      {
+        "id": "C",
+        "text": "Riboflavin"
+      },
+      {
+        "id": "D",
+        "text": "Thiamin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Biotin",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 7",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_016",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Folic acid as a coenzyme is involved in the transfer and utilization of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amino group"
+      },
+      {
+        "id": "B",
+        "text": "Hydroxyl group"
+      },
+      {
+        "id": "C",
+        "text": "Single carbon moiety"
+      },
+      {
+        "id": "D",
+        "text": "Amido group"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Single carbon moiety",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 7",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_017",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Vitamin C enhances the intestinal absorption of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potassium"
+      },
+      {
+        "id": "B",
+        "text": "Iodine"
+      },
+      {
+        "id": "C",
+        "text": "Iron"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Iron",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 7",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_018",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Deficiency of vitamin C causes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Beriberi"
+      },
+      {
+        "id": "B",
+        "text": "Pellagra"
+      },
+      {
+        "id": "C",
+        "text": "Pernicious anemia"
+      },
+      {
+        "id": "D",
+        "text": "Scurvy"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Scurvy",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 7",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_019",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Skin disorders can occur in case of deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Niacin"
+      },
+      {
+        "id": "B",
+        "text": "Retinol"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "D",
+        "text": "Both niacin and retinol"
+      },
+      {
+        "id": "E",
+        "text": "Both Retinol and vitamin K"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Both niacin and retinol",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 7",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_020",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Vitamin B1 coenzyme (TPP) is involved in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxidative decarboxylation"
+      },
+      {
+        "id": "B",
+        "text": "Hydroxylation"
+      },
+      {
+        "id": "C",
+        "text": "Transamination"
+      },
+      {
+        "id": "D",
+        "text": "Carboxylation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Oxidative decarboxylation",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 8",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_021",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "The vitamin required for the formation of hydroxyproline (in collagen) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin E"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Vitamin C",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 8",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_022",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "Corrin ring in vitamin B12 consists of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cobalt"
+      },
+      {
+        "id": "B",
+        "text": "Manganese"
+      },
+      {
+        "id": "C",
+        "text": "Magnesium"
+      },
+      {
+        "id": "D",
+        "text": "Iron"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Cobalt",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 8",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_023",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "FAD is a coenzyme for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Succinate dehydrogenase"
+      },
+      {
+        "id": "B",
+        "text": "Glycerol-3-phosphate dehydrogenase"
+      },
+      {
+        "id": "C",
+        "text": "Sphingosine reductase"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Succinate dehydrogenase",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 8",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_024",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "In glutathione (a tripeptide), apart from glutamic acid and cysteine, the third amino acid is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serine"
+      },
+      {
+        "id": "B",
+        "text": "Glycine"
+      },
+      {
+        "id": "C",
+        "text": "Leucine"
+      },
+      {
+        "id": "D",
+        "text": "Phenylalanine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Glycine",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 10",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_025",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "The product of purine metabolism, a common component of urinary renal stones, is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uric acid"
+      },
+      {
+        "id": "B",
+        "text": "Urea concentration"
+      },
+      {
+        "id": "C",
+        "text": "Creatinine"
+      },
+      {
+        "id": "D",
+        "text": "Blood urea"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Uric acid",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 10",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
+  },
+  {
+    "id": "bio102_hl_026",
+    "moduleId": "bio102",
+    "lectureIds": [],
+    "topic": "Biochemistry (vitamins and metabolism)",
+    "showInExamPractice": true,
+    "question": "The main site of urea synthesis in mammals is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Skin"
+      },
+      {
+        "id": "C",
+        "text": "Intestine"
+      },
+      {
+        "id": "D",
+        "text": "Kidney"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the source file's own marked answer (option circled by hand on the page): Liver",
+    "sources": [
+      {
+        "file": "ورق د. مصطفى هلال.pdf",
+        "question": "page 10",
+        "driveId": "16qt4orC1lbNaeJUjkStanNmRoWBRR2Vg"
+      }
+    ]
   }
 ];
 
