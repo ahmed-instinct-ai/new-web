@@ -46993,6 +46993,1341 @@ window.practiceQuestions = [
     "webEvidence": [
       "https://pubmed.ncbi.nlm.nih.gov/8470625/"
     ]
+  },
+  {
+    "id": "met202_pastexam_001",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 25-year old man undertakes a prolonged fasting for religious regions. Which of the following metabolites will be most elevated in his blood plasma after 3 days?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose"
+      },
+      {
+        "id": "B",
+        "text": "Glycogen"
+      },
+      {
+        "id": "C",
+        "text": "Ketone bodies"
+      },
+      {
+        "id": "D",
+        "text": "Non-esterified fatty acids"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Ketone bodies",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "1",
+        "question": "1",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_002",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In maple syrup urine disease, the biochemical defect involves α-ketoacid decarboxylase complex of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A-ketoglutarate"
+      },
+      {
+        "id": "B",
+        "text": "Aromatic amino acid"
+      },
+      {
+        "id": "C",
+        "text": "Basic amino acids"
+      },
+      {
+        "id": "D",
+        "text": "Branched chain amino acids"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Branched chain amino acids",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "1",
+        "question": "2",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_003",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Malonyl CoA is very important for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Desaturation of fatty acid"
+      },
+      {
+        "id": "B",
+        "text": "Synthesis and elongation of fatty acid"
+      },
+      {
+        "id": "C",
+        "text": "Cholesterol synthesis"
+      },
+      {
+        "id": "D",
+        "text": "Ketone bodies synthesis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Synthesis and elongation of fatty acid",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "1",
+        "question": "3",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_004",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Synthesis of epinephrine & nor-epinephrine from DOPA requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dopamine oxidase, Fe++ and folate."
+      },
+      {
+        "id": "B",
+        "text": "Dopamine oxidase, FMN"
+      },
+      {
+        "id": "C",
+        "text": "Dopamine oxidase, Cu++ and vitamin C"
+      },
+      {
+        "id": "D",
+        "text": "Dopamine oxidase only."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Dopamine oxidase, Cu++ and vitamin C",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "1",
+        "question": "4",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_005",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Alkaptonuria is an inborn error of metabolism due to deficiency of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tryptophan hydroxylase"
+      },
+      {
+        "id": "B",
+        "text": "Homogentisate oxidase"
+      },
+      {
+        "id": "C",
+        "text": "Pyruvic transaminase"
+      },
+      {
+        "id": "D",
+        "text": "Tyrosine transaminase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Homogentisate oxidase",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "2",
+        "question": "5",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_006",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Synthesis of porphyrins requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycine & succinyl CoA"
+      },
+      {
+        "id": "B",
+        "text": "Glycine & acetyl Co A"
+      },
+      {
+        "id": "C",
+        "text": "Tyrosine & succinyl CoA"
+      },
+      {
+        "id": "D",
+        "text": "Tyrosine & acetyl CoA"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Glycine & succinyl CoA",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "2",
+        "question": "6",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_007",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following act as the cofactors of phenylalanine hydroxylase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tetrahydrofolate & NADP"
+      },
+      {
+        "id": "B",
+        "text": "Tetrahydrofolate & NADPH"
+      },
+      {
+        "id": "C",
+        "text": "Tetrahydrobiopterin & NADP"
+      },
+      {
+        "id": "D",
+        "text": "Tetrahydrobiopterin, NADPH+H & O2"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Tetrahydrobiopterin, NADPH+H & O2",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "2",
+        "question": "7",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_008",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Deficiency of phenylalanine hydroxylase leads to which of the following genetic disorders?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Albinism"
+      },
+      {
+        "id": "B",
+        "text": "Phenylketonuria"
+      },
+      {
+        "id": "C",
+        "text": "Alkaptonuria"
+      },
+      {
+        "id": "D",
+        "text": "Methyl malonyl aciduria"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Phenylketonuria",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "2",
+        "question": "8",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_009",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Long chain fatty acids penetrate the inner mitochondrial membrane:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In a free non-bound form"
+      },
+      {
+        "id": "B",
+        "text": "As acyl-CoA derivative"
+      },
+      {
+        "id": "C",
+        "text": "As carnitine derivative"
+      },
+      {
+        "id": "D",
+        "text": "Requiring Na+ dependent carrier"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: As carnitine derivative",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "2",
+        "question": "9",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_010",
+    "moduleId": "met-202",
+    "lectureIds": [
+      "202-met-202-metabolism-met-202-5be4e6c5"
+    ],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A hormone that inhibits lipolysis is?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "B",
+        "text": "Growth hormone"
+      },
+      {
+        "id": "C",
+        "text": "Glucagon"
+      },
+      {
+        "id": "D",
+        "text": "Insulin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Insulin",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "2",
+        "question": "10",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "202-met-202-metabolism-met-202-5be4e6c5",
+        "lectureTitle": "(⭐) MET 202",
+        "blockIndex": 530,
+        "excerpt": "insulin inhibits the release of free fatty acids from adipose tissue insulin stimulate lipogenesis insulin in adipose tissue inhibit the activity of hormone-sensitive lipase, so it inhibits lipolysis"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_011",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A patient presents to your clinic with very high levels of serum cholesterol. He states that he has tried to follow the diet and exercise regimen you give him last year. You decide that this patient would benefit from drug such as Lipitor (atorvastatin). This class of drugs is effective in treating hypercholesterolemia because it has which effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stimulates HMG CoA reductase enzyme"
+      },
+      {
+        "id": "B",
+        "text": "Binds cholesterol preventing it from being absorbed by the intestine."
+      },
+      {
+        "id": "C",
+        "text": "Directly prevents the deposition of cholesterol on artery walls."
+      },
+      {
+        "id": "D",
+        "text": "Inhibits HMG CoA reductase enzyme"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Inhibits HMG CoA reductase enzyme",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "3",
+        "question": "11",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_012",
+    "moduleId": "met-202",
+    "lectureIds": [
+      "202-met-202-metabolism-met-202-5be4e6c5"
+    ],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Fatty acid synthase complex contains the vitamin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biotin"
+      },
+      {
+        "id": "B",
+        "text": "Lipoic acid"
+      },
+      {
+        "id": "C",
+        "text": "Pantothenic acid"
+      },
+      {
+        "id": "D",
+        "text": "Folic acid"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pantothenic acid",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "3",
+        "question": "12",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "202-met-202-metabolism-met-202-5be4e6c5",
+        "lectureTitle": "(⭐) MET 202",
+        "blockIndex": 900,
+        "excerpt": "from 2 subunits \"two identical monomers\" ✓ Each monomer contains seven enzyme activities of fatty acid synthase on one poly peptide chain ✓ The synthase system is a multienzyme polypeptide complex that incorporates acyl carrier protein (ACP), which takes over the role of CoA ✓ It contains the vitamin pantothenic acid in the form of 4`phosphopantetheine 1. Ketoacyl synthase Malonyl transacylase Acetyl transacylase Cys SH SH 2. 4'-Phospho- pantetheine Thioesterase ACP Subunit division division Functional Hydratase Enoyi reductase Ketoacyl reductase ACP Thioesterase 4'-Phospho- pantetheine SH Ketoacyl reductase Acetyl transacylase Enoyl reductase Malonyl transacylase Hydratase SH Cys Ketoacyl synthase A Steps:-"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_013",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "GABA is formed from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glutamate by carboxylation"
+      },
+      {
+        "id": "B",
+        "text": "Glutamate by decarboxylation"
+      },
+      {
+        "id": "C",
+        "text": "Glutamate by oxidation"
+      },
+      {
+        "id": "D",
+        "text": "Glutamate by deamination"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Glutamate by decarboxylation",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "3",
+        "question": "13",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_014",
+    "moduleId": "met-202",
+    "lectureIds": [
+      "202-met-202-metabolism-met-202-5be4e6c5"
+    ],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Melatonin is synthesized from?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tyrosine"
+      },
+      {
+        "id": "B",
+        "text": "Glycine"
+      },
+      {
+        "id": "C",
+        "text": "Tryptophan"
+      },
+      {
+        "id": "D",
+        "text": "Alanine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Tryptophan",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "3",
+        "question": "14",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "202-met-202-metabolism-met-202-5be4e6c5",
+        "lectureTitle": "(⭐) MET 202",
+        "blockIndex": 689,
+        "excerpt": "Synthesis of Melatonin: - hormone synthesized in pineal gland which has effects on hypothalamic pituitary system and secreted in blood. Synthesis of serotonin and melatonin from tryptophan: -"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_015",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is incorrect regarding aspartic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It supplies N1 of purine ring"
+      },
+      {
+        "id": "B",
+        "text": "It can form asparagine by adding ammonia"
+      },
+      {
+        "id": "C",
+        "text": "It can give pyruvic acid by transamination"
+      },
+      {
+        "id": "D",
+        "text": "It shares in the synthesis of urea in the liver"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It can give pyruvic acid by transamination",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "3",
+        "question": "15",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_016",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Hepatic lipogenesis is stimulated by?",
+    "options": [
+      {
+        "id": "A",
+        "text": "cAMP"
+      },
+      {
+        "id": "B",
+        "text": "Glucagon"
+      },
+      {
+        "id": "C",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Insulin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Insulin",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "3",
+        "question": "16",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_017",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is the result of complete digestion of neutral fat?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Three free acids and glycerol"
+      },
+      {
+        "id": "B",
+        "text": "Two fatty acids and glycerol"
+      },
+      {
+        "id": "C",
+        "text": "Sphingosine and fatty acids"
+      },
+      {
+        "id": "D",
+        "text": "Free fatty acids associated with albumin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Three free acids and glycerol",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "4",
+        "question": "17",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_018",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following statements is true about lipogenesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose is the primary substrate for lipogenesis"
+      },
+      {
+        "id": "B",
+        "text": "It takes place in the mitochondrial matrix of many tissues"
+      },
+      {
+        "id": "C",
+        "text": "Fatty acid synthase complex is a monomer."
+      },
+      {
+        "id": "D",
+        "text": "NAD, CO2 are important cofactors for the pathway"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Glucose is the primary substrate for lipogenesis",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "4",
+        "question": "18",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_019",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following coenzymes is not required in β-Oxidation of fatty acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CoA"
+      },
+      {
+        "id": "B",
+        "text": "FAD"
+      },
+      {
+        "id": "C",
+        "text": "NADPH"
+      },
+      {
+        "id": "D",
+        "text": "NAD"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: NADPH",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "4",
+        "question": "19",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_020",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An enzyme required for the synthesis of ketone bodies as well as cholesterol is?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetyl CoA carboxylase"
+      },
+      {
+        "id": "B",
+        "text": "HMG CoA synthetase"
+      },
+      {
+        "id": "C",
+        "text": "HMG CoA reductase"
+      },
+      {
+        "id": "D",
+        "text": "HMG CoA lyase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: HMG CoA synthetase",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "4",
+        "question": "20",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_021",
+    "moduleId": "met-202",
+    "lectureIds": [
+      "202-met-202-metabolism-met-202-5be4e6c5"
+    ],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is the site of synthesis of ketone bodies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adipose tissue"
+      },
+      {
+        "id": "B",
+        "text": "Liver"
+      },
+      {
+        "id": "C",
+        "text": "Muscles"
+      },
+      {
+        "id": "D",
+        "text": "Brain"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Liver",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "4",
+        "question": "21",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "202-met-202-metabolism-met-202-5be4e6c5",
+        "lectureTitle": "(⭐) MET 202",
+        "blockIndex": 900,
+        "excerpt": "Acetone The metabolism of ketone bodies includes:- 1. Ketogenesis: synthesis of ketone bodies in liver mitochondria from acetyl CoA 2. Ketolysis: oxidation of ketone bodies in mitochondria of extra-hepatic tissues 3. Ketosis: high level of ketone bodies in blood \"ketonemia\" in urine \"ketonuria\" \"normal level in blood: 1.5-2 mg%\" ۱۹ Site: • • Steps: Ketogenesis Synthesis of ketone bodies occur in the mitochondria of liver cells due to the precence of two specific enzyme \"HMG-CoA synthase, HMG-CoA lyase\" Ketone bodies are formed from acetyl-CoA derived mainly from oxidation of fatty acids & Ketogenic amino acids, but not from glucose Acetyl"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_022",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following statements is not true about ketone bodies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their synthesis increases in diabetes mellitus"
+      },
+      {
+        "id": "B",
+        "text": "They are synthesized in mitochondria"
+      },
+      {
+        "id": "C",
+        "text": "They can inhibit brain centers"
+      },
+      {
+        "id": "D",
+        "text": "They can be oxidized in the liver"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: They can be oxidized in the liver",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "4",
+        "question": "22",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_023",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following indicates the beneficial effect of diets having a high ratio of polyunsaturated: saturated fatty acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase in serum triglycerides"
+      },
+      {
+        "id": "B",
+        "text": "Decrease in serum cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Decrease in serum HDL"
+      },
+      {
+        "id": "D",
+        "text": "Skin lesions"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Decrease in serum cholesterol",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "5",
+        "question": "23",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_024",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is the function of thromboxane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vasodilation"
+      },
+      {
+        "id": "B",
+        "text": "Bronchoconstriction"
+      },
+      {
+        "id": "C",
+        "text": "Platelet aggregation"
+      },
+      {
+        "id": "D",
+        "text": "allergic reaction"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Platelet aggregation",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "5",
+        "question": "24",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_025",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is required for activation of fatty acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FAD"
+      },
+      {
+        "id": "B",
+        "text": "biotin"
+      },
+      {
+        "id": "C",
+        "text": "Thiokinase"
+      },
+      {
+        "id": "D",
+        "text": "Carnitine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thiokinase",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "5",
+        "question": "25",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_026",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pancreatic lipase requires for its activity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Co-lipase"
+      },
+      {
+        "id": "B",
+        "text": "Mg+2"
+      },
+      {
+        "id": "C",
+        "text": "Phospholipids"
+      },
+      {
+        "id": "D",
+        "text": "Clathrin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Co-lipase",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "5",
+        "question": "26",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_027",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Daily excretion of Nitrogen (Urea) by an adult man is about",
+    "options": [
+      {
+        "id": "A",
+        "text": "20-40 mg"
+      },
+      {
+        "id": "B",
+        "text": "1.5-2 gm"
+      },
+      {
+        "id": "C",
+        "text": "5-10 gm"
+      },
+      {
+        "id": "D",
+        "text": "20-40 gm"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: 20-40 gm",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "5",
+        "question": "27",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_028",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Carbamoyl phosphate required for urea synthesis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is formed in the Cytosol"
+      },
+      {
+        "id": "B",
+        "text": "Is formed in the Mitochondria"
+      },
+      {
+        "id": "C",
+        "text": "Is synthesized by PRPP synthase enzyme"
+      },
+      {
+        "id": "D",
+        "text": "Does not require ATP for synthesis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Is formed in the Mitochondria",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "5",
+        "question": "28",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_029",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Hyperammonemia type I is due to deficiency of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Argimininosuccinate lyase"
+      },
+      {
+        "id": "B",
+        "text": "Carbamoyl phosphate synthase I"
+      },
+      {
+        "id": "C",
+        "text": "Arginase"
+      },
+      {
+        "id": "D",
+        "text": "N-acetyl glutamate synthase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Carbamoyl phosphate synthase I",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "5",
+        "question": "29",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_031",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All long chain fatty acids with even number of carbon atoms are oxidized to a pool of ............ by β-oxidation.",
+    "options": [
+      {
+        "id": "A",
+        "text": "CO2"
+      },
+      {
+        "id": "B",
+        "text": "Propionic acid"
+      },
+      {
+        "id": "C",
+        "text": "Acetic acid"
+      },
+      {
+        "id": "D",
+        "text": "Acetyl CoA"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Acetyl CoA",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "6",
+        "question": "31",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_032",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is not a source for NADPH needed for fatty acid synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hexose monophosphate pathway"
+      },
+      {
+        "id": "B",
+        "text": "Oxidative decarboxylation of malate by malic enzyme"
+      },
+      {
+        "id": "C",
+        "text": "Extra-mitochondrial oxidation of isocitrate"
+      },
+      {
+        "id": "D",
+        "text": "HMG CoA reductase enzyme in cholesterol synthesis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: HMG CoA reductase enzyme in cholesterol synthesis",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "6",
+        "question": "32",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_033",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An intermediate formed during cholesterol synthesis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Succinyl CoA"
+      },
+      {
+        "id": "B",
+        "text": "Acetoacetate"
+      },
+      {
+        "id": "C",
+        "text": "Pyruvate"
+      },
+      {
+        "id": "D",
+        "text": "Desmosterol"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Desmosterol",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "6",
+        "question": "33",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_034",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A patient with renal failure can develop:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperglycemia"
+      },
+      {
+        "id": "B",
+        "text": "Uremia"
+      },
+      {
+        "id": "C",
+        "text": "High urea level in urine"
+      },
+      {
+        "id": "D",
+        "text": "Low serum uric acid"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Uremia",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "6",
+        "question": "34",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_035",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "During each cycle of β-oxidation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One carbon atom is removed from the carboxyl end of the fatty acid"
+      },
+      {
+        "id": "B",
+        "text": "One carbon atom is removed from the methyl end of the fatty acid"
+      },
+      {
+        "id": "C",
+        "text": "Two carbon atoms are removed from the carboxyl end of the fatty acid"
+      },
+      {
+        "id": "D",
+        "text": "Two carbon atoms are removed from the methyl end of the fatty acid"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Two carbon atoms are removed from the carboxyl end of the fatty acid",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "6",
+        "question": "35",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
+  },
+  {
+    "id": "met202_pastexam_036",
+    "moduleId": "met-202",
+    "lectureIds": [],
+    "topic": "Metabolism - Past Exams",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "LDL receptor is specific for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apo B-48 and Apo B 100"
+      },
+      {
+        "id": "B",
+        "text": "Apo B-48 and Apo E"
+      },
+      {
+        "id": "C",
+        "text": "Apo B-100 and Apo D"
+      },
+      {
+        "id": "D",
+        "text": "Apo B-100 and apo E"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Apo B-100 and apo E",
+    "sources": [
+      {
+        "file": "امتحانات سنين فاتت (Metabolism past exam scan)",
+        "page": "6",
+        "question": "36",
+        "driveId": "1qnXAdCYHunLIuhPaAwQuECyWxcT3S0ZK"
+      }
+    ]
   }
 ];
 
