@@ -32709,5 +32709,21171 @@ window.practiceQuestions = [
         "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
       }
     ]
+  },
+  {
+    "id": "exam101-1jytY2-p001-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the normal volume of the amniotic fluid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "500 ml"
+      },
+      {
+        "id": "B",
+        "text": "600 ml"
+      },
+      {
+        "id": "C",
+        "text": "800 ml"
+      },
+      {
+        "id": "D",
+        "text": "1700 ml"
+      },
+      {
+        "id": "E",
+        "text": "2000ml"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p001-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-golgi-apparatus-and-secretory-granules-0b00186740"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — Golgi Apparatus and Secretory Granules",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following gives the epithelial lining of the gastrointestinal tract?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intra-embryonic mesoderm."
+      },
+      {
+        "id": "B",
+        "text": "Endoderm."
+      },
+      {
+        "id": "C",
+        "text": "Ectoderm."
+      },
+      {
+        "id": "D",
+        "text": "Extra-embryonic mesoderm."
+      },
+      {
+        "id": "E",
+        "text": "Hypoblast."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 — Golgi Apparatus and Secretory Granules) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p001-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Where is the site of the fertilization process to form the zygote?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fertilization occurs in the anterior part of uterus."
+      },
+      {
+        "id": "B",
+        "text": "Fertilization occurs in the upper posterior part of the uterus"
+      },
+      {
+        "id": "C",
+        "text": "Fertilization happens in uterine tube in a part called the ampulla."
+      },
+      {
+        "id": "D",
+        "text": "Fertilization occurs in the vagina"
+      },
+      {
+        "id": "E",
+        "text": "Fertilization occurs in the ovary"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p001-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "A young woman consulted her physician about severe right lower abdominal pain. She had two missed periods. A diagnosis of ectopic pregnancy was made. What is the most likely site of the extrauterine implantation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abdominal ectopic pregnancy"
+      },
+      {
+        "id": "B",
+        "text": "Uterine tube ectopic pregnancy"
+      },
+      {
+        "id": "C",
+        "text": "Complete placenta previa"
+      },
+      {
+        "id": "D",
+        "text": "Partial placenta previa"
+      },
+      {
+        "id": "E",
+        "text": "Marginal placental previa"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p001-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-ff978a6426"
+    ],
+    "topic": "Blood Physiology — Immunity",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following is correct about placenta?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The maternal portion is formed by decidua basalis."
+      },
+      {
+        "id": "B",
+        "text": "Full term placenta is about 100 gm."
+      },
+      {
+        "id": "C",
+        "text": "The fetal portion is formed by decidua capsularis."
+      },
+      {
+        "id": "D",
+        "text": "The maternal portion is formed by decidua parietalis."
+      },
+      {
+        "id": "E",
+        "text": "Abnormal implantation of the placenta inside endometrium leads to ectopic pregnancy."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood Physiology — Immunity) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p001-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which one of the following is the first sign of gastrulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primitive node."
+      },
+      {
+        "id": "B",
+        "text": "Notochord."
+      },
+      {
+        "id": "C",
+        "text": "Primitive streak."
+      },
+      {
+        "id": "D",
+        "text": "Neural tube."
+      },
+      {
+        "id": "E",
+        "text": "Placenta Written"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p002-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A patient suffered from severe problems, led to gastrectomy, after the surgery and doing some follow – up tests, it was found an increased mean corpuscular volume, what is the type of anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macrocytic"
+      },
+      {
+        "id": "B",
+        "text": "Microcytic Hypochromic"
+      },
+      {
+        "id": "C",
+        "text": "Normocytic normochromic"
+      },
+      {
+        "id": "D",
+        "text": "Primary polycythemia"
+      },
+      {
+        "id": "E",
+        "text": "Secondary polycythemia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "2",
+        "question": "1",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p002-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-the-cell-4b35b68d"
+    ],
+    "topic": "The Cell",
+    "examStages": [
+      "final"
+    ],
+    "question": "What are the cells responsible for the platelets’ formation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythroblasts"
+      },
+      {
+        "id": "B",
+        "text": "Reticulocytes"
+      },
+      {
+        "id": "C",
+        "text": "megakaryocytes"
+      },
+      {
+        "id": "D",
+        "text": "Lymphocytes"
+      },
+      {
+        "id": "E",
+        "text": "monocytes"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: The Cell) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "2",
+        "question": "2",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p002-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the first factor activated in the extrinsic pathway?",
+    "options": [
+      {
+        "id": "A",
+        "text": "factor 12"
+      },
+      {
+        "id": "B",
+        "text": "Factor 7"
+      },
+      {
+        "id": "C",
+        "text": "Factor 8"
+      },
+      {
+        "id": "D",
+        "text": "Factor 11"
+      },
+      {
+        "id": "E",
+        "text": "Factor 10"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood 2025 part 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "2",
+        "question": "3",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p002-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "If a lady has done an operation for pregnancy & after the operation, woman was in complete rest position, nurses came to make her move & walk, according to your study, why this task was urgent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To avoid disseminated intravascular coagulation"
+      },
+      {
+        "id": "B",
+        "text": "To avoid deep vein thrombosis"
+      },
+      {
+        "id": "C",
+        "text": "To avoid hemophilia"
+      },
+      {
+        "id": "D",
+        "text": "To avoid purpura"
+      },
+      {
+        "id": "E",
+        "text": "To avoid pulmonary embolism"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytogenetics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "2",
+        "question": "4",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p002-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-of-blood-and-body-fluids-a4ed9a3f"
+    ],
+    "topic": "Physiology of Blood and Body Fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the result of giving IV fluids too rapidly to a patient in too great quantity (iatrogenic)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dehydration"
+      },
+      {
+        "id": "B",
+        "text": "Over-hydration"
+      },
+      {
+        "id": "C",
+        "text": "Negative water potential"
+      },
+      {
+        "id": "D",
+        "text": "Diarrhea"
+      },
+      {
+        "id": "E",
+        "text": "Hemorrhage"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology of Blood and Body Fluids) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "2",
+        "question": "5",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p003-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A patient suffers from decreased number of Blood platelets than 50000 and suffers from prolonged bleeding time, his body contains a lot of purple small areas, so what is abnormality for this patient?",
+    "options": [
+      {
+        "id": "A",
+        "text": "disseminated intravascular coagulation"
+      },
+      {
+        "id": "B",
+        "text": "deep vein thrombosis"
+      },
+      {
+        "id": "C",
+        "text": "hemophilia"
+      },
+      {
+        "id": "D",
+        "text": "purpura"
+      },
+      {
+        "id": "E",
+        "text": "pulmonary embolism"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "3",
+        "question": "6",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p003-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "examStages": [
+      "final"
+    ],
+    "question": "The nuclear cell division is severely affected by which of the following deficiencies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deficient iron absorption"
+      },
+      {
+        "id": "B",
+        "text": "Chronic blood loss"
+      },
+      {
+        "id": "C",
+        "text": "vitamin B12 deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Bone depression"
+      },
+      {
+        "id": "E",
+        "text": "Acute blood loss"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "3",
+        "question": "7",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p003-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A patient suffered from severe problems, led to gastrectomy, after the surgery and doing some follow – up tests, it was found an decreased MCV & MCH, what is the type of anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macrocytic anemia"
+      },
+      {
+        "id": "B",
+        "text": "Microcytic hypochromic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Normocytic normochromic anemia"
+      },
+      {
+        "id": "D",
+        "text": "Primary polycythemia"
+      },
+      {
+        "id": "E",
+        "text": "Secondary polycythemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "3",
+        "question": "9",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p003-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the main feature of RBCs helping them to pass easily between the capillaries?",
+    "options": [
+      {
+        "id": "A",
+        "text": "biconcave shape."
+      },
+      {
+        "id": "B",
+        "text": "Nucleated cells"
+      },
+      {
+        "id": "C",
+        "text": "Average diameter is 30 Mm"
+      },
+      {
+        "id": "D",
+        "text": "Average thickness is 6 Mm"
+      },
+      {
+        "id": "E",
+        "text": "Their large size of the RBCs Written"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "3",
+        "question": "10",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p005-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A first year medical student was examining a metaphase spread of chromosomes using a fluorescence microscope. Specific genes were stained in bright yellow color against black background. Which of the following is the used staining technique?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FISH Technique."
+      },
+      {
+        "id": "B",
+        "text": "Vital staining"
+      },
+      {
+        "id": "C",
+        "text": "Supra-vital staining."
+      },
+      {
+        "id": "D",
+        "text": "Metachromatic staining."
+      },
+      {
+        "id": "E",
+        "text": "Immuno-histocemistry."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "5",
+        "question": "1",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p005-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-epithelium-study-file-d5e6441d"
+    ],
+    "topic": "Epithelium Study File",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the mode of secretion of the Lactating mammary gland?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Merocrine."
+      },
+      {
+        "id": "B",
+        "text": "Apocrine"
+      },
+      {
+        "id": "C",
+        "text": "Holocrine"
+      },
+      {
+        "id": "D",
+        "text": "Endocrine"
+      },
+      {
+        "id": "E",
+        "text": "Exocrine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Epithelium Study File) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "5",
+        "question": "2",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p005-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What are the cells that can transform chemical stimuli to depolarization wave (electric impulse) in Organ of Corti (hearing)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neuro-pithelial cells."
+      },
+      {
+        "id": "B",
+        "text": "Myo-epithelial cells."
+      },
+      {
+        "id": "C",
+        "text": "Supporting cells."
+      },
+      {
+        "id": "D",
+        "text": "Basal cells."
+      },
+      {
+        "id": "E",
+        "text": "Squamous epithelial cells"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "5",
+        "question": "3",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p005-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A 17-years-old woman presented to the dermatology (skin) clinic by chronic generalized skin blisters (bubbles) where epithelium separates from one another. What is the most probable antibody to be found in her blood that causes this separation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antibody against connexin."
+      },
+      {
+        "id": "B",
+        "text": "antibody against hemidesmosomes"
+      },
+      {
+        "id": "C",
+        "text": "antibody against desmosomes"
+      },
+      {
+        "id": "D",
+        "text": "antibody against myosin"
+      },
+      {
+        "id": "E",
+        "text": "antibody against actin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "5",
+        "question": "4",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p005-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which one of the following cells that intercommunicate with one another through gap junctions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stomach and Liver cells"
+      },
+      {
+        "id": "B",
+        "text": "smooth muscle"
+      },
+      {
+        "id": "C",
+        "text": "Renal cells"
+      },
+      {
+        "id": "D",
+        "text": "Skeletal muscle"
+      },
+      {
+        "id": "E",
+        "text": "Chondrocytes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "5",
+        "question": "5",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p006-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Thw process of genetic evaluation o f a new born infant with multiple congenital abnormalities, a sex chromatin study is pertormed. Epithellal cells of oral mucosa are stained and examined for chromosome complement evaluation. About 90% of examined cells showed two Barr bodies. What is the most probable chromosome complement o f this neonate!",
+    "options": [
+      {
+        "id": "A",
+        "text": "46 XX 2 Barr body"
+      },
+      {
+        "id": "B",
+        "text": "47 XXX 2 Barr body."
+      },
+      {
+        "id": "C",
+        "text": "47 XYY one Barr body."
+      },
+      {
+        "id": "D",
+        "text": "48 XXXY 3 Barr body."
+      },
+      {
+        "id": "E",
+        "text": "1 barr body XXX"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "6",
+        "question": "6",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p006-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch1-preparation-of-tissues-for-study-76efd255ee"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 1 — Preparation of Tissues for Study",
+    "examStages": [
+      "final"
+    ],
+    "question": "Fixation (Hardening) of the specimen are to denature the proteins and harden them to prevent further decomposition of the tissue by arresting cell lysis.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use 10% formal saline."
+      },
+      {
+        "id": "B",
+        "text": "Use absolute (100%) ethyl alcohol."
+      },
+      {
+        "id": "C",
+        "text": "Leave sample i n hot oven overnight."
+      },
+      {
+        "id": "D",
+        "text": "Use ascending grades o f ethyl alcohol (50,70,90 then 100%.)"
+      },
+      {
+        "id": "E",
+        "text": "Use descending grades of ethyl alcohol (100,90,70 then 50%)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 1 — Preparation of Tissues for Study) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "6",
+        "question": "7",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p006-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A medical student was revising his histology slides. He was examining cross section of a luminal (tube-like with cavity inside) organ. Cells lining the cavity are arranged in one layer on top of a basement membrane. They are pseudo-stratified columnar in shape and crowded with their nuclei appearing on two levels. Most of these cells were ciliated and few were non-ciliated with foamy cytoplasm in the distended upper part. What is your expectation for the examined organ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urinary passages."
+      },
+      {
+        "id": "B",
+        "text": "Vas deferens."
+      },
+      {
+        "id": "C",
+        "text": "Blood vessel."
+      },
+      {
+        "id": "D",
+        "text": "bronchus"
+      },
+      {
+        "id": "E",
+        "text": "Stomach."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "6",
+        "question": "8",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p006-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A medical student was revising his histology slides. He was examining cross section of a luminal (tube-like with cavity inside) organ. Cells lining the cavity are arranged in one layer on top of a basement membrane. They are pseudo-stratified columnar in shape and crowded with their nuclei appearing on two levels without goblet cells. Most of these cells were ciliated with foamy cytoplasm in the distended upper part. What is your expectation for the examined organ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stereo-cilia"
+      },
+      {
+        "id": "B",
+        "text": "Vas deferens."
+      },
+      {
+        "id": "C",
+        "text": "Blood vessel."
+      },
+      {
+        "id": "D",
+        "text": "Nasal cavity."
+      },
+      {
+        "id": "E",
+        "text": "Stomach."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "6",
+        "question": "9",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p007-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch4-characteristic-features-basement-membranes-and-jun-fefd548bc8"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 4 — Characteristic Features, Basement Membranes, and Junctions",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following best describes basal lamina?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Connective tissue contribution"
+      },
+      {
+        "id": "B",
+        "text": "collagen type III"
+      },
+      {
+        "id": "C",
+        "text": "Collagen type IV"
+      },
+      {
+        "id": "D",
+        "text": "Have no contribution in the epithelial tissue"
+      },
+      {
+        "id": "E",
+        "text": "It is reticular"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 4 — Characteristic Features, Basement Membranes, and Junctions) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "7",
+        "question": "10",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p007-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Change in chromosome’s structure usually forming DNA chromosomes aberrations is due to ..................",
+    "options": [
+      {
+        "id": "A",
+        "text": "break gap"
+      },
+      {
+        "id": "B",
+        "text": "Numerical Aberrations"
+      },
+      {
+        "id": "C",
+        "text": "Aneuploidy."
+      },
+      {
+        "id": "D",
+        "text": "Euploidy"
+      },
+      {
+        "id": "E",
+        "text": "Mosaicism"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "7",
+        "question": "11",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p008-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Where is site of the fertilization process to form zygote?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fertilization occurs in the anterior part of uterus."
+      },
+      {
+        "id": "B",
+        "text": "Fertilization occurs in the upper posterior part of the uterus"
+      },
+      {
+        "id": "C",
+        "text": "Fertilization happens in uterine tube in a part called the ampulla."
+      },
+      {
+        "id": "D",
+        "text": "Fertilization occurs in the vagina"
+      },
+      {
+        "id": "E",
+        "text": "Fertilization occurs in the ovary"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "8",
+        "question": "4",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p001-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "On measuring Rest membrane potential of a nerve fiber using a cathode ray oscilloscope (known that nerve B type). What is the expected potential to appear on the CRO?",
+    "options": [
+      {
+        "id": "A",
+        "text": "– 40"
+      },
+      {
+        "id": "B",
+        "text": "– 70"
+      },
+      {
+        "id": "C",
+        "text": "– 40"
+      },
+      {
+        "id": "D",
+        "text": "– 100"
+      },
+      {
+        "id": "E",
+        "text": "– 54"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p001-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "On examining the strength duration curve, what is the best definition for chronaxie?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimal intensity of galvanic current can initiate impulse & below which no excitation occurs."
+      },
+      {
+        "id": "B",
+        "text": "Duration needed to produce nerve excitation when using current intensity equal to double rheobase (2R)"
+      },
+      {
+        "id": "C",
+        "text": "The time needed for nerve excitation when using the rheobase"
+      },
+      {
+        "id": "D",
+        "text": "Minimal duration below which no excitation occurs"
+      },
+      {
+        "id": "E",
+        "text": "Measure the degree of excitability"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p001-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "according to your study for the nerve fibers, what is the most type that is sensitive to hypoxia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A alpha"
+      },
+      {
+        "id": "B",
+        "text": "A gamma"
+      },
+      {
+        "id": "C",
+        "text": "B"
+      },
+      {
+        "id": "D",
+        "text": "C"
+      },
+      {
+        "id": "E",
+        "text": "A delta"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p001-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "In the normal state of the nerve, what is the membrane potential expected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "102 b 102"
+      },
+      {
+        "id": "C",
+        "text": "105"
+      },
+      {
+        "id": "D",
+        "text": "108"
+      },
+      {
+        "id": "E",
+        "text": "107"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p001-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A patient suffers from hypoxia, he cannot breathe very well, the doctor wanted to check the state of his nervous system, on checking the excitability of the nerve, what is the result?",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase in excitability"
+      },
+      {
+        "id": "B",
+        "text": "decrease in excitability"
+      },
+      {
+        "id": "C",
+        "text": "No change"
+      },
+      {
+        "id": "D",
+        "text": "The patient has no excitability"
+      },
+      {
+        "id": "E",
+        "text": "None of the above By Dr/ Mohamed Haitham"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p002-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "If Ca++ influx occurs at the nerve gates, where calcium ions concentration increases in the nerve, what is going to happen to the membrane potential and excitability degree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases, decreases"
+      },
+      {
+        "id": "B",
+        "text": "decreases, increases"
+      },
+      {
+        "id": "C",
+        "text": "decreases, decreases"
+      },
+      {
+        "id": "D",
+        "text": "increases, increases"
+      },
+      {
+        "id": "E",
+        "text": "Nothing happen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "2",
+        "question": "6",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p002-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "If K+ ions increase in outside the nerve, what happens to membrane potential & excitability degree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases, decreases"
+      },
+      {
+        "id": "B",
+        "text": "decreases, increases"
+      },
+      {
+        "id": "C",
+        "text": "decreases, decreases"
+      },
+      {
+        "id": "D",
+        "text": "increases, increases"
+      },
+      {
+        "id": "E",
+        "text": "Nothing happen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "2",
+        "question": "7",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p002-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "If K+ ions increase in the outside the nerve, then potassium ions influx, what happens to the membrane potential and excitability degree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases, decreases"
+      },
+      {
+        "id": "B",
+        "text": "decreases, increases"
+      },
+      {
+        "id": "C",
+        "text": "decreases, decreases"
+      },
+      {
+        "id": "D",
+        "text": "increases, increases"
+      },
+      {
+        "id": "E",
+        "text": "Nothing happens"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p002-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "If K+ ions increase in the inside the nerve, then potassium ions efflux, what happens to the membrane potential and excitability degree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases, decreases"
+      },
+      {
+        "id": "B",
+        "text": "decreases, increases"
+      },
+      {
+        "id": "C",
+        "text": "decreases, decreases"
+      },
+      {
+        "id": "D",
+        "text": "increases, increases"
+      },
+      {
+        "id": "E",
+        "text": "Nothing happens"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p002-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "If K+ ions increase in inside the nerve, what happens to membrane potential & excitability degree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases, decreases"
+      },
+      {
+        "id": "B",
+        "text": "decreases, increases"
+      },
+      {
+        "id": "C",
+        "text": "decreases, decreases"
+      },
+      {
+        "id": "D",
+        "text": "increases, increases"
+      },
+      {
+        "id": "E",
+        "text": "Nothing happens By Dr/ Mohamed Haitham"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p003-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "If a nerve fiber is in the state of absolute refractory period, what is the stimulus strength that can cause its excitability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sub - threshold"
+      },
+      {
+        "id": "B",
+        "text": "Threshold"
+      },
+      {
+        "id": "C",
+        "text": "Supra – threshold"
+      },
+      {
+        "id": "D",
+        "text": "Maximal"
+      },
+      {
+        "id": "E",
+        "text": "No stimuli whatever the strength"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "3",
+        "question": "11",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p003-q011x",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "If a nerve fiber is in the state of relative refractory period, what is the stimulus strength that can cause its excitability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sub - threshold"
+      },
+      {
+        "id": "B",
+        "text": "Threshold"
+      },
+      {
+        "id": "C",
+        "text": "Supra – threshold"
+      },
+      {
+        "id": "D",
+        "text": "Maximal"
+      },
+      {
+        "id": "E",
+        "text": "No stimuli whatever the strength"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "3",
+        "question": "11",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p003-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "examStages": [
+      "final"
+    ],
+    "question": "The maximums strength (Supra – threshold) cannot stimulate a nerve in the state of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "absolute refractory period"
+      },
+      {
+        "id": "B",
+        "text": "Anodal block"
+      },
+      {
+        "id": "C",
+        "text": "Cat - electrotonus"
+      },
+      {
+        "id": "D",
+        "text": "Electrotonus"
+      },
+      {
+        "id": "E",
+        "text": "Both A and B"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "3",
+        "question": "12",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p003-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "A patient is undergoing a small operation on his hand, he is given a local anesthetic drug to ease the surgery and decrease the pain, in your study, how did local anesthesia occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Na+ stabilization through increasing the positive charges outside the nerve, so membrane potential increases and excitability decreases"
+      },
+      {
+        "id": "B",
+        "text": "Na+ stabilization through increasing the positive charges outside the nerve, so membrane potential increases and excitability increases"
+      },
+      {
+        "id": "C",
+        "text": "Na+ stabilization through decreasing the positive charges outside the nerve, so membrane potential increases and excitability decreases"
+      },
+      {
+        "id": "D",
+        "text": "Na+ stabilization through increasing the positive charges outside the nerve, so membrane potential decreases and excitability decreases"
+      },
+      {
+        "id": "E",
+        "text": "Na+ stabilization through decreasing the positive charges outside the nerve, so membrane potential increases and excitability decreases. By Dr/ Mohamed Haitham"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "3",
+        "question": "13",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p004-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-lysosomes-and-proteasomes-e495dbf2ab"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — Lysosomes and Proteasomes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following muscle components has ATPase activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Myosin head"
+      },
+      {
+        "id": "B",
+        "text": "Troponin"
+      },
+      {
+        "id": "C",
+        "text": "Tropomyosin"
+      },
+      {
+        "id": "D",
+        "text": "Actin filament"
+      },
+      {
+        "id": "E",
+        "text": "Z - lines"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "4",
+        "question": "13",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p004-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
+    ],
+    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "examStages": [
+      "final"
+    ],
+    "question": "Conduction in unmyelimated fibers is called ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sweeping conduction"
+      },
+      {
+        "id": "B",
+        "text": "Fast conduction"
+      },
+      {
+        "id": "C",
+        "text": "Jumping conduction"
+      },
+      {
+        "id": "D",
+        "text": "Saltatory conduction"
+      },
+      {
+        "id": "E",
+        "text": "Economic conduction"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "4",
+        "question": "14",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p004-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Calcium binds to which part during contraction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "troponin C"
+      },
+      {
+        "id": "B",
+        "text": "Myosin heads"
+      },
+      {
+        "id": "C",
+        "text": "Tropomyosin"
+      },
+      {
+        "id": "D",
+        "text": "Actin filament"
+      },
+      {
+        "id": "E",
+        "text": "Z - lines"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "4",
+        "question": "15",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p004-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "The function of the Tropomyosin during muscle contraction is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "prevent binding of myosin to Actin"
+      },
+      {
+        "id": "B",
+        "text": "Allow binding of myosin to Actin"
+      },
+      {
+        "id": "C",
+        "text": "prevent binding of actin to basal lamina"
+      },
+      {
+        "id": "D",
+        "text": "Allow bending of the cross links"
+      },
+      {
+        "id": "E",
+        "text": "Responsible for Energy needed for myosin action"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "4",
+        "question": "16",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p004-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Action potential enter to interior of muscle through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "T-Tubule"
+      },
+      {
+        "id": "B",
+        "text": "sarcoplasm"
+      },
+      {
+        "id": "C",
+        "text": "Nucleus"
+      },
+      {
+        "id": "D",
+        "text": "Sarcoplasmic reticulum"
+      },
+      {
+        "id": "E",
+        "text": "Sarcolemma A 55-year-old woman visits her physician because of double vision, eyelid droop, difficulty chewing and swallowing, and general weakness in her limbs. All these symptoms worsen with exercise and occur more frequently late in the day. The physician suspects myasthenia gravis which was proved to be the correct diagnosis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "4",
+        "question": "17",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p004-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The neurotransmitter at the motor-end-plate is :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetylcholine"
+      },
+      {
+        "id": "B",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "C",
+        "text": "Norepinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Dopamine"
+      },
+      {
+        "id": "E",
+        "text": "ephedrine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "4",
+        "question": "18",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p004-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-stem-cells-tissue-renewal-and-meiosis-baeb64550f"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — Stem Cells, Tissue Renewal, and Meiosis",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the most likely basis for the symptoms described in this patient ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Autoimmune response"
+      },
+      {
+        "id": "B",
+        "text": "Depletion of voltage-gated Ca++ channels in certain motor neurons"
+      },
+      {
+        "id": "C",
+        "text": "Overexertion"
+      },
+      {
+        "id": "D",
+        "text": "Inactivation of Na+ channels in the muscle membrane"
+      },
+      {
+        "id": "E",
+        "text": "none of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "4",
+        "question": "19",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1QECGo-p004-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following drugs would likely alleviate this patient's symptoms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atropine"
+      },
+      {
+        "id": "B",
+        "text": "Curare"
+      },
+      {
+        "id": "C",
+        "text": "Prostigmine"
+      },
+      {
+        "id": "D",
+        "text": "Phentolamine"
+      },
+      {
+        "id": "E",
+        "text": "Phenylephrine By Dr/ Mohamed Haitham Enumerate the names of the points numbered in the curve 1 Stimulus artifact 2 Latent period 3 Gradual depolarization 4 Rapid depolarization 5 Repolarization 6 Overshooting 7 negative after potential 8 Hyper polarization 9 Firing level 1-Define Chronaxie *Chronaxie is*: Minimum *time* required for a stimulus of *double* the rheobase strength to excite a tissue 3-Mention Causes of RMP - Selective permeability - Na – K ATPase pump"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Night exam physio 101 final 2026.pdf",
+        "page": "4",
+        "question": "20",
+        "driveId": "1QECGoQEf45d2aWFWyeD-R7BEIxbb5Jgu"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Night exam physio 101 final 2026 · 2026"
+  },
+  {
+    "id": "exam101-1FyuDC-p001-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Inner wall of uterus is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endometrium."
+      },
+      {
+        "id": "B",
+        "text": "Myometrium."
+      },
+      {
+        "id": "C",
+        "text": "Perimetrium."
+      },
+      {
+        "id": "D",
+        "text": "Parametrium."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p001-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "The source of the germ cells that migrate to the developing testis & ovary:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blastocyst."
+      },
+      {
+        "id": "B",
+        "text": "Umbilical vesicle."
+      },
+      {
+        "id": "C",
+        "text": "Epiblast."
+      },
+      {
+        "id": "D",
+        "text": "Hypoblast."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p001-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Common site of fertilization is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vagina."
+      },
+      {
+        "id": "B",
+        "text": "Uterine tube."
+      },
+      {
+        "id": "C",
+        "text": "Uterus."
+      },
+      {
+        "id": "D",
+        "text": "Ovary."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p001-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "Conversion of germ cells into male &female gametes is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fertilization."
+      },
+      {
+        "id": "B",
+        "text": "Gastrulation."
+      },
+      {
+        "id": "C",
+        "text": "Gametogenesis."
+      },
+      {
+        "id": "D",
+        "text": "Implantation."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p001-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The female gamete called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tertiary oocyte."
+      },
+      {
+        "id": "B",
+        "text": "Secondary oocyte."
+      },
+      {
+        "id": "C",
+        "text": "Zygote."
+      },
+      {
+        "id": "D",
+        "text": "Morula."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p001-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Fusion of male &female gametes is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fertilization."
+      },
+      {
+        "id": "B",
+        "text": "Gastrulation."
+      },
+      {
+        "id": "C",
+        "text": "Gametogenesis."
+      },
+      {
+        "id": "D",
+        "text": "Implantation."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p001-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Common site of fertilization in uterine tube is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fimbrae."
+      },
+      {
+        "id": "B",
+        "text": "Ampulla."
+      },
+      {
+        "id": "C",
+        "text": "Intramural part."
+      },
+      {
+        "id": "D",
+        "text": "infundibulum."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p001-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "The process by which cavity develops inside morula is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blastogenesis."
+      },
+      {
+        "id": "B",
+        "text": "Gastrulation."
+      },
+      {
+        "id": "C",
+        "text": "Implantation."
+      },
+      {
+        "id": "D",
+        "text": "Gametogenesis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "1",
+        "question": "8",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p001-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "Cells which form floor of amniotic cavity are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synthetiotrophoblast."
+      },
+      {
+        "id": "B",
+        "text": "Hypoblast."
+      },
+      {
+        "id": "C",
+        "text": "Epiblast."
+      },
+      {
+        "id": "D",
+        "text": "Cytotrophoblast."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "1",
+        "question": "9",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p002-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The stage of cells which embedded into endometrium is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zygote."
+      },
+      {
+        "id": "B",
+        "text": "Morula."
+      },
+      {
+        "id": "C",
+        "text": "Blastocyst."
+      },
+      {
+        "id": "D",
+        "text": "Secondary oocyte."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p002-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The weight of the full term placenta is about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 gm."
+      },
+      {
+        "id": "B",
+        "text": "300 gm."
+      },
+      {
+        "id": "C",
+        "text": "500 gm."
+      },
+      {
+        "id": "D",
+        "text": "1000gm."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p002-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "The placenta has the following features except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chorion frondosum."
+      },
+      {
+        "id": "B",
+        "text": "Decidua basalis."
+      },
+      {
+        "id": "C",
+        "text": "The maternal surface has cotelydons."
+      },
+      {
+        "id": "D",
+        "text": "The fetal surface is rough."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytogenetics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p002-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The supra renal medulla is derived from one of the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neural crest."
+      },
+      {
+        "id": "B",
+        "text": "Neural tube."
+      },
+      {
+        "id": "C",
+        "text": "Notochord."
+      },
+      {
+        "id": "D",
+        "text": "Mesoderm."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p002-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The neural tube has the following features except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises from the ectoderm."
+      },
+      {
+        "id": "B",
+        "text": "It gives brain."
+      },
+      {
+        "id": "C",
+        "text": "It gives spinal cord."
+      },
+      {
+        "id": "D",
+        "text": "It gives somites."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p002-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The following are the germ layers of the embryo except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ectoderm."
+      },
+      {
+        "id": "B",
+        "text": "Endoderm."
+      },
+      {
+        "id": "C",
+        "text": "Trophoblast."
+      },
+      {
+        "id": "D",
+        "text": "Mesoderm."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "2",
+        "question": "15",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p002-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Outer layer of trophoblast is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypoblast."
+      },
+      {
+        "id": "B",
+        "text": "Synthetio-trophoblast."
+      },
+      {
+        "id": "C",
+        "text": "Cytotrophoblast."
+      },
+      {
+        "id": "D",
+        "text": "Epiblast."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "2",
+        "question": "16",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p002-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Inner layer of trophoblast is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypoblast."
+      },
+      {
+        "id": "B",
+        "text": "Synthetio-trophoblast."
+      },
+      {
+        "id": "C",
+        "text": "Cytotrophoblast."
+      },
+      {
+        "id": "D",
+        "text": "Epiblast."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "2",
+        "question": "17",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p002-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "Process by which embedding of blastocyst into endometrium is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fertilization."
+      },
+      {
+        "id": "B",
+        "text": "Gastrulation."
+      },
+      {
+        "id": "C",
+        "text": "Implantation."
+      },
+      {
+        "id": "D",
+        "text": "Gametogenesis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "2",
+        "question": "18",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p003-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Common site of implantation is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Upper posterior wall of uterus."
+      },
+      {
+        "id": "B",
+        "text": "Cervix of uterus."
+      },
+      {
+        "id": "C",
+        "text": "Ampulla of uterine tube."
+      },
+      {
+        "id": "D",
+        "text": "Upper anterior wall of uterus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "3",
+        "question": "19",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p003-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Implantation happens in which day:",
+    "options": [
+      {
+        "id": "A",
+        "text": "7th"
+      },
+      {
+        "id": "B",
+        "text": "10th"
+      },
+      {
+        "id": "C",
+        "text": "18th .d) 21th"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "3",
+        "question": "20",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p003-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The process by which the body develops a form& has 3 layers is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fertilization."
+      },
+      {
+        "id": "B",
+        "text": "Gastrulation."
+      },
+      {
+        "id": "C",
+        "text": "Implantation."
+      },
+      {
+        "id": "D",
+        "text": "Folding."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "3",
+        "question": "21",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p003-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "First sign of gastrulation is formation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primitve streak."
+      },
+      {
+        "id": "B",
+        "text": "Notochord."
+      },
+      {
+        "id": "C",
+        "text": "Long axis."
+      },
+      {
+        "id": "D",
+        "text": "Neural tube."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "3",
+        "question": "22",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p003-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Primordial axis of embryo is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primitve streak."
+      },
+      {
+        "id": "B",
+        "text": "Notochord."
+      },
+      {
+        "id": "C",
+        "text": "Epiblast."
+      },
+      {
+        "id": "D",
+        "text": "Hypoblast."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "3",
+        "question": "23",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p003-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Remnants of notochord will form:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vertebral column."
+      },
+      {
+        "id": "B",
+        "text": "Nucleus pulposus."
+      },
+      {
+        "id": "C",
+        "text": "Umbilical cord."
+      },
+      {
+        "id": "D",
+        "text": "Anulus fibrosus."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "3",
+        "question": "24",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p003-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "The process by which embryo changed into cylindrical form is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gastrulation."
+      },
+      {
+        "id": "B",
+        "text": "Folding."
+      },
+      {
+        "id": "C",
+        "text": "Implantation."
+      },
+      {
+        "id": "D",
+        "text": "Blastogenesis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "3",
+        "question": "25",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p003-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The germ cells which form the gametes are derived from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ectoderm."
+      },
+      {
+        "id": "B",
+        "text": "Endoderm."
+      },
+      {
+        "id": "C",
+        "text": "Trophoblast."
+      },
+      {
+        "id": "D",
+        "text": "Mesoderm."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "3",
+        "question": "26",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p003-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Cleavage:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occurs in the uterus."
+      },
+      {
+        "id": "B",
+        "text": "It starts after fertilization."
+      },
+      {
+        "id": "C",
+        "text": "The cells of cleavage are called blastomeres."
+      },
+      {
+        "id": "D",
+        "text": "16 blastomeres form a morula."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "3",
+        "question": "27",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p004-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "Features of implantation are the following except one is not correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the embedding of the blastocyst into the endometrium."
+      },
+      {
+        "id": "B",
+        "text": "It is complete at the end of the 2nd week of pregnancy."
+      },
+      {
+        "id": "C",
+        "text": "Its position is the site of the future placenta."
+      },
+      {
+        "id": "D",
+        "text": "It usually followed by cleavage."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytogenetics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "4",
+        "question": "28",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p004-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "One of the following is not a result of fertilization:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of notochord."
+      },
+      {
+        "id": "B",
+        "text": "Restoration of diploid number of chromosomes."
+      },
+      {
+        "id": "C",
+        "text": "Determination of sex."
+      },
+      {
+        "id": "D",
+        "text": "Beginning of cleavage."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "4",
+        "question": "29",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p004-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "One of the following is not a feature of the morula:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is formed 2 to 3 days after fertilization."
+      },
+      {
+        "id": "B",
+        "text": "It enters the uterine cavity at the end of the 1st week."
+      },
+      {
+        "id": "C",
+        "text": "The morula contains about 600 blastomeres."
+      },
+      {
+        "id": "D",
+        "text": "It is surrounded by zona pellucida."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "4",
+        "question": "30",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p004-q031",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Cells which are the source of 3 germ layers are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epiblasts."
+      },
+      {
+        "id": "B",
+        "text": "Hypoblasts."
+      },
+      {
+        "id": "C",
+        "text": "Endometrium."
+      },
+      {
+        "id": "D",
+        "text": "Trophoblast."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "4",
+        "question": "31",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p004-q032",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "Epidermis of skin develops from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endoderm."
+      },
+      {
+        "id": "B",
+        "text": "Mesoderm."
+      },
+      {
+        "id": "C",
+        "text": "Ectoderm."
+      },
+      {
+        "id": "D",
+        "text": "Trophoblast."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "4",
+        "question": "32",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p004-q033",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Brain & spinal cord develops from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neural crest."
+      },
+      {
+        "id": "B",
+        "text": "Neural tube."
+      },
+      {
+        "id": "C",
+        "text": "Notochord."
+      },
+      {
+        "id": "D",
+        "text": "Mesoderm."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "4",
+        "question": "33",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p004-q034",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Nerve ganglia develop from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neural crest."
+      },
+      {
+        "id": "B",
+        "text": "Neural tube."
+      },
+      {
+        "id": "C",
+        "text": "Notochord."
+      },
+      {
+        "id": "D",
+        "text": "Mesoderm."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "4",
+        "question": "34",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p004-q035",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Para axial mesoderm divided into:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bodies."
+      },
+      {
+        "id": "B",
+        "text": "Lateral plate."
+      },
+      {
+        "id": "C",
+        "text": "Somites."
+      },
+      {
+        "id": "D",
+        "text": "Notochord."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "4",
+        "question": "35",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p004-q036",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Number of somites at the end of 5th week are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "40."
+      },
+      {
+        "id": "B",
+        "text": "44."
+      },
+      {
+        "id": "C",
+        "text": "42."
+      },
+      {
+        "id": "D",
+        "text": "46."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "4",
+        "question": "36",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p005-q037",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "Sclerotome of each somite gives off:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Muscles."
+      },
+      {
+        "id": "B",
+        "text": "Bones & cartilage."
+      },
+      {
+        "id": "C",
+        "text": "Dermis of skin."
+      },
+      {
+        "id": "D",
+        "text": "Epidermis of skin."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "5",
+        "question": "37",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p005-q038",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "Myotome of each somite gives off:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Muscles."
+      },
+      {
+        "id": "B",
+        "text": "Bones & cartilage."
+      },
+      {
+        "id": "C",
+        "text": "Dermis of skin."
+      },
+      {
+        "id": "D",
+        "text": "Epidermis of skin."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "5",
+        "question": "38",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p005-q041",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "One of the following is NOT a feature of the somites:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They develop from paraxial mesoderm."
+      },
+      {
+        "id": "B",
+        "text": "Their number is about 14."
+      },
+      {
+        "id": "C",
+        "text": "Each one has a specific nerve supply."
+      },
+      {
+        "id": "D",
+        "text": "Each one gives sclerotome, myotome & dermatome."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "5",
+        "question": "41",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p005-q042",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The process of folding of the embryo leads to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of the umbilical ring."
+      },
+      {
+        "id": "B",
+        "text": "Degeneration of chorion."
+      },
+      {
+        "id": "C",
+        "text": "Amniotic cavity surrounds the embryo."
+      },
+      {
+        "id": "D",
+        "text": "The decidua of the uterus gives deciduas basalis, parietalis & capsularis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "5",
+        "question": "42",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p005-q043",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Endoderm gives off:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lining of GIT."
+      },
+      {
+        "id": "B",
+        "text": "Coverings of organs."
+      },
+      {
+        "id": "C",
+        "text": "Heart."
+      },
+      {
+        "id": "D",
+        "text": "Dermis of skin."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "5",
+        "question": "43",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p005-q045",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "Vital organ of nutrition & gas exchange between mother & baby is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lung."
+      },
+      {
+        "id": "B",
+        "text": "Placenta."
+      },
+      {
+        "id": "C",
+        "text": "Heart."
+      },
+      {
+        "id": "D",
+        "text": "Umbilical cord."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "5",
+        "question": "45",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p006-q047",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Abnormal implantation in the lower uterine segment will lead to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Placenta accreta."
+      },
+      {
+        "id": "B",
+        "text": "Placenta praevia."
+      },
+      {
+        "id": "C",
+        "text": "Ectopic pregnancy."
+      },
+      {
+        "id": "D",
+        "text": "Multi placentae."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "6",
+        "question": "47",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p006-q048",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Umbilical cord has :",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 arteries, 1 vein."
+      },
+      {
+        "id": "B",
+        "text": "1 artery, 2 veins."
+      },
+      {
+        "id": "C",
+        "text": "1 artery, 1 vein."
+      },
+      {
+        "id": "D",
+        "text": "2 arteries, 2 veins."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "6",
+        "question": "48",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p006-q049",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Length of the full term umbilical cord is about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "25cm."
+      },
+      {
+        "id": "B",
+        "text": "50 cm."
+      },
+      {
+        "id": "C",
+        "text": "72 cm."
+      },
+      {
+        "id": "D",
+        "text": "100cm."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "6",
+        "question": "49",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p006-q050",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Identical twins are from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "One zygote."
+      },
+      {
+        "id": "B",
+        "text": "2 zygotes."
+      },
+      {
+        "id": "C",
+        "text": "3 zygotes."
+      },
+      {
+        "id": "D",
+        "text": "4 zygotes."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "6",
+        "question": "50",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p006-q051",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Developing human during first 8 weeks of pregnancy called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Baby."
+      },
+      {
+        "id": "B",
+        "text": "Embryo."
+      },
+      {
+        "id": "C",
+        "text": "Fetus."
+      },
+      {
+        "id": "D",
+        "text": "Neonate."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "6",
+        "question": "51",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p006-q052",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Developing human after 8th week of pregnancy called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Baby."
+      },
+      {
+        "id": "B",
+        "text": "Embryo."
+      },
+      {
+        "id": "C",
+        "text": "Fetus."
+      },
+      {
+        "id": "D",
+        "text": "Neonate."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "6",
+        "question": "52",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p006-q053",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Excess amount of the amniotic fluid will lead to a condition called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oligohydramnios."
+      },
+      {
+        "id": "B",
+        "text": "Polyhydramnios."
+      },
+      {
+        "id": "C",
+        "text": "anhydramnios."
+      },
+      {
+        "id": "D",
+        "text": "hemorrhage."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "6",
+        "question": "53",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p006-q054",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The common site of the ectopic pregnancy is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peritoneal cavity."
+      },
+      {
+        "id": "B",
+        "text": "On ovarian surface."
+      },
+      {
+        "id": "C",
+        "text": "Uterine tube."
+      },
+      {
+        "id": "D",
+        "text": "Vagina."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "6",
+        "question": "54",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p007-q056",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which one of the following will form the nucleus pulposus of intervertebral discs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypoblast."
+      },
+      {
+        "id": "B",
+        "text": "The remnants of notochord."
+      },
+      {
+        "id": "C",
+        "text": "Neural tube."
+      },
+      {
+        "id": "D",
+        "text": "Chorionic plate."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "7",
+        "question": "56",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p007-q057",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which one of the following is the source of the three germ layers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amnioblast."
+      },
+      {
+        "id": "B",
+        "text": "Epiblast."
+      },
+      {
+        "id": "C",
+        "text": "Trophoblast."
+      },
+      {
+        "id": "D",
+        "text": "Hypoblast."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "7",
+        "question": "57",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p007-q058",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which one of the following developed from the intra-embryonic celom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neural tube."
+      },
+      {
+        "id": "B",
+        "text": "Peritoneal cavity."
+      },
+      {
+        "id": "C",
+        "text": "Neural crest."
+      },
+      {
+        "id": "D",
+        "text": "Gastrointestinal tract lumen."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "7",
+        "question": "58",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p007-q059",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-golgi-apparatus-and-secretory-granules-0b00186740"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — Golgi Apparatus and Secretory Granules",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which one of the following gives epithelial lining of the gastrointestinal tract?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mesoderm."
+      },
+      {
+        "id": "B",
+        "text": "Endoderm."
+      },
+      {
+        "id": "C",
+        "text": "Ectoderm."
+      },
+      {
+        "id": "D",
+        "text": "Epidermis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 — Golgi Apparatus and Secretory Granules) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "7",
+        "question": "59",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p007-q060",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which one of the following is true about gamete?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It contains 22 autosomes and 2 sex chromosomes."
+      },
+      {
+        "id": "B",
+        "text": "Contains 21 autosomes and 2 sex chromosomes."
+      },
+      {
+        "id": "C",
+        "text": "Contains 22 autosomes and one sex chromosome."
+      },
+      {
+        "id": "D",
+        "text": "Contain 20 autosomes and one sex chromosome."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "7",
+        "question": "60",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p007-q061",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "In the early 2nd week, which one of the following forms floor of,amniotic cavity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypoblast."
+      },
+      {
+        "id": "B",
+        "text": "Epiblast."
+      },
+      {
+        "id": "C",
+        "text": "Endoderm."
+      },
+      {
+        "id": "D",
+        "text": "Trophoblast."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "7",
+        "question": "61",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p007-q062",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which one of the following is the common site of implantation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ampulla of the uterine tube."
+      },
+      {
+        "id": "B",
+        "text": "The cervix."
+      },
+      {
+        "id": "C",
+        "text": "The lower anterior wall of the uterus."
+      },
+      {
+        "id": "D",
+        "text": "The upper posterior wall of the uterus."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "7",
+        "question": "62",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p007-q063",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which One of the following will be developed from the neural tube?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brain."
+      },
+      {
+        "id": "B",
+        "text": "Dermis of the skin."
+      },
+      {
+        "id": "C",
+        "text": "Lungs."
+      },
+      {
+        "id": "D",
+        "text": "Adrenal cortex."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "7",
+        "question": "63",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p007-q064",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "One of the following will give the supraremal medulla?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neural tube."
+      },
+      {
+        "id": "B",
+        "text": "Neural crest."
+      },
+      {
+        "id": "C",
+        "text": "Notochord."
+      },
+      {
+        "id": "D",
+        "text": "Extraembryonic mesoderm."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytogenetics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "7",
+        "question": "64",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p008-q065",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following is the common site of fertilization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vagina."
+      },
+      {
+        "id": "B",
+        "text": "Uterus."
+      },
+      {
+        "id": "C",
+        "text": "Ampulla of the uterine tube."
+      },
+      {
+        "id": "D",
+        "text": "The ovary."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "8",
+        "question": "65",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p008-q066",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following forms the fetal side the placenta?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chorion frondosum."
+      },
+      {
+        "id": "B",
+        "text": "Decidua basalis."
+      },
+      {
+        "id": "C",
+        "text": "Decidua capsularis."
+      },
+      {
+        "id": "D",
+        "text": "Decidua parietalis. Match Answer"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "8",
+        "question": "66",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p009-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following is the male primary sex organ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostate."
+      },
+      {
+        "id": "B",
+        "text": "Testes."
+      },
+      {
+        "id": "C",
+        "text": "Seminal vesicle."
+      },
+      {
+        "id": "D",
+        "text": "Epididymis."
+      },
+      {
+        "id": "E",
+        "text": "Penis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "9",
+        "question": "1",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p009-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following is correct regarding gametogenesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the process of formation of the three germ layers."
+      },
+      {
+        "id": "B",
+        "text": "The female gamete is the primary oocyte."
+      },
+      {
+        "id": "C",
+        "text": "The gamete contains 24 chromosomes."
+      },
+      {
+        "id": "D",
+        "text": "Male gamete contains 21 autosomes and 2 sex chromosomes."
+      },
+      {
+        "id": "E",
+        "text": "Female gamete contains 22 autosomes and one sex chromosome."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "9",
+        "question": "2",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p009-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following cells form the floor of the amniotic cavity, in the early stage of the 2nd week?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypoblast."
+      },
+      {
+        "id": "B",
+        "text": "Epiblast."
+      },
+      {
+        "id": "C",
+        "text": "Endoderm."
+      },
+      {
+        "id": "D",
+        "text": "Cytotrophoblast."
+      },
+      {
+        "id": "E",
+        "text": "Syncytiotrophoblast."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General embryology 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "9",
+        "question": "3",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p009-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "The moula transformed into blastocyst by end of which one of the following weeks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st week."
+      },
+      {
+        "id": "B",
+        "text": "3rd week."
+      },
+      {
+        "id": "C",
+        "text": "4th week."
+      },
+      {
+        "id": "D",
+        "text": "5th week."
+      },
+      {
+        "id": "E",
+        "text": "6th week."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "9",
+        "question": "4",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1FyuDC-p009-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following is the source of the three germ layers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amnioblast."
+      },
+      {
+        "id": "B",
+        "text": "Cytotrophoblast."
+      },
+      {
+        "id": "C",
+        "text": "Syncytiotrophoblast."
+      },
+      {
+        "id": "D",
+        "text": "Epiblast."
+      },
+      {
+        "id": "E",
+        "text": "Hypoblast."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "General Embryology 101 Final night exams questions.pdf",
+        "page": "9",
+        "question": "6",
+        "driveId": "1FyuDCAUA7QdQmOwSxJs4tSD0mlYMv2uL"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "General Embryology 101 Final night exams questions"
+  },
+  {
+    "id": "exam101-1U2tp4-p002-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-1-cytology-1-26-27-intro-basic-info-3a8e15a4"
+    ],
+    "topic": "Cytology (1): Introduction and Basic Information",
+    "examStages": [
+      "midterm"
+    ],
+    "question": "Concerning Hemoglobin:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The hemoglobin content is 26g/dl in males"
+      },
+      {
+        "id": "B",
+        "text": "Hb unites loosely with carbon monoxide to form oxyhemoglobin"
+      },
+      {
+        "id": "C",
+        "text": "Strong reducing agents can change the Fe2+ iron to ferric iron ."
+      },
+      {
+        "id": "D",
+        "text": "HbF has more affinity to O2 than HbA."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytology (1): Introduction and Basic Information) and is marked unverified.",
+    "sources": [
+      {
+        "file": "blood (formative exam).pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1U2tp43jlXwOtjuwcUfek1x3RYDpsLZoX"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "blood (formative exam)"
+  },
+  {
+    "id": "exam101-1a2Xjr-p001-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A group of first year medical students was examining a tissue. This tissue is formed of 3 cells which were hair cells, supporting cells and basal stem cells. This tissue could be found in ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transitional epithelium"
+      },
+      {
+        "id": "B",
+        "text": "Taste buds"
+      },
+      {
+        "id": "C",
+        "text": "Skin"
+      },
+      {
+        "id": "D",
+        "text": "Esophagus"
+      },
+      {
+        "id": "E",
+        "text": "Trachea"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p002-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following junctions is not a part of junctional complexes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gap Junction"
+      },
+      {
+        "id": "B",
+        "text": "Tight junction"
+      },
+      {
+        "id": "C",
+        "text": "Desmosomes"
+      },
+      {
+        "id": "D",
+        "text": "A and B"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "2",
+        "question": "2",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p003-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "A 45-year-old man suffers from cerebral embolism. Now, his sensations were lost. He has abnormalities in his movement. The doctor explained this as there is a defect in his nerves. Why the patient's brain can't attain its normal function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The nerve cells are continuously renewable"
+      },
+      {
+        "id": "B",
+        "text": "The nerve cells are able to be replaced from stem cells"
+      },
+      {
+        "id": "C",
+        "text": "The nerve cells rejoined the cell cycle and retain from G0 to G1"
+      },
+      {
+        "id": "D",
+        "text": "The nerve cell can divide in G0"
+      },
+      {
+        "id": "E",
+        "text": "The nerve cells have permanent exit in G0"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "3",
+        "question": "3",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p004-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-the-cell-4b35b68d"
+    ],
+    "topic": "The Cell",
+    "examStages": [
+      "final"
+    ],
+    "question": "Peroxisomal enzymes are synthesized from ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Free ribosomes"
+      },
+      {
+        "id": "B",
+        "text": "Attached ribosomes"
+      },
+      {
+        "id": "C",
+        "text": "Smooth endoplasmic reticulum"
+      },
+      {
+        "id": "D",
+        "text": "Mitochondria"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "4",
+        "question": "4",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p005-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the outcome of mitosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Four cells with 46 s-chromosomes"
+      },
+      {
+        "id": "B",
+        "text": "Four cells with 23 d-chromosomes"
+      },
+      {
+        "id": "C",
+        "text": "Two cells with 23 d-chromosomes"
+      },
+      {
+        "id": "D",
+        "text": "Two cells with 46 s-chromosomes"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "5",
+        "question": "5",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p006-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which chromosome is never to be found in human?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metacentric"
+      },
+      {
+        "id": "B",
+        "text": "Submetacentric"
+      },
+      {
+        "id": "C",
+        "text": "Telocentric"
+      },
+      {
+        "id": "D",
+        "text": "Acrocentric"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "6",
+        "question": "6",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p007-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Errors of replication can be fixed in ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "M phase"
+      },
+      {
+        "id": "B",
+        "text": "G1 phase"
+      },
+      {
+        "id": "C",
+        "text": "S phase"
+      },
+      {
+        "id": "D",
+        "text": "G2 phase"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "7",
+        "question": "7",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p008-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "A swab from the buccal mucosa of a newlyborn infant showed more than one Barr bodies in the nuclei of nearly all epithelial cells. This condition may be diagnosed as ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multiple X syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Klinefelter syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Normal female"
+      },
+      {
+        "id": "D",
+        "text": "Turner syndrome"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "8",
+        "question": "8",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p009-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A male child at puberty is determined to have Klinefelter syndrome. Although the parents have been informed of the clinical significance, they have asked for an explanation of what happened. Identify the item that should be discussed with the parents",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trisomy of chromosome 21"
+      },
+      {
+        "id": "B",
+        "text": "Loss of an autosome during mitosis"
+      },
+      {
+        "id": "C",
+        "text": "Loss of the Y chromosome during meiosis"
+      },
+      {
+        "id": "D",
+        "text": "Nondisjunction of the X chromosome"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "9",
+        "question": "9",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p010-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A group of first year medical students were examining a section in the histology lab. They found a tissue formed of cuboidal basal cells, intermediate polygonal cells and dome-shaped superficial cell. Some of these dome-shaped cells are binucleated. This section could be found in ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Terminal urethra"
+      },
+      {
+        "id": "B",
+        "text": "Esophagus"
+      },
+      {
+        "id": "C",
+        "text": "Urinary bladder"
+      },
+      {
+        "id": "D",
+        "text": "Thyroid gland"
+      },
+      {
+        "id": "E",
+        "text": "Skin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "10",
+        "question": "10",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p011-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A group of first year medical students were examining a section in the histology lab. This tissue is multinucleated glandular tissue with fatty secretion. The secretions accumulate in the cell then rupture with the whole cell destruction. This gland is simple alveolar gland. This gland is ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Goblet cells"
+      },
+      {
+        "id": "B",
+        "text": "Sebaceous gland"
+      },
+      {
+        "id": "C",
+        "text": "Mammary gland"
+      },
+      {
+        "id": "D",
+        "text": "Sweat gland"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "11",
+        "question": "11",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p012-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A group of first year medical students were examining a section in the histology lab. They found a tissue formed of columnar basal cells, intermediate polygonal cells and flat superficial cell. The flat cells are covered by eosinophilic intermediate material (partly obscured by watermark in source). This section could be found in ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Terminal urethra"
+      },
+      {
+        "id": "B",
+        "text": "Esophagus"
+      },
+      {
+        "id": "C",
+        "text": "Thyroid gland"
+      },
+      {
+        "id": "D",
+        "text": "Skin"
+      },
+      {
+        "id": "E",
+        "text": "Urinary bladder"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "12",
+        "question": "12",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p013-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A group of first year medical students were examining a section in the histology lab. They found a tissue formed of columnar cells with non-motile cilia. Some of these cells are short and not reaching the lumen and some are tall to reach the lumen with nuclei that are arranged in different levels. This tissue could be found in ......",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trachea"
+      },
+      {
+        "id": "B",
+        "text": "Bronchioles"
+      },
+      {
+        "id": "C",
+        "text": "Epididymis"
+      },
+      {
+        "id": "D",
+        "text": "Skin"
+      },
+      {
+        "id": "E",
+        "text": "Ureter"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "13",
+        "question": "13",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p014-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A 52-year-old woman presents with severe blistering over her buttocks. Analysis of her serum demonstrates the presence of antibodies which by immunohistochemical techniques stain material located at the basement membrane of the epidermis in a biopsy of her skin. The underlying biological mechanism of her skin disorder involves an abnormality in which of the following structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macula adherens"
+      },
+      {
+        "id": "B",
+        "text": "Gap junctions"
+      },
+      {
+        "id": "C",
+        "text": "Hemidesmosomes"
+      },
+      {
+        "id": "D",
+        "text": "Zonula Occludens (tight junctions)"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "14",
+        "question": "14",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p015-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-the-cytoskeleton-3072cf68e1"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — The Cytoskeleton",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which is the most appropriate way to identify the different components cytoskeleton histologically?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Light microscope using H&E stain"
+      },
+      {
+        "id": "B",
+        "text": "Light microscope using PAS stain"
+      },
+      {
+        "id": "C",
+        "text": "Scanning electron microscope"
+      },
+      {
+        "id": "D",
+        "text": "Immunohistochemistry using fluorescent microscope"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "15",
+        "question": "15",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "exam101-1a2Xjr-p016-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A group of first year medical students were involved in a training program in a cytogenetics lab. Students of group \"A\" were studying karyotyping while those of group \"B\" were involved in Barr body staining. Group \"A\" examined the chromosome of a patient with (49, XXXXY) karyotype. What is the Barr body number of the same patient that group \"B\" is expected to find?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Barr body negative"
+      },
+      {
+        "id": "B",
+        "text": "One Barr body"
+      },
+      {
+        "id": "C",
+        "text": "Two Barr body"
+      },
+      {
+        "id": "D",
+        "text": "Three barr body"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Histo FHB101 Exam Night Questions & Notes.pdf",
+        "page": "16",
+        "question": "16",
+        "driveId": "1a2XjrWGcYcjHr7z7R-azL5rEwYida27_"
+      }
+    ],
+    "pastExam": true,
+    "subtopic": "Histo FHB101 Exam Night Questions & Notes"
+  },
+  {
+    "id": "bank101-1PO3Be-p001-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "In adult males, total body water represents approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "45% of body weight"
+      },
+      {
+        "id": "B",
+        "text": "50% of body weight"
+      },
+      {
+        "id": "C",
+        "text": "55% of body weight"
+      },
+      {
+        "id": "D",
+        "text": "60% of body weight"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p001-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The largest proportion of extracellular fluid is found in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plasma"
+      },
+      {
+        "id": "B",
+        "text": "Transcellular fluid"
+      },
+      {
+        "id": "C",
+        "text": "Interstitial fluid"
+      },
+      {
+        "id": "D",
+        "text": "Intracellular fluid"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p001-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The most abundant intracellular ions are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Na+, Cl−, HCO3−"
+      },
+      {
+        "id": "B",
+        "text": "K+, Mg2+, phosphate"
+      },
+      {
+        "id": "C",
+        "text": "Ca2+, Na+, Cl−"
+      },
+      {
+        "id": "D",
+        "text": "Na+, K+, Cl−"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p001-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-1-l1-body-fluids-6b3ac176"
+    ],
+    "topic": "Body-fluid functions",
+    "examStages": [
+      "final"
+    ],
+    "question": "In a 70-kg adult male, intracellular fluid volume is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "14 L"
+      },
+      {
+        "id": "B",
+        "text": "15 L"
+      },
+      {
+        "id": "C",
+        "text": "25 L"
+      },
+      {
+        "id": "D",
+        "text": "28 L"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p001-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A negative water balance means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Input equals output"
+      },
+      {
+        "id": "B",
+        "text": "Input exceeds output"
+      },
+      {
+        "id": "C",
+        "text": "Output exceeds input"
+      },
+      {
+        "id": "D",
+        "text": "Osmolarity remains constant"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p001-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch4-covering-or-lining-epithelia-68969b8b80"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 4 — Covering or Lining Epithelia",
+    "examStages": [
+      "final"
+    ],
+    "question": "Dehydration primarily leads to loss of water from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intracellular fluid only"
+      },
+      {
+        "id": "B",
+        "text": "Extracellular fluid"
+      },
+      {
+        "id": "C",
+        "text": "Plasma proteins"
+      },
+      {
+        "id": "D",
+        "text": "Transcellular fluid"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p001-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which is a sign of dehydration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polyuria"
+      },
+      {
+        "id": "B",
+        "text": "Weight gain"
+      },
+      {
+        "id": "C",
+        "text": "Oliguria"
+      },
+      {
+        "id": "D",
+        "text": "Hypertension"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p001-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-1-l1-body-fluids-6b3ac176"
+    ],
+    "topic": "Body-fluid functions",
+    "examStages": [
+      "final"
+    ],
+    "question": "Overhydration may place excessive pressure on the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidneys"
+      },
+      {
+        "id": "B",
+        "text": "Lungs"
+      },
+      {
+        "id": "C",
+        "text": "Heart"
+      },
+      {
+        "id": "D",
+        "text": "Brain Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "1",
+        "question": "8",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p002-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-2-l2-erythrocytes-f096ecc2"
+    ],
+    "topic": "2-L2 Erythrocytes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Blood viscosity contributes to maintenance of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Venous return"
+      },
+      {
+        "id": "B",
+        "text": "Arterial blood pressure"
+      },
+      {
+        "id": "C",
+        "text": "Plasma osmolarity"
+      },
+      {
+        "id": "D",
+        "text": "Oxygen saturation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p002-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-2-l2-erythrocytes-f096ecc2"
+    ],
+    "topic": "2-L2 Erythrocytes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal adult male RBC count is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "3.5 million/mm3"
+      },
+      {
+        "id": "B",
+        "text": "4.8 million/mm3"
+      },
+      {
+        "id": "C",
+        "text": "5.4 million/mm3"
+      },
+      {
+        "id": "D",
+        "text": "6.8 million/mm3"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p002-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The biconcave shape of RBCs primarily increases:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osmotic resistance"
+      },
+      {
+        "id": "B",
+        "text": "Cell volume"
+      },
+      {
+        "id": "C",
+        "text": "Surface area for gas exchange"
+      },
+      {
+        "id": "D",
+        "text": "Hemoglobin synthesis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p002-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "RBCs are considered not true cells because they lack:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytoplasm"
+      },
+      {
+        "id": "B",
+        "text": "Cell membrane"
+      },
+      {
+        "id": "C",
+        "text": "Enzymes"
+      },
+      {
+        "id": "D",
+        "text": "Nucleus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p002-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "The RBC cytoskeleton is mainly responsible for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen binding"
+      },
+      {
+        "id": "B",
+        "text": "Cell shape control"
+      },
+      {
+        "id": "C",
+        "text": "ATP synthesis"
+      },
+      {
+        "id": "D",
+        "text": "CO2 transport"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p002-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Average lifespan of RBCs is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "60 days"
+      },
+      {
+        "id": "B",
+        "text": "90 days"
+      },
+      {
+        "id": "C",
+        "text": "120 days"
+      },
+      {
+        "id": "D",
+        "text": "150 days"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p002-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "Old RBCs are mainly destroyed in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidneys"
+      },
+      {
+        "id": "B",
+        "text": "Liver and spleen"
+      },
+      {
+        "id": "C",
+        "text": "Bone marrow"
+      },
+      {
+        "id": "D",
+        "text": "Lungs"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "2",
+        "question": "15",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p002-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-2-l2-erythrocytes-f096ecc2"
+    ],
+    "topic": "2-L2 Erythrocytes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Hematocrit is defined as the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemoglobin concentration"
+      },
+      {
+        "id": "B",
+        "text": "RBC count"
+      },
+      {
+        "id": "C",
+        "text": "Percentage of RBC volume in whole blood"
+      },
+      {
+        "id": "D",
+        "text": "Plasma volume"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "2",
+        "question": "16",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p002-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal hemoglobin concentration in adult females is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "10–12 g/dl Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      },
+      {
+        "id": "B",
+        "text": "11–13 g/dl"
+      },
+      {
+        "id": "C",
+        "text": "12–14 g/dl"
+      },
+      {
+        "id": "D",
+        "text": "14–16 g/dl"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "2",
+        "question": "17",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p003-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Carbonic anhydrase in RBCs is important for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen binding"
+      },
+      {
+        "id": "B",
+        "text": "CO2 transport"
+      },
+      {
+        "id": "C",
+        "text": "RBC maturation"
+      },
+      {
+        "id": "D",
+        "text": "Iron storage"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "3",
+        "question": "18",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p003-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "One gram of hemoglobin can bind approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.0 ml O2"
+      },
+      {
+        "id": "B",
+        "text": "1.2 ml O2"
+      },
+      {
+        "id": "C",
+        "text": "1.33 ml O2"
+      },
+      {
+        "id": "D",
+        "text": "2.0 ml O2"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "3",
+        "question": "19",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p003-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Each hemoglobin molecule can bind:",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 oxygen molecules"
+      },
+      {
+        "id": "B",
+        "text": "3 oxygen molecules"
+      },
+      {
+        "id": "C",
+        "text": "4 oxygen molecules"
+      },
+      {
+        "id": "D",
+        "text": "6 oxygen molecules"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "3",
+        "question": "20",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p003-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-2-l2-erythrocytes-f096ecc2"
+    ],
+    "topic": "2-L2 Erythrocytes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Adult hemoglobin (HbA) consists of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "α2γ2"
+      },
+      {
+        "id": "B",
+        "text": "α2β2"
+      },
+      {
+        "id": "C",
+        "text": "β4"
+      },
+      {
+        "id": "D",
+        "text": "α4"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2-L2 Erythrocytes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "3",
+        "question": "21",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p003-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Fetal hemoglobin has higher oxygen affinity because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contains iron in ferric form"
+      },
+      {
+        "id": "B",
+        "text": "Has gamma chains"
+      },
+      {
+        "id": "C",
+        "text": "Has more heme groups"
+      },
+      {
+        "id": "D",
+        "text": "Binds CO2 weakly"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "3",
+        "question": "22",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p003-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "HbF is normally replaced by HbA by the age of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Birth"
+      },
+      {
+        "id": "B",
+        "text": "1 month"
+      },
+      {
+        "id": "C",
+        "text": "4 months"
+      },
+      {
+        "id": "D",
+        "text": "1 year"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "3",
+        "question": "23",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p003-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Decreased blood pH causes hemoglobin oxygen affinity to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase"
+      },
+      {
+        "id": "B",
+        "text": "Decrease"
+      },
+      {
+        "id": "C",
+        "text": "Remain unchanged"
+      },
+      {
+        "id": "D",
+        "text": "Become irreversible"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "3",
+        "question": "24",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p003-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "2,3-DPG reduces hemoglobin oxygen affinity by binding to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heme iron"
+      },
+      {
+        "id": "B",
+        "text": "Alpha chains Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      },
+      {
+        "id": "C",
+        "text": "Globin portion"
+      },
+      {
+        "id": "D",
+        "text": "Plasma proteins"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "3",
+        "question": "25",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p004-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "About 10% of CO2 is transported as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bicarbonate"
+      },
+      {
+        "id": "B",
+        "text": "Dissolved CO2"
+      },
+      {
+        "id": "C",
+        "text": "Carbaminohemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Carboxyhemoglobin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "4",
+        "question": "26",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p004-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Carbon monoxide forms which compound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methemoglobin"
+      },
+      {
+        "id": "B",
+        "text": "Carbaminohemoglobin"
+      },
+      {
+        "id": "C",
+        "text": "Oxyhemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Carboxyhemoglobin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "4",
+        "question": "27",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p004-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Methemoglobin is unable to carry oxygen because iron is in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ferrous state"
+      },
+      {
+        "id": "B",
+        "text": "Ferric state"
+      },
+      {
+        "id": "C",
+        "text": "Metallic state"
+      },
+      {
+        "id": "D",
+        "text": "Bound state"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "4",
+        "question": "28",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p004-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Plasma constitutes approximately what percentage of body weight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3%"
+      },
+      {
+        "id": "B",
+        "text": "4%"
+      },
+      {
+        "id": "C",
+        "text": "5%"
+      },
+      {
+        "id": "D",
+        "text": "8%"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "4",
+        "question": "29",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p004-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The chief plasma cation is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potassium"
+      },
+      {
+        "id": "B",
+        "text": "Sodium"
+      },
+      {
+        "id": "C",
+        "text": "Calcium"
+      },
+      {
+        "id": "D",
+        "text": "Magnesium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "4",
+        "question": "30",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p004-q031",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-9aa505d61b"
+    ],
+    "topic": "Blood Physiology — Plasma",
+    "examStages": [
+      "final"
+    ],
+    "question": "Albumin contributes most to plasma oncotic pressure because of its:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Large molecular weight"
+      },
+      {
+        "id": "B",
+        "text": "High concentration"
+      },
+      {
+        "id": "C",
+        "text": "Low solubility"
+      },
+      {
+        "id": "D",
+        "text": "Negative charge only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "4",
+        "question": "31",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p004-q032",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-9aa505d61b"
+    ],
+    "topic": "Blood Physiology — Plasma",
+    "examStages": [
+      "final"
+    ],
+    "question": "Gamma globulins are mainly formed by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Bone marrow"
+      },
+      {
+        "id": "C",
+        "text": "Lymphocytes"
+      },
+      {
+        "id": "D",
+        "text": "Spleen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "4",
+        "question": "32",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p004-q033",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch1-light-microscopy-bffcbade11"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 1 — Light Microscopy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal A/G ratio is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.5–1.0"
+      },
+      {
+        "id": "B",
+        "text": "1.0–1.2"
+      },
+      {
+        "id": "C",
+        "text": "1.2–1.6"
+      },
+      {
+        "id": "D",
+        "text": "2.0–2.5 Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "4",
+        "question": "33",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p005-q034",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Plasma protein breakdown and synthesis are normally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unequal"
+      },
+      {
+        "id": "B",
+        "text": "Equal"
+      },
+      {
+        "id": "C",
+        "text": "Absent"
+      },
+      {
+        "id": "D",
+        "text": "Random"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "5",
+        "question": "34",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p005-q035",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "ESR is increased due to formation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spherocytes"
+      },
+      {
+        "id": "B",
+        "text": "Rouleaux"
+      },
+      {
+        "id": "C",
+        "text": "Reticulocytes"
+      },
+      {
+        "id": "D",
+        "text": "Microcytes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "5",
+        "question": "35",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p005-q036",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-2a4e8b28a9"
+    ],
+    "topic": "Hemoglobin concentration",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal ESR in adult males after one hour is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 mm"
+      },
+      {
+        "id": "B",
+        "text": "4 mm"
+      },
+      {
+        "id": "C",
+        "text": "6 mm"
+      },
+      {
+        "id": "D",
+        "text": "10 mm"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "5",
+        "question": "36",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p005-q037",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal RBCs begin hemolysis at NaCl concentration of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.9%"
+      },
+      {
+        "id": "B",
+        "text": "0.7%"
+      },
+      {
+        "id": "C",
+        "text": "0.5%"
+      },
+      {
+        "id": "D",
+        "text": "0.3%"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "5",
+        "question": "37",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p005-q038",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Complete hemolysis occurs normally at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.7% NaCl"
+      },
+      {
+        "id": "B",
+        "text": "0.5% NaCl"
+      },
+      {
+        "id": "C",
+        "text": "0.4% NaCl"
+      },
+      {
+        "id": "D",
+        "text": "0.3% NaCl"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "5",
+        "question": "38",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p005-q039",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-2a4e8b28a9"
+    ],
+    "topic": "Hemoglobin concentration",
+    "examStages": [
+      "final"
+    ],
+    "question": "RBCs in hypertonic solution will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Swell"
+      },
+      {
+        "id": "B",
+        "text": "Shrink"
+      },
+      {
+        "id": "C",
+        "text": "Hemolyze"
+      },
+      {
+        "id": "D",
+        "text": "Aggregate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "5",
+        "question": "39",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p005-q040",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "In adults, erythropoiesis occurs mainly in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Spleen"
+      },
+      {
+        "id": "C",
+        "text": "Long bones"
+      },
+      {
+        "id": "D",
+        "text": "Membranous bones"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "5",
+        "question": "40",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p005-q041",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Erythropoietin is mainly produced by the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Bone marrow"
+      },
+      {
+        "id": "C",
+        "text": "Kidneys"
+      },
+      {
+        "id": "D",
+        "text": "Spleen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "5",
+        "question": "41",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p005-q042",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Hypoxia stimulates erythropoiesis by increasing:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron absorption Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      },
+      {
+        "id": "B",
+        "text": "Erythropoietin secretion"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B12 storage"
+      },
+      {
+        "id": "D",
+        "text": "RBC destruction"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "5",
+        "question": "42",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p006-q043",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normoblasts are characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Absence of hemoglobin"
+      },
+      {
+        "id": "B",
+        "text": "Maximum hemoglobin synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Lack of nucleus"
+      },
+      {
+        "id": "D",
+        "text": "Lack of cytoplasm"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "6",
+        "question": "43",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p006-q044",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Reticulocytes differ from RBCs by presence of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nucleus"
+      },
+      {
+        "id": "B",
+        "text": "Mitochondria"
+      },
+      {
+        "id": "C",
+        "text": "Residual intracellular structures"
+      },
+      {
+        "id": "D",
+        "text": "Heme"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "6",
+        "question": "44",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p006-q045",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Approximately what percentage of body iron is in hemoglobin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "50%"
+      },
+      {
+        "id": "B",
+        "text": "60%"
+      },
+      {
+        "id": "C",
+        "text": "70%"
+      },
+      {
+        "id": "D",
+        "text": "80%"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "6",
+        "question": "45",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p006-q046",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Main storage form of iron is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transferrin"
+      },
+      {
+        "id": "B",
+        "text": "Hemosiderin"
+      },
+      {
+        "id": "C",
+        "text": "Ferritin"
+      },
+      {
+        "id": "D",
+        "text": "Hemoglobin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "6",
+        "question": "46",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p006-q047",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Ferric iron must be converted to ferrous form for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Storage"
+      },
+      {
+        "id": "B",
+        "text": "Transport"
+      },
+      {
+        "id": "C",
+        "text": "Absorption"
+      },
+      {
+        "id": "D",
+        "text": "Excretion"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "6",
+        "question": "47",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p006-q048",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "Gastric HCl helps iron absorption by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxidizing iron"
+      },
+      {
+        "id": "B",
+        "text": "Chelating iron"
+      },
+      {
+        "id": "C",
+        "text": "Dissolving iron"
+      },
+      {
+        "id": "D",
+        "text": "Binding transferrin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "6",
+        "question": "48",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p006-q049",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-ac3feb739a"
+    ],
+    "topic": "Blood Physiology — Anemias",
+    "examStages": [
+      "final"
+    ],
+    "question": "Vitamin B12 absorption requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Folic acid"
+      },
+      {
+        "id": "B",
+        "text": "Intrinsic factor"
+      },
+      {
+        "id": "C",
+        "text": "Iron"
+      },
+      {
+        "id": "D",
+        "text": "Calcium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood Physiology — Anemias) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "6",
+        "question": "49",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p006-q050",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "Deficiency of folic acid leads mainly to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microcytic anemia"
+      },
+      {
+        "id": "B",
+        "text": "Normocytic anemia Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      },
+      {
+        "id": "C",
+        "text": "Macrocytic anemia"
+      },
+      {
+        "id": "D",
+        "text": "Hemolytic anemia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 5. Iron) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "6",
+        "question": "50",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p007-q051",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Microcytic hypochromic anemia is mainly caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin B12 deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Folic acid deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Iron deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Bone marrow failure"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "7",
+        "question": "51",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p007-q052",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Pernicious anemia results from deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "7",
+        "question": "52",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p007-q053",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Aplastic anemia is due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Excess hemolysis"
+      },
+      {
+        "id": "B",
+        "text": "Bone marrow depression"
+      },
+      {
+        "id": "C",
+        "text": "Iron overload"
+      },
+      {
+        "id": "D",
+        "text": "Hypoxia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "7",
+        "question": "53",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p007-q054",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normocytic normochromic anemia occurs after:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chronic iron deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Acute blood loss"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B12 deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Folic acid deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "7",
+        "question": "54",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p007-q055",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Anemia causes increased cardiac work mainly due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased viscosity"
+      },
+      {
+        "id": "B",
+        "text": "Decreased viscosity"
+      },
+      {
+        "id": "C",
+        "text": "Increased resistance"
+      },
+      {
+        "id": "D",
+        "text": "Vasoconstriction"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "7",
+        "question": "55",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p007-q056",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Primary polycythemia is mainly a disease of the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidney"
+      },
+      {
+        "id": "B",
+        "text": "Liver"
+      },
+      {
+        "id": "C",
+        "text": "Bone marrow"
+      },
+      {
+        "id": "D",
+        "text": "Spleen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "7",
+        "question": "56",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p007-q057",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Secondary polycythemia occurs due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron overload"
+      },
+      {
+        "id": "B",
+        "text": "Hypoxia"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Hemorrhage"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "7",
+        "question": "57",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p007-q058",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal platelet count ranges between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "50,000–150,000/μl"
+      },
+      {
+        "id": "B",
+        "text": "100,000–300,000/μl"
+      },
+      {
+        "id": "C",
+        "text": "150,000–450,000/μl"
+      },
+      {
+        "id": "D",
+        "text": "300,000–600,000/μl Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "7",
+        "question": "58",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p008-q059",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Platelets are formed from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythroblasts"
+      },
+      {
+        "id": "B",
+        "text": "Megakaryocytes"
+      },
+      {
+        "id": "C",
+        "text": "Myeloblasts"
+      },
+      {
+        "id": "D",
+        "text": "Reticulocytes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "8",
+        "question": "59",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p008-q060",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Life span of platelets is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "3–5 days"
+      },
+      {
+        "id": "B",
+        "text": "5–7 days"
+      },
+      {
+        "id": "C",
+        "text": "7–10 days"
+      },
+      {
+        "id": "D",
+        "text": "14–21 days"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "8",
+        "question": "60",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p008-q061",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Platelet adhesion to collagen is mediated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrinogen only"
+      },
+      {
+        "id": "B",
+        "text": "Von Willebrand factor"
+      },
+      {
+        "id": "C",
+        "text": "Prothrombin"
+      },
+      {
+        "id": "D",
+        "text": "Albumin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "8",
+        "question": "61",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p008-q062",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Platelet dense granules contain:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrinogen"
+      },
+      {
+        "id": "B",
+        "text": "PDGF"
+      },
+      {
+        "id": "C",
+        "text": "ADP and serotonin"
+      },
+      {
+        "id": "D",
+        "text": "Factor XIII"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "8",
+        "question": "62",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p008-q063",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "Factor VII belongs to which group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrinogen group"
+      },
+      {
+        "id": "B",
+        "text": "Prothrombin group"
+      },
+      {
+        "id": "C",
+        "text": "Contact group"
+      },
+      {
+        "id": "D",
+        "text": "Platelet group"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "8",
+        "question": "63",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p008-q064",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Vitamin K is required for synthesis of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factors I and V"
+      },
+      {
+        "id": "B",
+        "text": "Factors II, VII, IX, X"
+      },
+      {
+        "id": "C",
+        "text": "Factors XI and XII"
+      },
+      {
+        "id": "D",
+        "text": "Factor XIII only"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "8",
+        "question": "64",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p008-q065",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The extrinsic pathway is initiated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor XII"
+      },
+      {
+        "id": "B",
+        "text": "Tissue thromboplastin"
+      },
+      {
+        "id": "C",
+        "text": "Platelet factor-3"
+      },
+      {
+        "id": "D",
+        "text": "HMWK"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "8",
+        "question": "65",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p008-q066",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-the-cell-4b35b68d"
+    ],
+    "topic": "The Cell",
+    "examStages": [
+      "final"
+    ],
+    "question": "The intrinsic pathway is slower because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uses tissue factors"
+      },
+      {
+        "id": "B",
+        "text": "Involves more steps"
+      },
+      {
+        "id": "C",
+        "text": "Lacks calcium"
+      },
+      {
+        "id": "D",
+        "text": "Lacks enzymes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "8",
+        "question": "66",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p008-q067",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch1-light-microscopy-bffcbade11"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 1 — Light Microscopy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Final common pathway involves conversion of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prothrombin to thrombin Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      },
+      {
+        "id": "B",
+        "text": "Thrombin to fibrinogen"
+      },
+      {
+        "id": "C",
+        "text": "Fibrin to fibrinogen"
+      },
+      {
+        "id": "D",
+        "text": "Platelets to fibrin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 1 — Light Microscopy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "8",
+        "question": "67",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p009-q068",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Fibrin stabilization is mediated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor VIII"
+      },
+      {
+        "id": "B",
+        "text": "Factor IX"
+      },
+      {
+        "id": "C",
+        "text": "Factor X"
+      },
+      {
+        "id": "D",
+        "text": "Factor XIII"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood 2025 part 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "9",
+        "question": "68",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p009-q069",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-ribosomes-and-endoplasmic-reticulum-760f428893"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — Ribosomes and Endoplasmic Reticulum",
+    "examStages": [
+      "final"
+    ],
+    "question": "Antithrombin III inhibits:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factors I and II"
+      },
+      {
+        "id": "B",
+        "text": "Factors V and VIII"
+      },
+      {
+        "id": "C",
+        "text": "Factors IX, X, XI, XII"
+      },
+      {
+        "id": "D",
+        "text": "Factor XIII"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 — Ribosomes and Endoplasmic Reticulum) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "9",
+        "question": "69",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p009-q070",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Prostacyclin mainly inhibits:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vasodilation"
+      },
+      {
+        "id": "B",
+        "text": "Platelet aggregation"
+      },
+      {
+        "id": "C",
+        "text": "Thrombin formation"
+      },
+      {
+        "id": "D",
+        "text": "Fibrinolysis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "9",
+        "question": "70",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p009-q071",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Thrombocytopenic purpura is characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Large hematomas"
+      },
+      {
+        "id": "B",
+        "text": "Petechiae"
+      },
+      {
+        "id": "C",
+        "text": "Deep muscle bleeding"
+      },
+      {
+        "id": "D",
+        "text": "Joint bleeding"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "9",
+        "question": "71",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p009-q072",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Hemophilia is typically inherited as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Autosomal dominant"
+      },
+      {
+        "id": "B",
+        "text": "Autosomal recessive"
+      },
+      {
+        "id": "C",
+        "text": "X-linked recessive"
+      },
+      {
+        "id": "D",
+        "text": "Mitochondrial"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "9",
+        "question": "72",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p009-q073",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Disseminated intravascular coagulation causes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only bleeding"
+      },
+      {
+        "id": "B",
+        "text": "Only clotting"
+      },
+      {
+        "id": "C",
+        "text": "Both bleeding and clotting"
+      },
+      {
+        "id": "D",
+        "text": "No clinical effects"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "9",
+        "question": "73",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p009-q074",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Albumin loss in urine is most common due to its:",
+    "options": [
+      {
+        "id": "A",
+        "text": "High charge"
+      },
+      {
+        "id": "B",
+        "text": "Small molecular weight"
+      },
+      {
+        "id": "C",
+        "text": "High concentration"
+      },
+      {
+        "id": "D",
+        "text": "Liver origin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "9",
+        "question": "74",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p009-q075",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-1-cytology-1-26-27-intro-basic-info-3a8e15a4"
+    ],
+    "topic": "Cytology (1): Introduction and Basic Information",
+    "examStages": [
+      "final"
+    ],
+    "question": "Plasma proteins act as buffers by forming:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbonic acid"
+      },
+      {
+        "id": "B",
+        "text": "Na-proteinate Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      },
+      {
+        "id": "C",
+        "text": "Ammonium salts"
+      },
+      {
+        "id": "D",
+        "text": "Phosphate buffers"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "9",
+        "question": "75",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p010-q076",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Increased ESR in malignancy is mainly due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased RBC count"
+      },
+      {
+        "id": "B",
+        "text": "Increased immunoglobulins"
+      },
+      {
+        "id": "C",
+        "text": "Decreased fibrinogen"
+      },
+      {
+        "id": "D",
+        "text": "Increased platelets"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "10",
+        "question": "76",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p010-q077",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-2-l2-erythrocytes-f096ecc2"
+    ],
+    "topic": "2-L2 Erythrocytes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Blood viscosity is highest in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anemia"
+      },
+      {
+        "id": "B",
+        "text": "Polycythemia"
+      },
+      {
+        "id": "C",
+        "text": "Hypoproteinemia"
+      },
+      {
+        "id": "D",
+        "text": "Shock"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "10",
+        "question": "77",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p010-q078",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Iron recycling mainly occurs in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidneys"
+      },
+      {
+        "id": "B",
+        "text": "Bone marrow"
+      },
+      {
+        "id": "C",
+        "text": "Liver and spleen macrophages"
+      },
+      {
+        "id": "D",
+        "text": "Intestinal mucosa"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "10",
+        "question": "78",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p010-q079",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-the-cell-4b35b68d"
+    ],
+    "topic": "The Cell",
+    "examStages": [
+      "final"
+    ],
+    "question": "Copper deficiency affects hemoglobin formation by impairing:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron absorption"
+      },
+      {
+        "id": "B",
+        "text": "DNA synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Enzyme cofactors"
+      },
+      {
+        "id": "D",
+        "text": "RBC membrane stability"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "10",
+        "question": "79",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p010-q080",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Macrocytic anemia is most directly related to defective:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemoglobin synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Nuclear maturation"
+      },
+      {
+        "id": "C",
+        "text": "Iron storage"
+      },
+      {
+        "id": "D",
+        "text": "Platelet formation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "10",
+        "question": "80",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p010-q081",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Increased hemoglobin affinity for oxygen is least likely with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low temperature"
+      },
+      {
+        "id": "B",
+        "text": "Low pH"
+      },
+      {
+        "id": "C",
+        "text": "Low 2,3-DPG"
+      },
+      {
+        "id": "D",
+        "text": "Fetal hemoglobin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "10",
+        "question": "81",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p010-q082",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "Loss of intrinsic factor leads to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron deficiency anemia"
+      },
+      {
+        "id": "B",
+        "text": "Sideroblastic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Pernicious anemia"
+      },
+      {
+        "id": "D",
+        "text": "Hemolytic anemia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "10",
+        "question": "82",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p010-q083",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Platelet factor-3 primarily provides:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vasoconstriction"
+      },
+      {
+        "id": "B",
+        "text": "Enzymatic activation"
+      },
+      {
+        "id": "C",
+        "text": "Catalytic phospholipid surface"
+      },
+      {
+        "id": "D",
+        "text": "Fibrin stabilization Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "10",
+        "question": "83",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p011-q084",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which factor is consumed and absent in serum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor XII"
+      },
+      {
+        "id": "B",
+        "text": "Factor XI"
+      },
+      {
+        "id": "C",
+        "text": "Factor II"
+      },
+      {
+        "id": "D",
+        "text": "Factor IX"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "11",
+        "question": "84",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p011-q085",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "The fastest clotting pathway is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intrinsic pathway"
+      },
+      {
+        "id": "B",
+        "text": "Extrinsic pathway"
+      },
+      {
+        "id": "C",
+        "text": "Common pathway"
+      },
+      {
+        "id": "D",
+        "text": "Platelet pathway"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood 2025 part 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "11",
+        "question": "85",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p011-q086",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-apoptosis-4bd430e112"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — Apoptosis",
+    "examStages": [
+      "final"
+    ],
+    "question": "RBC shrinkage occurs in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isotonic solution"
+      },
+      {
+        "id": "B",
+        "text": "Hypotonic solution"
+      },
+      {
+        "id": "C",
+        "text": "Hypertonic solution"
+      },
+      {
+        "id": "D",
+        "text": "Distilled water"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "11",
+        "question": "86",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p011-q087",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Fibrinogen mainly affects blood viscosity due to its:",
+    "options": [
+      {
+        "id": "A",
+        "text": "High charge"
+      },
+      {
+        "id": "B",
+        "text": "Elongated shape"
+      },
+      {
+        "id": "C",
+        "text": "Small size"
+      },
+      {
+        "id": "D",
+        "text": "Liver synthesis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "11",
+        "question": "87",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p011-q088",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Hemoglobinopathies involve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduced globin synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Abnormal globin chains"
+      },
+      {
+        "id": "C",
+        "text": "Iron deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Enzyme deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "11",
+        "question": "88",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p011-q089",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Sickle cell anemia is due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "HbF persistence"
+      },
+      {
+        "id": "B",
+        "text": "HbA deficiency"
+      },
+      {
+        "id": "C",
+        "text": "HbS formation"
+      },
+      {
+        "id": "D",
+        "text": "Iron overload"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "11",
+        "question": "89",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p011-q090",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-2a4e8b28a9"
+    ],
+    "topic": "Hemoglobin concentration",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which condition increases RBC count physiologically?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sleep"
+      },
+      {
+        "id": "B",
+        "text": "Pregnancy"
+      },
+      {
+        "id": "C",
+        "text": "High altitude"
+      },
+      {
+        "id": "D",
+        "text": "Aging"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "11",
+        "question": "90",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p011-q091",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The main site of erythropoietin production in adults is the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Spleen"
+      },
+      {
+        "id": "C",
+        "text": "Kidneys"
+      },
+      {
+        "id": "D",
+        "text": "Bone marrow"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "11",
+        "question": "91",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p011-q092",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Thromboxane A2 causes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vasodilation Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      },
+      {
+        "id": "B",
+        "text": "Platelet inhibition"
+      },
+      {
+        "id": "C",
+        "text": "Platelet aggregation"
+      },
+      {
+        "id": "D",
+        "text": "Fibrinolysis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-L8 Platelets) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "11",
+        "question": "92",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p012-q093",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Factor XII activation occurs by contact with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcium"
+      },
+      {
+        "id": "B",
+        "text": "Thrombin"
+      },
+      {
+        "id": "C",
+        "text": "Collagen"
+      },
+      {
+        "id": "D",
+        "text": "Tissue factor"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood 2025 part 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "12",
+        "question": "93",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p012-q094",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Heparin enhances the action of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protein C"
+      },
+      {
+        "id": "B",
+        "text": "Antithrombin III"
+      },
+      {
+        "id": "C",
+        "text": "Plasmin"
+      },
+      {
+        "id": "D",
+        "text": "Prostacyclin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "12",
+        "question": "94",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p012-q095",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch1-visualizing-specific-molecules-c4ec3a433c"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 1 — Visualizing Specific Molecules",
+    "examStages": [
+      "final"
+    ],
+    "question": "Petechiae are most commonly seen in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemophilia"
+      },
+      {
+        "id": "B",
+        "text": "Thrombocytopenia"
+      },
+      {
+        "id": "C",
+        "text": "Polycythemia"
+      },
+      {
+        "id": "D",
+        "text": "Iron deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 1 — Visualizing Specific Molecules) and is marked unverified.",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "12",
+        "question": "95",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p012-q096",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Plasma proteins prevent edema mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing blood pressure"
+      },
+      {
+        "id": "B",
+        "text": "Exerting oncotic pressure"
+      },
+      {
+        "id": "C",
+        "text": "Decreasing capillary filtration"
+      },
+      {
+        "id": "D",
+        "text": "Increasing lymph flow"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "12",
+        "question": "96",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p012-q097",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Reduced ESR is most likely in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pregnancy"
+      },
+      {
+        "id": "B",
+        "text": "Infection"
+      },
+      {
+        "id": "C",
+        "text": "Polycythemia"
+      },
+      {
+        "id": "D",
+        "text": "Malignancy"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "12",
+        "question": "97",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p012-q098",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Reticulocytosis indicates increased:",
+    "options": [
+      {
+        "id": "A",
+        "text": "RBC destruction"
+      },
+      {
+        "id": "B",
+        "text": "Platelet formation"
+      },
+      {
+        "id": "C",
+        "text": "Erythropoiesis"
+      },
+      {
+        "id": "D",
+        "text": "Plasma volume"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "12",
+        "question": "98",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p012-q099",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Bone marrow destruction leads to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemolytic anemia"
+      },
+      {
+        "id": "B",
+        "text": "Aplastic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Iron deficiency anemia"
+      },
+      {
+        "id": "D",
+        "text": "Megaloblastic anemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "12",
+        "question": "99",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1PO3Be-p012-q100",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-the-cell-4b35b68d"
+    ],
+    "topic": "The Cell",
+    "examStages": [
+      "final"
+    ],
+    "question": "Iron overload with tissue deposition is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemochromatosis"
+      },
+      {
+        "id": "B",
+        "text": "Hemosiderosis Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+      },
+      {
+        "id": "C",
+        "text": "Sideroblastic anemia"
+      },
+      {
+        "id": "D",
+        "text": "Thalassemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB FINAL QUESTIONS Answers.pdf",
+        "page": "12",
+        "question": "100",
+        "driveId": "1PO3BeDF7KDIEToyIxnvFIqpDtxsc1sBA"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p001-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the average daily intake of iron for an adult?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 mg"
+      },
+      {
+        "id": "B",
+        "text": "20 mg"
+      },
+      {
+        "id": "C",
+        "text": "40 mg"
+      },
+      {
+        "id": "D",
+        "text": "50 mg"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p001-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "How much iron is present in the body of an average adult?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 grams"
+      },
+      {
+        "id": "B",
+        "text": "3 grams"
+      },
+      {
+        "id": "C",
+        "text": "4 grams"
+      },
+      {
+        "id": "D",
+        "text": "5 grams"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p001-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What percentage of the body’s total iron is found in hemoglobin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "50%"
+      },
+      {
+        "id": "B",
+        "text": "60%"
+      },
+      {
+        "id": "C",
+        "text": "70%"
+      },
+      {
+        "id": "D",
+        "text": "80%"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p002-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the primary site of iron absorption?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stomach"
+      },
+      {
+        "id": "B",
+        "text": "Upper small intestine"
+      },
+      {
+        "id": "C",
+        "text": "Large intestine"
+      },
+      {
+        "id": "D",
+        "text": "Liver"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "2",
+        "question": "4",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p002-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which form of iron is absorbed in the intestine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ferric"
+      },
+      {
+        "id": "B",
+        "text": "Ferrous"
+      },
+      {
+        "id": "C",
+        "text": "Elemental iron"
+      },
+      {
+        "id": "D",
+        "text": "Oxidized iron"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "2",
+        "question": "5",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p002-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which dietary component enhances iron absorption?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phytic acid"
+      },
+      {
+        "id": "B",
+        "text": "Oxalates"
+      },
+      {
+        "id": "C",
+        "text": "Ascorbic acid"
+      },
+      {
+        "id": "D",
+        "text": "Phosphates"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "2",
+        "question": "6",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p003-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which is the primary storage form of iron?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ferritin"
+      },
+      {
+        "id": "B",
+        "text": "Hemosiderin"
+      },
+      {
+        "id": "C",
+        "text": "Transferrin"
+      },
+      {
+        "id": "D",
+        "text": "Apoferritin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "3",
+        "question": "7",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p003-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-inclusions-9e22e67777"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — Inclusions",
+    "examStages": [
+      "final"
+    ],
+    "question": "What condition results from excessive deposition of ferritin in tissues?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anemia"
+      },
+      {
+        "id": "B",
+        "text": "Hemosiderosis"
+      },
+      {
+        "id": "C",
+        "text": "Hemochromatosis"
+      },
+      {
+        "id": "D",
+        "text": "Leukemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "3",
+        "question": "8",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p003-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which vitamin is crucial for the reduction of ferric to ferrous iron?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin E"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "3",
+        "question": "9",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p004-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which protein transports vitamin B12 in the blood?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transferrin"
+      },
+      {
+        "id": "B",
+        "text": "Albumin"
+      },
+      {
+        "id": "C",
+        "text": "Transcobalamin II"
+      },
+      {
+        "id": "D",
+        "text": "Hemoglobin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "4",
+        "question": "10",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p004-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which glycoprotein binds to vitamin B12 to protect it from digestion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apoferritin"
+      },
+      {
+        "id": "B",
+        "text": "Transferrin"
+      },
+      {
+        "id": "C",
+        "text": "Intrinsic factor"
+      },
+      {
+        "id": "D",
+        "text": "Hemoglobin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "4",
+        "question": "11",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p004-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the recommended daily intake of vitamin B12?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 μg/day"
+      },
+      {
+        "id": "B",
+        "text": "5 μg/day"
+      },
+      {
+        "id": "C",
+        "text": "10 μg/day"
+      },
+      {
+        "id": "D",
+        "text": "15 μg/day"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "4",
+        "question": "12",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p005-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which dietary factor inhibits iron absorption by forming insoluble complexes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "B",
+        "text": "Gastric acid"
+      },
+      {
+        "id": "C",
+        "text": "Phytic acid"
+      },
+      {
+        "id": "D",
+        "text": "Proteins"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "5",
+        "question": "13",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p005-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "Where is most vitamin B12 stored in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidneys"
+      },
+      {
+        "id": "B",
+        "text": "Liver"
+      },
+      {
+        "id": "C",
+        "text": "Spleen"
+      },
+      {
+        "id": "D",
+        "text": "Bone marrow"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "5",
+        "question": "14",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p005-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the role of folic acid in erythropoiesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemoglobin synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Iron absorption"
+      },
+      {
+        "id": "C",
+        "text": "DNA synthesis"
+      },
+      {
+        "id": "D",
+        "text": "Oxygen transport"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "5",
+        "question": "15",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p006-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "How is iron transported in the blood?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bound to hemoglobin"
+      },
+      {
+        "id": "B",
+        "text": "Bound to ferritin"
+      },
+      {
+        "id": "C",
+        "text": "Bound to transferrin"
+      },
+      {
+        "id": "D",
+        "text": "Free in plasma"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "6",
+        "question": "16",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p006-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which cells absorb vitamin B12 from the intestine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parietal cells"
+      },
+      {
+        "id": "B",
+        "text": "Hepatocytes"
+      },
+      {
+        "id": "C",
+        "text": "Mucosal epithelial cells"
+      },
+      {
+        "id": "D",
+        "text": "Red blood cells"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "6",
+        "question": "17",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p006-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "What condition is caused by vitamin B12 deficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microcytic anemia"
+      },
+      {
+        "id": "B",
+        "text": "Macrocytic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Sickle cell anemia"
+      },
+      {
+        "id": "D",
+        "text": "Iron deficiency anemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "6",
+        "question": "18",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p007-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which trace element is part of vitamin B12?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zinc"
+      },
+      {
+        "id": "B",
+        "text": "Copper"
+      },
+      {
+        "id": "C",
+        "text": "Cobalt"
+      },
+      {
+        "id": "D",
+        "text": "Manganese"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "7",
+        "question": "19",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p007-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the source of intrinsic factor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver cells"
+      },
+      {
+        "id": "B",
+        "text": "Intestinal mucosal cells"
+      },
+      {
+        "id": "C",
+        "text": "Parietal cells of the stomach"
+      },
+      {
+        "id": "D",
+        "text": "Red blood cells"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "7",
+        "question": "20",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p007-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What dietary component reduces iron absorption?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gastric acid"
+      },
+      {
+        "id": "B",
+        "text": "Ascorbic acid"
+      },
+      {
+        "id": "C",
+        "text": "Phosphates"
+      },
+      {
+        "id": "D",
+        "text": "Proteins"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "7",
+        "question": "21",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p008-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following vitamins is essential for DNA synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin A"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "8",
+        "question": "22",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p008-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which dietary source is a rich provider of vitamin B12?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fruits"
+      },
+      {
+        "id": "B",
+        "text": "Green vegetables"
+      },
+      {
+        "id": "C",
+        "text": "Meat"
+      },
+      {
+        "id": "D",
+        "text": "Legumes"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "8",
+        "question": "24",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p009-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What happens to RBCs in vitamin B12 deficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They decrease in size"
+      },
+      {
+        "id": "B",
+        "text": "They lose hemoglobin"
+      },
+      {
+        "id": "C",
+        "text": "They increase in size"
+      },
+      {
+        "id": "D",
+        "text": "They change shape to sickle form"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "9",
+        "question": "25",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p009-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which trace element acts as a cofactor for hemoglobin formation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copper"
+      },
+      {
+        "id": "B",
+        "text": "Zinc"
+      },
+      {
+        "id": "C",
+        "text": "Selenium"
+      },
+      {
+        "id": "D",
+        "text": "Manganese"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "9",
+        "question": "26",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p009-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What form of anemia results from iron deficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macrocytic"
+      },
+      {
+        "id": "B",
+        "text": "Microcytic"
+      },
+      {
+        "id": "C",
+        "text": "Hemolytic"
+      },
+      {
+        "id": "D",
+        "text": "Pernicious"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "9",
+        "question": "27",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p010-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is a major cause of vitamin B12 deficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dietary deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Malabsorption"
+      },
+      {
+        "id": "C",
+        "text": "Excess intake"
+      },
+      {
+        "id": "D",
+        "text": "Dehydration"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "10",
+        "question": "28",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p010-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which anemia is characterized by enlarged but fragile RBCs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microcytic anemia"
+      },
+      {
+        "id": "B",
+        "text": "Macrocytic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Hemolytic anemia"
+      },
+      {
+        "id": "D",
+        "text": "Iron deficiency anemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "10",
+        "question": "29",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p010-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the effect of folic acid deficiency on DNA synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No effect"
+      },
+      {
+        "id": "B",
+        "text": "Increases it"
+      },
+      {
+        "id": "C",
+        "text": "Reduces it"
+      },
+      {
+        "id": "D",
+        "text": "Reverses it"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "10",
+        "question": "30",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p011-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase in WBC count"
+      },
+      {
+        "id": "B",
+        "text": "Decrease in hemoglobin or RBC count"
+      },
+      {
+        "id": "C",
+        "text": "Increase in platelet count"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "11",
+        "question": "1",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p011-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the normal hemoglobin concentration in males?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10.0 g/dL"
+      },
+      {
+        "id": "B",
+        "text": "13.0 g/dL"
+      },
+      {
+        "id": "C",
+        "text": "12.0 g/dL"
+      },
+      {
+        "id": "D",
+        "text": "14.0 g/dL"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "11",
+        "question": "2",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p011-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the RBC count threshold for anemia diagnosis in females?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Less than 4.5 million/mm3"
+      },
+      {
+        "id": "B",
+        "text": "Less than 3.9 million/mm3"
+      },
+      {
+        "id": "C",
+        "text": "Less than 5.0 million/mm3"
+      },
+      {
+        "id": "D",
+        "text": "Less than 3.5 million/mm3"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "11",
+        "question": "3",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p012-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the formula for calculating MCH?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(Hb content × 10) / RBC count"
+      },
+      {
+        "id": "B",
+        "text": "(Hematocrit × 10) / RBC count"
+      },
+      {
+        "id": "C",
+        "text": "(Hb content × 100) / Hematocrit"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "12",
+        "question": "4",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p012-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal MCV values are in the range of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "25–32 pg"
+      },
+      {
+        "id": "B",
+        "text": "32–38 g/dL"
+      },
+      {
+        "id": "C",
+        "text": "80–95 μ3"
+      },
+      {
+        "id": "D",
+        "text": "1.0–2.0"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "12",
+        "question": "5",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p012-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which condition leads to an MCH value below 25 pg?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normochromia"
+      },
+      {
+        "id": "B",
+        "text": "Hypochromia"
+      },
+      {
+        "id": "C",
+        "text": "Macrocytosis"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "12",
+        "question": "6",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p013-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which type of anemia is associated with normal MCV and MCH?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microcytic hypochromic anemia"
+      },
+      {
+        "id": "B",
+        "text": "Normocytic normochromic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Macrocytic anemia"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "13",
+        "question": "7",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p013-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the primary cause of microcytic hypochromic anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin B12 deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Bone marrow depression"
+      },
+      {
+        "id": "C",
+        "text": "Iron deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Acute blood loss"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "13",
+        "question": "8",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p013-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A cause of macrocytic anemia is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Folic acid deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Rh incompatibility"
+      },
+      {
+        "id": "D",
+        "text": "G-6-PD deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "13",
+        "question": "9",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p014-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "What happens to RBCs in macrocytic anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They become smaller than normal"
+      },
+      {
+        "id": "B",
+        "text": "They remain normal in size but lose hemoglobin"
+      },
+      {
+        "id": "C",
+        "text": "They become larger than normal"
+      },
+      {
+        "id": "D",
+        "text": "They clump together"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "14",
+        "question": "10",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p014-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which condition leads to aplastic anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rh incompatibility"
+      },
+      {
+        "id": "B",
+        "text": "X-rays and atomic radiation"
+      },
+      {
+        "id": "C",
+        "text": "Chronic blood loss"
+      },
+      {
+        "id": "D",
+        "text": "Gastric HCl deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "14",
+        "question": "11",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p014-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "An effect of hypoxia caused by anemia is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased oxygen delivery"
+      },
+      {
+        "id": "B",
+        "text": "Decreased cardiac output"
+      },
+      {
+        "id": "C",
+        "text": "Dyspnea and fatigue"
+      },
+      {
+        "id": "D",
+        "text": "Increased blood viscosity"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "14",
+        "question": "12",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p015-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which factor increases cardiac workload in anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased viscosity"
+      },
+      {
+        "id": "B",
+        "text": "Vasodilation"
+      },
+      {
+        "id": "C",
+        "text": "Decreased venous return"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "15",
+        "question": "13",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p015-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-2-l2-erythrocytes-f096ecc2"
+    ],
+    "topic": "2-L2 Erythrocytes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is polycythemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased RBC count above normal"
+      },
+      {
+        "id": "B",
+        "text": "Decreased RBC count below normal"
+      },
+      {
+        "id": "C",
+        "text": "Increased hemoglobin breakdown"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "15",
+        "question": "14",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p015-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Primary polycythemia is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypoxia"
+      },
+      {
+        "id": "B",
+        "text": "Bone marrow disease"
+      },
+      {
+        "id": "C",
+        "text": "Heart disease"
+      },
+      {
+        "id": "D",
+        "text": "High altitude"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "15",
+        "question": "15",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p016-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Secondary polycythemia can result from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin B12 deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Folic acid deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Chronic hypoxia"
+      },
+      {
+        "id": "D",
+        "text": "Bone marrow depression"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "16",
+        "question": "16",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p016-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following is NOT a cause of normocytic normochromic anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute blood loss"
+      },
+      {
+        "id": "B",
+        "text": "Bone marrow depression"
+      },
+      {
+        "id": "C",
+        "text": "Iron deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Hemolytic anemia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "16",
+        "question": "17",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p016-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What distinguishes pernicious anemia from other types of anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lack of folic acid"
+      },
+      {
+        "id": "B",
+        "text": "Lack of intrinsic factor"
+      },
+      {
+        "id": "C",
+        "text": "Chronic blood loss"
+      },
+      {
+        "id": "D",
+        "text": "Iron deficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "16",
+        "question": "18",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p017-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Iron deficiency anemia is common in which condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High-altitude living"
+      },
+      {
+        "id": "B",
+        "text": "Pregnancy"
+      },
+      {
+        "id": "C",
+        "text": "Bone marrow cancer"
+      },
+      {
+        "id": "D",
+        "text": "Blood transfusion"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "17",
+        "question": "19",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p017-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which symptom is associated with anemia-induced hypoxia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyanosis"
+      },
+      {
+        "id": "B",
+        "text": "Fatigue"
+      },
+      {
+        "id": "C",
+        "text": "Increased viscosity"
+      },
+      {
+        "id": "D",
+        "text": "Hyperactivity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "17",
+        "question": "20",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p017-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "In pernicious anemia, there is a deficiency of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron"
+      },
+      {
+        "id": "B",
+        "text": "Folic acid"
+      },
+      {
+        "id": "C",
+        "text": "Gastric intrinsic factor"
+      },
+      {
+        "id": "D",
+        "text": "Hematocrit"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "17",
+        "question": "21",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p018-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-ac3feb739a"
+    ],
+    "topic": "Blood Physiology — Anemias",
+    "examStages": [
+      "final"
+    ],
+    "question": "Microcytic anemia is associated with MCV values:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Greater than 95 μ3"
+      },
+      {
+        "id": "B",
+        "text": "Less than 80 μ3"
+      },
+      {
+        "id": "C",
+        "text": "80–95 μ3"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "18",
+        "question": "22",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p018-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normocytic normochromic anemia is commonly caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute blood loss"
+      },
+      {
+        "id": "B",
+        "text": "Iron deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B12 deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Pernicious anemia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "18",
+        "question": "23",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p018-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What happens in hereditary spherocytosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreased hemoglobin"
+      },
+      {
+        "id": "B",
+        "text": "Decreased MCHC"
+      },
+      {
+        "id": "C",
+        "text": "Increased MCHC"
+      },
+      {
+        "id": "D",
+        "text": "Increased MCV"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "18",
+        "question": "24",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p019-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of these is an intrinsic cause of hemolytic anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rh incompatibility"
+      },
+      {
+        "id": "B",
+        "text": "Sickle cell anemia"
+      },
+      {
+        "id": "C",
+        "text": "Exposure to benzene"
+      },
+      {
+        "id": "D",
+        "text": "Malaria"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "19",
+        "question": "25",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p019-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which acid is required for iron absorption?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrochloric acid"
+      },
+      {
+        "id": "B",
+        "text": "Acetic acid"
+      },
+      {
+        "id": "C",
+        "text": "Citric acid"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "19",
+        "question": "26",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p019-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A deficiency of gastric HCl is seen in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macrocytic anemia"
+      },
+      {
+        "id": "B",
+        "text": "Microcytic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Normocytic anemia"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "19",
+        "question": "27",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p020-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "What does chronic blood loss result in?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polycythemia"
+      },
+      {
+        "id": "B",
+        "text": "Microcytic hypochromic anemia"
+      },
+      {
+        "id": "C",
+        "text": "Normocytic anemia"
+      },
+      {
+        "id": "D",
+        "text": "Macrocytic anemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "20",
+        "question": "28",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p020-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of these conditions increases the demand for folic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pregnancy"
+      },
+      {
+        "id": "B",
+        "text": "Aging"
+      },
+      {
+        "id": "C",
+        "text": "Chronic infections"
+      },
+      {
+        "id": "D",
+        "text": "Smoking"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "20",
+        "question": "29",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p020-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-5-iron-191c52e3"
+    ],
+    "topic": "Blood and body fluids",
+    "examStages": [
+      "final"
+    ],
+    "question": "Iron deficiency anemia is commonly due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bone marrow disease"
+      },
+      {
+        "id": "B",
+        "text": "Chronic infections"
+      },
+      {
+        "id": "C",
+        "text": "Poor dietary intake of iron"
+      },
+      {
+        "id": "D",
+        "text": "Genetic disorders"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "20",
+        "question": "30",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p021-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the primary goal of hemostasis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To maintain blood flow"
+      },
+      {
+        "id": "B",
+        "text": "To prevent blood loss after injury"
+      },
+      {
+        "id": "C",
+        "text": "To facilitate clot dissolution"
+      },
+      {
+        "id": "D",
+        "text": "To increase blood volume"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "21",
+        "question": "1",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p021-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following mechanisms contributes to vasoconstriction during hemostasis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Platelet aggregation"
+      },
+      {
+        "id": "B",
+        "text": "Nervous reflex initiated by pain"
+      },
+      {
+        "id": "C",
+        "text": "Activation of clotting factors"
+      },
+      {
+        "id": "D",
+        "text": "Release of tissue plasminogen activator"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "21",
+        "question": "2",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p021-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the normal platelet count in human blood?",
+    "options": [
+      {
+        "id": "A",
+        "text": "50,000 – 150,000 / mm3"
+      },
+      {
+        "id": "B",
+        "text": "100,000 – 300,000 / mm3"
+      },
+      {
+        "id": "C",
+        "text": "150,000 – 500,000 / mm3"
+      },
+      {
+        "id": "D",
+        "text": "500,000 – 1,000,000 / mm3"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "21",
+        "question": "3",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p022-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the role of the glycoprotein layer on the platelet membrane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Facilitates platelet contraction"
+      },
+      {
+        "id": "B",
+        "text": "Contains enzymes for prostaglandin synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Aids in adhesion to collagen fibers"
+      },
+      {
+        "id": "D",
+        "text": "Stores calcium ions"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "22",
+        "question": "4",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p022-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-c6bf0db118"
+    ],
+    "topic": "Blood Physiology — Hemostasis and Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which substance enhances platelet fusion after aggregation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High ADP concentration"
+      },
+      {
+        "id": "B",
+        "text": "Low thromboxane levels"
+      },
+      {
+        "id": "C",
+        "text": "Increased prostacyclin"
+      },
+      {
+        "id": "D",
+        "text": "Glycogen granules"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "22",
+        "question": "5",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p022-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-c6bf0db118"
+    ],
+    "topic": "Blood Physiology — Hemostasis and Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which substance is a strong vasoconstrictor and stimulates platelet release reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "B",
+        "text": "Thromboxane A2"
+      },
+      {
+        "id": "C",
+        "text": "Von Willebrand factor"
+      },
+      {
+        "id": "D",
+        "text": "Serotonin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "22",
+        "question": "6",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p023-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the role of Platelet Factor 3 (PF3) in hemostasis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It inhibits platelet aggregation."
+      },
+      {
+        "id": "B",
+        "text": "It acts as a surface for clotting factors."
+      },
+      {
+        "id": "C",
+        "text": "It stores ADP for platelet release."
+      },
+      {
+        "id": "D",
+        "text": "It stimulates endothelial repair."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "23",
+        "question": "7",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p023-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which cells produce prostacyclin, a vasodilator substance that inhibits platelet release?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Platelets"
+      },
+      {
+        "id": "B",
+        "text": "Endothelial cells"
+      },
+      {
+        "id": "C",
+        "text": "Megakaryocytes"
+      },
+      {
+        "id": "D",
+        "text": "Fibroblasts"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "23",
+        "question": "8",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p023-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "How does aspirin affect platelet function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It activates platelet aggregation."
+      },
+      {
+        "id": "B",
+        "text": "It inhibits the cyclooxygenase enzyme in platelets."
+      },
+      {
+        "id": "C",
+        "text": "It increases the synthesis of thromboxane A2."
+      },
+      {
+        "id": "D",
+        "text": "It stimulates ADP release from platelets."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "23",
+        "question": "9",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p024-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-c6bf0db118"
+    ],
+    "topic": "Blood Physiology — Hemostasis and Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which protein is essential for platelet adhesion to subendothelial collagen fibers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Albumin"
+      },
+      {
+        "id": "B",
+        "text": "Fibrinogen"
+      },
+      {
+        "id": "C",
+        "text": "Von Willebrand factor"
+      },
+      {
+        "id": "D",
+        "text": "Thrombin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "24",
+        "question": "10",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p024-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What substance released from dense granules promotes platelet aggregation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ADP"
+      },
+      {
+        "id": "B",
+        "text": "Thrombin"
+      },
+      {
+        "id": "C",
+        "text": "Collagen"
+      },
+      {
+        "id": "D",
+        "text": "Calcium ions"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "24",
+        "question": "11",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p024-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which type of granules in platelets contain clotting factors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dense granules"
+      },
+      {
+        "id": "B",
+        "text": "Alpha granules"
+      },
+      {
+        "id": "C",
+        "text": "Gamma granules"
+      },
+      {
+        "id": "D",
+        "text": "Basophilic granules"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "24",
+        "question": "12",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p025-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the role of thromboxane A2 in platelet function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It inhibits platelet aggregation."
+      },
+      {
+        "id": "B",
+        "text": "It decreases cytoplasmic calcium levels."
+      },
+      {
+        "id": "C",
+        "text": "It acts as a vasoconstrictor and stimulates aggregation."
+      },
+      {
+        "id": "D",
+        "text": "It dissolves the platelet plug."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "25",
+        "question": "13",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p025-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which enzyme converts arachidonic acid to prostaglandins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thromboxane synthetase"
+      },
+      {
+        "id": "B",
+        "text": "Cyclooxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Phospholipase A2"
+      },
+      {
+        "id": "D",
+        "text": "Prostaglandin synthase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "25",
+        "question": "14",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p025-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the function of platelet-derived growth factor (PDGF)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Promotes vasodilation"
+      },
+      {
+        "id": "B",
+        "text": "Stimulates growth and repair of vessel walls"
+      },
+      {
+        "id": "C",
+        "text": "Inhibits thromboxane A2 production"
+      },
+      {
+        "id": "D",
+        "text": "Converts fibrinogen to fibrin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "25",
+        "question": "15",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p025-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which organ primarily produces platelets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Bone marrow"
+      },
+      {
+        "id": "C",
+        "text": "Spleen"
+      },
+      {
+        "id": "D",
+        "text": "Endothelium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "25",
+        "question": "16",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p026-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the role of contractile proteins in platelets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Facilitating shape change during activation"
+      },
+      {
+        "id": "B",
+        "text": "Enhancing calcium release"
+      },
+      {
+        "id": "C",
+        "text": "Inhibiting prostacyclin synthesis"
+      },
+      {
+        "id": "D",
+        "text": "Promoting thrombin activation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "26",
+        "question": "17",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p026-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which substance limits platelet aggregation to the site of injury?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thromboxane A2"
+      },
+      {
+        "id": "B",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "C",
+        "text": "ADP"
+      },
+      {
+        "id": "D",
+        "text": "Von Willebrand factor"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "26",
+        "question": "18",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p026-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the purpose of the open canalicular system in platelets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To store prostaglandins"
+      },
+      {
+        "id": "B",
+        "text": "To facilitate membrane invaginations"
+      },
+      {
+        "id": "C",
+        "text": "To release serotonin"
+      },
+      {
+        "id": "D",
+        "text": "To synthesize thromboxane A2"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "26",
+        "question": "19",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p026-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which substance promotes the repair of vessel walls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thromboxane A2"
+      },
+      {
+        "id": "B",
+        "text": "ADP"
+      },
+      {
+        "id": "C",
+        "text": "Platelet-derived growth factor (PDGF)"
+      },
+      {
+        "id": "D",
+        "text": "Prostacyclin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "26",
+        "question": "20",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p027-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the role of dense granules in platelets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synthesize prostaglandins"
+      },
+      {
+        "id": "B",
+        "text": "Store non-protein substances like serotonin, ADP, and calcium"
+      },
+      {
+        "id": "C",
+        "text": "Facilitate platelet fusion"
+      },
+      {
+        "id": "D",
+        "text": "Secrete thromboxane A2"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "27",
+        "question": "21",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p027-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which substance released by platelets directly causes vasoconstriction at the site of injury?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ADP"
+      },
+      {
+        "id": "B",
+        "text": "Thromboxane A2"
+      },
+      {
+        "id": "C",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "D",
+        "text": "Serotonin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "27",
+        "question": "22",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p027-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What stimulates the irreversible fusion of aggregated platelets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcium ions"
+      },
+      {
+        "id": "B",
+        "text": "Thromboxane A2"
+      },
+      {
+        "id": "C",
+        "text": "High concentration of ADP"
+      },
+      {
+        "id": "D",
+        "text": "Platelet Factor 3"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "27",
+        "question": "23",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p028-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "How does prostacyclin inhibit platelet release reactions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By increasing cyclic AMP levels in platelets"
+      },
+      {
+        "id": "B",
+        "text": "By stimulating thrombin production"
+      },
+      {
+        "id": "C",
+        "text": "By binding to ADP receptors"
+      },
+      {
+        "id": "D",
+        "text": "By activating phospholipase C"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "28",
+        "question": "24",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p028-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What prevents platelets from adhering to healthy endothelium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ADP"
+      },
+      {
+        "id": "B",
+        "text": "Low levels of calcium ions"
+      },
+      {
+        "id": "C",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "D",
+        "text": "Thromboxane A2"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "28",
+        "question": "25",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p028-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which enzyme converts membrane phospholipids into arachidonic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thromboxane synthetase"
+      },
+      {
+        "id": "B",
+        "text": "Cyclooxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Phospholipase A2"
+      },
+      {
+        "id": "D",
+        "text": "Prostaglandin synthase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "28",
+        "question": "26",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p028-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which factor enhances platelet adhesion to collagen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrinogen"
+      },
+      {
+        "id": "B",
+        "text": "Von Willebrand factor"
+      },
+      {
+        "id": "C",
+        "text": "Serotonin"
+      },
+      {
+        "id": "D",
+        "text": "PDGF"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "28",
+        "question": "27",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p029-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which enzyme catalyzes the production of thromboxane A2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyclooxygenase"
+      },
+      {
+        "id": "B",
+        "text": "Thromboxane synthetase"
+      },
+      {
+        "id": "C",
+        "text": "Phospholipase A2"
+      },
+      {
+        "id": "D",
+        "text": "Prostaglandin synthase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "29",
+        "question": "28",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p029-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the role of arachidonic acid in platelet function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Promotes platelet adhesion to collagen"
+      },
+      {
+        "id": "B",
+        "text": "Acts as a precursor for prostaglandin synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Inhibits platelet aggregation"
+      },
+      {
+        "id": "D",
+        "text": "Enhances release of serotonin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "29",
+        "question": "29",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p029-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-c6bf0db118"
+    ],
+    "topic": "Blood Physiology — Hemostasis and Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which enzyme is inhibited in platelets by low doses of aspirin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thromboxane synthetase"
+      },
+      {
+        "id": "B",
+        "text": "Cyclooxygenase"
+      },
+      {
+        "id": "C",
+        "text": "Phospholipase A2"
+      },
+      {
+        "id": "D",
+        "text": "Prostaglandin synthase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "29",
+        "question": "30",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p030-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is blood coagulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of blood cells"
+      },
+      {
+        "id": "B",
+        "text": "Breakdown of fibrin clot"
+      },
+      {
+        "id": "C",
+        "text": "Formation of fibrin clot"
+      },
+      {
+        "id": "D",
+        "text": "Platelet destruction"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "30",
+        "question": "1",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p030-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which factor is known as fibrinogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor I"
+      },
+      {
+        "id": "B",
+        "text": "Factor II"
+      },
+      {
+        "id": "C",
+        "text": "Factor III"
+      },
+      {
+        "id": "D",
+        "text": "Factor IV"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "30",
+        "question": "2",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p030-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which group includes factors I, V, VIII, and XIII?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrinogen group"
+      },
+      {
+        "id": "B",
+        "text": "Prothrombin group"
+      },
+      {
+        "id": "C",
+        "text": "Contact group"
+      },
+      {
+        "id": "D",
+        "text": "Plasma group"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "30",
+        "question": "3",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p031-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which factor requires vitamin K for its synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor VIII"
+      },
+      {
+        "id": "B",
+        "text": "Factor X"
+      },
+      {
+        "id": "C",
+        "text": "Factor XIII"
+      },
+      {
+        "id": "D",
+        "text": "Factor V"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "31",
+        "question": "4",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p031-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What activates factor XI in the intrinsic pathway?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor IX"
+      },
+      {
+        "id": "B",
+        "text": "Factor XIIa"
+      },
+      {
+        "id": "C",
+        "text": "Factor VIII"
+      },
+      {
+        "id": "D",
+        "text": "Thromboplastin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "31",
+        "question": "5",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p032-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Prothrombin is converted to thrombin by active factor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "VII"
+      },
+      {
+        "id": "B",
+        "text": "X"
+      },
+      {
+        "id": "C",
+        "text": "IX"
+      },
+      {
+        "id": "D",
+        "text": "XI"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "32",
+        "question": "7",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p032-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The intrinsic pathway typically takes about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 seconds"
+      },
+      {
+        "id": "B",
+        "text": "15 seconds"
+      },
+      {
+        "id": "C",
+        "text": "6 minutes"
+      },
+      {
+        "id": "D",
+        "text": "10 minutes"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "32",
+        "question": "8",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p032-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What role does factor XIII play in coagulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activates factor VIII"
+      },
+      {
+        "id": "B",
+        "text": "Stabilizes the fibrin clot"
+      },
+      {
+        "id": "C",
+        "text": "Initiates the intrinsic pathway"
+      },
+      {
+        "id": "D",
+        "text": "Activates prothrombin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "32",
+        "question": "9",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p033-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which molecule accelerates platelet aggregation during coagulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thrombin"
+      },
+      {
+        "id": "B",
+        "text": "Factor XII"
+      },
+      {
+        "id": "C",
+        "text": "Factor X"
+      },
+      {
+        "id": "D",
+        "text": "Kallikrein"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "33",
+        "question": "10",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p033-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Thrombin catalyzes the formation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prothrombin"
+      },
+      {
+        "id": "B",
+        "text": "Fibrin"
+      },
+      {
+        "id": "C",
+        "text": "Platelets"
+      },
+      {
+        "id": "D",
+        "text": "Calcium ions"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "33",
+        "question": "11",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p033-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which pathway is faster in blood clotting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intrinsic"
+      },
+      {
+        "id": "B",
+        "text": "Extrinsic"
+      },
+      {
+        "id": "C",
+        "text": "Both are equal"
+      },
+      {
+        "id": "D",
+        "text": "Neither, depends on calcium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "33",
+        "question": "12",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p034-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which factor is formed both in the liver and in platelets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor V"
+      },
+      {
+        "id": "B",
+        "text": "Factor XIII"
+      },
+      {
+        "id": "C",
+        "text": "Factor II"
+      },
+      {
+        "id": "D",
+        "text": "Factor IX"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "34",
+        "question": "13",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p034-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which coagulation factor is absent in serum after clotting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor V"
+      },
+      {
+        "id": "B",
+        "text": "Factor XII"
+      },
+      {
+        "id": "C",
+        "text": "Factor XI"
+      },
+      {
+        "id": "D",
+        "text": "Factor IX"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "34",
+        "question": "14",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p034-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the final product of both intrinsic and extrinsic pathways?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thrombin"
+      },
+      {
+        "id": "B",
+        "text": "Active factor X"
+      },
+      {
+        "id": "C",
+        "text": "Fibrin clot"
+      },
+      {
+        "id": "D",
+        "text": "Loose fibrin threads"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "34",
+        "question": "15",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p035-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Factor VIII loses activity when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stored for long periods"
+      },
+      {
+        "id": "B",
+        "text": "Exposed to calcium"
+      },
+      {
+        "id": "C",
+        "text": "Converted to thrombin"
+      },
+      {
+        "id": "D",
+        "text": "Bound to factor IX"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "35",
+        "question": "16",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p035-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following activates factor X in the intrinsic pathway?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor IXa and VIIIa complex"
+      },
+      {
+        "id": "B",
+        "text": "Thromboplastin"
+      },
+      {
+        "id": "C",
+        "text": "Calcium and factor VII"
+      },
+      {
+        "id": "D",
+        "text": "Factor XIa"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "35",
+        "question": "17",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p035-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-stem-cells-tissue-renewal-and-meiosis-baeb64550f"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — Stem Cells, Tissue Renewal, and Meiosis",
+    "examStages": [
+      "final"
+    ],
+    "question": "The intrinsic pathway involves which sequence of activations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "XII → XI → IX → VIII → X"
+      },
+      {
+        "id": "B",
+        "text": "XII → IX → XI → X"
+      },
+      {
+        "id": "C",
+        "text": "XI → XII → IX → VIII → X"
+      },
+      {
+        "id": "D",
+        "text": "IX → VIII → X → XI → XII"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "35",
+        "question": "18",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p036-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Thromboplastin is synonymous with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor II"
+      },
+      {
+        "id": "B",
+        "text": "Tissue phospholipid (TPL)"
+      },
+      {
+        "id": "C",
+        "text": "Factor XIII"
+      },
+      {
+        "id": "D",
+        "text": "High molecular weight kininogen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "36",
+        "question": "19",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p036-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which part of factor VIII is responsible for coagulation activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "VIII-C"
+      },
+      {
+        "id": "B",
+        "text": "von Willebrand factor"
+      },
+      {
+        "id": "C",
+        "text": "VIII-RAg"
+      },
+      {
+        "id": "D",
+        "text": "Platelet factor"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "36",
+        "question": "20",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p036-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The extrinsic pathway is faster because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activates fibrinogen directly"
+      },
+      {
+        "id": "B",
+        "text": "Involves fewer steps to activate factor X"
+      },
+      {
+        "id": "C",
+        "text": "Uses intrinsic pathway components"
+      },
+      {
+        "id": "D",
+        "text": "Functions without tissue phospholipids"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "36",
+        "question": "21",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p037-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Thrombin is formed from prothrombin by the action of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor XIII"
+      },
+      {
+        "id": "B",
+        "text": "Factor X"
+      },
+      {
+        "id": "C",
+        "text": "Factor IX"
+      },
+      {
+        "id": "D",
+        "text": "Platelets"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "37",
+        "question": "22",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p037-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which factor is activated by exposure to subendothelial collagen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor XII"
+      },
+      {
+        "id": "B",
+        "text": "Factor VIII"
+      },
+      {
+        "id": "C",
+        "text": "Factor IX"
+      },
+      {
+        "id": "D",
+        "text": "Factor XI"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "37",
+        "question": "23",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p037-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Factor VIII and von Willebrand factor bind together in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Platelets"
+      },
+      {
+        "id": "C",
+        "text": "Bone marrow"
+      },
+      {
+        "id": "D",
+        "text": "Plasma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "37",
+        "question": "24",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p038-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "What enhances the action of factors V, VIII, IX, and X during clotting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor XIII"
+      },
+      {
+        "id": "B",
+        "text": "Thrombin"
+      },
+      {
+        "id": "C",
+        "text": "Platelets"
+      },
+      {
+        "id": "D",
+        "text": "Calcium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "38",
+        "question": "25",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p038-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "The conversion of fibrinogen to fibrin is catalyzed by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor X"
+      },
+      {
+        "id": "B",
+        "text": "Factor V"
+      },
+      {
+        "id": "C",
+        "text": "Thrombin"
+      },
+      {
+        "id": "D",
+        "text": "Factor VIII"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "38",
+        "question": "26",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p038-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Prothrombin synthesis requires which vitamin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin A"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "38",
+        "question": "27",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p039-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "What catalyzes activation of factor XII?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High Molecular Weight Kininogen (HMWK)"
+      },
+      {
+        "id": "B",
+        "text": "Plasma Kallikrein"
+      },
+      {
+        "id": "C",
+        "text": "Cyclooxygenase"
+      },
+      {
+        "id": "D",
+        "text": "a & b"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "39",
+        "question": "28",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p039-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following is NOT activated by thrombin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor VIII"
+      },
+      {
+        "id": "B",
+        "text": "Factor XI"
+      },
+      {
+        "id": "C",
+        "text": "Factor XII"
+      },
+      {
+        "id": "D",
+        "text": "Factor XIII"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "39",
+        "question": "29",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p039-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which pathway is slower but involves more coagulation factors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extrinsic pathway"
+      },
+      {
+        "id": "B",
+        "text": "Intrinsic pathway"
+      },
+      {
+        "id": "C",
+        "text": "Both pathways are equally slow"
+      },
+      {
+        "id": "D",
+        "text": "Neither pathway involves multiple factors"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "39",
+        "question": "30",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p040-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the primary role of anti-clotting mechanisms in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Promote platelet aggregation"
+      },
+      {
+        "id": "B",
+        "text": "Facilitate clot formation"
+      },
+      {
+        "id": "C",
+        "text": "Limit clot formation and break down clots"
+      },
+      {
+        "id": "D",
+        "text": "Activate thrombin continuously"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "40",
+        "question": "1",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p040-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What prevents platelet aggregation under normal conditions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver function"
+      },
+      {
+        "id": "B",
+        "text": "Smooth vascular endothelium"
+      },
+      {
+        "id": "C",
+        "text": "Heparin production"
+      },
+      {
+        "id": "D",
+        "text": "Fibrinogen activation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "40",
+        "question": "2",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p040-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which organ removes activated clotting factors from the blood?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kidneys"
+      },
+      {
+        "id": "B",
+        "text": "Bone marrow"
+      },
+      {
+        "id": "C",
+        "text": "Liver"
+      },
+      {
+        "id": "D",
+        "text": "Spleen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "40",
+        "question": "3",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p041-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "What naturally occurring substance enhances anti-thrombin III activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "B",
+        "text": "Heparin"
+      },
+      {
+        "id": "C",
+        "text": "Protein S"
+      },
+      {
+        "id": "D",
+        "text": "Thrombomodulin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "41",
+        "question": "4",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p041-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the role of prostacyclin in anti-clotting mechanisms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activates TPA"
+      },
+      {
+        "id": "B",
+        "text": "Prevents platelet aggregation"
+      },
+      {
+        "id": "C",
+        "text": "Inhibits fibrinogen formation"
+      },
+      {
+        "id": "D",
+        "text": "Deactivates plasmin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "41",
+        "question": "5",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p041-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Anti-thrombin III inhibits which clotting factors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factors I and XIII"
+      },
+      {
+        "id": "B",
+        "text": "Factors II and VII"
+      },
+      {
+        "id": "C",
+        "text": "Factors IX, X, XI, and XII"
+      },
+      {
+        "id": "D",
+        "text": "Factors V and VIII"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "41",
+        "question": "6",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p042-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which cells lack thrombomodulin expression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pulmonary endothelial cells"
+      },
+      {
+        "id": "B",
+        "text": "Cerebral microcirculation endothelial cells"
+      },
+      {
+        "id": "C",
+        "text": "Hepatic endothelial cells"
+      },
+      {
+        "id": "D",
+        "text": "Coronary endothelial cells"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "42",
+        "question": "7",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p042-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Thrombomodulin combines with which substance to exhibit anticoagulant properties?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protein S"
+      },
+      {
+        "id": "B",
+        "text": "Thrombin"
+      },
+      {
+        "id": "C",
+        "text": "Fibrin"
+      },
+      {
+        "id": "D",
+        "text": "TPA"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "42",
+        "question": "8",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p042-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the primary role of activated Protein C in the blood?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activate plasmin"
+      },
+      {
+        "id": "B",
+        "text": "Inactivate clotting factors V and VIII"
+      },
+      {
+        "id": "C",
+        "text": "Stimulate fibrin formation"
+      },
+      {
+        "id": "D",
+        "text": "Enhance platelet aggregation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "42",
+        "question": "9",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p043-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What cofactor works with activated Protein C in the anticoagulation process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "B",
+        "text": "Heparin"
+      },
+      {
+        "id": "C",
+        "text": "Protein S"
+      },
+      {
+        "id": "D",
+        "text": "Anti-thrombin III"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "43",
+        "question": "10",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p043-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the result of inactivating inhibitors of TPA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activation of thrombin"
+      },
+      {
+        "id": "B",
+        "text": "Activation of TPA"
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of fibrin formation"
+      },
+      {
+        "id": "D",
+        "text": "Prevention of platelet aggregation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "43",
+        "question": "11",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p043-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What does plasmin do in the fibrinolytic system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Forms thrombin"
+      },
+      {
+        "id": "B",
+        "text": "Lysates fibrin and fibrinogen"
+      },
+      {
+        "id": "C",
+        "text": "Activates factor VIII"
+      },
+      {
+        "id": "D",
+        "text": "Promotes platelet aggregation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "43",
+        "question": "12",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p044-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What inhibits thrombin in the fibrinolytic system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrin degradation products (FDP)"
+      },
+      {
+        "id": "B",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "C",
+        "text": "Protein S"
+      },
+      {
+        "id": "D",
+        "text": "Thrombomodulin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "44",
+        "question": "13",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p044-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "What substance is a precursor to plasmin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrinogen"
+      },
+      {
+        "id": "B",
+        "text": "Plasminogen"
+      },
+      {
+        "id": "C",
+        "text": "TPA"
+      },
+      {
+        "id": "D",
+        "text": "Protein S"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "44",
+        "question": "14",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p044-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which substance directly activates plasminogen into plasmin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heparin"
+      },
+      {
+        "id": "B",
+        "text": "Tissue plasminogen activator (TPA)"
+      },
+      {
+        "id": "C",
+        "text": "Thrombomodulin"
+      },
+      {
+        "id": "D",
+        "text": "Protein C"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "44",
+        "question": "15",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p045-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the effect of fibrin degradation products (FDP) on clotting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enhance thrombin activity"
+      },
+      {
+        "id": "B",
+        "text": "Inhibit thrombin"
+      },
+      {
+        "id": "C",
+        "text": "Promote plasminogen formation"
+      },
+      {
+        "id": "D",
+        "text": "Activate factor XII"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "45",
+        "question": "16",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p045-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which mechanism limits platelet plug formation to the site of injury?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "B",
+        "text": "Heparin"
+      },
+      {
+        "id": "C",
+        "text": "TPA"
+      },
+      {
+        "id": "D",
+        "text": "Fibrinolysis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "45",
+        "question": "17",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p045-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "How does thrombomodulin transform thrombin's role in blood coagulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converts thrombin into an anticoagulant activator"
+      },
+      {
+        "id": "B",
+        "text": "Enhances thrombin's clotting function"
+      },
+      {
+        "id": "C",
+        "text": "Inhibits thrombin's interaction with fibrin"
+      },
+      {
+        "id": "D",
+        "text": "Converts thrombin into fibrinogen"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "45",
+        "question": "18",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p046-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-the-cell-4b35b68d"
+    ],
+    "topic": "The Cell",
+    "examStages": [
+      "final"
+    ],
+    "question": "What clinical application does synthetic TPA have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevents clot formation"
+      },
+      {
+        "id": "B",
+        "text": "Dissolves clots in myocardial infarction"
+      },
+      {
+        "id": "C",
+        "text": "Enhances platelet aggregation"
+      },
+      {
+        "id": "D",
+        "text": "Inactivates Protein C"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "46",
+        "question": "19",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p046-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "What action does active TPA perform in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activates fibrin formation"
+      },
+      {
+        "id": "B",
+        "text": "Converts plasminogen to plasmin"
+      },
+      {
+        "id": "C",
+        "text": "Inactivates thrombin"
+      },
+      {
+        "id": "D",
+        "text": "Stimulates platelet activation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "46",
+        "question": "20",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p046-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-8-l8-platelets-9a55c9b9"
+    ],
+    "topic": "8-L8 Platelets",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which factors are directly inactivated by activated Protein C?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factors II and X"
+      },
+      {
+        "id": "B",
+        "text": "Factors V and VIII"
+      },
+      {
+        "id": "C",
+        "text": "Factors IX and XI"
+      },
+      {
+        "id": "D",
+        "text": "Factors I and XIII"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "46",
+        "question": "21",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p047-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What happens to thrombin when fibrin degradation products are formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is activated"
+      },
+      {
+        "id": "B",
+        "text": "It is inhibited"
+      },
+      {
+        "id": "C",
+        "text": "It converts into fibrin"
+      },
+      {
+        "id": "D",
+        "text": "It promotes TPA activity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "47",
+        "question": "22",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p047-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which system is responsible for breaking down fibrin clots?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coagulation system"
+      },
+      {
+        "id": "B",
+        "text": "Fibrinolytic system"
+      },
+      {
+        "id": "C",
+        "text": "Vascular endothelium"
+      },
+      {
+        "id": "D",
+        "text": "Platelet aggregation system"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "47",
+        "question": "23",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p047-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the function of thrombomodulin in clot regulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activates factor X"
+      },
+      {
+        "id": "B",
+        "text": "Combines with thrombin to activate Protein C"
+      },
+      {
+        "id": "C",
+        "text": "Stimulates fibrin formation"
+      },
+      {
+        "id": "D",
+        "text": "Prevents plasminogen activation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "47",
+        "question": "24",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p048-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is a direct effect of plasmin activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of fibrin clots"
+      },
+      {
+        "id": "B",
+        "text": "Degradation of fibrin and fibrinogen"
+      },
+      {
+        "id": "C",
+        "text": "Activation of thrombin"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of TPA"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "48",
+        "question": "25",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p048-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What does the liver contribute to anti-clotting mechanisms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Produces TPA"
+      },
+      {
+        "id": "B",
+        "text": "Removes activated clotting factors"
+      },
+      {
+        "id": "C",
+        "text": "Activates plasminogen"
+      },
+      {
+        "id": "D",
+        "text": "Produces thrombomodulin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "48",
+        "question": "26",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p048-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following is a general anti-clotting mechanism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal Vascular Endothelium"
+      },
+      {
+        "id": "B",
+        "text": "Liver"
+      },
+      {
+        "id": "C",
+        "text": "Heparin"
+      },
+      {
+        "id": "D",
+        "text": "A & B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "48",
+        "question": "27",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p049-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the role of heparin in anti-clotting mechanisms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevents platelet aggregation"
+      },
+      {
+        "id": "B",
+        "text": "Facilitates anti-thrombin III activity"
+      },
+      {
+        "id": "C",
+        "text": "Activates Protein C directly"
+      },
+      {
+        "id": "D",
+        "text": "Inhibits TPA"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "49",
+        "question": "28",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p049-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which of the following is a specific anti-clotting mechanism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostacyclin"
+      },
+      {
+        "id": "B",
+        "text": "Anti-thrombin III"
+      },
+      {
+        "id": "C",
+        "text": "Fibrinolytic system"
+      },
+      {
+        "id": "D",
+        "text": "A & B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "49",
+        "question": "29",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p049-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the result of prostacyclin production at the site of an injury?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Platelet aggregation is inhibited"
+      },
+      {
+        "id": "B",
+        "text": "Thrombin is activated"
+      },
+      {
+        "id": "C",
+        "text": "Fibrin is formed"
+      },
+      {
+        "id": "D",
+        "text": "Plasminogen activation is halted"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "49",
+        "question": "30",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p050-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is Thrombocytopenic Purpura characterized by?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemorrhages in joints"
+      },
+      {
+        "id": "B",
+        "text": "Subcutaneous small hemorrhages (petechiae)"
+      },
+      {
+        "id": "C",
+        "text": "Deficiency of vitamin K"
+      },
+      {
+        "id": "D",
+        "text": "Atherosclerosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "50",
+        "question": "1",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p050-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What platelet count defines Thrombocytopenic Purpura?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Below 100,000/cmm"
+      },
+      {
+        "id": "B",
+        "text": "Below 50,000/cmm"
+      },
+      {
+        "id": "C",
+        "text": "Below 75,000/cmm"
+      },
+      {
+        "id": "D",
+        "text": "Below 10,000/cmm"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "50",
+        "question": "2",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p050-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch4-covering-or-lining-epithelia-68969b8b80"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 4 — Covering or Lining Epithelia",
+    "examStages": [
+      "final"
+    ],
+    "question": "Why do newborns often have vitamin K deficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insufficient sunlight exposure"
+      },
+      {
+        "id": "B",
+        "text": "Lack of intestinal bacterial flora"
+      },
+      {
+        "id": "C",
+        "text": "Poor liver function"
+      },
+      {
+        "id": "D",
+        "text": "High metabolism"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "50",
+        "question": "3",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p051-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-ribosomes-and-endoplasmic-reticulum-760f428893"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — Ribosomes and Endoplasmic Reticulum",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is Hemophilia primarily caused by?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Platelet deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin C deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Deficiency of specific clotting factors"
+      },
+      {
+        "id": "D",
+        "text": "Low blood volume"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "51",
+        "question": "4",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p051-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which type of hemophilia is the most common?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemophilia A"
+      },
+      {
+        "id": "B",
+        "text": "Hemophilia B"
+      },
+      {
+        "id": "C",
+        "text": "Hemophilia C"
+      },
+      {
+        "id": "D",
+        "text": "Von Willebrand disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "51",
+        "question": "5",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p051-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Hemophilia A is due to a deficiency of which factor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factor IX"
+      },
+      {
+        "id": "B",
+        "text": "Factor VIII"
+      },
+      {
+        "id": "C",
+        "text": "Factor XI"
+      },
+      {
+        "id": "D",
+        "text": "Factor X"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "51",
+        "question": "6",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p052-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What condition results from the slowing of blood flow in leg veins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thrombocytopenic Purpura"
+      },
+      {
+        "id": "B",
+        "text": "Thrombosis"
+      },
+      {
+        "id": "C",
+        "text": "Hemophilia"
+      },
+      {
+        "id": "D",
+        "text": "DIC"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "52",
+        "question": "7",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p052-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is a major cause of atherosclerosis-related thrombosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obstructive jaundice"
+      },
+      {
+        "id": "B",
+        "text": "Roughness of vascular endothelium"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Renal dialysis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "52",
+        "question": "8",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p052-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Disseminated Intravascular Coagulation (DIC) is characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Excessive bleeding only"
+      },
+      {
+        "id": "B",
+        "text": "Excessive clotting only"
+      },
+      {
+        "id": "C",
+        "text": "Both excessive bleeding and clotting"
+      },
+      {
+        "id": "D",
+        "text": "Normal hemostasis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "52",
+        "question": "9",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p053-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What factor is responsible for excessive clotting in DIC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low platelet count"
+      },
+      {
+        "id": "B",
+        "text": "Excessive thromboplastin production"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Rough vascular endothelium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "53",
+        "question": "10",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p053-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which condition is a risk factor for thrombus formation in veins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Varicose veins"
+      },
+      {
+        "id": "B",
+        "text": "Hemophilia"
+      },
+      {
+        "id": "C",
+        "text": "DIC"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K deficiency"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "53",
+        "question": "11",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p053-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Bleeding Time (BT) depends on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clotting factors"
+      },
+      {
+        "id": "B",
+        "text": "Platelet count and function"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K levels"
+      },
+      {
+        "id": "D",
+        "text": "Intrinsic pathway activity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "53",
+        "question": "12",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p054-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the normal bleeding time (BT) range?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-3 minutes"
+      },
+      {
+        "id": "B",
+        "text": "3-10 minutes"
+      },
+      {
+        "id": "C",
+        "text": "15 seconds"
+      },
+      {
+        "id": "D",
+        "text": "30-40 seconds"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "54",
+        "question": "13",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p054-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Whole Blood Clotting Time (CT) is prolonged in which condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thrombocytopenic Purpura"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Atherosclerosis"
+      },
+      {
+        "id": "D",
+        "text": "Pregnancy"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "54",
+        "question": "14",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p054-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal clotting time (CT) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-3 minutes"
+      },
+      {
+        "id": "B",
+        "text": "3-10 minutes"
+      },
+      {
+        "id": "C",
+        "text": "15 seconds"
+      },
+      {
+        "id": "D",
+        "text": "30-40 seconds"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "54",
+        "question": "15",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p055-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is Prothrombin Time (PT) used to assess?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intrinsic pathway"
+      },
+      {
+        "id": "B",
+        "text": "Extrinsic pathway"
+      },
+      {
+        "id": "C",
+        "text": "Platelet count"
+      },
+      {
+        "id": "D",
+        "text": "Bleeding time"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "55",
+        "question": "16",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p055-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch1-visualizing-specific-molecules-c4ec3a433c"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 1 — Visualizing Specific Molecules",
+    "examStages": [
+      "final"
+    ],
+    "question": "A prolonged PT indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thrombocytopenia"
+      },
+      {
+        "id": "B",
+        "text": "Hemophilia"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Atherosclerosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "55",
+        "question": "17",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p055-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Activated Partial Thromboplastin Time (APTT) measures:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Platelet count"
+      },
+      {
+        "id": "B",
+        "text": "Extrinsic pathway"
+      },
+      {
+        "id": "C",
+        "text": "Intrinsic pathway"
+      },
+      {
+        "id": "D",
+        "text": "Total blood volume"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "55",
+        "question": "18",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p056-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A prolonged APTT is typically seen in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin K deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Hemophilia"
+      },
+      {
+        "id": "C",
+        "text": "Atherosclerosis"
+      },
+      {
+        "id": "D",
+        "text": "Thrombocytopenic Purpura"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "56",
+        "question": "19",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p056-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal APTT range is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "3-10 minutes"
+      },
+      {
+        "id": "B",
+        "text": "15 seconds"
+      },
+      {
+        "id": "C",
+        "text": "1-3 minutes"
+      },
+      {
+        "id": "D",
+        "text": "30-40 seconds"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "56",
+        "question": "20",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p056-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which conditions cause excessive bleeding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thrombocytopenic purpura"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Hemophilia"
+      },
+      {
+        "id": "D",
+        "text": "A & B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "56",
+        "question": "21",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p057-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which conditions cause thrombosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slowing of blood flow in veins"
+      },
+      {
+        "id": "B",
+        "text": "Roughness of vascular endothelium"
+      },
+      {
+        "id": "C",
+        "text": "Hemophilia"
+      },
+      {
+        "id": "D",
+        "text": "A & B"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "57",
+        "question": "22",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p057-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What can cause a slowing of blood flow in veins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High platelet count"
+      },
+      {
+        "id": "B",
+        "text": "Prolonged bed rest"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K deficiency"
+      },
+      {
+        "id": "D",
+        "text": "APTT abnormalities"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "57",
+        "question": "23",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p057-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Renal dialysis is a potential cause of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "DIC"
+      },
+      {
+        "id": "B",
+        "text": "Atherosclerosis"
+      },
+      {
+        "id": "C",
+        "text": "Hemophilia"
+      },
+      {
+        "id": "D",
+        "text": "Thrombocytopenia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "57",
+        "question": "24",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p058-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "A major symptom of thrombocytopenia is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Joint hemorrhages"
+      },
+      {
+        "id": "B",
+        "text": "Petechiae"
+      },
+      {
+        "id": "C",
+        "text": "Excessive clotting"
+      },
+      {
+        "id": "D",
+        "text": "High PT values"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "58",
+        "question": "25",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p058-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "What is the primary source of vitamin K in adults?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diet"
+      },
+      {
+        "id": "B",
+        "text": "Liver synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Intestinal bacterial flora"
+      },
+      {
+        "id": "D",
+        "text": "Supplements"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "58",
+        "question": "26",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p058-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-1-cytology-1-26-27-intro-basic-info-3a8e15a4"
+    ],
+    "topic": "Cytology (1): Introduction and Basic Information",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which pathway is evaluated by PT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intrinsic pathway"
+      },
+      {
+        "id": "B",
+        "text": "Extrinsic pathway"
+      },
+      {
+        "id": "C",
+        "text": "Common pathway"
+      },
+      {
+        "id": "D",
+        "text": "Platelet pathway"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "58",
+        "question": "27",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p059-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "What test evaluates platelet function and count?",
+    "options": [
+      {
+        "id": "A",
+        "text": "APTT"
+      },
+      {
+        "id": "B",
+        "text": "PT"
+      },
+      {
+        "id": "C",
+        "text": "BT"
+      },
+      {
+        "id": "D",
+        "text": "CT"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "59",
+        "question": "28",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p059-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "What does a prolonged BT suggest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Platelet dysfunction"
+      },
+      {
+        "id": "B",
+        "text": "Extrinsic pathway defect"
+      },
+      {
+        "id": "C",
+        "text": "Intrinsic pathway defect"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin K deficiency"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "59",
+        "question": "29",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1jfE2a-p059-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-blood-2025-part-2-5352f778"
+    ],
+    "topic": "Blood 2025 part 2",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which test is prolonged in both intrinsic and extrinsic pathway disorders?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bleeding Time (BT)"
+      },
+      {
+        "id": "B",
+        "text": "Whole Blood Clotting Time (CT)"
+      },
+      {
+        "id": "C",
+        "text": "Prothrombin Time (PT)"
+      },
+      {
+        "id": "D",
+        "text": "Activated Partial Thromboplastin Time (APTT)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Physiology FHB101 Questions (Final).pdf",
+        "page": "59",
+        "question": "30",
+        "driveId": "1jfE2a3ScNnZO2rVmEncAwDcOG27FG4NE"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p003-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
+    ],
+    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "examStages": [
+      "final"
+    ],
+    "question": "Anatomy is the science dealing with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Function of the body"
+      },
+      {
+        "id": "B",
+        "text": "Structure of the human body"
+      },
+      {
+        "id": "C",
+        "text": "Diseases of the body"
+      },
+      {
+        "id": "D",
+        "text": "Movement of the body"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "3",
+        "question": "1",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p003-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "The standard anatomical position requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Body lying down with arms folded"
+      },
+      {
+        "id": "B",
+        "text": "Body erect, arms at side, palms forward, feet forward"
+      },
+      {
+        "id": "C",
+        "text": "Body sitting with legs crossed"
+      },
+      {
+        "id": "D",
+        "text": "Body standing with arms crossed"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "3",
+        "question": "2",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p003-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "The sagittal plane divides the body into:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anterior and posterior parts"
+      },
+      {
+        "id": "B",
+        "text": "Right and left parts"
+      },
+      {
+        "id": "C",
+        "text": "Upper and lower parts"
+      },
+      {
+        "id": "D",
+        "text": "External and internal parts"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "3",
+        "question": "3",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p003-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
+    ],
+    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "examStages": [
+      "final"
+    ],
+    "question": "The median plane:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Runs parallel to coronal plane"
+      },
+      {
+        "id": "B",
+        "text": "Divides the body into equal right and left halves"
+      },
+      {
+        "id": "C",
+        "text": "Divides the body into unequal halves"
+      },
+      {
+        "id": "D",
+        "text": "Passes horizontally"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "3",
+        "question": "4",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p003-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Coronal planes divide the body into:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superior and inferior"
+      },
+      {
+        "id": "B",
+        "text": "Right and left"
+      },
+      {
+        "id": "C",
+        "text": "Anterior and posterior"
+      },
+      {
+        "id": "D",
+        "text": "Internal and external"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "3",
+        "question": "5",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p003-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Horizontal (transverse) planes divide the body into:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Right and left parts"
+      },
+      {
+        "id": "B",
+        "text": "Upper and lower parts"
+      },
+      {
+        "id": "C",
+        "text": "Anterior and posterior parts"
+      },
+      {
+        "id": "D",
+        "text": "Superficial and deep"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "3",
+        "question": "6",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p003-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "A structure nearer to the median plane is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lateral"
+      },
+      {
+        "id": "B",
+        "text": "Medial"
+      },
+      {
+        "id": "C",
+        "text": "Superior"
+      },
+      {
+        "id": "D",
+        "text": "Distal 4"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "3",
+        "question": "7",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p004-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "In the hand, the terms used instead of anterior and posterior are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ventral and dorsal"
+      },
+      {
+        "id": "B",
+        "text": "Palmar and dorsal"
+      },
+      {
+        "id": "C",
+        "text": "Cranial and caudal"
+      },
+      {
+        "id": "D",
+        "text": "Superior and inferior"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "4",
+        "question": "8",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p004-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The term proximal means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Away from the trunk"
+      },
+      {
+        "id": "B",
+        "text": "Nearer to the trunk or point of attachment"
+      },
+      {
+        "id": "C",
+        "text": "Below another structure"
+      },
+      {
+        "id": "D",
+        "text": "Closer to surface"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "4",
+        "question": "9",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p004-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "The opposite of superficial is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "External"
+      },
+      {
+        "id": "B",
+        "text": "Proximal"
+      },
+      {
+        "id": "C",
+        "text": "Deep"
+      },
+      {
+        "id": "D",
+        "text": "Inferior"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "4",
+        "question": "10",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p004-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The skin consists of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dermis only"
+      },
+      {
+        "id": "B",
+        "text": "Epidermis only"
+      },
+      {
+        "id": "C",
+        "text": "Epidermis and dermis"
+      },
+      {
+        "id": "D",
+        "text": "Fat layer only"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "4",
+        "question": "11",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p004-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Collagen fibers in the dermis arranged in rows are called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dermal lines"
+      },
+      {
+        "id": "B",
+        "text": "Langer’s lines"
+      },
+      {
+        "id": "C",
+        "text": "Retinacula"
+      },
+      {
+        "id": "D",
+        "text": "Fascial bands"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "4",
+        "question": "12",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p004-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
+    ],
+    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "examStages": [
+      "final"
+    ],
+    "question": "The superficial fascia is devoid of adipose tissue in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abdomen"
+      },
+      {
+        "id": "B",
+        "text": "Scalp"
+      },
+      {
+        "id": "C",
+        "text": "Eyelids and auricle of ear"
+      },
+      {
+        "id": "D",
+        "text": "Palm"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "4",
+        "question": "13",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p004-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The deep fascia may form thickened bands called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Septa"
+      },
+      {
+        "id": "B",
+        "text": "Retinacula"
+      },
+      {
+        "id": "C",
+        "text": "Aponeurosis"
+      },
+      {
+        "id": "D",
+        "text": "Tendons 5"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "4",
+        "question": "14",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p005-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
+    ],
+    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "examStages": [
+      "final"
+    ],
+    "question": "The skeleton is divided into:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cranial and facial parts"
+      },
+      {
+        "id": "B",
+        "text": "Axial and appendicular parts"
+      },
+      {
+        "id": "C",
+        "text": "Dorsal and ventral parts"
+      },
+      {
+        "id": "D",
+        "text": "Superior and inferior parts"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "5",
+        "question": "15",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p005-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The vertebral column consists of how many vertebrae?",
+    "options": [
+      {
+        "id": "A",
+        "text": "28"
+      },
+      {
+        "id": "B",
+        "text": "31"
+      },
+      {
+        "id": "C",
+        "text": "33"
+      },
+      {
+        "id": "D",
+        "text": "35"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "5",
+        "question": "16",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p005-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The sternum consists of all except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Manubrium"
+      },
+      {
+        "id": "B",
+        "text": "Body"
+      },
+      {
+        "id": "C",
+        "text": "Hyoid bone"
+      },
+      {
+        "id": "D",
+        "text": "Xiphoid process"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "5",
+        "question": "17",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p005-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The last two ribs are called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "True ribs"
+      },
+      {
+        "id": "B",
+        "text": "False ribs"
+      },
+      {
+        "id": "C",
+        "text": "Floating ribs"
+      },
+      {
+        "id": "D",
+        "text": "Attached ribs"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "5",
+        "question": "18",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p005-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The proximal bone of the lower limb is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tibia"
+      },
+      {
+        "id": "B",
+        "text": "Femur"
+      },
+      {
+        "id": "C",
+        "text": "Fibula"
+      },
+      {
+        "id": "D",
+        "text": "Tarsal bones"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "5",
+        "question": "19",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p005-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Sesamoid bone example is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vertebra"
+      },
+      {
+        "id": "B",
+        "text": "Patella"
+      },
+      {
+        "id": "C",
+        "text": "Humerus"
+      },
+      {
+        "id": "D",
+        "text": "Scapula"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "5",
+        "question": "20",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p005-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Bone hardness is due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collagen only"
+      },
+      {
+        "id": "B",
+        "text": "Inorganic salts (calcium & phosphate)"
+      },
+      {
+        "id": "C",
+        "text": "Fat deposits"
+      },
+      {
+        "id": "D",
+        "text": "Elastic fibers 6"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "5",
+        "question": "21",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p006-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The outer hard layer of bone is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spongy bone"
+      },
+      {
+        "id": "B",
+        "text": "Compact bone"
+      },
+      {
+        "id": "C",
+        "text": "Marrow cavity"
+      },
+      {
+        "id": "D",
+        "text": "Periosteum"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "6",
+        "question": "22",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p006-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The shaft of a long bone is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epiphysis"
+      },
+      {
+        "id": "B",
+        "text": "Metaphysis"
+      },
+      {
+        "id": "C",
+        "text": "Diaphysis"
+      },
+      {
+        "id": "D",
+        "text": "Periosteum"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "6",
+        "question": "23",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p006-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The plate where bone length increases is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Periosteum"
+      },
+      {
+        "id": "B",
+        "text": "Epiphyseal plate"
+      },
+      {
+        "id": "C",
+        "text": "Articular cartilage"
+      },
+      {
+        "id": "D",
+        "text": "Medullary cavity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "6",
+        "question": "24",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p006-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which cartilage type forms intervertebral discs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyaline"
+      },
+      {
+        "id": "B",
+        "text": "Elastic"
+      },
+      {
+        "id": "C",
+        "text": "Fibrocartilage"
+      },
+      {
+        "id": "D",
+        "text": "Calcified cartilage"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "6",
+        "question": "25",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p006-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Skeletal muscles are also called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Involuntary muscles"
+      },
+      {
+        "id": "B",
+        "text": "Non-striated muscles"
+      },
+      {
+        "id": "C",
+        "text": "Voluntary striated muscles"
+      },
+      {
+        "id": "D",
+        "text": "Smooth muscles"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "6",
+        "question": "26",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p006-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The relatively fixed attachment of muscle is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insertion"
+      },
+      {
+        "id": "B",
+        "text": "Origin"
+      },
+      {
+        "id": "C",
+        "text": "Belly"
+      },
+      {
+        "id": "D",
+        "text": "Raphe"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "6",
+        "question": "27",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p006-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Flexion refers to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Straightening of joint"
+      },
+      {
+        "id": "B",
+        "text": "Approximation of two ventral surfaces"
+      },
+      {
+        "id": "C",
+        "text": "Moving limb away from midline"
+      },
+      {
+        "id": "D",
+        "text": "Lateral rotation 7"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "6",
+        "question": "28",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p007-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Supination of the forearm means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial rotation"
+      },
+      {
+        "id": "B",
+        "text": "Lateral rotation"
+      },
+      {
+        "id": "C",
+        "text": "Inversion"
+      },
+      {
+        "id": "D",
+        "text": "Eversion"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "7",
+        "question": "29",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p007-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-2-fhb-101-anatomy-lec-2-2025-5cccd76d"
+    ],
+    "topic": "2. FHB 101 Anatomy LEC 2 2025",
+    "examStages": [
+      "final"
+    ],
+    "question": "Prime mover muscle refers to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Opposing muscle"
+      },
+      {
+        "id": "B",
+        "text": "Stabilizing muscle"
+      },
+      {
+        "id": "C",
+        "text": "Chief muscle for a movement"
+      },
+      {
+        "id": "D",
+        "text": "Accessory muscle"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "7",
+        "question": "30",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p007-q031",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The type of fibrous joint fixing teeth in sockets is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suture"
+      },
+      {
+        "id": "B",
+        "text": "Syndesmosis"
+      },
+      {
+        "id": "C",
+        "text": "Gomphosis"
+      },
+      {
+        "id": "D",
+        "text": "Synchondrosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "7",
+        "question": "31",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p007-q032",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The joint between epiphysis and diaphysis in growing bone is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Secondary cartilaginous joint"
+      },
+      {
+        "id": "B",
+        "text": "Primary cartilaginous joint"
+      },
+      {
+        "id": "C",
+        "text": "Synovial joint"
+      },
+      {
+        "id": "D",
+        "text": "Fibrous joint"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "7",
+        "question": "32",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p007-q033",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The most common and movable joint type is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrous"
+      },
+      {
+        "id": "B",
+        "text": "Cartilaginous"
+      },
+      {
+        "id": "C",
+        "text": "Synovial"
+      },
+      {
+        "id": "D",
+        "text": "Secondary"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "7",
+        "question": "33",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p007-q034",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "The hip joint is an example of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hinge"
+      },
+      {
+        "id": "B",
+        "text": "Pivot"
+      },
+      {
+        "id": "C",
+        "text": "Ball and socket"
+      },
+      {
+        "id": "D",
+        "text": "Saddle"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "7",
+        "question": "34",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p007-q035",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Which artery carries deoxygenated blood?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aorta"
+      },
+      {
+        "id": "B",
+        "text": "Coronary artery"
+      },
+      {
+        "id": "C",
+        "text": "Pulmonary artery"
+      },
+      {
+        "id": "D",
+        "text": "Carotid artery 8"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "7",
+        "question": "35",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p008-q036",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Veins dieer from arteries in having:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thick muscular wall"
+      },
+      {
+        "id": "B",
+        "text": "Elastic wall"
+      },
+      {
+        "id": "C",
+        "text": "Valves"
+      },
+      {
+        "id": "D",
+        "text": "No lumen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "8",
+        "question": "36",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p008-q037",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The largest lymphatic vessel is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Right lymphatic duct"
+      },
+      {
+        "id": "B",
+        "text": "Thoracic duct"
+      },
+      {
+        "id": "C",
+        "text": "Jugular vein"
+      },
+      {
+        "id": "D",
+        "text": "Coronary sinus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "8",
+        "question": "37",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p008-q038",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Lymph vessels are absent in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lungs"
+      },
+      {
+        "id": "B",
+        "text": "Liver"
+      },
+      {
+        "id": "C",
+        "text": "Brain and spinal cord"
+      },
+      {
+        "id": "D",
+        "text": "Kidneys"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "8",
+        "question": "38",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p008-q039",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "The central nervous system includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brain and spinal cord"
+      },
+      {
+        "id": "B",
+        "text": "Cranial and spinal nerves"
+      },
+      {
+        "id": "C",
+        "text": "Autonomic ganglia"
+      },
+      {
+        "id": "D",
+        "text": "Sensory ganglia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "8",
+        "question": "39",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p008-q040",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "How many pairs of cranial nerves are there?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10"
+      },
+      {
+        "id": "B",
+        "text": "12"
+      },
+      {
+        "id": "C",
+        "text": "14"
+      },
+      {
+        "id": "D",
+        "text": "16 Answers 1-b 2-b 3-b 4-b 5-c 6-b 7-b 8-b 9-b 10-c 11-c 12-b 13-c 14-b 15-b 16-c 17-c 18-c 19-b 20-b 21-b 22-b 23-c 24-b 25-c 26-c 27-b 28-b 29-b 30-c 31-c 32-b 33-c 34-c 35-c 36-c 37-b 38-c 39-a 40-b 33 Physiology - Body Fluids"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "8",
+        "question": "40",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p009-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Total body water (TBW) in young adults averages:",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 L"
+      },
+      {
+        "id": "B",
+        "text": "30 L"
+      },
+      {
+        "id": "C",
+        "text": "40 L"
+      },
+      {
+        "id": "D",
+        "text": "50 L"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "9",
+        "question": "1",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p009-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-2-l2-erythrocytes-f096ecc2"
+    ],
+    "topic": "2-L2 Erythrocytes",
+    "examStages": [
+      "final"
+    ],
+    "question": "TBW is highest in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obese individuals"
+      },
+      {
+        "id": "B",
+        "text": "Adult females"
+      },
+      {
+        "id": "C",
+        "text": "Infants"
+      },
+      {
+        "id": "D",
+        "text": "Elderly males"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "9",
+        "question": "2",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p009-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "TBW as a percentage of body weight in normal adults is about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "30%"
+      },
+      {
+        "id": "B",
+        "text": "40%"
+      },
+      {
+        "id": "C",
+        "text": "50%"
+      },
+      {
+        "id": "D",
+        "text": "60%"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "9",
+        "question": "3",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p009-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Extravascular fluid includes all EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interstitial fluid"
+      },
+      {
+        "id": "B",
+        "text": "Transcellular fluid"
+      },
+      {
+        "id": "C",
+        "text": "Plasma"
+      },
+      {
+        "id": "D",
+        "text": "Pleural fluid"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "9",
+        "question": "4",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p009-q005",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Plasma constitutes approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "5% of body weight"
+      },
+      {
+        "id": "B",
+        "text": "15% of body weight"
+      },
+      {
+        "id": "C",
+        "text": "20% of body weight"
+      },
+      {
+        "id": "D",
+        "text": "40% of body weight"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "9",
+        "question": "5",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p009-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The major extracellular cation is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "K+"
+      },
+      {
+        "id": "B",
+        "text": "Na+"
+      },
+      {
+        "id": "C",
+        "text": "Ca2+"
+      },
+      {
+        "id": "D",
+        "text": "Mg2+"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "9",
+        "question": "6",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p009-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The major intracellular cation is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Na+"
+      },
+      {
+        "id": "B",
+        "text": "K+"
+      },
+      {
+        "id": "C",
+        "text": "Cl−"
+      },
+      {
+        "id": "D",
+        "text": "HCO3− 34"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "9",
+        "question": "7",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p010-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Normal osmolarity of body fluids is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "200–220 mOsm/L"
+      },
+      {
+        "id": "B",
+        "text": "240–260 mOsm/L"
+      },
+      {
+        "id": "C",
+        "text": "290–300 mOsm/L"
+      },
+      {
+        "id": "D",
+        "text": "310–350 mOsm/L"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "10",
+        "question": "8",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p010-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-1-cytology-1-26-27-intro-basic-info-3a8e15a4"
+    ],
+    "topic": "Cytology (1): Introduction and Basic Information",
+    "examStages": [
+      "final"
+    ],
+    "question": "pH of extracellular fluid is about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "6.8"
+      },
+      {
+        "id": "B",
+        "text": "7.0"
+      },
+      {
+        "id": "C",
+        "text": "7.4"
+      },
+      {
+        "id": "D",
+        "text": "8.0"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "10",
+        "question": "9",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p010-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-1-cytology-1-26-27-intro-basic-info-3a8e15a4"
+    ],
+    "topic": "Cytology (1): Introduction and Basic Information",
+    "examStages": [
+      "final"
+    ],
+    "question": "pH of intracellular fluid is about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "7.8"
+      },
+      {
+        "id": "B",
+        "text": "7.4"
+      },
+      {
+        "id": "C",
+        "text": "7.0"
+      },
+      {
+        "id": "D",
+        "text": "6.5"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "10",
+        "question": "10",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p010-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Homeostasis means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keeping body temperature constant only"
+      },
+      {
+        "id": "B",
+        "text": "Keeping all body parameters constant at optimal levels"
+      },
+      {
+        "id": "C",
+        "text": "Absence of disease"
+      },
+      {
+        "id": "D",
+        "text": "Equal distribution of fluids"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "10",
+        "question": "11",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p010-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Regulation of osmolarity of body fluids must keep it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "250–260 mOsm/L"
+      },
+      {
+        "id": "B",
+        "text": "270–280 mOsm/L"
+      },
+      {
+        "id": "C",
+        "text": "290–300 mOsm/L"
+      },
+      {
+        "id": "D",
+        "text": "310–330 mOsm/L"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "10",
+        "question": "12",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p010-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Regulation of body temperature requires balance between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen uptake and CO2 output"
+      },
+      {
+        "id": "B",
+        "text": "Heat loss and heat production"
+      },
+      {
+        "id": "C",
+        "text": "Plasma and interstitial fluid exchange"
+      },
+      {
+        "id": "D",
+        "text": "Kidney and liver activity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "10",
+        "question": "13",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p010-q014",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Rapid regulation of homeostasis is done by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endocrine system"
+      },
+      {
+        "id": "B",
+        "text": "Nervous system"
+      },
+      {
+        "id": "C",
+        "text": "Lymphatic system"
+      },
+      {
+        "id": "D",
+        "text": "Musculoskeletal system 35"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "10",
+        "question": "14",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p011-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Non-volatile waste products like urea are excreted mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lungs"
+      },
+      {
+        "id": "B",
+        "text": "Skin"
+      },
+      {
+        "id": "C",
+        "text": "Kidneys"
+      },
+      {
+        "id": "D",
+        "text": "Liver"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "11",
+        "question": "15",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p011-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "examStages": [
+      "final"
+    ],
+    "question": "Approximate thickness of cell membrane is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "7–10 nm"
+      },
+      {
+        "id": "B",
+        "text": "50–70 nm"
+      },
+      {
+        "id": "C",
+        "text": "100–200 nm"
+      },
+      {
+        "id": "D",
+        "text": "1 μm"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "11",
+        "question": "16",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p011-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Cholesterol in the cell membrane mainly:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevents carbohydrate entry"
+      },
+      {
+        "id": "B",
+        "text": "Provides toughness and controls fluidity"
+      },
+      {
+        "id": "C",
+        "text": "Stores calcium"
+      },
+      {
+        "id": "D",
+        "text": "Transports proteins"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "11",
+        "question": "17",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p011-q018",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-1-cytology-1-26-27-intro-basic-info-3a8e15a4"
+    ],
+    "topic": "Cytology (1): Introduction and Basic Information",
+    "examStages": [
+      "final"
+    ],
+    "question": "The glycocalyx is composed of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only proteins"
+      },
+      {
+        "id": "B",
+        "text": "Only lipids"
+      },
+      {
+        "id": "C",
+        "text": "Carbohydrates attached to proteins and lipids"
+      },
+      {
+        "id": "D",
+        "text": "Calcium ions"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "11",
+        "question": "18",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p011-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Function of glycocalyx includes all EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hormone receptor sites"
+      },
+      {
+        "id": "B",
+        "text": "Negative charge repulsion"
+      },
+      {
+        "id": "C",
+        "text": "Cell recognition"
+      },
+      {
+        "id": "D",
+        "text": "ATP production"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "11",
+        "question": "19",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p011-q020",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-the-cell-4b35b68d"
+    ],
+    "topic": "The Cell",
+    "examStages": [
+      "final"
+    ],
+    "question": "Integral (transmembrane) proteins function as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Receptors and enzymes only"
+      },
+      {
+        "id": "B",
+        "text": "Channels and carriers"
+      },
+      {
+        "id": "C",
+        "text": "Storage molecules"
+      },
+      {
+        "id": "D",
+        "text": "Mitochondria"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "11",
+        "question": "20",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p011-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "examStages": [
+      "final"
+    ],
+    "question": "The genetic code is carried by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "RNA"
+      },
+      {
+        "id": "B",
+        "text": "DNA"
+      },
+      {
+        "id": "C",
+        "text": "Proteins"
+      },
+      {
+        "id": "D",
+        "text": "Glycogen 36"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "11",
+        "question": "21",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p012-q022",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "The base pairing in DNA is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A–U, G–C"
+      },
+      {
+        "id": "B",
+        "text": "A–T, G–C"
+      },
+      {
+        "id": "C",
+        "text": "A–G, T–C"
+      },
+      {
+        "id": "D",
+        "text": "A–C, G–T"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "12",
+        "question": "22",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p012-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-101-cf8083c2"
+    ],
+    "topic": "General embryology 101",
+    "examStages": [
+      "final"
+    ],
+    "question": "The nucleolus synthesizes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "mRNA"
+      },
+      {
+        "id": "B",
+        "text": "rRNA"
+      },
+      {
+        "id": "C",
+        "text": "tRNA"
+      },
+      {
+        "id": "D",
+        "text": "DNA"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "12",
+        "question": "23",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p012-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Rough ER is the site of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Steroid synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Protein synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Fatty acid synthesis"
+      },
+      {
+        "id": "D",
+        "text": "DNA replication"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "12",
+        "question": "24",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p012-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "examStages": [
+      "final"
+    ],
+    "question": "Smooth ER is the site of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protein synthesis"
+      },
+      {
+        "id": "B",
+        "text": "Steroid/lipid synthesis"
+      },
+      {
+        "id": "C",
+        "text": "RNA transcription"
+      },
+      {
+        "id": "D",
+        "text": "Carbohydrate metabolism"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "12",
+        "question": "25",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p012-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-the-cell-4b35b68d"
+    ],
+    "topic": "The Cell",
+    "examStages": [
+      "final"
+    ],
+    "question": "Golgi apparatus is best developed in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Secretory cells"
+      },
+      {
+        "id": "B",
+        "text": "Muscle cells"
+      },
+      {
+        "id": "C",
+        "text": "RBCs"
+      },
+      {
+        "id": "D",
+        "text": "Neurons"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "12",
+        "question": "26",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p012-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Mitochondria generate ATP by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anaerobic glycolysis only"
+      },
+      {
+        "id": "B",
+        "text": "Oxidative metabolism"
+      },
+      {
+        "id": "C",
+        "text": "Passive dieusion"
+      },
+      {
+        "id": "D",
+        "text": "Enzyme digestion"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "12",
+        "question": "27",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p012-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-2-membranous-organelles-6b113ccb"
+    ],
+    "topic": "2-Membranous organelles",
+    "examStages": [
+      "final"
+    ],
+    "question": "Lysosomes contain:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrolytic enzymes"
+      },
+      {
+        "id": "B",
+        "text": "Protein hormones"
+      },
+      {
+        "id": "C",
+        "text": "Lipids only"
+      },
+      {
+        "id": "D",
+        "text": "Steroids 37"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "12",
+        "question": "28",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p013-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "examStages": [
+      "final"
+    ],
+    "question": "Dieusion stops at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0°C"
+      },
+      {
+        "id": "B",
+        "text": "–10°C"
+      },
+      {
+        "id": "C",
+        "text": "–100°C"
+      },
+      {
+        "id": "D",
+        "text": "–273°C (absolute zero)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "13",
+        "question": "29",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p013-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-the-plasma-membrane-359e318a40"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — The Plasma Membrane",
+    "examStages": [
+      "final"
+    ],
+    "question": "Simple dieusion does NOT require:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carrier protein"
+      },
+      {
+        "id": "B",
+        "text": "Concentration gradient"
+      },
+      {
+        "id": "C",
+        "text": "Lipid bilayer"
+      },
+      {
+        "id": "D",
+        "text": "Protein channels"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "13",
+        "question": "30",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p013-q031",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Facilitated dieusion requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "ATP"
+      },
+      {
+        "id": "B",
+        "text": "Carrier protein"
+      },
+      {
+        "id": "C",
+        "text": "Enzyme hydrolysis of ATP"
+      },
+      {
+        "id": "D",
+        "text": "No carriers"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "13",
+        "question": "31",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p013-q032",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "A property of facilitated dieusion but NOT simple dieusion is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "No ATP required"
+      },
+      {
+        "id": "B",
+        "text": "Specificity and saturation"
+      },
+      {
+        "id": "C",
+        "text": "Passive movement"
+      },
+      {
+        "id": "D",
+        "text": "Downhill transport"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "13",
+        "question": "32",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p013-q033",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-e6d8e4b8da"
+    ],
+    "topic": "Blood Physiology — Blood Coagulation",
+    "examStages": [
+      "final"
+    ],
+    "question": "Competitive inhibition in facilitated dieusion can occur between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose and galactose"
+      },
+      {
+        "id": "B",
+        "text": "Na+ and K+"
+      },
+      {
+        "id": "C",
+        "text": "Ca2+ and Mg2+"
+      },
+      {
+        "id": "D",
+        "text": "RNA and DNA"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "13",
+        "question": "33",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p013-q034",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-8-epithelium-i-simple-epithelium-2d50d792"
+    ],
+    "topic": "8- Epithelium I_Simple epithelium",
+    "examStages": [
+      "final"
+    ],
+    "question": "Osmosis is movement of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solute molecules"
+      },
+      {
+        "id": "B",
+        "text": "Solvent molecules like water"
+      },
+      {
+        "id": "C",
+        "text": "ATP"
+      },
+      {
+        "id": "D",
+        "text": "Proteins"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "13",
+        "question": "34",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p013-q035",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch1-preparation-of-tissues-for-study-76efd255ee"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 1 — Preparation of Tissues for Study",
+    "examStages": [
+      "final"
+    ],
+    "question": "Isotonic saline solution has osmolality of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "150 mOsm/L"
+      },
+      {
+        "id": "B",
+        "text": "200 mOsm/L"
+      },
+      {
+        "id": "C",
+        "text": "300 mOsm/L"
+      },
+      {
+        "id": "D",
+        "text": "500 mOsm/L 38"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "13",
+        "question": "35",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p014-q036",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Osmotic pressure of plasma equals about:",
+    "options": [
+      {
+        "id": "A",
+        "text": "500 mmHg"
+      },
+      {
+        "id": "B",
+        "text": "1000 mmHg"
+      },
+      {
+        "id": "C",
+        "text": "5000 mmHg"
+      },
+      {
+        "id": "D",
+        "text": "7000 mmHg"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "14",
+        "question": "36",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p014-q037",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "The Na+–K+ pump transports:",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 Na+ out, 2 K+ in"
+      },
+      {
+        "id": "B",
+        "text": "2 Na+ out, 3 K+ in"
+      },
+      {
+        "id": "C",
+        "text": "2 Na+ in, 3 K+ out"
+      },
+      {
+        "id": "D",
+        "text": "3 Na+ in, 2 K+ out"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "14",
+        "question": "37",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p014-q038",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Secondary active transport of glucose occurs via:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Na+–K+ pump directly"
+      },
+      {
+        "id": "B",
+        "text": "Na+–glucose symport"
+      },
+      {
+        "id": "C",
+        "text": "Ca2+ pump"
+      },
+      {
+        "id": "D",
+        "text": "Passive dieusion"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "14",
+        "question": "38",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p014-q039",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Pinocytosis is also called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell eating"
+      },
+      {
+        "id": "B",
+        "text": "Cell drinking"
+      },
+      {
+        "id": "C",
+        "text": "Exocytosis"
+      },
+      {
+        "id": "D",
+        "text": "Cell vomiting"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "14",
+        "question": "39",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-16Tlvf-p014-q040",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "examStages": [
+      "final"
+    ],
+    "question": "Phagocytosis is performed mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "RBCs"
+      },
+      {
+        "id": "B",
+        "text": "WBCs (phagocytic cells)"
+      },
+      {
+        "id": "C",
+        "text": "Neurons"
+      },
+      {
+        "id": "D",
+        "text": "Muscle cells Answer Key 1-c 2-c 3-d 4-c 5-a 6-b 7-b 8-c 9-c 10-c 11-b 12-c 13-b 14-b 15-c 16-a 17-b 18-c 19-d 20-b 21-b 22-b 23-b 24-b 25-b 26-a 27-b 28-a 29-d 30-a 31-b 32-b 33-a 34-b 35-c 36-c 37-a 38-b 39-b 40-b"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "FHB 1 MCQ FINAL.pdf",
+        "page": "14",
+        "question": "40",
+        "driveId": "16TlvfV8jQuCE9t8Kh8GGP7d60MqvMsC1"
+      }
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
   }
 ];
