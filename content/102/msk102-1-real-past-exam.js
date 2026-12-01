@@ -264,7 +264,7 @@ window.separateExamQuestions = [
     "id": "msk102-1-midterm-2025-q06",
     "moduleId": "msk102-1",
     "lectureIds": [
-      "102-msk102-1-back-of-the-thigh-and-popliteal-fossa-d2aae79f"
+      "102-msk102-1-back-of-the-thigh-hip-joint-f9e7915b07"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -572,7 +572,7 @@ window.separateExamQuestions = [
     "id": "msk102-1-midterm-2025-q12",
     "moduleId": "msk102-1",
     "lectureIds": [
-      "102-msk102-1-back-of-the-thigh-and-popliteal-fossa-d2aae79f"
+      "102-msk102-1-back-of-the-thigh-hip-joint-f9e7915b07"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -886,7 +886,7 @@ window.separateExamQuestions = [
     "id": "msk102-1-midterm-2025-q18",
     "moduleId": "msk102-1",
     "lectureIds": [
-      "102-msk102-1-lateral-rotators-of-the-hip-d3467024"
+      "102-msk102-1-gluteal-region-4c394b6811"
     ],
     "topic": "Real past exam",
     "examStages": [

@@ -725,7 +725,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q15",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-4-sandfly-pfubu"
+      "102-fhb102-2-parasitology-7-sandfly-umjhzn"
     ],
     "topic": "Real past exam",
     "examStages": [

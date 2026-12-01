@@ -42,66 +42,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-msk102-1-back-of-the-thigh-and-popliteal-fossa-d2aae79f",
-      "title": "Back of the Thigh and Popliteal Fossa",
-      "subjectId": "anatomy",
-      "subjectTitle": "Anatomy",
-      "branch": null,
-      "order": 4,
-      "file": "102-msk102-1-back-of-the-thigh-and-popliteal-fossa-d2aae79f.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk102-1",
-        "title": "Musculoskeletal System 102-1",
-        "order": 2
-      },
-      "subject": {
-        "id": "anatomy",
-        "title": "Anatomy",
-        "order": 1
-      }
-    },
-    {
-      "id": "102-msk102-1-lateral-rotators-of-the-hip-d3467024",
-      "title": "Lateral Rotators of the Hip",
-      "subjectId": "anatomy",
-      "subjectTitle": "Anatomy",
-      "branch": null,
-      "order": 6,
-      "file": "102-msk102-1-lateral-rotators-of-the-hip-d3467024.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk102-1",
-        "title": "Musculoskeletal System 102-1",
-        "order": 2
-      },
-      "subject": {
-        "id": "anatomy",
-        "title": "Anatomy",
-        "order": 1
-      }
-    },
-    {
-      "id": "102-msk102-1-hip-joint-0a80fb4f",
-      "title": "Hip Joint",
-      "subjectId": "anatomy",
-      "subjectTitle": "Anatomy",
-      "branch": null,
-      "order": 8,
-      "file": "102-msk102-1-hip-joint-0a80fb4f.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk102-1",
-        "title": "Musculoskeletal System 102-1",
-        "order": 2
-      },
-      "subject": {
-        "id": "anatomy",
-        "title": "Anatomy",
-        "order": 1
-      }
-    },
-    {
       "id": "102-msk102-1-front-of-the-leg-and-dorsum-of-the-foot-b55cc04f",
       "title": "Front of the Leg and Dorsum of the Foot",
       "subjectId": "anatomy",
@@ -1302,26 +1242,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-pcd102-introduction-to-medical-terminology-44b97ce3",
-      "title": "Introduction to Medical Terminology",
-      "subjectId": "medical-terminology",
-      "subjectTitle": "Medical Terminology",
-      "branch": null,
-      "order": 1,
-      "file": "102-pcd102-introduction-to-medical-terminology-44b97ce3.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "pcd102",
-        "title": "Professional & Clinical Development",
-        "order": 4
-      },
-      "subject": {
-        "id": "medical-terminology",
-        "title": "Medical Terminology",
-        "order": 1
-      }
-    },
-    {
       "id": "102-pcd102-medical-terminology-1603bc117e",
       "title": "Medical Terminology",
       "subjectId": "medical-terminology",
@@ -1419,26 +1339,6 @@ window.libraryCatalog = {
         "id": "microbiology",
         "title": "Microbiology",
         "order": 4
-      }
-    },
-    {
-      "id": "102-msk102-2-bacterial-skin-infection-gram-positive-bacilli-dd88ce6c",
-      "title": "Bacterial Skin Infection: Gram-Positive Bacilli",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 3,
-      "file": "102-msk102-2-bacterial-skin-infection-gram-positive-bacilli-dd88ce6c.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk102-2",
-        "title": "Musculoskeletal System 102-2",
-        "order": 3
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 3
       }
     },
     {
@@ -1562,26 +1462,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-msk102-2-smallpox-and-monkeypox-e3ad098a",
-      "title": "Smallpox and Monkeypox",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 8,
-      "file": "102-msk102-2-smallpox-and-monkeypox-e3ad098a.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk102-2",
-        "title": "Musculoskeletal System 102-2",
-        "order": 3
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 3
-      }
-    },
-    {
       "id": "102-fhb102-2-microbiology-infection-control-notes-bp9wfv",
       "title": "Infection_Control_Notes",
       "subjectId": "microbiology",
@@ -1619,26 +1499,6 @@ window.libraryCatalog = {
         "id": "microbiology",
         "title": "Microbiology",
         "order": 4
-      }
-    },
-    {
-      "id": "102-msk102-2-bone-and-joint-infections-130f4213",
-      "title": "Bone and Joint Infections",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 9,
-      "file": "102-msk102-2-bone-and-joint-infections-130f4213.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk102-2",
-        "title": "Musculoskeletal System 102-2",
-        "order": 3
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 3
       }
     },
     {
@@ -1802,26 +1662,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-fhb102-2-microbiology-ch-9-antimicrobial-2025-qo83wh",
-      "title": "CH 9: Antimicrobial 2025",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 14,
-      "file": "102-fhb102-2-microbiology-ch-9-antimicrobial-2025-qo83wh.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 4
-      }
-    },
-    {
       "id": "102-msk102-2-viral-skin-infections-with-vesicular-rash-90ff1ce6a1",
       "title": "Viral Skin Infections with Vesicular Rash",
       "subjectId": "microbiology",
@@ -1919,26 +1759,6 @@ window.libraryCatalog = {
         "id": "microbiology",
         "title": "Microbiology",
         "order": 3
-      }
-    },
-    {
-      "id": "102-fhb102-2-microbiology-ch-1-2-3-introduction-to-microbiology-bact-xl4wh0",
-      "title": "CH 1,2,3 INTRODUCTION_TO_MICROBIOLOGY_&_BACTERIAL_CELL_STRUCTURE",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 17,
-      "file": "102-fhb102-2-microbiology-ch-1-2-3-introduction-to-microbiology-bact-xl4wh0.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 4
       }
     },
     {
@@ -2049,26 +1869,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 22,
       "file": "102-fhb102-2-microbiology-general-characteristics-of-medically-impor-fvrtsf.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 4
-      }
-    },
-    {
-      "id": "102-fhb102-2-microbiology-ch-4-bacterial-growth-2024-rlbcmy",
-      "title": "CH 4: Bacterial Growth 2024",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 23,
-      "file": "102-fhb102-2-microbiology-ch-4-bacterial-growth-2024-rlbcmy.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "fhb102-2",
@@ -2222,26 +2022,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-fhb102-2-parasitology-7-lice-bugs-and-fleas-fhb-wgwpdt",
-      "title": "7 lice, bugs and fleas FHB",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 1,
-      "file": "102-fhb102-2-parasitology-7-lice-bugs-and-fleas-fhb-wgwpdt.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 1
-      }
-    },
-    {
       "id": "102-msk102-2-loa-loa-and-onchocerca-25197798",
       "title": "Loa loa and Onchocerca",
       "subjectId": "parasitology",
@@ -2359,26 +2139,6 @@ window.libraryCatalog = {
         "id": "parasitology",
         "title": "Parasitology",
         "order": 4
-      }
-    },
-    {
-      "id": "102-fhb102-2-parasitology-4-sandfly-pfubu",
-      "title": "4 - Sandfly",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 4,
-      "file": "102-fhb102-2-parasitology-4-sandfly-pfubu.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 1
       }
     },
     {
@@ -3696,6 +3456,18 @@ window.libraryCatalog = {
     "102-fhb102-2-microbiology-ch-10-general-characteristics-of-gram-posi-uqjew6": "102-fhb102-2-microbiology-5-general-characteristics-of-medically-rel-ds0efu",
     "102-msk102-1-medial-side-of-the-thigh-0cc110b5": "102-msk102-1-medial-of-thigh-c17386f9d4",
     "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq": "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2",
-    "102-fhb102-2-parasitology-diagnostic-parasitology-lecture-5jmkox": "102-fhb102-2-parasitology-8-diagnostic-parasitology-asj782"
+    "102-fhb102-2-parasitology-diagnostic-parasitology-lecture-5jmkox": "102-fhb102-2-parasitology-8-diagnostic-parasitology-asj782",
+    "102-msk102-1-hip-joint-0a80fb4f": "102-msk102-1-back-of-the-thigh-hip-joint-f9e7915b07",
+    "102-fhb102-2-microbiology-ch-4-bacterial-growth-2024-rlbcmy": "102-fhb102-2-microbiology-6-bacterial-growth-and-nutritional-require-mvkcvg",
+    "102-fhb102-2-parasitology-4-sandfly-pfubu": "102-fhb102-2-parasitology-7-sandfly-umjhzn",
+    "102-fhb102-2-parasitology-7-lice-bugs-and-fleas-fhb-wgwpdt": "102-fhb102-2-parasitology-4-lice-fleas-bugs-wtazko",
+    "102-msk102-2-bone-and-joint-infections-130f4213": "102-msk102-2-bone-and-joint-infections-7cb683e6c6",
+    "102-msk102-1-back-of-the-thigh-and-popliteal-fossa-d2aae79f": "102-msk102-1-back-of-the-thigh-hip-joint-f9e7915b07",
+    "102-fhb102-2-microbiology-ch-1-2-3-introduction-to-microbiology-bact-xl4wh0": "102-fhb102-2-microbiology-1-introduction-to-microbiology-ch-1-2-3-7rzxnq",
+    "102-msk102-1-lateral-rotators-of-the-hip-d3467024": "102-msk102-1-gluteal-region-4c394b6811",
+    "102-msk102-2-smallpox-and-monkeypox-e3ad098a": "102-msk102-2-viral-skin-infection-with-vesicular-rash-062d88e5",
+    "102-fhb102-2-microbiology-ch-9-antimicrobial-2025-qo83wh": "102-fhb102-2-microbiology-8-antimicrobial-fungal-drugs-ch-9-g-rr6o",
+    "102-msk102-2-bacterial-skin-infection-gram-positive-bacilli-dd88ce6c": "102-msk102-2-bacterial-skin-infections-gram-positive-bacilli-7616305d95",
+    "102-pcd102-introduction-to-medical-terminology-44b97ce3": "102-pcd102-medical-terminology-1603bc117e"
   }
 };
