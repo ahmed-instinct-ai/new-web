@@ -2482,26 +2482,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "301-rep-pharmacology-aqdnmord",
-      "title": "Female Fertility Part 2",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 6,
-      "file": "301-rep-pharmacology-aqdnmord.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "rep",
-        "title": "Reproductive",
-        "order": 4
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 4
-      }
-    },
-    {
       "id": "301-rep-pharmacology-wf9oemqy",
       "title": "Prostate Therapy",
       "subjectId": "pharmacology",
@@ -2754,26 +2734,6 @@ window.libraryCatalog = {
         "id": "rep",
         "title": "Reproductive",
         "order": 4
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 2
-      }
-    },
-    {
-      "id": "301-urs-physiology-midterm-03-renal-clearance-2024-10-15",
-      "title": "L3 · Renal Clearance · Drive copy (15 Oct 2024)",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 3,
-      "file": "301-urs-physiology-midterm-03-renal-clearance-2024-10-15.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "urs",
-        "title": "URS",
-        "order": 1
       },
       "subject": {
         "id": "physiology",
@@ -3422,26 +3382,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "301-rep-physiology-di-cyeh",
-      "title": "Sex Differentiation",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 23,
-      "file": "301-rep-physiology-di-cyeh.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "rep",
-        "title": "Reproductive",
-        "order": 4
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 2
-      }
-    },
-    {
       "id": "301-rep-physiology-avwaf9i0",
       "title": "Midterm Course Notes",
       "subjectId": "physiology",
@@ -3481,5 +3421,10 @@ window.libraryCatalog = {
         "order": 2
       }
     }
-  ]
+  ],
+  "aliases": {
+    "301-rep-pharmacology-aqdnmord": "301-rep-pharmacology-n8fx9jkg",
+    "301-urs-physiology-midterm-03-renal-clearance-2024-10-15": "301-urs-physiology-midterm-04-renal-clearance-2024-10-23",
+    "301-rep-physiology-di-cyeh": "301-rep-physiology-b3d1kf9m"
+  }
 };

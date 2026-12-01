@@ -242,26 +242,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "401-anae401-377b43102e0d",
-      "title": "Airway",
-      "subjectId": "anae401",
-      "subjectTitle": "ANAE401",
-      "branch": null,
-      "order": 13,
-      "file": "401-anae401-377b43102e0d.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "anae401",
-        "title": "ANAE401",
-        "order": 5
-      }
-    },
-    {
       "id": "401-anae401-6b1f59c7e9ec",
       "title": "Monitoring & Fluid Therapy",
       "subjectId": "anae401",
@@ -289,86 +269,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 15,
       "file": "401-anae401-3bad730ee8a7.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "anae401",
-        "title": "ANAE401",
-        "order": 5
-      }
-    },
-    {
-      "id": "401-anae401-19a759cebe8f",
-      "title": "MONITORING",
-      "subjectId": "anae401",
-      "subjectTitle": "ANAE401",
-      "branch": null,
-      "order": 16,
-      "file": "401-anae401-19a759cebe8f.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "anae401",
-        "title": "ANAE401",
-        "order": 5
-      }
-    },
-    {
-      "id": "401-anae401-2671fcaed005",
-      "title": "lecture 4 General anesthesia",
-      "subjectId": "anae401",
-      "subjectTitle": "ANAE401",
-      "branch": null,
-      "order": 17,
-      "file": "401-anae401-2671fcaed005.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "anae401",
-        "title": "ANAE401",
-        "order": 5
-      }
-    },
-    {
-      "id": "401-anae401-d07c70d2032a",
-      "title": "ICU NUTRITION",
-      "subjectId": "anae401",
-      "subjectTitle": "ANAE401",
-      "branch": null,
-      "order": 18,
-      "file": "401-anae401-d07c70d2032a.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "anae401",
-        "title": "ANAE401",
-        "order": 5
-      }
-    },
-    {
-      "id": "401-anae401-efa273025ec1",
-      "title": "AIRWAY MANAGEMENT",
-      "subjectId": "anae401",
-      "subjectTitle": "ANAE401",
-      "branch": null,
-      "order": 19,
-      "file": "401-anae401-efa273025ec1.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "course-401",
@@ -762,26 +662,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "401-lab401-5a007c5d09cf",
-      "title": "lecure one LAB 401",
-      "subjectId": "lab401",
-      "subjectTitle": "LAB401",
-      "branch": null,
-      "order": 18,
-      "file": "401-lab401-5a007c5d09cf.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "lab401",
-        "title": "LAB401",
-        "order": 6
-      }
-    },
-    {
       "id": "401-lab401-8446a2082e3c",
       "title": "lecture No (2)-s",
       "subjectId": "lab401",
@@ -1142,26 +1022,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "401-med401-1-source-015",
-      "title": "L6 - MED401-1 - Dr hasan shalaby ppt 2024 (Liver cirrhosis-PHT-LCF)",
-      "subjectId": "med401-1",
-      "subjectTitle": "MED401-1",
-      "branch": null,
-      "order": 15,
-      "file": "401-med401-1-source-015.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "med401-1",
-        "title": "MED401-1",
-        "order": 1
-      }
-    },
-    {
       "id": "401-med401-1-source-016",
       "title": "L2 -MED401-1 - investigation of liver disease Prof Dr Omar Heikal",
       "subjectId": "med401-1",
@@ -1229,26 +1089,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 19,
       "file": "401-med401-1-source-019.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "med401-1",
-        "title": "MED401-1",
-        "order": 1
-      }
-    },
-    {
-      "id": "401-med401-1-source-020",
-      "title": "chronic Viral Hepatitis",
-      "subjectId": "med401-1",
-      "subjectTitle": "MED401-1",
-      "branch": null,
-      "order": 20,
-      "file": "401-med401-1-source-020.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "course-401",
@@ -2782,26 +2622,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "401-nut401-1b06e165c424",
-      "title": "Cancer",
-      "subjectId": "nut401",
-      "subjectTitle": "NUT401",
-      "branch": null,
-      "order": 27,
-      "file": "401-nut401-1b06e165c424.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "nut401",
-        "title": "NUT401",
-        "order": 8
-      }
-    },
-    {
       "id": "401-nut401-e99863bbd389",
       "title": "Breast feeding",
       "subjectId": "nut401",
@@ -2949,26 +2769,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 35,
       "file": "401-nut401-cdcc9cf936f0.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "nut401",
-        "title": "NUT401",
-        "order": 8
-      }
-    },
-    {
-      "id": "401-nut401-08ea7043fadd",
-      "title": "Rabies 401 Pdf",
-      "subjectId": "nut401",
-      "subjectTitle": "NUT401",
-      "branch": null,
-      "order": 36,
-      "file": "401-nut401-08ea7043fadd.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "course-401",
@@ -3622,26 +3422,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "401-onc401-68926aa2ba37",
-      "title": "Hemolytic anemia",
-      "subjectId": "onc401",
-      "subjectTitle": "ONC401",
-      "branch": null,
-      "order": 13,
-      "file": "401-onc401-68926aa2ba37.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "onc401",
-        "title": "ONC401",
-        "order": 7
-      }
-    },
-    {
       "id": "401-onc401-9f222bba9970",
       "title": "Anemia & Sideroblastic",
       "subjectId": "onc401",
@@ -3689,26 +3469,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 16,
       "file": "401-onc401-9ab275703235.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "onc401",
-        "title": "ONC401",
-        "order": 7
-      }
-    },
-    {
-      "id": "401-onc401-ca8c91418c36",
-      "title": "anemia",
-      "subjectId": "onc401",
-      "subjectTitle": "ONC401",
-      "branch": null,
-      "order": 17,
-      "file": "401-onc401-ca8c91418c36.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "course-401",
@@ -4562,26 +4322,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "401-sur401-1-source-042",
-      "title": "L1 - SUR401-1 - Liver Introduction",
-      "subjectId": "sur401-1",
-      "subjectTitle": "SUR401-1",
-      "branch": null,
-      "order": 42,
-      "file": "401-sur401-1-source-042.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "sur401-1",
-        "title": "SUR401-1",
-        "order": 3
-      }
-    },
-    {
       "id": "401-sur401-1-source-043",
       "title": "Sur 1 - (Liver anatomy)",
       "subjectId": "sur401-1",
@@ -4669,26 +4409,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 48,
       "file": "401-sur401-1-source-048.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "sur401-1",
-        "title": "SUR401-1",
-        "order": 3
-      }
-    },
-    {
-      "id": "401-sur401-1-source-049",
-      "title": "pancreatic tumours",
-      "subjectId": "sur401-1",
-      "subjectTitle": "SUR401-1",
-      "branch": null,
-      "order": 49,
-      "file": "401-sur401-1-source-049.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "course-401",
@@ -4879,6 +4599,20 @@ window.libraryCatalog = {
     "401-sur401-1-source-053": "401-sur401-1-source-038",
     "401-sur401-1-source-054": "401-sur401-1-source-039",
     "401-sur401-1-source-055": "401-sur401-1-source-040",
-    "401-sur401-1-source-056": "401-sur401-1-source-041"
+    "401-sur401-1-source-056": "401-sur401-1-source-041",
+    "401-anae401-d07c70d2032a": "401-anae401-1aae70e0f175",
+    "401-anae401-efa273025ec1": "401-anae401-09095e8799e3",
+    "401-anae401-377b43102e0d": "401-anae401-09095e8799e3",
+    "401-anae401-2671fcaed005": "401-anae401-0265b7a8332a",
+    "401-anae401-19a759cebe8f": "401-anae401-ec4442ebef69",
+    "401-lab401-5a007c5d09cf": "401-lab401-b13e9aacebe2",
+    "401-med401-1-source-015": "401-med401-1-source-064",
+    "401-med401-1-source-020": "401-med401-1-source-060",
+    "401-nut401-1b06e165c424": "401-nut401-c0c04ceb1691",
+    "401-nut401-08ea7043fadd": "401-nut401-16c6454394cb",
+    "401-onc401-68926aa2ba37": "401-onc401-29347c082054",
+    "401-onc401-ca8c91418c36": "401-onc401-52a854f6abc8",
+    "401-sur401-1-source-049": "401-sur401-1-source-034",
+    "401-sur401-1-source-042": "401-sur401-1-source-057"
   }
 };

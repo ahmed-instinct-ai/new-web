@@ -482,16 +482,6 @@ window.libraryCatalog = {
       "reviewStatus": "needs-review"
     },
     {
-      "id": "402-sur402-1-006",
-      "title": "thyroid 2026(Newly Updated PDF)(Study from here)pptx",
-      "subjectId": "sur402-1",
-      "subjectTitle": "Surgery 402-1",
-      "branch": null,
-      "order": 6,
-      "file": "402-sur402-1-006.json",
-      "reviewStatus": "needs-review"
-    },
-    {
       "id": "402-sur402-1-005",
       "title": "parathyroid copy",
       "subjectId": "sur402-1",
@@ -629,26 +619,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 1,
       "file": "402-rad402-001.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-026",
-      "title": "Dr.Mohamed Salah Rickets",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 26,
-      "file": "402-ped402-026.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-025",
-      "title": "Dr. Mohamed Salah Down syndrome",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 25,
-      "file": "402-ped402-025.json",
       "reviewStatus": "needs-review"
     },
     {
@@ -1301,5 +1271,10 @@ window.libraryCatalog = {
       "file": "402-sur402-2-007.json",
       "reviewStatus": "needs-review"
     }
-  ]
+  ],
+  "aliases": {
+    "402-ped402-026": "402-ped402-018",
+    "402-ped402-025": "402-ped402-001",
+    "402-sur402-1-006": "402-sur402-1-007"
+  }
 };
