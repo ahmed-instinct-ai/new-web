@@ -53875,5 +53875,6635 @@ window.practiceQuestions = [
     "importance": 2,
     "finalStageBank": true,
     "subtopic": "Final-question bank"
+  },
+  {
+    "id": "exam101-1RLOzD-p001-q001",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "All proteins contain the",
+    "options": [
+      {
+        "id": "A",
+        "text": "Same 20 amino acids"
+      },
+      {
+        "id": "B",
+        "text": "Different amino acids"
+      },
+      {
+        "id": "C",
+        "text": "300 Amino acids occurring in nature"
+      },
+      {
+        "id": "D",
+        "text": "Only a few amino acids"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p001-q006",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "pH (isoelectric pH) of alanine is",
+    "options": [
+      {
+        "id": "A",
+        "text": "6.02"
+      },
+      {
+        "id": "B",
+        "text": "6.6"
+      },
+      {
+        "id": "C",
+        "text": "6.8"
+      },
+      {
+        "id": "D",
+        "text": "7.2"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p002-q010",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The functions of plasma albumin are",
+    "options": [
+      {
+        "id": "A",
+        "text": "Osmosis"
+      },
+      {
+        "id": "B",
+        "text": "Transport"
+      },
+      {
+        "id": "C",
+        "text": "Immunity"
+      },
+      {
+        "id": "D",
+        "text": "both (A )and (B)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p002-q013",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Non essential amino acids",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are not components of tissue proteins"
+      },
+      {
+        "id": "B",
+        "text": "May be synthesized in the body from essential amino acids"
+      },
+      {
+        "id": "C",
+        "text": "Have no role in the metabolism"
+      },
+      {
+        "id": "D",
+        "text": "May be synthesized in the body in diseased states"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p002-q019",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Which of the following is a dipeptide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anserine"
+      },
+      {
+        "id": "B",
+        "text": "Glutathione"
+      },
+      {
+        "id": "C",
+        "text": "Glucagon"
+      },
+      {
+        "id": "D",
+        "text": "-Lipoprotein"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "2",
+        "question": "19",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p002-q021",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch6-white-adipose-tissue-d18448329d"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 6 — White Adipose Tissue",
+    "question": "A tripeptide functioning as an important reducing agent in the tissues is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bradykinin"
+      },
+      {
+        "id": "B",
+        "text": "Kallidin"
+      },
+      {
+        "id": "C",
+        "text": "Tyrocidin"
+      },
+      {
+        "id": "D",
+        "text": "Glutathione"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "2",
+        "question": "21",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p003-q027",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Histones are Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Identical to protamine"
+      },
+      {
+        "id": "B",
+        "text": "Proteins rich in lysine and arginine"
+      },
+      {
+        "id": "C",
+        "text": "Proteins with high molecular weight"
+      },
+      {
+        "id": "D",
+        "text": "Insoluble in water and very dilute acids"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "3",
+        "question": "27",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p003-q030",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "question": "After releasing O2 at the tissues, hemoglobin transports",
+    "options": [
+      {
+        "id": "A",
+        "text": "CO2 to the lungs"
+      },
+      {
+        "id": "B",
+        "text": "O2 to the lungs"
+      },
+      {
+        "id": "C",
+        "text": "CO2 and protons to the tissue"
+      },
+      {
+        "id": "D",
+        "text": "Nutrient"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "3",
+        "question": "30",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p004-q037",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In a protein molecule the disulfide bond is not broken by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduction"
+      },
+      {
+        "id": "B",
+        "text": "Oxidation"
+      },
+      {
+        "id": "C",
+        "text": "Denaturation"
+      },
+      {
+        "id": "D",
+        "text": "X-ray diffraction"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "4",
+        "question": "37",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p004-q038",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Denaturation of proteins results in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disruption of primary structure"
+      },
+      {
+        "id": "B",
+        "text": "Breakdown of peptide bonds"
+      },
+      {
+        "id": "C",
+        "text": "Destruction of hydrogen bonds only"
+      },
+      {
+        "id": "D",
+        "text": "Irreversible changes in the molecule"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "4",
+        "question": "38",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p004-q039",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The end product of protein digestion in G.I.T. is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dipeptide"
+      },
+      {
+        "id": "B",
+        "text": "Tripeptide"
+      },
+      {
+        "id": "C",
+        "text": "Polypeptide"
+      },
+      {
+        "id": "D",
+        "text": "Amino acid"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "4",
+        "question": "39",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p004-q043",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "A coagulated protein is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insoluble"
+      },
+      {
+        "id": "B",
+        "text": "Biologically non-functional"
+      },
+      {
+        "id": "C",
+        "text": "Unfolded"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "4",
+        "question": "43",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p005-q054",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "All of the following statements about proline are true except",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is an imino acid"
+      },
+      {
+        "id": "B",
+        "text": "It can be synthesized in the body"
+      },
+      {
+        "id": "C",
+        "text": "It can't be synthesized in the body"
+      },
+      {
+        "id": "D",
+        "text": "Free proline can be hydroxylated to hydroxyproline"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "5",
+        "question": "54",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p006-q056",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-drive-1kaq9vbubjr5dnfzn87u708pkc5bvwtqd"
+    ],
+    "topic": "3-Cartilage",
+    "question": "All the following statement about hydroxyproline are true except",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is no codon for hydroxyproline"
+      },
+      {
+        "id": "B",
+        "text": "It is present in large amounts in collagen"
+      },
+      {
+        "id": "C",
+        "text": "Free proline cannot be hydroxylated to hydroxyproline"
+      },
+      {
+        "id": "D",
+        "text": "Hydroxylation of proline residues is catalyzed by vitamin c"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "6",
+        "question": "56",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p006-q064",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The amino acid which contains a imidazole ring is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Histidine"
+      },
+      {
+        "id": "B",
+        "text": "Arginine"
+      },
+      {
+        "id": "C",
+        "text": "Citrulline"
+      },
+      {
+        "id": "D",
+        "text": "Ornithine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "6",
+        "question": "64",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p007-q077",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The neutral amino acid is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lysine"
+      },
+      {
+        "id": "B",
+        "text": "Proline"
+      },
+      {
+        "id": "C",
+        "text": "Leucine"
+      },
+      {
+        "id": "D",
+        "text": "Histidine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "7",
+        "question": "77",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p008-q085",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Abnormal chain of amino acids in sickle cells anemia is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha chain"
+      },
+      {
+        "id": "B",
+        "text": "Beta chain"
+      },
+      {
+        "id": "C",
+        "text": "Gama chain"
+      },
+      {
+        "id": "D",
+        "text": "Delta chain"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "8",
+        "question": "85",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p009-q100",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "question": "Transferrin's are",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mucoproteins"
+      },
+      {
+        "id": "B",
+        "text": "Glycoproteins"
+      },
+      {
+        "id": "C",
+        "text": "Metalloproteins (D) Lipoproteins"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "9",
+        "question": "100",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p009-q101",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Proteins that carries Iron into different tissues is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ceruloplasmin"
+      },
+      {
+        "id": "B",
+        "text": "Transferrin"
+      },
+      {
+        "id": "C",
+        "text": "Mucoproteins"
+      },
+      {
+        "id": "D",
+        "text": "Glycoproteins"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "9",
+        "question": "101",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p010-q107",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which amino acid is present at 6th position of -chain of Hbs instead of glutamate in HbA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cysteine"
+      },
+      {
+        "id": "B",
+        "text": "Valine"
+      },
+      {
+        "id": "C",
+        "text": "Aspartate"
+      },
+      {
+        "id": "D",
+        "text": "Glutamate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "10",
+        "question": "107",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p010-q111",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-the-plasma-membrane-359e318a40"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — The Plasma Membrane",
+    "question": "Polymers of more than 100 amino acids are termed",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proteins"
+      },
+      {
+        "id": "B",
+        "text": "Polypeptides"
+      },
+      {
+        "id": "C",
+        "text": "Both (A) and (B) (D) None of these"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 — The Plasma Membrane) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "10",
+        "question": "111",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p010-q113",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "The disulfide bond is not broken under the usual conditions of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Filtration"
+      },
+      {
+        "id": "B",
+        "text": "Reduction"
+      },
+      {
+        "id": "C",
+        "text": "Oxidation"
+      },
+      {
+        "id": "D",
+        "text": "Denaturation"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Lipids of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "10",
+        "question": "113",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p010-q117",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "All following are conjugated proteins except",
+    "options": [
+      {
+        "id": "A",
+        "text": " Nucleoproteins"
+      },
+      {
+        "id": "B",
+        "text": "Proteases"
+      },
+      {
+        "id": "C",
+        "text": "Metalloproteins (D) Flavoproteins"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "10",
+        "question": "117",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p011-q127",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e"
+    ],
+    "topic": "Proteins",
+    "question": "When the net charge on an amino acid is zero, the pH is maintained as?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4.5"
+      },
+      {
+        "id": "B",
+        "text": "11.2"
+      },
+      {
+        "id": "C",
+        "text": "7.0"
+      },
+      {
+        "id": "D",
+        "text": "9.1"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Proteins) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "11",
+        "question": "127",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p012-q007",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "A lipid containing alcoholic amine residue is Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidic acid"
+      },
+      {
+        "id": "B",
+        "text": "Ganglioside"
+      },
+      {
+        "id": "C",
+        "text": "Glucocerebroside"
+      },
+      {
+        "id": "D",
+        "text": "Sphingomyelin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "12",
+        "question": "7",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p012-q010",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-79bf318c"
+    ],
+    "topic": "Lipids",
+    "question": "Glycosphingolipids are a combination of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ceramide with one or more sugar residues"
+      },
+      {
+        "id": "B",
+        "text": "Glycerol withgalactose"
+      },
+      {
+        "id": "C",
+        "text": "Sphingosine with galactose"
+      },
+      {
+        "id": "D",
+        "text": "Sphingosine with phosphoric acid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Lipids) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "12",
+        "question": "10",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p013-q014",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The precursor of bile salts, sex hormones and vitamin D is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diosgenin"
+      },
+      {
+        "id": "B",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Campesterol"
+      },
+      {
+        "id": "D",
+        "text": "Ergosterol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "13",
+        "question": "14",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p013-q015",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Gangliosides are complex glycosphingolipids found in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liver"
+      },
+      {
+        "id": "B",
+        "text": "Brain"
+      },
+      {
+        "id": "C",
+        "text": "Kidney"
+      },
+      {
+        "id": "D",
+        "text": "Muscle"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "13",
+        "question": "15",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p013-q017",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "Gangliosides derived from glucosyl- ceramide contain in addition one or more molecules of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sialic acid"
+      },
+      {
+        "id": "B",
+        "text": "Glycerol"
+      },
+      {
+        "id": "C",
+        "text": "Diacylglycerol"
+      },
+      {
+        "id": "D",
+        "text": "Hyaluronicacid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Lipids of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "13",
+        "question": "17",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p013-q023",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Cerebronic acid is present in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerophospholipids"
+      },
+      {
+        "id": "B",
+        "text": "Sphingophospholipids"
+      },
+      {
+        "id": "C",
+        "text": " Galactosyl ceramide"
+      },
+      {
+        "id": "D",
+        "text": "Gangliosides"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "13",
+        "question": "23",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p013-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": " Acylsphingosine is also known as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sphingomyelin"
+      },
+      {
+        "id": "B",
+        "text": "Ceramide"
+      },
+      {
+        "id": "C",
+        "text": "Cerebroside"
+      },
+      {
+        "id": "D",
+        "text": "Sulphatide"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "13",
+        "question": "24",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p014-q025",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Number of carbon atoms in cholesterol is",
+    "options": [
+      {
+        "id": "A",
+        "text": "17"
+      },
+      {
+        "id": "B",
+        "text": "19"
+      },
+      {
+        "id": "C",
+        "text": "27"
+      },
+      {
+        "id": "D",
+        "text": "30"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "14",
+        "question": "25",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p014-q027",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " The nitrogenous base in lecithin is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethanolamine"
+      },
+      {
+        "id": "B",
+        "text": "Choline"
+      },
+      {
+        "id": "C",
+        "text": "Serine"
+      },
+      {
+        "id": "D",
+        "text": "Betaine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "14",
+        "question": "27",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p014-q034",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Synthesis of thromboxans is inhibited by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucocorticoids"
+      },
+      {
+        "id": "B",
+        "text": "Aspirin"
+      },
+      {
+        "id": "C",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "14",
+        "question": "34",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p015-q036",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "question": "Cyclo-oxygenase is synthesis of involved in the",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prostaglandins"
+      },
+      {
+        "id": "B",
+        "text": "Thromboxanes"
+      },
+      {
+        "id": "C",
+        "text": "Both (A) and (B) (D) None of these"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Physiology Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "15",
+        "question": "36",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p015-q037",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e"
+    ],
+    "topic": "Lipids",
+    "question": "Leukotrienes cause",
+    "options": [
+      {
+        "id": "A",
+        "text": " Increase in capillary permeability"
+      },
+      {
+        "id": "B",
+        "text": "Aggregation of platelets"
+      },
+      {
+        "id": "C",
+        "text": "Bronchodilatation"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Lipids of Physiologic Significance (Part1)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "15",
+        "question": "37",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p015-q038",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": " Which of the following has the highest cholesterol content?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meat"
+      },
+      {
+        "id": "B",
+        "text": "Fish"
+      },
+      {
+        "id": "C",
+        "text": "Butter"
+      },
+      {
+        "id": "D",
+        "text": "Milk"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "15",
+        "question": "38",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p015-q040",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": " Sphingomyelins contain a complex amino alcohol named as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serine"
+      },
+      {
+        "id": "B",
+        "text": "Lysolecithin"
+      },
+      {
+        "id": "C",
+        "text": "Sphingosine"
+      },
+      {
+        "id": "D",
+        "text": "Glycol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Lipids of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "15",
+        "question": "40",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p015-q041",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Glycolipids contain an amino alcohol:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sphingosine"
+      },
+      {
+        "id": "B",
+        "text": "Iso-sphingosine"
+      },
+      {
+        "id": "C",
+        "text": "Both (A) and (B) (D) None of these"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "15",
+        "question": "41",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p015-q042",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Cerebrosides may also be classified as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sphingolipids"
+      },
+      {
+        "id": "B",
+        "text": "Sulpholipids"
+      },
+      {
+        "id": "C",
+        "text": "Aminolipids"
+      },
+      {
+        "id": "D",
+        "text": "Glycolipids"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "15",
+        "question": "42",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p016-q048",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following are classified as essential fatty acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arachidonic acid (B) Oleic acid"
+      },
+      {
+        "id": "C",
+        "text": "Acetic acid"
+      },
+      {
+        "id": "D",
+        "text": "Butyric acid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "16",
+        "question": "48",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p016-q050",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Saponification number is",
+    "options": [
+      {
+        "id": "A",
+        "text": "mg of KOH required to saponify one gm of fat or oil"
+      },
+      {
+        "id": "B",
+        "text": " mg of KOH required to neutralize free fatty acids of one gms of fat"
+      },
+      {
+        "id": "C",
+        "text": "mg of KOH required to neutralize the acetic acid obtained by saponification of one gm of fat after it has been acetylated"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "16",
+        "question": "50",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p016-q054",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Lecithins are composed of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerol + Fatty acids + Phosphoric acid + Choline"
+      },
+      {
+        "id": "B",
+        "text": " Glycerol + Fatty acids + Phosphoric acid + Ethanolamine"
+      },
+      {
+        "id": "C",
+        "text": "Glycerol + Fatty acids + Phosphoric acid + Serine"
+      },
+      {
+        "id": "D",
+        "text": "Glycerol + Fatty acids + Phosphoric acid + Beaine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "16",
+        "question": "54",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p016-q055",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "Sphingomyelins are composed of fatty acids, phosphoric acid and",
+    "options": [
+      {
+        "id": "A",
+        "text": " Sphingosine and choline"
+      },
+      {
+        "id": "B",
+        "text": "Glycerol andsphingosine"
+      },
+      {
+        "id": "C",
+        "text": "Glycerol and Serine"
+      },
+      {
+        "id": "D",
+        "text": "Glycerol and Choline"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Lipids of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "16",
+        "question": "55",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p016-q057",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "When choline of lecithine is replaced by ethanolamine the product is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sphingomyelin"
+      },
+      {
+        "id": "B",
+        "text": "Cephalin"
+      },
+      {
+        "id": "C",
+        "text": "Plasmalogens"
+      },
+      {
+        "id": "D",
+        "text": "Lysolecithine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "16",
+        "question": "57",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p016-q058",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which one of the following is not a phospholipid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lecithin"
+      },
+      {
+        "id": "B",
+        "text": "Plasmalogen"
+      },
+      {
+        "id": "C",
+        "text": "Lysolecithin"
+      },
+      {
+        "id": "D",
+        "text": "Gangliosides"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "16",
+        "question": "58",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p017-q060",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " In cephalin, choline is replaced by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serine"
+      },
+      {
+        "id": "B",
+        "text": "Ethanolamine"
+      },
+      {
+        "id": "C",
+        "text": "Betaine"
+      },
+      {
+        "id": "D",
+        "text": "Sphingosine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "17",
+        "question": "60",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p017-q061",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is not essential fatty acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oleic acid"
+      },
+      {
+        "id": "B",
+        "text": "Linoleic acid"
+      },
+      {
+        "id": "C",
+        "text": "Arachidonic acid (D) Linolenic acid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "17",
+        "question": "61",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p017-q063",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Sphingomyelins on hydrolysis yields",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerol, fatty acids, phosphoric acid and choline"
+      },
+      {
+        "id": "B",
+        "text": " Glycerol, sphingosine, choline and fatty acids"
+      },
+      {
+        "id": "C",
+        "text": "Sphingosine, phosphoric acid, Glycerol and inositol"
+      },
+      {
+        "id": "D",
+        "text": "Sphingosine, fatty acids, phosphoric acid and choline"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "17",
+        "question": "63",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p017-q064",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Phosphatidic acid on hydrolysisyields",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerol, fatty acids, phosphoric acid, choline"
+      },
+      {
+        "id": "B",
+        "text": "Glycerol, fatty acids, phosphoric acid"
+      },
+      {
+        "id": "C",
+        "text": "Glycerol, fatty acids, phosphoric acid, Glucose"
+      },
+      {
+        "id": "D",
+        "text": " Sphingol, fatty acids, phosphoric acid"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "17",
+        "question": "64",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p017-q066",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Cerebrosides are composed of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sphingosine, fatty acids, glycerol and phosphoric acid"
+      },
+      {
+        "id": "B",
+        "text": " Sphingosine, fatty acids, galactose"
+      },
+      {
+        "id": "C",
+        "text": "Glycerol, fatty acids, galactose"
+      },
+      {
+        "id": "D",
+        "text": "Glycerol, fatty acids, galactose, sphingol NUCLEIC ACIDS"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "17",
+        "question": "66",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p018-q001",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "A nucleoside consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": " Nitrogenous base"
+      },
+      {
+        "id": "B",
+        "text": "Purine or pyrimidine base + sugar"
+      },
+      {
+        "id": "C",
+        "text": "Purine or pyrimidine base + phosphorous"
+      },
+      {
+        "id": "D",
+        "text": "Purine + pyrimidine base + sugar + phosphorous"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "18",
+        "question": "1",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p018-q002",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "A nucleotide consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "A nitrogenous base like choline"
+      },
+      {
+        "id": "B",
+        "text": "Purine + pyrimidine base + sugar + phosphorous"
+      },
+      {
+        "id": "C",
+        "text": "Purine or pyrimidine base + sugar"
+      },
+      {
+        "id": "D",
+        "text": "Purine or pyrimidine base + phosphorous"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "18",
+        "question": "2",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p018-q003",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "A purine nucleotide is",
+    "options": [
+      {
+        "id": "A",
+        "text": "AMP"
+      },
+      {
+        "id": "B",
+        "text": "UMP"
+      },
+      {
+        "id": "C",
+        "text": "CMP"
+      },
+      {
+        "id": "D",
+        "text": "TMP"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "18",
+        "question": "3",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p018-q004",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "A pyrimidine nucleotide is",
+    "options": [
+      {
+        "id": "A",
+        "text": "GMP"
+      },
+      {
+        "id": "B",
+        "text": "AMP"
+      },
+      {
+        "id": "C",
+        "text": "CMP"
+      },
+      {
+        "id": "D",
+        "text": "IMP"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "18",
+        "question": "4",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p018-q005",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The pyrimidine nucleotide acting as the high energy intermediate is",
+    "options": [
+      {
+        "id": "A",
+        "text": "ATP"
+      },
+      {
+        "id": "B",
+        "text": "UTP"
+      },
+      {
+        "id": "C",
+        "text": "UDPG"
+      },
+      {
+        "id": "D",
+        "text": "CMP"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "18",
+        "question": "5",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p018-q006",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " The carbon of the pentose in ester linkage with the phosphate in a nucleotide structure is",
+    "options": [
+      {
+        "id": "A",
+        "text": "C1"
+      },
+      {
+        "id": "B",
+        "text": "C3"
+      },
+      {
+        "id": "C",
+        "text": "C4"
+      },
+      {
+        "id": "D",
+        "text": "C5"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "18",
+        "question": "6",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p018-q007",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Uracil and ribose form",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uridine"
+      },
+      {
+        "id": "B",
+        "text": "Cytidine"
+      },
+      {
+        "id": "C",
+        "text": "Guanosine"
+      },
+      {
+        "id": "D",
+        "text": "Adenosine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "18",
+        "question": "7",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p018-q008",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " The nucleic acid base found in mRNA but not in DNA is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenine"
+      },
+      {
+        "id": "B",
+        "text": "Cytosine"
+      },
+      {
+        "id": "C",
+        "text": "Guanine"
+      },
+      {
+        "id": "D",
+        "text": "Uracil"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "18",
+        "question": "8",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p018-q009",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " In RNA molecule guanine content does not necessarily equal its cytosine content nor does its adenine content necessarily equal its uracil content since it is a",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single strand molecule"
+      },
+      {
+        "id": "B",
+        "text": "Double stranded molecule"
+      },
+      {
+        "id": "C",
+        "text": "Double stranded helical molecule"
+      },
+      {
+        "id": "D",
+        "text": "Polymer of purine and pyrimidine ribonucleotides"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "18",
+        "question": "9",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q010",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The nitrogenous base present in the RNA molecule is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thymine"
+      },
+      {
+        "id": "B",
+        "text": "Uracil"
+      },
+      {
+        "id": "C",
+        "text": "Xanthine"
+      },
+      {
+        "id": "D",
+        "text": "Hypoxanthine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "10",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "RNA does not contain",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uracil"
+      },
+      {
+        "id": "B",
+        "text": "Adenine"
+      },
+      {
+        "id": "C",
+        "text": "Thymine"
+      },
+      {
+        "id": "D",
+        "text": "Ribose"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "11",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q012",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The sugar moiety present in RNA is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ribulose"
+      },
+      {
+        "id": "B",
+        "text": "Arabinose"
+      },
+      {
+        "id": "C",
+        "text": "Ribose"
+      },
+      {
+        "id": "D",
+        "text": "Deoxyribose"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "12",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q013",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In RNA molecule",
+    "options": [
+      {
+        "id": "A",
+        "text": "Guanine content equals cytosine"
+      },
+      {
+        "id": "B",
+        "text": "Adenine content equals uracil"
+      },
+      {
+        "id": "C",
+        "text": "Adenine content equals guanine"
+      },
+      {
+        "id": "D",
+        "text": "Guanine content does not necessarily equal its cytosinecontent."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "13",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q014",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The approximate number of nucleotides in tRNA molecule is",
+    "options": [
+      {
+        "id": "A",
+        "text": "25"
+      },
+      {
+        "id": "B",
+        "text": "50"
+      },
+      {
+        "id": "C",
+        "text": "75"
+      },
+      {
+        "id": "D",
+        "text": "100"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "14",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q015",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In every cell, the number of tRNA molecules is at least",
+    "options": [
+      {
+        "id": "A",
+        "text": "10"
+      },
+      {
+        "id": "B",
+        "text": "20"
+      },
+      {
+        "id": "C",
+        "text": "30"
+      },
+      {
+        "id": "D",
+        "text": "40"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "15",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q016",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "The structure of tRNA appears like a",
+    "options": [
+      {
+        "id": "A",
+        "text": "Helix"
+      },
+      {
+        "id": "B",
+        "text": "Hair pin"
+      },
+      {
+        "id": "C",
+        "text": "Clover leaf"
+      },
+      {
+        "id": "D",
+        "text": "Coil"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "16",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "DNA does not contain",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thymine"
+      },
+      {
+        "id": "B",
+        "text": "Adenine"
+      },
+      {
+        "id": "C",
+        "text": "Uracil"
+      },
+      {
+        "id": "D",
+        "text": "Deoxyribose"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "17",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q018",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The sugar moiety present in DNA is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deoxyribose"
+      },
+      {
+        "id": "B",
+        "text": "Ribose"
+      },
+      {
+        "id": "C",
+        "text": "Xylose"
+      },
+      {
+        "id": "D",
+        "text": "Ribulose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "18",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p019-q020",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In DNA molecule",
+    "options": [
+      {
+        "id": "A",
+        "text": " Guanine content does not equal cytosine content"
+      },
+      {
+        "id": "B",
+        "text": "Adenine content does not equal thymine content"
+      },
+      {
+        "id": "C",
+        "text": "Adenine content equals uracil content"
+      },
+      {
+        "id": "D",
+        "text": "Guanine content equals cytosine content"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "19",
+        "question": "20",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q021",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "DNA rich in G-C pairs have",
+    "options": [
+      {
+        "id": "A",
+        "text": "1Hydrogenbond"
+      },
+      {
+        "id": "B",
+        "text": "2 Hydrogenbonds"
+      },
+      {
+        "id": "C",
+        "text": "3Hydrogenbonds"
+      },
+      {
+        "id": "D",
+        "text": "4 Hydrogenbonds"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "21",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q022",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "An increased melting temperature of duplex DNA results from a high content of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenine + Guanine"
+      },
+      {
+        "id": "B",
+        "text": "Thymine + Cytosine"
+      },
+      {
+        "id": "C",
+        "text": " Cytosine + Guanine"
+      },
+      {
+        "id": "D",
+        "text": " Cytosine + Adenine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "22",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q023",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Genetic information flows from",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA to DNA"
+      },
+      {
+        "id": "B",
+        "text": "DNA to RNA"
+      },
+      {
+        "id": "C",
+        "text": " RNA to cellular proteins"
+      },
+      {
+        "id": "D",
+        "text": " DNA to cellular proteins"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "23",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q024",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Genetic code is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collection of codon"
+      },
+      {
+        "id": "B",
+        "text": "Collection of amino acids"
+      },
+      {
+        "id": "C",
+        "text": "Collection of purine nucleotide"
+      },
+      {
+        "id": "D",
+        "text": "Collection of pyrimidine nucleotide"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "24",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q025",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " mRNA is complementary to the nucleotide sequence of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coding strand"
+      },
+      {
+        "id": "B",
+        "text": "RibosomalRNA"
+      },
+      {
+        "id": "C",
+        "text": "tRNA"
+      },
+      {
+        "id": "D",
+        "text": "Template strand"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "25",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q026",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In DNA, the complementary base of adenine is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Guanine"
+      },
+      {
+        "id": "B",
+        "text": "Cytosine"
+      },
+      {
+        "id": "C",
+        "text": "Uracil"
+      },
+      {
+        "id": "D",
+        "text": "Thymine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "26",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q027",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In DNA, three hydrogen bonds are formed between",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenine and guanine"
+      },
+      {
+        "id": "B",
+        "text": "Adenine and thymine"
+      },
+      {
+        "id": "C",
+        "text": "Guanine and cytosine"
+      },
+      {
+        "id": "D",
+        "text": "Thymine and cytosine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "27",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "question": "Nuclear DNA is present in combination with",
+    "options": [
+      {
+        "id": "A",
+        "text": "Histones"
+      },
+      {
+        "id": "B",
+        "text": "Non-histones"
+      },
+      {
+        "id": "C",
+        "text": "Both (A) and (B) (D) None of these"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytogenetics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "28",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q029",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Number of guanine and cytosine residues is equal in",
+    "options": [
+      {
+        "id": "A",
+        "text": "mRNA"
+      },
+      {
+        "id": "B",
+        "text": "tRNA"
+      },
+      {
+        "id": "C",
+        "text": "DNA"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "29",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q030",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Codons are present in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Template strand of DNA"
+      },
+      {
+        "id": "B",
+        "text": "mRNA"
+      },
+      {
+        "id": "C",
+        "text": "tRNA"
+      },
+      {
+        "id": "D",
+        "text": "rRNA"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "30",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q031",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In prokaryotes, the ribosomal subunits are",
+    "options": [
+      {
+        "id": "A",
+        "text": "30 S and 40 S"
+      },
+      {
+        "id": "B",
+        "text": "40 S and 50 S"
+      },
+      {
+        "id": "C",
+        "text": "30 S and 50 S"
+      },
+      {
+        "id": "D",
+        "text": "40 S and 60 S"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "31",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p020-q032",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-2-types-of-data-7762ad9f"
+    ],
+    "topic": "2-Types of data",
+    "question": "The smallest RNA among the following is",
+    "options": [
+      {
+        "id": "A",
+        "text": "rRNA"
+      },
+      {
+        "id": "B",
+        "text": "hnRNA"
+      },
+      {
+        "id": "C",
+        "text": "mRNA"
+      },
+      {
+        "id": "D",
+        "text": "tRNA"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2-Types of data) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "20",
+        "question": "32",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q033",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The number of adenine and thymine bases is equal in",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA"
+      },
+      {
+        "id": "B",
+        "text": "mRNA"
+      },
+      {
+        "id": "C",
+        "text": "tRNA"
+      },
+      {
+        "id": "D",
+        "text": "rRNA"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "33",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q034",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The number of hydrogen bonds between adenine and thymine in DNA is",
+    "options": [
+      {
+        "id": "A",
+        "text": "One"
+      },
+      {
+        "id": "B",
+        "text": "Two"
+      },
+      {
+        "id": "C",
+        "text": "Three"
+      },
+      {
+        "id": "D",
+        "text": "Four"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "34",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q035",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The complementary base of adenine in RNA is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thymine"
+      },
+      {
+        "id": "B",
+        "text": "Cytosine"
+      },
+      {
+        "id": "C",
+        "text": "Guanine"
+      },
+      {
+        "id": "D",
+        "text": "Uracil"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "35",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q036",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Extranuclear DNA is present in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ribosomes"
+      },
+      {
+        "id": "B",
+        "text": "Endoplasmic reticulum"
+      },
+      {
+        "id": "C",
+        "text": "Lysosomes"
+      },
+      {
+        "id": "D",
+        "text": "Mitochondria"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "36",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q037",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch18-epidermis-ad1930c4d5"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 18 — Epidermis",
+    "question": " Transfer RNA transfers",
+    "options": [
+      {
+        "id": "A",
+        "text": "Information from DNA to ribosomes"
+      },
+      {
+        "id": "B",
+        "text": "Information from mRNA to cytosol"
+      },
+      {
+        "id": "C",
+        "text": "Amino acids from cytosol to ribosomes"
+      },
+      {
+        "id": "D",
+        "text": "Proteins from ribosomes to cytosol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 18 — Epidermis) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "37",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q038",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Synthesis of DNA is also known as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Duplication"
+      },
+      {
+        "id": "B",
+        "text": "Replication"
+      },
+      {
+        "id": "C",
+        "text": "Transcription"
+      },
+      {
+        "id": "D",
+        "text": "Translation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "38",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q039",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In RNA, the complementary base of adenine is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytosine"
+      },
+      {
+        "id": "B",
+        "text": "Guanine"
+      },
+      {
+        "id": "C",
+        "text": "Thymine"
+      },
+      {
+        "id": "D",
+        "text": "Uracil"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "39",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q040",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Synthesis of RNA and a DNA template is known as",
+    "options": [
+      {
+        "id": "A",
+        "text": " Replication"
+      },
+      {
+        "id": "B",
+        "text": "Translation"
+      },
+      {
+        "id": "C",
+        "text": "Transcription"
+      },
+      {
+        "id": "D",
+        "text": "Mutation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "40",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q041",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Genetic information in human beings is stored in",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA"
+      },
+      {
+        "id": "B",
+        "text": "RNA"
+      },
+      {
+        "id": "C",
+        "text": "Both (A) and (B) (D) None of these"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "41",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q042",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " In RNA, apart from ribose andphosphate, all following are present except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenine"
+      },
+      {
+        "id": "B",
+        "text": "Guanine"
+      },
+      {
+        "id": "C",
+        "text": "Thymine"
+      },
+      {
+        "id": "D",
+        "text": "Cytosine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "42",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q043",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": " In DNA, genetic information is located in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Purine bases"
+      },
+      {
+        "id": "B",
+        "text": "Pyrimidine bases"
+      },
+      {
+        "id": "C",
+        "text": "Purine and pyrimidine bases"
+      },
+      {
+        "id": "D",
+        "text": "sugar"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Nucleic acid Chemistry & Molecular biology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "43",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p021-q044",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": " Which of the following are nucleoproteins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protamines"
+      },
+      {
+        "id": "B",
+        "text": "Histones"
+      },
+      {
+        "id": "C",
+        "text": "Deoxy and Ribonucleoproteins"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "21",
+        "question": "44",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p028-q006",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The general formula of monosaccharides is",
+    "options": [
+      {
+        "id": "A",
+        "text": "CnH2nOn"
+      },
+      {
+        "id": "B",
+        "text": "C2nH2On"
+      },
+      {
+        "id": "C",
+        "text": "CnH2O2n"
+      },
+      {
+        "id": "D",
+        "text": "CnH2nO2n"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "28",
+        "question": "6",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p028-q008",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "A pentose sugar is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dihydroxyacetone"
+      },
+      {
+        "id": "B",
+        "text": "Ribulose"
+      },
+      {
+        "id": "C",
+        "text": "Erythrose"
+      },
+      {
+        "id": "D",
+        "text": "Glucose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "28",
+        "question": "8",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p028-q009",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "Two sugars which differ from one another only in configuration around a single carbon atom are termed",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epimers"
+      },
+      {
+        "id": "B",
+        "text": "Anomers"
+      },
+      {
+        "id": "C",
+        "text": "Optical isomers"
+      },
+      {
+        "id": "D",
+        "text": "Stereoisomers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Lipids of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "28",
+        "question": "9",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p028-q010",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "Isomers differing as a result of variations in configuration of the —OH and —H on carbon atoms 2, 3 and 4 of glucose are known as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epimers"
+      },
+      {
+        "id": "B",
+        "text": "Anomers"
+      },
+      {
+        "id": "C",
+        "text": "Optical isomers"
+      },
+      {
+        "id": "D",
+        "text": "Steroisomers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "28",
+        "question": "10",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p028-q011",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The most important epimer of glucose is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Galactose"
+      },
+      {
+        "id": "B",
+        "text": "Fructose"
+      },
+      {
+        "id": "C",
+        "text": "Arabinose"
+      },
+      {
+        "id": "D",
+        "text": "Xylose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "28",
+        "question": "11",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p028-q013",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In glucose the orientation of the —H and —OH groups around the carbon atom 5 adjacent to the terminal primary alcohol carbon determines",
+    "options": [
+      {
+        "id": "A",
+        "text": "D or L series"
+      },
+      {
+        "id": "B",
+        "text": "Dextro or levorotatory 14.A sugar alcohol is"
+      },
+      {
+        "id": "A",
+        "text": "Mannitol"
+      },
+      {
+        "id": "B",
+        "text": "Trehalose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "28",
+        "question": "13",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p030-q016",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The sugar found in RNA is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ribose"
+      },
+      {
+        "id": "B",
+        "text": "Deoxyribose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "30",
+        "question": "16",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p030-q018",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Invert sugar is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lactose"
+      },
+      {
+        "id": "B",
+        "text": "Sucrose"
+      },
+      {
+        "id": "C",
+        "text": "Hydrolytic products of sucrose"
+      },
+      {
+        "id": "D",
+        "text": "Fructose"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "30",
+        "question": "18",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p030-q020",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The monosaccharide units are linked by 1 →4 glycosidic linkage in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maltos e"
+      },
+      {
+        "id": "B",
+        "text": "Sucros e"
+      },
+      {
+        "id": "C",
+        "text": "Cellulose"
+      },
+      {
+        "id": "D",
+        "text": "Cellobiose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "30",
+        "question": "20",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p030-q025",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The constituent unit of inulin is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose"
+      },
+      {
+        "id": "B",
+        "text": "Fructose"
+      },
+      {
+        "id": "C",
+        "text": "Inulin"
+      },
+      {
+        "id": "D",
+        "text": "Hyaluronic acid"
+      },
+      {
+        "id": "C",
+        "text": "Mannose"
+      },
+      {
+        "id": "D",
+        "text": "Galactose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "30",
+        "question": "25",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p031-q026",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The glycosaminoglycan which does not contain glucuronic acid is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyaluronic acid"
+      },
+      {
+        "id": "B",
+        "text": "Heparin"
+      },
+      {
+        "id": "C",
+        "text": "Chondroitin sulphate"
+      },
+      {
+        "id": "D",
+        "text": "Dermatan sulphate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "31",
+        "question": "26",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p032-q027",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Repeating units of hyaluronic acid are",
+    "options": [
+      {
+        "id": "A",
+        "text": "N-acetyl glucosamine and D-glucuronic acid"
+      },
+      {
+        "id": "B",
+        "text": "N-acetyl galactosamine and D-glucuronic acid"
+      },
+      {
+        "id": "C",
+        "text": "N-acetyl glucosamine and galactose"
+      },
+      {
+        "id": "D",
+        "text": "N-acetyl galactosamine and L- iduronic acid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "32",
+        "question": "27",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p032-q028",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Starch is a",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polysaccharide"
+      },
+      {
+        "id": "B",
+        "text": "Monosaccharide"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "32",
+        "question": "28",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p032-q029",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Fructose is present in hydrolysate of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sucrose"
+      },
+      {
+        "id": "B",
+        "text": "Inulin 30.A carbohydrate found in DNA is"
+      },
+      {
+        "id": "A",
+        "text": "Ribose"
+      },
+      {
+        "id": "B",
+        "text": "Deoxyribose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "32",
+        "question": "29",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p032-q036",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "The predominant form of glucose in solution is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acyclic form"
+      },
+      {
+        "id": "B",
+        "text": "Hydrated acyclic form"
+      },
+      {
+        "id": "C",
+        "text": "Glucofuranose"
+      },
+      {
+        "id": "D",
+        "text": "Glucopyranose"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "32",
+        "question": "36",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p033-q037",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Hyaluronic acid is found in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Joint s"
+      },
+      {
+        "id": "B",
+        "text": "Brain"
+      },
+      {
+        "id": "C",
+        "text": "Abdomen"
+      },
+      {
+        "id": "D",
+        "text": "Mouth"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "33",
+        "question": "37",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p034-q038",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The carbon atom which becomes asymmetric when the straight chain form of monosaccharide changes into ring form is known as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anomeric carbon atom"
+      },
+      {
+        "id": "B",
+        "text": "Epimeric carbon atom"
+      },
+      {
+        "id": "C",
+        "text": "Isomeric carbon atom"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "34",
+        "question": "38",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p034-q039",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The smallest monosaccharide having furanose ring structure is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythrose"
+      },
+      {
+        "id": "B",
+        "text": "Ribose"
+      },
+      {
+        "id": "C",
+        "text": "Glucose"
+      },
+      {
+        "id": "D",
+        "text": "Fructose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "34",
+        "question": "39",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p034-q040",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "question": "Which of the following is an epimeric pair?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose and fructose"
+      },
+      {
+        "id": "B",
+        "text": "Glucose and galactose"
+      },
+      {
+        "id": "C",
+        "text": "Galactose and mannose"
+      },
+      {
+        "id": "D",
+        "text": "Lactose and maltose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytogenetics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "34",
+        "question": "40",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p034-q041",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "α-Glycosidic bond is present in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lactos e"
+      },
+      {
+        "id": "B",
+        "text": "Maltos e"
+      },
+      {
+        "id": "C",
+        "text": "Sucrose"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "34",
+        "question": "41",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p034-q042",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Branching occurs in glycogen approximately after every",
+    "options": [
+      {
+        "id": "A",
+        "text": "Five glucose units"
+      },
+      {
+        "id": "B",
+        "text": "Ten glucose units"
+      },
+      {
+        "id": "C",
+        "text": "Fifteen glucose units"
+      },
+      {
+        "id": "D",
+        "text": "Twenty glucose units"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "34",
+        "question": "42",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p034-q043",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "N–Acetyl glucosamnine is present in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyaluronic acid"
+      },
+      {
+        "id": "B",
+        "text": "Chondroitin sulphate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "34",
+        "question": "43",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p034-q044",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Amylose is a constituent of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Starch"
+      },
+      {
+        "id": "B",
+        "text": "Cellulose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "34",
+        "question": "44",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p034-q046",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Each branch of amylopectin is at an interval of glucose units:",
+    "options": [
+      {
+        "id": "A",
+        "text": "14–20"
+      },
+      {
+        "id": "B",
+        "text": "24–30"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "34",
+        "question": "46",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p035-q047",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "α−D-Glucose and β−D-glucose are related by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epimers"
+      },
+      {
+        "id": "B",
+        "text": "Anomers"
+      },
+      {
+        "id": "C",
+        "text": "34–40"
+      },
+      {
+        "id": "D",
+        "text": "44–50"
+      },
+      {
+        "id": "C",
+        "text": "Multirotation"
+      },
+      {
+        "id": "D",
+        "text": "Ketoenol pair"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "35",
+        "question": "47",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p035-q048",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The stable ring formation in D-Glucose involves",
+    "options": [
+      {
+        "id": "A",
+        "text": "C-1 and C-4"
+      },
+      {
+        "id": "B",
+        "text": "C-1 and C-2"
+      },
+      {
+        "id": "C",
+        "text": "C-1 and C-5"
+      },
+      {
+        "id": "D",
+        "text": "C-2 and C-5"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "35",
+        "question": "48",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p036-q049",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "Starch and glycogen are polymers of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fructos e"
+      },
+      {
+        "id": "B",
+        "text": "Mannos e"
+      },
+      {
+        "id": "C",
+        "text": "α−D-Glucose"
+      },
+      {
+        "id": "D",
+        "text": "Galactose"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "36",
+        "question": "49",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p040-q073",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "α-D-glucose and β-D-fructose are considered",
+    "options": [
+      {
+        "id": "A",
+        "text": "stereoisomers"
+      },
+      {
+        "id": "B",
+        "text": "epimers"
+      },
+      {
+        "id": "C",
+        "text": "anomers"
+      },
+      {
+        "id": "D",
+        "text": "keto-aldo pairs"
+      },
+      {
+        "id": "C",
+        "text": "ribose"
+      },
+      {
+        "id": "D",
+        "text": "xylulose"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "40",
+        "question": "73",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p040-q075",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "An amino sugar that enters in the structure of hyaluronic acid",
+    "options": [
+      {
+        "id": "A",
+        "text": "Galactosamine"
+      },
+      {
+        "id": "B",
+        "text": "Glucosamine"
+      },
+      {
+        "id": "C",
+        "text": "ribitol"
+      },
+      {
+        "id": "D",
+        "text": "Glucuronic acid"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "40",
+        "question": "75",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p040-q077",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The following is a sugar alcohol that enters in the structure of vitamin",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deoxyribose"
+      },
+      {
+        "id": "B",
+        "text": "Ribitol"
+      },
+      {
+        "id": "C",
+        "text": "Mannitol"
+      },
+      {
+        "id": "D",
+        "text": "Sorbitol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "40",
+        "question": "77",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p042-q079",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "On oxidation C1 in a glucose molecule, it gives",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucaric acid"
+      },
+      {
+        "id": "B",
+        "text": "Sorbitol"
+      },
+      {
+        "id": "C",
+        "text": "Glucuronic acid"
+      },
+      {
+        "id": "D",
+        "text": "Gluconic acid"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "42",
+        "question": "79",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p042-q080",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "How aldonic acid is produced from a monosaccharide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By the oxidation of primary alcohol group of an aldose sugar"
+      },
+      {
+        "id": "B",
+        "text": "By the oxidation of aldehyde group of an aldose sugar"
+      },
+      {
+        "id": "C",
+        "text": "By the oxidation of secondary alcohol group of an aldose sugar"
+      },
+      {
+        "id": "D",
+        "text": "By the oxidation of both aldehyde and primary alcohol group of an aldose sugar"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "42",
+        "question": "80",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p042-q082",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "the non-fermentable reducing sugar is?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sucrose"
+      },
+      {
+        "id": "B",
+        "text": "lactose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "42",
+        "question": "82",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p043-q089",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is a non-reducing disaccharide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "galactos e"
+      },
+      {
+        "id": "B",
+        "text": "maltose"
+      },
+      {
+        "id": "C",
+        "text": "lactose"
+      },
+      {
+        "id": "D",
+        "text": "sucrose"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "43",
+        "question": "89",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p043-q094",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Inulin is polymer of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose"
+      },
+      {
+        "id": "B",
+        "text": "Fructose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "43",
+        "question": "94",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p049-q112",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Mitochondrial membrane is mainly composed of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lecithin"
+      },
+      {
+        "id": "B",
+        "text": "Cardiolipin"
+      },
+      {
+        "id": "C",
+        "text": "Sphingolipid"
+      },
+      {
+        "id": "D",
+        "text": "None of all"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "49",
+        "question": "112",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p055-q141",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Which of the following can be synthesized in the human body if precurors are available?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oleic acid"
+      },
+      {
+        "id": "B",
+        "text": "Palmitoleic acid"
+      },
+      {
+        "id": "C",
+        "text": "Arachidonic acid"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "55",
+        "question": "141",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p055-q142",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " In glycerophospholipids, a polyunsaturated fatty acid is commonly attached to which of the following carbon atom of glycerol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon 1"
+      },
+      {
+        "id": "B",
+        "text": "Carbon 2"
+      },
+      {
+        "id": "C",
+        "text": "Both (A) and (B)"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "55",
+        "question": "142",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p055-q143",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": " Lysolecithin is formed from lecithin by removal of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fatty acid from position 1"
+      },
+      {
+        "id": "B",
+        "text": "Fatty acid from position 2"
+      },
+      {
+        "id": "C",
+        "text": "Phosphorylcholine"
+      },
+      {
+        "id": "D",
+        "text": "Choline"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Lipids of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "55",
+        "question": "143",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p056-q145",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Synthesis of prostaglandins is inhibited by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucocorticoid s"
+      },
+      {
+        "id": "B",
+        "text": "Aspirin"
+      },
+      {
+        "id": "C",
+        "text": "Indomethacin"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "56",
+        "question": "145",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p059-q157",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Which of the following is not an unsaturated fatty acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oleic acid"
+      },
+      {
+        "id": "B",
+        "text": "Stearic acid"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "59",
+        "question": "157",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p059-q163",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1i1-37yazcmkhbzxibt8j2rcoymr-jfwn"
+    ],
+    "topic": "Ms. Of the Shoulder & Back (by Shaheen)",
+    "question": " The smell of fat turned rancid is due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Presence of vit E"
+      },
+      {
+        "id": "B",
+        "text": "Presence of quinones"
+      },
+      {
+        "id": "C",
+        "text": "Phenols"
+      },
+      {
+        "id": "D",
+        "text": "Volatile fatty acids"
+      },
+      {
+        "id": "C",
+        "text": "Plasmalogens"
+      },
+      {
+        "id": "D",
+        "text": "Lysolecithine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Ms. Of the Shoulder & Back (by Shaheen)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "59",
+        "question": "163",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p059-q164",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Phospholipids are important cell membrane components because",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have glycerol"
+      },
+      {
+        "id": "B",
+        "text": "They can form bilayers in water"
+      },
+      {
+        "id": "C",
+        "text": "They have both polar and non polar potions"
+      },
+      {
+        "id": "D",
+        "text": "They combine covalently with proteins"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "59",
+        "question": "164",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p062-q176",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Liposomes are",
+    "options": [
+      {
+        "id": "C",
+        "text": "bile acids"
+      },
+      {
+        "id": "D",
+        "text": "sphingomyelin"
+      },
+      {
+        "id": "A",
+        "text": "Lipid bilayered"
+      },
+      {
+        "id": "B",
+        "text": "Water in the middle"
+      },
+      {
+        "id": "C",
+        "text": "Carriers of drugs"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "62",
+        "question": "176",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p063-q177",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " All the following are constituents of ganglioside molecule except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerol"
+      },
+      {
+        "id": "B",
+        "text": "Sialic acid"
+      },
+      {
+        "id": "C",
+        "text": "Hexose sugar"
+      },
+      {
+        "id": "D",
+        "text": "Sphingosine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "63",
+        "question": "177",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p063-q179",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Milk sugar is known as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fructose"
+      },
+      {
+        "id": "B",
+        "text": "Glucose"
+      },
+      {
+        "id": "C",
+        "text": "Sphingomyelin"
+      },
+      {
+        "id": "D",
+        "text": "Lecithine"
+      },
+      {
+        "id": "C",
+        "text": "Sucrose"
+      },
+      {
+        "id": "D",
+        "text": "Lactose"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "63",
+        "question": "179",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p063-q180",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Which of the following is not essential fatty acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oleic acid"
+      },
+      {
+        "id": "B",
+        "text": "Linoleic acid"
+      },
+      {
+        "id": "C",
+        "text": "Arachidonic acid"
+      },
+      {
+        "id": "D",
+        "text": "Linolenic acid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "63",
+        "question": "180",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p063-q181",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " When choline of lecithin is replaced by ethanolamine, the product is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spingomyeli n"
+      },
+      {
+        "id": "B",
+        "text": "Cephalin"
+      },
+      {
+        "id": "C",
+        "text": "Plasmalogens"
+      },
+      {
+        "id": "D",
+        "text": "Lysolecithin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "63",
+        "question": "181",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p063-q183",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Cellulose is",
+    "options": [
+      {
+        "id": "C",
+        "text": "Tocopherol vitamin E"
+      },
+      {
+        "id": "D",
+        "text": "Ergosterol"
+      },
+      {
+        "id": "A",
+        "text": "a linear polymer of glucose units linked by beta(1-4) glycosidic bonds"
+      },
+      {
+        "id": "B",
+        "text": "a linear polymer of glucose units linked by alpha(1-4) glycosidic bonds"
+      },
+      {
+        "id": "C",
+        "text": "a branched polymer of glucose units linked by both alpha(1-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "63",
+        "question": "183",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p063-q184",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": " D-Ribose is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a hexose"
+      },
+      {
+        "id": "B",
+        "text": "a pentose"
+      },
+      {
+        "id": "C",
+        "text": "a ketose"
+      },
+      {
+        "id": "D",
+        "text": "a deoxy sugar"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "63",
+        "question": "184",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p064-q185",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": " In a sugar, the end of the molecule containing the free anomeric carbon is called",
+    "options": [
+      {
+        "id": "A",
+        "text": "the epimeric center"
+      },
+      {
+        "id": "B",
+        "text": "an acetal"
+      },
+      {
+        "id": "C",
+        "text": "the glycosidic bond"
+      },
+      {
+        "id": "D",
+        "text": "the reducing end"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "64",
+        "question": "185",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p064-q186",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": " Differences between amylose and amylopectin include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amylose contains only glucose residues, while amylopectin contains both glucose and fructose."
+      },
+      {
+        "id": "B",
+        "text": "Amylopectin is a branched molecule, while amylose is linear."
+      },
+      {
+        "id": "C",
+        "text": "Amylose has both alpha(1-4) and alpha(1-6) glycosidic linkages, while amylopectin has only alpha(1-4) linkages."
+      },
+      {
+        "id": "D",
+        "text": "Amylose has alpha(1-4) glycosidic linkages, while amylopectin has beta(1-4) linkages."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "64",
+        "question": "186",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p065-q187",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Sucrose is a non-reducing sugar because",
+    "options": [
+      {
+        "id": "A",
+        "text": "It contains a free anomeric carbon and therefore cannot mutarotate."
+      },
+      {
+        "id": "B",
+        "text": "It has a beta(1 -6) glycosidic linkage."
+      },
+      {
+        "id": "C",
+        "text": "It gives rise to fructose and glucose upon hydrolysis."
+      },
+      {
+        "id": "D",
+        "text": "It does not contain a free anomeric carbon atom."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "65",
+        "question": "187",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p065-q188",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Which of the following is an example of a storage polysaccharide made by animals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cellulose ."
+      },
+      {
+        "id": "B",
+        "text": "Glycogen ."
+      },
+      {
+        "id": "C",
+        "text": "Collagen."
+      },
+      {
+        "id": "D",
+        "text": "Starch."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "65",
+        "question": "188",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p065-q189",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Starch is a polymer made from the following monomer",
+    "options": [
+      {
+        "id": "A",
+        "text": "β- glucose"
+      },
+      {
+        "id": "B",
+        "text": "α- glucose"
+      },
+      {
+        "id": "C",
+        "text": "α-fructose"
+      },
+      {
+        "id": "D",
+        "text": "α-galactose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "65",
+        "question": "189",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p065-q191",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": " The type of bond that forms when a disaccharide is formed from two monosaccharides is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A peptide bond"
+      },
+      {
+        "id": "B",
+        "text": "A carbohydrate bond"
+      },
+      {
+        "id": "C",
+        "text": "An ester bond"
+      },
+      {
+        "id": "D",
+        "text": "A glycosidic bond 19"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "65",
+        "question": "191",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p065-q002",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Which two monosaccharides combine to form sucrose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "α-galactose and β-fructose"
+      },
+      {
+        "id": "B",
+        "text": "α -fructose and α –ribose"
+      },
+      {
+        "id": "C",
+        "text": "α -glucose and β –glucose"
+      },
+      {
+        "id": "D",
+        "text": "α -glucose and β –fructose 19"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "65",
+        "question": "2",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p067-q196",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Which of the following monosaccharides are present in DNA & RNA",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hexose"
+      },
+      {
+        "id": "B",
+        "text": "Pentose"
+      },
+      {
+        "id": "C",
+        "text": "Triose"
+      },
+      {
+        "id": "D",
+        "text": "Tetrose"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "67",
+        "question": "196",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p067-q197",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Which of the following monosaccharides is an epimer to glucose",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mannose"
+      },
+      {
+        "id": "B",
+        "text": "Fructose"
+      },
+      {
+        "id": "C",
+        "text": "Ribose"
+      },
+      {
+        "id": "D",
+        "text": "Xylulose"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "67",
+        "question": "197",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p067-q198",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Which of the following sugar alcohol is present in vitamin B2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerol"
+      },
+      {
+        "id": "B",
+        "text": "Inositol"
+      },
+      {
+        "id": "C",
+        "text": "Ribitol"
+      },
+      {
+        "id": "D",
+        "text": "Sorbitol"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "67",
+        "question": "198",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p067-q199",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Glucuronic acid is an important component of:-",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mucopolysaccharides"
+      },
+      {
+        "id": "B",
+        "text": "Disaccharides"
+      },
+      {
+        "id": "C",
+        "text": "Homogenouspolysaccharides"
+      },
+      {
+        "id": "D",
+        "text": "Non of above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "67",
+        "question": "199",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p067-q200",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "question": " An important mucopolysaccharide acts as anticoagulant:-",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyalouronic acid"
+      },
+      {
+        "id": "B",
+        "text": "Chondroitin sulfate"
+      },
+      {
+        "id": "C",
+        "text": "Heparin"
+      },
+      {
+        "id": "D",
+        "text": "Non of above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "67",
+        "question": "200",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p067-q202",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Human body can’t digest which of the following polysaccharides",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycogen"
+      },
+      {
+        "id": "B",
+        "text": "Starch"
+      },
+      {
+        "id": "C",
+        "text": "Dextrine"
+      },
+      {
+        "id": "D",
+        "text": "Cellulose"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "67",
+        "question": "202",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p068-q206",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Structure of molecule of glycogen contains which type of linkages",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,4 glycosidic linkage only"
+      },
+      {
+        "id": "B",
+        "text": "1,6 glycosidic linkage only"
+      },
+      {
+        "id": "C",
+        "text": "1,4 & 1,6 glycosidic linkages"
+      },
+      {
+        "id": "D",
+        "text": "Non of above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "68",
+        "question": "206",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
+  },
+  {
+    "id": "exam101-1RLOzD-p069-q207",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": " Glycogen is stored in human body mainly in:-",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smooth muscle"
+      },
+      {
+        "id": "B",
+        "text": "Cardiac muscle"
+      },
+      {
+        "id": "C",
+        "text": "Liver only"
+      },
+      {
+        "id": "D",
+        "text": "Liver and muscle"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates and Protein Chemistry) and is marked unverified.",
+    "sources": [
+      {
+        "file": "101 integrated final.pdf",
+        "page": "69",
+        "question": "207",
+        "driveId": "1RLOzDcxTAT9k2YQw3-bN6iIr0ksiOfxv"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "101 integrated final"
   }
 ];
