@@ -641,7 +641,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "blockIndex": 12,
+        "excerpt": "Phospholipids: phosphoric acid residue ± N-base (e.g., choline); glycerol → glycerophospholipids, sphingosine → sphingophospholipids",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "blockIndex": 121,
+        "excerpt": "Formed from:- Glycerol, 2 fatty acids, phosphate and choline Important: Lecithines are present in cell membrane Choline is important nervous transmission, as acetylcholine Removal of the unsaturated fatty acid from lecithine result in the formation of lysolecithines",
+        "lectureTitle": "Lipids"
+      }
+    ]
   },
   {
     "id": "must101_770e8c30fa686863e1c0",
@@ -7074,7 +7088,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "blockIndex": 32,
+        "excerpt": "Intermolecular hemiacetals occur, an alcohol reacts with an aldehyde. These are unstable compounds.Isomerism a) Optical activity:-",
+        "lectureTitle": "Carbohydrates"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "blockIndex": 16,
+        "excerpt": " The intermolecular hemiacetals occur when an alcohol reacts with an aldehyde. These are unstable compounds.",
+        "lectureTitle": "Carbohydrates and Protein Chemistry"
+      }
+    ]
   },
   {
     "id": "must101_538f9d59ebef75601a11",
@@ -7580,7 +7608,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "blockIndex": 95,
+        "excerpt": "Hydrolysis of sucrose yields a mixture of glucose and fructose which is called ‘invert sugar’ because strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5) → D-glucose (+52.5) + D-fructose (-92.3)Ø Polysaccharides: Homogeneous polysaccharides: On hydrolysis they give the same type of sugar.",
+        "lectureTitle": "Carbohydrates"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "blockIndex": 91,
+        "excerpt": "III. Sucrose",
+        "lectureTitle": "Carbohydrates"
+      }
+    ]
   },
   {
     "id": "must101_14a414a3a7680a224a28",
@@ -12653,7 +12695,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Purification and analysis of proteins",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "blockIndex": 521,
+        "excerpt": "4) Poly acrylamide gel electrophoresis",
+        "lectureTitle": "Proteins"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "blockIndex": 522,
+        "excerpt": "It separates proteins on the basis of their molecular weight15",
+        "lectureTitle": "Proteins"
+      }
+    ]
   },
   {
     "id": "must101_10a26e8a8cfd183049da",
@@ -15346,7 +15402,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "blockIndex": 84,
+        "excerpt": "Propyl gallate, butylated hydroxyanisole • Urate (BHA), butylated hydroxytoluene (BHT) Vitamin E (tocopherol); β-carotene is an antioxidant at low PO₂ substances which inhibit oxidation, so prevent such oxidation reactions of poly-unsaturated fatty acids and formation of fatty hydroperoxides and free radicle. Urate and vitamin C 15",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "blockIndex": 73,
+        "excerpt": "Damage: food rancidity; in vivo implicated in cancer, inflammatory disease, atherosclerosis, aging.",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)"
+      }
+    ]
   },
   {
     "id": "must101_12c26c4fb57c1831a164",
@@ -15831,7 +15901,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "blockIndex": 46,
+        "excerpt": "Eicosanoids: signals from C20 polyunsaturated acids Source: C20 polyunsaturated fatty acids e.g., arachidonic acid (20:4 ω6) Prostanoids formed via the (cyclooxygenase pathway) Lipoxygenase pathway formed via the (lipoxygenase pathway) Prostaglandins PGs Local hormones with important physiologic and pharmacologic activities in almost every tissue Prostacyclins PGIs Produced by blood vessel walls. Potent inhibitors of ...",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)"
+      }
+    ]
   },
   {
     "id": "must101_72efaeb8fdf72a26ea37",
@@ -16292,7 +16370,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "blockIndex": 84,
+        "excerpt": "Propyl gallate, butylated hydroxyanisole • Urate (BHA), butylated hydroxytoluene (BHT) Vitamin E (tocopherol); β-carotene is an antioxidant at low PO₂ substances which inhibit oxidation, so prevent such oxidation reactions of poly-unsaturated fatty acids and formation of fatty hydroperoxides and free radicle. Urate and vitamin C 15",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "blockIndex": 73,
+        "excerpt": "Damage: food rancidity; in vivo implicated in cancer, inflammatory disease, atherosclerosis, aging.",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)"
+      }
+    ]
   },
   {
     "id": "must101_a2090b9598cc91e7f726",
@@ -18556,7 +18648,21 @@ window.practiceQuestions = [
         "label": "ريتن"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "blockIndex": 84,
+        "excerpt": "Propyl gallate, butylated hydroxyanisole • Urate (BHA), butylated hydroxytoluene (BHT) Vitamin E (tocopherol); β-carotene is an antioxidant at low PO₂ substances which inhibit oxidation, so prevent such oxidation reactions of poly-unsaturated fatty acids and formation of fatty hydroperoxides and free radicle. Urate and vitamin C 15",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "blockIndex": 110,
+        "excerpt": "It occurs as a result of oxidation of unsaturated bonds Result of rancidity:-",
+        "lectureTitle": "Lipids"
+      }
+    ]
   },
   {
     "id": "must101_ce092fbce414679acaa0",
@@ -19198,12 +19304,46 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "priority": "high"
+    "priority": "high",
+    "citations": [
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "blockIndex": 15,
+        "excerpt": "(site and function) Fluid that present inside cells, mainly in cytoplasm& nucleus Fluid present outside (surround) the cells. Mainly as interstitial fluid and plasma Differences between intracellular (ICF) & extracellular (ECF) fluids ICF ECF Ion Composition",
+        "lectureTitle": "1-L1 Body Fluids"
+      },
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "blockIndex": 16,
+        "excerpt": "Most abundant",
+        "lectureTitle": "1-L1 Body Fluids"
+      },
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "blockIndex": 17,
+        "excerpt": "ions are",
+        "lectureTitle": "1-L1 Body Fluids"
+      },
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "blockIndex": 18,
+        "excerpt": "potassium, magnesium and phosphate ions.",
+        "lectureTitle": "1-L1 Body Fluids"
+      },
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "blockIndex": 21,
+        "excerpt": "plus nutrients for the cellsAmount in a normal 70 kg male ̴40 % of the total body weight ̴28 liter of TBF ̴20 % of the total body weight ̴14 liter of TBF ICF ECF❖ Distribution & composition of BF is essential for homeostatic condition of the body. ❖ Homeostasis is dependent on the permeability of cell membrane to different solutes and water (osmosis). Water Balance",
+        "lectureTitle": "1-L1 Body Fluids"
+      }
+    ]
   },
   {
     "id": "must101_d7b51363a198e815264e",
     "moduleId": "fhb101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-fhb101-blood-2a4e8b28a9"
+    ],
     "topic": "Blood and body fluids",
     "examStages": [],
     "showInExamPractice": true,
@@ -19235,6 +19375,14 @@ window.practiceQuestions = [
         "question": "46",
         "driveId": "1LhsXey2GysMOdEyxAISJDN1YEy8SmWeV",
         "label": "تدريب"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-blood-2a4e8b28a9",
+        "blockIndex": 38,
+        "excerpt": "RBCs live in the circulation for about 120 days. Aged RBCs become more fragile and rupture as they pass through tight spots of the circulation e.g. the spleen. Released hemoglobin is taken by the macrophages and is broken down into globin and heme. Globin is broken down to amino acids. Heme is broken down to iron and protoporphyrin. Iron is carried by a special transport protein called transferrin to the bone marrow  ...",
+        "lectureTitle": "Blood Physiology — Red Blood Corpuscles and Hemoglobin"
       }
     ]
   },
@@ -19289,7 +19437,9 @@ window.practiceQuestions = [
   {
     "id": "must101_8614e5b4d213ef4ae5a8",
     "moduleId": "fhb101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-fhb101-histology-2-membranous-organelles-6b113ccb"
+    ],
     "topic": "Peroxisomes",
     "examStages": [],
     "showInExamPractice": true,
@@ -19320,6 +19470,20 @@ window.practiceQuestions = [
         "page": "10",
         "question": "47",
         "driveId": "1j5LswmzS5DTWcZOw8ssvUczRXKpcnGf3"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-histology-2-membranous-organelles-6b113ccb",
+        "blockIndex": 18,
+        "excerpt": "1.Intracellular digestion. 2.After death autolysis. 3.Facilitate fertilization. 4.Hormone activation (Thyroglobulin to thyroxin). Peroxisomes FHB 101 (Microbodies)",
+        "lectureTitle": "2-Membranous organelles"
+      },
+      {
+        "lectureId": "101-fhb101-histology-2-membranous-organelles-6b113ccb",
+        "blockIndex": 19,
+        "excerpt": "Membrane bound organelles containing peroxide-forming enzymes and catalase in crystalline core.",
+        "lectureTitle": "2-Membranous organelles"
       }
     ]
   },
@@ -19420,7 +19584,9 @@ window.practiceQuestions = [
   {
     "id": "must101_0ab87adc07689e8522cc",
     "moduleId": "fhb101",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-fhb101-histology-3-non-membranous-organelles-inclusions-9052bfc9"
+    ],
     "topic": "Histology clinical applications",
     "examStages": [],
     "showInExamPractice": true,
@@ -19444,6 +19610,14 @@ window.practiceQuestions = [
         "question": "39",
         "driveId": "10i0CXAKpV9xRk9JrU3VwjcztTjMKnumx",
         "label": "تدريب"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-histology-3-non-membranous-organelles-inclusions-9052bfc9",
+        "blockIndex": 17,
+        "excerpt": "Microtubules: 24 nm.CYTOSKELETON FHB 101FHB 101FHB 101 IMMUNOHISTOCHEMISTRYMolecular Structure of Microtubules FHB 101 Site of formation: MTOCs. Units: tubulin heterodimers Microtubule= 13 protofilament Diameter=24nm Length=variable Rigidity: flexible Branching: none Alignment: parallel to the long axis of tubule. Arrested by colchicine??FHB 101 Centrosome Characteristics",
+        "lectureTitle": "3-Non-membranous Organelles+Inclusions"
       }
     ]
   },
@@ -19550,7 +19724,9 @@ window.practiceQuestions = [
   {
     "id": "must101_2cd537f3609b2346714f",
     "moduleId": "msk101-1",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
     "topic": "Quadrangular space",
     "examStages": [],
     "showInExamPractice": true,
@@ -19584,7 +19760,15 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc",
+        "blockIndex": 254,
+        "excerpt": "Above: - Subscapularis (in front). InftaSpimM.tJ~~ Teres minor (on back). Below: Teres major. Laterally: Surgical neck of humerus. Medially: Long head of triceps. Contents: 1- Axillary (circumflex) nerve. 2- Posterior circumflex humeral A. 2- Upper (med.) triangular space Boundaries: Upper triangurar space Above: - Subscapularis (in front). - Teres minor (on back). Below: Teres major. - Laterally: Long head of tricep ...",
+        "lectureTitle": "UPPER LIMP SUMMARY"
+      }
+    ]
   },
   {
     "id": "must101_4835526d92093b390c47",
@@ -19780,6 +19964,20 @@ window.practiceQuestions = [
         "question": "13",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "تدريب"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd",
+        "blockIndex": 59,
+        "excerpt": "❑Muscle (Nm in motor end plate) → skeletal muscle depolarization → contraction (blocked by curare).",
+        "lectureTitle": "9-Cholinergic drugs"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd",
+        "blockIndex": 97,
+        "excerpt": "Autoimmune disease of skeletal muscles → antibodies that ↓ number of nicotinic receptors on motor end-plate → weakness of extraocular, bulbar, neck, followed by other muscles",
+        "lectureTitle": "9-Cholinergic drugs"
       }
     ]
   },
@@ -20044,6 +20242,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "تدريب"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "blockIndex": 40,
+        "excerpt": "Stimulation of all cardiac properties and increase heart rate and force of contraction of the heart and cardiac output. (B1 receptors). Vasodilatation of skeletal blood vessels and coronary vessels. Inhibition of plain muscles of GIT and wall of urinary bladder (82). Relaxation of muscles of bronchi and bronchioles (2). Glycogenolytic fibers to the liver and metabolic effects as lipolysis (B3).",
+        "lectureTitle": "ANS Physiology — Chemical Transmission and Noradrenaline"
+      }
     ]
   },
   {
@@ -20194,7 +20400,15 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "blockIndex": 60,
+        "excerpt": "Mucus production reduced Mucus production increased Heart Heart rate and force increased Heart rate and force decreased Lung Bronchial muscle relaxed Bronchial muscle contracted Stomach Peristalsis reduced Gastric juice secreted; motility increased Small Intestine Motility reduced Digestion increased Large Intestine Motility reduced Secretions and motility increased Liver Increased blood glucose Kidney Decreased urin ...",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]"
+      }
+    ]
   },
   {
     "id": "must101_489952c3796d91571486",
@@ -20378,7 +20592,15 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "blockIndex": 60,
+        "excerpt": "Mucus production reduced Mucus production increased Heart Heart rate and force increased Heart rate and force decreased Lung Bronchial muscle relaxed Bronchial muscle contracted Stomach Peristalsis reduced Gastric juice secreted; motility increased Small Intestine Motility reduced Digestion increased Large Intestine Motility reduced Secretions and motility increased Liver Increased blood glucose Kidney Decreased urin ...",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]"
+      }
+    ]
   },
   {
     "id": "must101_fa10baccda99883c90da",
@@ -20713,7 +20935,15 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "blockIndex": 60,
+        "excerpt": "Mucus production reduced Mucus production increased Heart Heart rate and force increased Heart rate and force decreased Lung Bronchial muscle relaxed Bronchial muscle contracted Stomach Peristalsis reduced Gastric juice secreted; motility increased Small Intestine Motility reduced Digestion increased Large Intestine Motility reduced Secretions and motility increased Liver Increased blood glucose Kidney Decreased urin ...",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]"
+      }
+    ]
   },
   {
     "id": "must101_e5b3b74f91c35b38e75e",
@@ -20908,7 +21138,21 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "blockIndex": 40,
+        "excerpt": "copious secretion c) Glossopharyngeal nerve(9th cranial) nerve Origin: Glossopharyngeal nerve nucleus in the upper part of the medulla oblongata called inferior salivary nucleus Vasodilatation & copious secretion d) Vagus nerve(10th cranial) nerve Origin: Dorsal vagus nucleus in medulla oblongata Course: Postganglionic nerve fibers from the terminal ganglia• The heart:",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]"
+      },
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "blockIndex": 38,
+        "excerpt": "Origin: The oculomotor part of the midbrain called Edinger– Westphal nucleus. It arises from oculomotor nucleus Responsible for near vision• functions: ➢Motor to the constrictor pupillæ muscle → miosis (constriction of the pupil. ➢Motor to the ciliary muscle → increasing the power of the lens ➢Accommodation to near vision.B) The facial (7th cranial) nerve Origin: The superior salivary nucleus which is a part of facia ...",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]"
+      }
+    ]
   },
   {
     "id": "must101_223ec3fbbd80af875af8",
@@ -22952,6 +23196,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "تدريب"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4",
+        "blockIndex": 41,
+        "excerpt": "Plasma Protein Binding → ↓ Vd as bounded n’t penetrate tissues.",
+        "lectureTitle": "2-MSK 101-2 Pharmacokinetics-2"
+      }
     ]
   },
   {
@@ -23007,7 +23259,15 @@ window.practiceQuestions = [
         "label": "تدريب"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "blockIndex": 106,
+        "excerpt": "1.Route of administration: can be avoided in Parenteral route (completely)",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1"
+      }
+    ]
   },
   {
     "id": "must101_38129da690430193ae52",
@@ -23053,6 +23313,14 @@ window.practiceQuestions = [
         "question": "7",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "تدريب"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 38,
+        "excerpt": "Interacts with the receptor (affinity) without activation (no efficacy)",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
       }
     ]
   },
@@ -23295,6 +23563,20 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "تدريب"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 70,
+        "excerpt": "Emax (Efficacy) of Drug A > Drug B > Drug C > Drug D",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 102,
+        "excerpt": " h a lower ED50 is more potent than that with a higher ED50.",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      }
     ]
   },
   {
@@ -23397,6 +23679,20 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "تدريب"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "blockIndex": 170,
+        "excerpt": "Physiological antagonists:",
+        "lectureTitle": "Pharmacodynamics — Part 1"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "blockIndex": 171,
+        "excerpt": "➢ One r by acting on a different receptor to induce the opposite actionSignaling mechanisms",
+        "lectureTitle": "Pharmacodynamics — Part 1"
+      }
     ]
   },
   {
@@ -23480,7 +23776,15 @@ window.practiceQuestions = [
         "label": "تدريب"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "blockIndex": 201,
+        "excerpt": "➢ Some patients respond to placebo in the same way they respond to active drug eg; Bronchial asthma may be aggravated by certain drugs5-Tolerance It is reduced responsiveness to the administration, so that higher doses are needed to produce the same effect. It is either :",
+        "lectureTitle": "Pharmacodynamics — Part 1"
+      }
+    ]
   },
   {
     "id": "must101_7f7f38e497969243eb9f",
@@ -23831,6 +24135,20 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "تدريب"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "blockIndex": 100,
+        "excerpt": "Result in unmasking of polar group leading to conversion of the drug to an ionized metabolites Reactions include oxidation, reduction,hydrolysis Oxidation by cytochrome P450 enzymes system is the most important reaction.",
+        "lectureTitle": "General Pharmacology"
+      },
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "blockIndex": 103,
+        "excerpt": "An endogenous substrate (e.g. glucuronic acid, glycine, glutathione) is conjugated with the drug. This leads to formation of new non toxic polar compound easily eliminated",
+        "lectureTitle": "General Pharmacology"
+      }
     ]
   },
   {
@@ -24178,7 +24496,15 @@ window.practiceQuestions = [
         "label": "تدريب"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 38,
+        "excerpt": "Interacts with the receptor (affinity) without activation (no efficacy)",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      }
+    ]
   },
   {
     "id": "must101_7f80eb8539faa37288a0",
@@ -25075,7 +25401,15 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4",
+        "blockIndex": 41,
+        "excerpt": "Plasma Protein Binding → ↓ Vd as bounded n’t penetrate tissues.",
+        "lectureTitle": "2-MSK 101-2 Pharmacokinetics-2"
+      }
+    ]
   },
   {
     "id": "must101_626221e3b895bbfbf6b3",
@@ -26251,7 +26585,15 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4",
+        "blockIndex": 111,
+        "excerpt": "The aim is to convert of lipid soluble water soluble (Ionized) metabolites which is easily excreted.",
+        "lectureTitle": "2-MSK 101-2 Pharmacokinetics-2"
+      }
+    ]
   },
   {
     "id": "must101_f120e23c1f1721bd2593",
@@ -26516,7 +26858,27 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "blockIndex": 15,
+        "excerpt": "Urine pH and Elimination",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "blockIndex": 16,
+        "excerpt": "A patient has overdosed on phenobarbital. Phenobarbital is an acid. If we ‘alkalinize’ the urine by giving bicarbonate what will happen to the phenobarbital molecules as they are filtered through the renal tubules?",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "blockIndex": 17,
+        "excerpt": "They will ionize & inhibit tubular reabsorption",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3"
+      }
+    ]
   },
   {
     "id": "must101_7cb4e7af038efd386ab4",
@@ -26792,7 +27154,21 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "blockIndex": 21,
+        "excerpt": "-It includes (ADME) :",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "blockIndex": 25,
+        "excerpt": "Excretion",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1"
+      }
+    ]
   },
   {
     "id": "must101_3adae1c53899c3cae4d7",
@@ -26900,7 +27276,21 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "blockIndex": 21,
+        "excerpt": "-It includes (ADME) :",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "blockIndex": 24,
+        "excerpt": "Metabolism",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1"
+      }
+    ]
   },
   {
     "id": "must101_86023aa1fa236d848d71",
@@ -27157,7 +27547,21 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "blockIndex": 45,
+        "excerpt": "Lipid diffusion",
+        "lectureTitle": "General Pharmacology"
+      },
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "blockIndex": 46,
+        "excerpt": "The most important means of drug absorption It is dependent on the drug lipophilicity. The lipophilicity dependent on drug ionization: More non-ionized is more lipophilic",
+        "lectureTitle": "General Pharmacology"
+      }
+    ]
   },
   {
     "id": "must101_f9ce41e81428b9c02fa7",
@@ -27247,7 +27651,15 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "blockIndex": 194,
+        "excerpt": "➢ED50: It is the dose that produces 50% of the maximal response The lower ED50…….The more potent the drug. ➢Slope: the middle portion of the curve (the effect of the e drug The steeper the curve……..the more potent the drug Emax2- All/None dose response curve",
+        "lectureTitle": "Pharmacodynamics — Part 1"
+      }
+    ]
   },
   {
     "id": "must101_bec714035b5b04be5db7",
@@ -27868,7 +28280,21 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 42,
+        "excerpt": "1. Competitive antagonists: compete with agonists for the",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 43,
+        "excerpt": "same recognition site of the receptors  the agonist behaves as if it were less potent.",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      }
+    ]
   },
   {
     "id": "must101_62867143bf77a259cbc9",
@@ -28003,7 +28429,15 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "blockIndex": 194,
+        "excerpt": "➢ED50: It is the dose that produces 50% of the maximal response The lower ED50…….The more potent the drug. ➢Slope: the middle portion of the curve (the effect of the e drug The steeper the curve……..the more potent the drug Emax2- All/None dose response curve",
+        "lectureTitle": "Pharmacodynamics — Part 1"
+      }
+    ]
   },
   {
     "id": "must101_e73848d96a67904ce734",
@@ -28195,7 +28629,21 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 42,
+        "excerpt": "1. Competitive antagonists: compete with agonists for the",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 43,
+        "excerpt": "same recognition site of the receptors  the agonist behaves as if it were less potent.",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      }
+    ]
   },
   {
     "id": "must101_ebda771b2e51f926e159",
@@ -28285,7 +28733,15 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 38,
+        "excerpt": "Interacts with the receptor (affinity) without activation (no efficacy)",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      }
+    ]
   },
   {
     "id": "must101_615f905c01aad745c54d",
@@ -28532,6 +28988,20 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "تدريب"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 42,
+        "excerpt": "1. Competitive antagonists: compete with agonists for the",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "blockIndex": 43,
+        "excerpt": "same recognition site of the receptors  the agonist behaves as if it were less potent.",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1"
+      }
     ]
   },
   {
@@ -28643,7 +29113,15 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-54d8bb03c5",
+        "blockIndex": 33,
+        "excerpt": "Parasympathetic system is less widely distributed and there are parts of the body that receive sympathetic nerve supply but do not receive parasympathetic nerve supply e.g., ski! and upper and lower limbs,",
+        "lectureTitle": "ANS Physiology — Sympathetic Division and Integration of Functions"
+      }
+    ]
   },
   {
     "id": "must101_a42dafcf90e207aa7b8c",
@@ -29486,7 +29964,27 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "blockIndex": 15,
+        "excerpt": "Urine pH and Elimination",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "blockIndex": 16,
+        "excerpt": "A patient has overdosed on phenobarbital. Phenobarbital is an acid. If we ‘alkalinize’ the urine by giving bicarbonate what will happen to the phenobarbital molecules as they are filtered through the renal tubules?",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "blockIndex": 17,
+        "excerpt": "They will ionize & inhibit tubular reabsorption",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3"
+      }
+    ]
   },
   {
     "id": "must101_56810592042c9b90009c",
@@ -29576,7 +30074,21 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd",
+        "blockIndex": 56,
+        "excerpt": "II. Nicotinic receptors",
+        "lectureTitle": "9-Cholinergic drugs"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd",
+        "blockIndex": 57,
+        "excerpt": "Excitatory: ligand-gated Na+ /K ion channels",
+        "lectureTitle": "9-Cholinergic drugs"
+      }
+    ]
   },
   {
     "id": "must101_807263d34b238372854a",
@@ -29813,7 +30325,15 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx",
+        "blockIndex": 22,
+        "excerpt": "➢ Has selective permeability and lipophilic pass through itImportance of Vd: ➢It is an estimate of tissue uptake of drugs: small Vd =limited tissue uptake and vice versa ➢Dialysis is not useful in case of toxicity with ➢Calculate the loading dose (LD) LD =Vd X steady state plasma concentration (Css) Since Vd=Amount of y / plasma concentration",
+        "lectureTitle": "1-Pharmacokinetics"
+      }
+    ]
   },
   {
     "id": "must101_b6f29842f493f587dede",
@@ -30001,7 +30521,21 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "blockIndex": 167,
+        "excerpt": "2. Non competitive: prevent binding of the agonistNB; Inverse agonist",
+        "lectureTitle": "Pharmacodynamics — Part 1"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "blockIndex": 168,
+        "excerpt": "Produce a response opposite to the agonistReceptor cycling or turnover:",
+        "lectureTitle": "Pharmacodynamics — Part 1"
+      }
+    ]
   },
   {
     "id": "must101_716222ef9f06ca0cc201",
@@ -30298,6 +30832,14 @@ window.practiceQuestions = [
         "question": "5",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "تدريب"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "blockIndex": 13,
+        "excerpt": "End of all preganglionic fibers whether sympathetic or parasympathetic i.e., in all autonomic ganglia. Preganglionic fibers arising from CNS are called central cholinergic fibers. At end of all postganglionic parasympathetic nerves. At exceptional post-ganglionic sympathetic fibers e.g., those supplying sweat glands, & vasodilator fibers to skeletal blood vessels. All post-ganglionic parasympathetic and the exception ...",
+        "lectureTitle": "ANS Physiology — Chemical Transmission and Noradrenaline"
       }
     ]
   },
@@ -31202,6 +31744,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "تدريب"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "blockIndex": 30,
+        "excerpt": "Noradrenaline is the chemical transmitter at the end of most of postganglionic sympathetic fibers. Noradrenaline is also secreted by cells of the suprarenal medulla.",
+        "lectureTitle": "ANS Physiology — Chemical Transmission and Noradrenaline"
+      }
     ]
   },
   {
@@ -31303,6 +31853,20 @@ window.practiceQuestions = [
         "question": "31",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "تدريب"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd",
+        "blockIndex": 58,
+        "excerpt": "❑Neuronal (Nn): in autonomic ganglia, presynaptic on motor nerves & in aa → catecholamines release.",
+        "lectureTitle": "9-Cholinergic drugs"
+      },
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd",
+        "blockIndex": 59,
+        "excerpt": "❑Muscle (Nm in motor end plate) → skeletal muscle depolarization → contraction (blocked by curare).",
+        "lectureTitle": "9-Cholinergic drugs"
       }
     ]
   },
@@ -31439,7 +32003,15 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "blockIndex": 60,
+        "excerpt": "Mucus production reduced Mucus production increased Heart Heart rate and force increased Heart rate and force decreased Lung Bronchial muscle relaxed Bronchial muscle contracted Stomach Peristalsis reduced Gastric juice secreted; motility increased Small Intestine Motility reduced Digestion increased Large Intestine Motility reduced Secretions and motility increased Liver Increased blood glucose Kidney Decreased urin ...",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]"
+      }
+    ]
   },
   {
     "id": "must101_1a58d42e687ce5fa121a",
@@ -31942,7 +32514,9 @@ window.practiceQuestions = [
   {
     "id": "must101_d7572a385d1e44afcc8d",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-ans-54d8bb03c5"
+    ],
     "topic": "Epithelium Study File",
     "examStages": [],
     "showInExamPractice": true,
@@ -31990,7 +32564,15 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-54d8bb03c5",
+        "blockIndex": 33,
+        "excerpt": "Parasympathetic system is less widely distributed and there are parts of the body that receive sympathetic nerve supply but do not receive parasympathetic nerve supply e.g., ski! and upper and lower limbs,",
+        "lectureTitle": "ANS Physiology — Sympathetic Division and Integration of Functions"
+      }
+    ]
   },
   {
     "id": "must101_577609799af109a85ce5",
@@ -32108,12 +32690,28 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-d95d05c76e",
+        "blockIndex": 19,
+        "excerpt": "HORNER’S SYNDROME",
+        "lectureTitle": "ANS Physiology — Autonomic Ganglia and Organ Innervation"
+      },
+      {
+        "lectureId": "101-msk101-2-ans-d95d05c76e",
+        "blockIndex": 21,
+        "excerpt": "Ptosis: drooping of the upper eye lid. Miosis: constriction of the pupil (opposite of mydriasis). Anhydrosis: dryness of the face due to absence of sweat secretion. Vasodilatation: occurs in the affected side, so appearing redder than the normal side. TE is due to the absence of the sympathetic vasoconstrictor tone. Enophthalmos: sunken eye (inward displacement of the eye).",
+        "lectureTitle": "ANS Physiology — Autonomic Ganglia and Organ Innervation"
+      }
+    ]
   },
   {
     "id": "must101_09b707cfa3c26dac540b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-ans-61aa382f8b"
+    ],
     "topic": "5- Skeletal Muscles",
     "examStages": [],
     "showInExamPractice": true,
@@ -32161,12 +32759,22 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-61aa382f8b",
+        "blockIndex": 28,
+        "excerpt": "Efferent somatic nerves supply skeletal muscles only, whilst efferent autonomic nerves supply a variety of structures, i.e. heart, smooth muscles, glands, adipose tissue, and gastrointestinal tract. Nerve impulse in the somatic motor system is excitatory only, while that of autonomic motor system is either excitatory or inhibitory. Denervation of the somatic motor system causes flaccid paralysis and atrophy, while it ...",
+        "lectureTitle": "ANS Physiology — Components and Functional Anatomy of the Nervous System"
+      }
+    ]
   },
   {
     "id": "must101_acd9662b4ec560943591",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-ans-61aa382f8b"
+    ],
     "topic": "5- Skeletal Muscles",
     "examStages": [],
     "showInExamPractice": true,
@@ -32214,7 +32822,15 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-61aa382f8b",
+        "blockIndex": 28,
+        "excerpt": "Efferent somatic nerves supply skeletal muscles only, whilst efferent autonomic nerves supply a variety of structures, i.e. heart, smooth muscles, glands, adipose tissue, and gastrointestinal tract. Nerve impulse in the somatic motor system is excitatory only, while that of autonomic motor system is either excitatory or inhibitory. Denervation of the somatic motor system causes flaccid paralysis and atrophy, while it ...",
+        "lectureTitle": "ANS Physiology — Components and Functional Anatomy of the Nervous System"
+      }
+    ]
   },
   {
     "id": "must101_2dedba097a311e32c2db",
@@ -32534,7 +33150,9 @@ window.practiceQuestions = [
   {
     "id": "must101_00e4d102dcc498a4855b",
     "moduleId": "msk101-2",
-    "lectureIds": [],
+    "lectureIds": [
+      "101-msk101-2-ans-48ff1a64d7"
+    ],
     "topic": "Physiology Notes",
     "examStages": [],
     "showInExamPractice": true,
@@ -32582,7 +33200,21 @@ window.practiceQuestions = [
         "label": "مهمه"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "blockIndex": 38,
+        "excerpt": "Vasoconstriction due to contraction of plain muscles of arterioles leading to rise arteriz blood pressure. Contraction of sphincters of gastro-intestinal tract. Relax intestinal wall. Contraction of dilator pupillae muscle. Erection of hair and ejaculation of semen. Contraction of sphincter of urinary bladder.",
+        "lectureTitle": "ANS Physiology — Chemical Transmission and Noradrenaline"
+      },
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "blockIndex": 40,
+        "excerpt": "Stimulation of all cardiac properties and increase heart rate and force of contraction of the heart and cardiac output. (B1 receptors). Vasodilatation of skeletal blood vessels and coronary vessels. Inhibition of plain muscles of GIT and wall of urinary bladder (82). Relaxation of muscles of bronchi and bronchioles (2). Glycogenolytic fibers to the liver and metabolic effects as lipolysis (B3).",
+        "lectureTitle": "ANS Physiology — Chemical Transmission and Noradrenaline"
+      }
+    ]
   },
   {
     "id": "must101_23959a162849e12f620f",
