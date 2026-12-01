@@ -89435,5 +89435,829 @@ window.practiceQuestions = [
     ],
     "pastExam": true,
     "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1-6lFL-p001-q002",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-2-types-of-data-7762ad9f"
+    ],
+    "topic": "2-Types of data",
+    "question": "All of the following are example of qualitative data except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Race"
+      },
+      {
+        "id": "B",
+        "text": "Sex"
+      },
+      {
+        "id": "C",
+        "text": "Body weight"
+      },
+      {
+        "id": "D",
+        "text": "Blood group"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p002-q001",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-4-sampling-557eb4fd"
+    ],
+    "topic": "4- Sampling",
+    "question": "The population pyramid is divided into strata of age each stratum consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 years"
+      },
+      {
+        "id": "B",
+        "text": "5 years"
+      },
+      {
+        "id": "C",
+        "text": "10 years"
+      },
+      {
+        "id": "D",
+        "text": "20 years"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "2",
+        "question": "1",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p003-q003",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Studying the populations structure and distribution is called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biostatistics"
+      },
+      {
+        "id": "B",
+        "text": "Demography"
+      },
+      {
+        "id": "C",
+        "text": "Health"
+      },
+      {
+        "id": "D",
+        "text": "Population pyramid"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "3",
+        "question": "3",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p004-q004",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-6-mathematical-presentation-of-data-1-fe362bb8"
+    ],
+    "topic": "6-Mathematical presentation of data 1",
+    "question": "Mean weight of 100 children was 12 kgs. The standard deviation was 3. Calculate the percent coefficient of variation:",
+    "options": [
+      {
+        "id": "A",
+        "text": "25%"
+      },
+      {
+        "id": "B",
+        "text": "35%"
+      },
+      {
+        "id": "C",
+        "text": "45%"
+      },
+      {
+        "id": "D",
+        "text": "55%"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "4",
+        "question": "4",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p005-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "question": "The suprarenal cortex arises from the neural crest.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Embryology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "5",
+        "question": "17",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p006-q005",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-biostatistics-study-notes-64a1a2b4"
+    ],
+    "topic": "Biostatistics Study Notes",
+    "question": "The population pyramid of Egypt is characterized by a broad base, what is the cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High birth rate"
+      },
+      {
+        "id": "B",
+        "text": "High death rate"
+      },
+      {
+        "id": "C",
+        "text": "High life expectancy"
+      },
+      {
+        "id": "D",
+        "text": "High migration rate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "6",
+        "question": "5",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p007-q006",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-4-sampling-557eb4fd"
+    ],
+    "topic": "4- Sampling",
+    "question": "Enumeration of all individuals all over the country and collection of dynamic data about them is done every...",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 years"
+      },
+      {
+        "id": "B",
+        "text": "5 years"
+      },
+      {
+        "id": "C",
+        "text": "10 years"
+      },
+      {
+        "id": "D",
+        "text": "20 years"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "7",
+        "question": "6",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p008-q007",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-2-types-of-data-7762ad9f"
+    ],
+    "topic": "2-Types of data",
+    "question": "Out of 11 births in a hospital, 5 babies weighed over 2.5 kg and 5 weighed less than 2.5 kg. What value do 2.5 represent",
+    "options": [
+      {
+        "id": "A",
+        "text": "Geometric average"
+      },
+      {
+        "id": "B",
+        "text": "Arithmetic average"
+      },
+      {
+        "id": "C",
+        "text": "Median"
+      },
+      {
+        "id": "D",
+        "text": "Mode"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "8",
+        "question": "7",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p009-q008",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-4-sampling-557eb4fd"
+    ],
+    "topic": "4- Sampling",
+    "question": "In a study first schools are sampled, then sections, and finally students. This type of sampling is known as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stratified sampling"
+      },
+      {
+        "id": "B",
+        "text": "Simple random sampling"
+      },
+      {
+        "id": "C",
+        "text": "Cluster sampling"
+      },
+      {
+        "id": "D",
+        "text": "Multistage sampling"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "9",
+        "question": "8",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p010-q009",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-4-sampling-557eb4fd"
+    ],
+    "topic": "4- Sampling",
+    "question": "Stratified sampling is ideal for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heterogenous data"
+      },
+      {
+        "id": "B",
+        "text": "Homogenous data"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "None"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "10",
+        "question": "9",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p011-q011",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Collection of data from all members in the population is done by a process called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "census"
+      },
+      {
+        "id": "B",
+        "text": "Quota sample"
+      },
+      {
+        "id": "C",
+        "text": "Multistage sample"
+      },
+      {
+        "id": "D",
+        "text": "Stratified sample"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "11",
+        "question": "11",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p013-q013",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-4-sampling-557eb4fd"
+    ],
+    "topic": "4- Sampling",
+    "question": "For an epidemiological study, every 10th person is selected from a population. This type of sampling is known as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple random sampling"
+      },
+      {
+        "id": "B",
+        "text": "Stratified random sampling"
+      },
+      {
+        "id": "C",
+        "text": "Systematic random sampling"
+      },
+      {
+        "id": "D",
+        "text": "Cluster random sampling"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "13",
+        "question": "13",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p014-q014",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "The base of population pyramid consists of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Births"
+      },
+      {
+        "id": "B",
+        "text": "Elderly"
+      },
+      {
+        "id": "C",
+        "text": "Migrants"
+      },
+      {
+        "id": "D",
+        "text": "Young people"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "14",
+        "question": "14",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p015-q018",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-6-mathematical-presentation-of-data-1-fe362bb8"
+    ],
+    "topic": "6-Mathematical presentation of data 1",
+    "question": "Mean and standard deviation can be worked out only if data are quantitative",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "15",
+        "question": "18",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p016-q019",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-7-mathematical-presentation-of-data-2-74a71697"
+    ],
+    "topic": "7-Mathematical presentation of data 2",
+    "question": "Following denotes measures of variability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mode"
+      },
+      {
+        "id": "B",
+        "text": "Mean"
+      },
+      {
+        "id": "C",
+        "text": "Standard deviation"
+      },
+      {
+        "id": "D",
+        "text": "Median"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "16",
+        "question": "19",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p017-q020",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-2-types-of-data-7762ad9f"
+    ],
+    "topic": "2-Types of data",
+    "question": "All of the following are quantitative variables except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum cholesterol"
+      },
+      {
+        "id": "B",
+        "text": "Weight"
+      },
+      {
+        "id": "C",
+        "text": "Blood group"
+      },
+      {
+        "id": "D",
+        "text": "Celsius temperature scale"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "17",
+        "question": "20",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p018-q022",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Commonly used measures of central tendency are all of the following except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mean"
+      },
+      {
+        "id": "B",
+        "text": "Median"
+      },
+      {
+        "id": "C",
+        "text": "Mode"
+      },
+      {
+        "id": "D",
+        "text": "Range"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "18",
+        "question": "22",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p019-q024",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-biostatistics-study-notes-64a1a2b4"
+    ],
+    "topic": "Biostatistics Study Notes",
+    "question": "The vertical Line of population pyramid represents",
+    "options": [
+      {
+        "id": "A",
+        "text": "Age group"
+      },
+      {
+        "id": "B",
+        "text": "Education"
+      },
+      {
+        "id": "C",
+        "text": "Gender"
+      },
+      {
+        "id": "D",
+        "text": "Occupation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "19",
+        "question": "24",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p020-q023",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-biostatistics-study-notes-64a1a2b4"
+    ],
+    "topic": "Biostatistics Study Notes",
+    "question": "How much population falls between mean and mean plus one standard deviation in a normal distribution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.34"
+      },
+      {
+        "id": "B",
+        "text": "0.68"
+      },
+      {
+        "id": "C",
+        "text": "0.17"
+      },
+      {
+        "id": "D",
+        "text": "0.47"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "20",
+        "question": "23",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p021-q021",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-2-types-of-data-7762ad9f"
+    ],
+    "topic": "2-Types of data",
+    "question": "Which of the following variables is measured on the ordinal scale?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Type of anemia"
+      },
+      {
+        "id": "B",
+        "text": "Severity of anemia"
+      },
+      {
+        "id": "C",
+        "text": "Hemoglobin level"
+      },
+      {
+        "id": "D",
+        "text": "Serum ferritin level"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "21",
+        "question": "21",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1-6lFL-p022-q025",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "Most frequently occurring value in a group of data:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mean"
+      },
+      {
+        "id": "B",
+        "text": "Mode"
+      },
+      {
+        "id": "C",
+        "text": "Median"
+      },
+      {
+        "id": "D",
+        "text": "Standard deviation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biostat OLD online Exam.pdf",
+        "page": "22",
+        "question": "25",
+        "driveId": "1-6lFLd2uDs87dbgqMs7CAkPGdmq490Y2"
+      }
+    ],
+    "showInExamPractice": true,
+    "pastExam": true,
+    "subtopic": "Biostat OLD online Exam"
   }
 ];
