@@ -1346,5 +1346,603 @@ window.separateExamQuestions = [
     ],
     "correctOptionId": "C",
     "lectureDerived": true
+  },
+  {
+    "id": "fhb102-2-formative-q01",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Which of the following explain why bacterial Cell wall is an important virulence factor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protect bacterial cells from phagocytosis."
+      },
+      {
+        "id": "B",
+        "text": "Giving shape of the organism"
+      },
+      {
+        "id": "C",
+        "text": "Responsible for selective permeability."
+      },
+      {
+        "id": "D",
+        "text": "Responsible for Cell adhesion."
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 1,
+        "question": "1",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "A",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage. Cell wall components such as M protein and the peptidoglycan layer resist phagocytosis, which is the virulence role the question asks about."
+  },
+  {
+    "id": "fhb102-2-formative-q02",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Which of the following characterize fungi?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are smaller than bacteria."
+      },
+      {
+        "id": "B",
+        "text": "Have no cell wall."
+      },
+      {
+        "id": "C",
+        "text": "Have true nucleus"
+      },
+      {
+        "id": "D",
+        "text": "Grow only at room temperature."
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 1,
+        "question": "2",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q03",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Which of the following statements is true about the viral capsid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It confers instability on the virus"
+      },
+      {
+        "id": "B",
+        "text": "It is responsible for infectivity"
+      },
+      {
+        "id": "C",
+        "text": "It is a unit of nucleic acid in viruses"
+      },
+      {
+        "id": "D",
+        "text": "It mediates attachment of the virus to host cell."
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 1,
+        "question": "3",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "D",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q04",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Which of the following defines Cytopathic effects of a virus in tissue culture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemadsorption of RBCs"
+      },
+      {
+        "id": "B",
+        "text": "Transformation of cells"
+      },
+      {
+        "id": "C",
+        "text": "Morphological changes of cells"
+      },
+      {
+        "id": "D",
+        "text": "Latent infection of cells"
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 1,
+        "question": "4",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "C",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q05",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Which of the following statements defines pathogenic relationship?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The organism benefits and the host neither benefits nor harms"
+      },
+      {
+        "id": "B",
+        "text": "The organism benefits and the host is harmed"
+      },
+      {
+        "id": "C",
+        "text": "The organism and the host neither benefit nor harm"
+      },
+      {
+        "id": "D",
+        "text": "Both organism and host get benefit"
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 1,
+        "question": "5",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "B",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q06",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Which of the following is true regarding exotoxin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipopolysaccharide in nature"
+      },
+      {
+        "id": "B",
+        "text": "Pyrogenic endotoxins produce fever"
+      },
+      {
+        "id": "C",
+        "text": "Weak immunogenic"
+      },
+      {
+        "id": "D",
+        "text": "Highly toxic, often fetal."
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 1,
+        "question": "6",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "D",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage. Exotoxins are highly toxic and often fatal, so option d fits; the scan's option b is garbled and I transcribed it as I read it."
+  },
+  {
+    "id": "fhb102-2-formative-q07",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "What is the name of the process by which bacteria reproduce?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary fission"
+      },
+      {
+        "id": "B",
+        "text": "Budding"
+      },
+      {
+        "id": "C",
+        "text": "Mitosis"
+      },
+      {
+        "id": "D",
+        "text": "Spore formation"
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 1,
+        "question": "7",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "A",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q08",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Transduction is the transmission of gene from one bacterium to another through which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sex pili."
+      },
+      {
+        "id": "B",
+        "text": "Plasmid."
+      },
+      {
+        "id": "C",
+        "text": "Naked DNA"
+      },
+      {
+        "id": "D",
+        "text": "Bacteriophage."
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 2,
+        "question": "8",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "D",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q09",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Which of the following is the correct mechanism of action of Nystatin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibit certain metabolic pathway."
+      },
+      {
+        "id": "B",
+        "text": "Interferes with fungal cell membrane function."
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of fungal cell nucleic acid synthesis"
+      },
+      {
+        "id": "D",
+        "text": "Prevent fungal cell wall synthesis"
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 2,
+        "question": "9",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "B",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q10",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "A 23-year-old female with wound infection. The wound swab reveals Staph. aureus which is resistant to penicillin G. The most common mechanism of resistance to this drug is due to which of the following mechanisms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Production of B-lactamase."
+      },
+      {
+        "id": "B",
+        "text": "Active efflux pump of penicillin."
+      },
+      {
+        "id": "C",
+        "text": "Change permeability to the drug."
+      },
+      {
+        "id": "D",
+        "text": "Alteration in penicillin binding proteins"
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 2,
+        "question": "10",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "A",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q11",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "A Healthcare professional who is unvaccinated against HBV accidentally stuck by a needle known to be HBsAg-positive require which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing is needed just follow up."
+      },
+      {
+        "id": "B",
+        "text": "Injection of one dose of HBIG and start HBV vaccination."
+      },
+      {
+        "id": "C",
+        "text": "Administration of antiviral drugs against HBV for two weeks"
+      },
+      {
+        "id": "D",
+        "text": "Start vaccination with no need for HBIG or antiviral drugs"
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 2,
+        "question": "11",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "B",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q12",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Which of the following typically describe viruses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its genome contains DNA or RNA."
+      },
+      {
+        "id": "B",
+        "text": "Cellular infectious agents"
+      },
+      {
+        "id": "C",
+        "text": "Metabolically active cellular agents."
+      },
+      {
+        "id": "D",
+        "text": "Infect humans only."
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 2,
+        "question": "12",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "A",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
+  },
+  {
+    "id": "fhb102-2-formative-q13",
+    "moduleId": "fhb102-2",
+    "lectureIds": [],
+    "topic": "Real past exam",
+    "examStages": [
+      "midterm"
+    ],
+    "priority": "high",
+    "examBadge": {
+      "text": "FHB102-2 Formative Exam · Microbiology 👑👑👑",
+      "label": "FHB 102-2 Formative exam (scanned paper, no date, no answer key)"
+    },
+    "question": "Which of the following organisms is a Gram-positive spore forming bacilli, grows on Robertson cooked meat medium and produces characteristic stormy clot reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nocardia"
+      },
+      {
+        "id": "B",
+        "text": "Clostridium Perfringens"
+      },
+      {
+        "id": "C",
+        "text": "Bacillus anthracis"
+      },
+      {
+        "id": "D",
+        "text": "Pseudomonas aeruginosa"
+      }
+    ],
+    "sources": [
+      {
+        "file": "Formative Micro.pdf",
+        "page": 2,
+        "question": "13",
+        "driveId": "1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32",
+        "url": "https://drive.google.com/file/d/1E3PRo7y7W8af-xgpldaMpn9DDCMBLU32/view",
+        "answerBasis": "lecture-derived"
+      }
+    ],
+    "correctOptionId": "B",
+    "lectureDerived": true,
+    "explanation": "Derived answer: the paper has no answer key, so this answer is derived from standard medical teaching and has not been checked against a lecture passage."
   }
 ];

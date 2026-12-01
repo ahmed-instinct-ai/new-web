@@ -46403,6 +46403,108 @@ window.practiceExamPanels = {
             "fhb102-2-written-2025-q25",
             "fhb102-2-written-2025-q26"
           ]
+        },
+        {
+          "title": "FHB102-2 Formative Exam, Microbiology (scanned, no answer key) 👑👑👑",
+          "questionIds": [
+            "fhb102-2-formative-q01",
+            "fhb102-2-formative-q02",
+            "fhb102-2-formative-q03",
+            "fhb102-2-formative-q04",
+            "fhb102-2-formative-q05",
+            "fhb102-2-formative-q06",
+            "fhb102-2-formative-q07",
+            "fhb102-2-formative-q08",
+            "fhb102-2-formative-q09",
+            "fhb102-2-formative-q10",
+            "fhb102-2-formative-q11",
+            "fhb102-2-formative-q12",
+            "fhb102-2-formative-q13"
+          ]
+        }
+      ]
+    }
+  },
+  "fhb102-1": {
+    "separateQuestionFile": "content/102/fhb102-1-trial-exam.js",
+    "stages": {
+      "midterm": [
+        {
+          "title": "FHB102-1 Trial Exam (answers printed on the paper) 👑👑👑",
+          "questionIds": [
+            "fhb102-1-trial-q01",
+            "fhb102-1-trial-q02",
+            "fhb102-1-trial-q03",
+            "fhb102-1-trial-q04",
+            "fhb102-1-trial-q05",
+            "fhb102-1-trial-q06",
+            "fhb102-1-trial-q07",
+            "fhb102-1-trial-q08",
+            "fhb102-1-trial-q09",
+            "fhb102-1-trial-q10",
+            "fhb102-1-trial-q11",
+            "fhb102-1-trial-q12",
+            "fhb102-1-trial-q13",
+            "fhb102-1-trial-q14",
+            "fhb102-1-trial-q15",
+            "fhb102-1-trial-q16",
+            "fhb102-1-trial-q17",
+            "fhb102-1-trial-q18",
+            "fhb102-1-trial-q19",
+            "fhb102-1-trial-q20",
+            "fhb102-1-trial-q21"
+          ]
+        }
+      ]
+    }
+  },
+  "msk102-2": {
+    "separateQuestionFile": "content/102/msk102-2-formative-exams.js",
+    "stages": {
+      "midterm": [
+        {
+          "title": "MSK102-2 Microbiology Formative Exam, 2019 (no answer key) 👑👑👑",
+          "questionIds": [
+            "msk102-2-formative-2019-q01",
+            "msk102-2-formative-2019-q02",
+            "msk102-2-formative-2019-q03",
+            "msk102-2-formative-2019-q04"
+          ]
+        },
+        {
+          "title": "MSK Module Formative Assessment, Microbiology (no answer key) 👑👑👑",
+          "questionIds": [
+            "msk102-2-formative-assessment-q01",
+            "msk102-2-formative-assessment-q02",
+            "msk102-2-formative-assessment-q03",
+            "msk102-2-formative-assessment-q04",
+            "msk102-2-formative-assessment-q05",
+            "msk102-2-formative-assessment-q06",
+            "msk102-2-formative-assessment-q07",
+            "msk102-2-formative-assessment-q08",
+            "msk102-2-formative-assessment-q09",
+            "msk102-2-formative-assessment-q10",
+            "msk102-2-formative-assessment-q11",
+            "msk102-2-formative-assessment-q12",
+            "msk102-2-formative-assessment-q13",
+            "msk102-2-formative-assessment-q14",
+            "msk102-2-formative-assessment-q15"
+          ]
+        },
+        {
+          "title": "MSK102-2 Formative Exam, Microbiology (scanned, no answer key) 👑👑👑",
+          "questionIds": [
+            "msk102-2-formative-spring-q01",
+            "msk102-2-formative-spring-q02",
+            "msk102-2-formative-spring-q03",
+            "msk102-2-formative-spring-q04",
+            "msk102-2-formative-spring-q05",
+            "msk102-2-formative-spring-q06",
+            "msk102-2-formative-spring-q07",
+            "msk102-2-formative-spring-q08",
+            "msk102-2-formative-spring-q09",
+            "msk102-2-formative-spring-q10"
+          ]
         }
       ]
     }
