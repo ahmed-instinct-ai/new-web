@@ -882,26 +882,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "302-lmt-source-58294ad377",
-      "title": "L9 PPT - Volatiles",
-      "subjectId": "course-materials",
-      "subjectTitle": "Course Materials",
-      "branch": null,
-      "order": 23,
-      "file": "302-lmt-source-58294ad377.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "lmt",
-        "title": "LMT",
-        "order": 2
-      },
-      "subject": {
-        "id": "course-materials",
-        "title": "Course Materials",
-        "order": 1
-      }
-    },
-    {
       "id": "302-com-source-9cddba71e5",
       "title": "L10 NOTES - Primary health care (PHC)",
       "subjectId": "course-materials",
@@ -1941,5 +1921,8 @@ window.libraryCatalog = {
         "order": 1
       }
     }
-  ]
+  ],
+  "aliases": {
+    "302-lmt-source-58294ad377": "302-lmt-source-e857d13648"
+  }
 };

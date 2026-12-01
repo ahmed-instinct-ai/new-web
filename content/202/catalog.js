@@ -3322,26 +3322,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "202-end-202-pharmacology-l3-thyroid-gland-pharmacology-b0db9fc0",
-      "title": "L3 - Thyroid gland pharmacology",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 165,
-      "file": "202-end-202-pharmacology-l3-thyroid-gland-pharmacology-b0db9fc0.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "end-202",
-        "title": "END 202",
-        "order": 2
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 6
-      }
-    },
-    {
       "id": "202-end-202-pharmacology-l4-drugs-of-bone-disorders-d2daf452",
       "title": "L4 - Drugs of bone disorders",
       "subjectId": "pharmacology",
@@ -4004,6 +3984,7 @@ window.libraryCatalog = {
     "202-dhb-2-pathology-final-liver-2-5621388f": "202-dhb-2-pathology-liver-2-final-afbb0ced",
     "202-end-202-pathology-endocrine-2-final-cd440f70": "202-end-202-pathology-endocrine-2-final-65bc94bb",
     "202-rem-202-research-methods-l1-data-collection-e7f2ec69": "202-rem-202-research-methods-1-data-collection-ca39d332",
-    "202-rem-202-research-methods-l3-screening-464819df": "202-rem-202-research-methods-6-screening-d2960cd0"
+    "202-rem-202-research-methods-l3-screening-464819df": "202-rem-202-research-methods-6-screening-d2960cd0",
+    "202-end-202-pharmacology-l3-thyroid-gland-pharmacology-b0db9fc0": "202-end-202-pharmacology-3-thyroid-gland-9e89fdaf"
   }
 };

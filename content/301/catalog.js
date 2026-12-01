@@ -262,26 +262,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "301-rep-anatomy-rxgaiqjp",
-      "title": "Penis",
-      "subjectId": "anatomy",
-      "subjectTitle": "Anatomy",
-      "branch": null,
-      "order": 7,
-      "file": "301-rep-anatomy-rxgaiqjp.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "rep",
-        "title": "Reproductive",
-        "order": 4
-      },
-      "subject": {
-        "id": "anatomy",
-        "title": "Anatomy",
-        "order": 1
-      }
-    },
-    {
       "id": "301-rep-anatomy-dljk1zlb",
       "title": "Uterus and Vagina",
       "subjectId": "anatomy",
@@ -439,26 +419,6 @@ window.libraryCatalog = {
         "id": "histology",
         "title": "Histology",
         "order": 6
-      }
-    },
-    {
-      "id": "301-cns-1-histology-01-nerve-tissue",
-      "title": "Chapter 9 — Nerve Tissue & the Nervous System (Junqueira’s Basic Histology)",
-      "subjectId": "histology",
-      "subjectTitle": "Histology",
-      "branch": null,
-      "order": 1,
-      "file": "301-cns-1-histology-01-nerve-tissue.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "cns-1",
-        "title": "CNS-1",
-        "order": 2
-      },
-      "subject": {
-        "id": "histology",
-        "title": "Histology",
-        "order": 2
       }
     },
     {
@@ -802,26 +762,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "301-rep-histology-5idqbiri",
-      "title": "Rest of Male Genital System",
-      "subjectId": "histology",
-      "subjectTitle": "Histology",
-      "branch": null,
-      "order": 10,
-      "file": "301-rep-histology-5idqbiri.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "rep",
-        "title": "Reproductive",
-        "order": 4
-      },
-      "subject": {
-        "id": "histology",
-        "title": "Histology",
-        "order": 3
-      }
-    },
-    {
       "id": "301-cns-1-histology-10-spinal-cord-cerebellum-and-cerebrum",
       "title": "Final — Spinal cord, cerebellum, and cerebrum",
       "subjectId": "histology",
@@ -899,26 +839,6 @@ window.libraryCatalog = {
         "id": "histology",
         "title": "Histology",
         "order": 3
-      }
-    },
-    {
-      "id": "301-cns-1-histology-12-pyramidal-tract",
-      "title": "Final — Pyramidal tract CBL material",
-      "subjectId": "histology",
-      "subjectTitle": "Histology",
-      "branch": null,
-      "order": 12,
-      "file": "301-cns-1-histology-12-pyramidal-tract.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "cns-1",
-        "title": "CNS-1",
-        "order": 2
-      },
-      "subject": {
-        "id": "histology",
-        "title": "Histology",
-        "order": 2
       }
     },
     {
@@ -2995,26 +2915,6 @@ window.libraryCatalog = {
         "title": "Anatomy",
         "order": 1
       },
-      "id": "301-urs-anatomy-kidneys-with-notes-db4534cc",
-      "title": "Kidneys (With Notes)",
-      "order": 1,
-      "file": "301-urs-anatomy-kidneys-with-notes-db4534cc.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "subjectId": "anatomy",
-      "subjectTitle": "Anatomy",
-      "branch": null,
-      "module": {
-        "id": "urs",
-        "title": "URS",
-        "order": 1
-      },
-      "subject": {
-        "id": "anatomy",
-        "title": "Anatomy",
-        "order": 1
-      },
       "id": "301-urs-anatomy-kidneys-embryology-50065deb",
       "title": "Kidneys + Embryology",
       "order": 2,
@@ -3425,6 +3325,11 @@ window.libraryCatalog = {
   "aliases": {
     "301-rep-pharmacology-aqdnmord": "301-rep-pharmacology-n8fx9jkg",
     "301-urs-physiology-midterm-03-renal-clearance-2024-10-15": "301-urs-physiology-midterm-04-renal-clearance-2024-10-23",
-    "301-rep-physiology-di-cyeh": "301-rep-physiology-b3d1kf9m"
+    "301-rep-physiology-di-cyeh": "301-rep-physiology-b3d1kf9m",
+    "301-rep-anatomy-rxgaiqjp": "301-rep-anatomy-cdq7qrg0",
+    "301-rep-histology-5idqbiri": "301-rep-histology-bzr-ixzr",
+    "301-cns-1-histology-12-pyramidal-tract": "301-cns-1-histology-09-clinical-application-hemiplegia",
+    "301-urs-anatomy-kidneys-with-notes-db4534cc": "301-urs-anatomy-kidneys-embryology-50065deb",
+    "301-cns-1-histology-01-nerve-tissue": "301-cns-2-histology-30-nervous-tissue-and-central-nervous-system-histology"
   }
 };

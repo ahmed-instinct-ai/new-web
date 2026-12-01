@@ -4560,26 +4560,6 @@ window.libraryCatalog = {
         "title": "SUR401-2",
         "order": 4
       }
-    },
-    {
-      "id": "401-sur401-2-2cdac04249bd",
-      "title": "Dr. Hisham Ahmed Surgery",
-      "subjectId": "sur401-2",
-      "subjectTitle": "SUR401-2",
-      "branch": null,
-      "order": 7,
-      "file": "401-sur401-2-2cdac04249bd.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "course-401",
-        "title": "Section 401",
-        "order": 1
-      },
-      "subject": {
-        "id": "sur401-2",
-        "title": "SUR401-2",
-        "order": 4
-      }
     }
   ],
   "aliases": {
@@ -4613,6 +4593,7 @@ window.libraryCatalog = {
     "401-onc401-68926aa2ba37": "401-onc401-29347c082054",
     "401-onc401-ca8c91418c36": "401-onc401-52a854f6abc8",
     "401-sur401-1-source-049": "401-sur401-1-source-034",
-    "401-sur401-1-source-042": "401-sur401-1-source-057"
+    "401-sur401-1-source-042": "401-sur401-1-source-057",
+    "401-sur401-2-2cdac04249bd": "401-sur401-1-source-033"
   }
 };
