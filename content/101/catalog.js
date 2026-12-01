@@ -4542,13 +4542,13 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-msk101-2-nerve-physiology-department-book-bae6d3fde4",
-      "title": "Nerve Physiology — Department Book",
+      "id": "101-msk101-2-nerve-cd35592420",
+      "title": "Nerve Physiology — Introduction and Stimulus",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
       "order": 28,
-      "file": "101-msk101-2-nerve-physiology-department-book-bae6d3fde4.json",
+      "file": "101-msk101-2-nerve-cd35592420.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "msk101-2",
@@ -4562,13 +4562,113 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-msk101-2-skeletal-muscle-physiology-department-book-377e47e1d8",
-      "title": "Skeletal Muscle Physiology — Department Book",
+      "id": "101-msk101-2-nerve-4e34d54924",
+      "title": "Nerve Physiology — Action Potential: Electrical Changes and Ionic Basis",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 28,
+      "file": "101-msk101-2-nerve-4e34d54924.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-nerve-de220f197c",
+      "title": "Nerve Physiology — Repolarization, Local Response and All-or-None Law",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 28,
+      "file": "101-msk101-2-nerve-de220f197c.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-nerve-2a33354d8f",
+      "title": "Nerve Physiology — Factors Affecting Nerve Excitability",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 28,
+      "file": "101-msk101-2-nerve-2a33354d8f.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-skm-068c657e99",
+      "title": "Skeletal Muscle Physiology — Neuromuscular Junction and Motor Unit",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
       "order": 29,
-      "file": "101-msk101-2-skeletal-muscle-physiology-department-book-377e47e1d8.json",
+      "file": "101-msk101-2-skm-068c657e99.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-skm-544cbd8547",
+      "title": "Skeletal Muscle Physiology — Muscle Contraction and Fiber Types",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 29,
+      "file": "101-msk101-2-skm-544cbd8547.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-skm-1743dd95b3",
+      "title": "Skeletal Muscle Physiology — Gradation, Fatigue and Denervation",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 29,
+      "file": "101-msk101-2-skm-1743dd95b3.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "msk101-2",
@@ -5028,6 +5128,8 @@ window.libraryCatalog = {
     "101-msk101-2-physiology-drive-15626zo9kptwr4kjf6c7gbyhpdttvszz9": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
     "101-msk101-2-physiology-drive-1gzculpk1bfvtoohng6llg67tixbpkm-w": "101-msk101-2-skeletal-muscle-physiology-department-book-377e47e1d8",
     "101-fhb101-blood-physiology-department-book-d007157b72": "101-fhb101-blood-80c1f08018",
-    "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d": "101-msk101-2-ans-61aa382f8b"
+    "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d": "101-msk101-2-ans-61aa382f8b",
+    "101-msk101-2-skeletal-muscle-physiology-department-book-377e47e1d8": "101-msk101-2-skm-068c657e99",
+    "101-msk101-2-nerve-physiology-department-book-bae6d3fde4": "101-msk101-2-nerve-cd35592420"
   }
 };
