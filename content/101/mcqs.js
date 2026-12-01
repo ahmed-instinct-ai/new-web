@@ -217,19 +217,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Potassium (K⁺)"
+        "text": "Potassium (K\u207a)"
       },
       {
         "id": "B",
-        "text": "Phosphate (PO₄³⁻)"
+        "text": "Phosphate (PO\u2084\u00b3\u207b)"
       },
       {
         "id": "C",
-        "text": "Chloride (Cl⁻)"
+        "text": "Chloride (Cl\u207b)"
       },
       {
         "id": "D",
-        "text": "Magnesium (Mg²⁺)"
+        "text": "Magnesium (Mg\u00b2\u207a)"
       }
     ],
     "correctOptionId": "C",
@@ -280,7 +280,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "1",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -323,14 +323,14 @@ window.practiceQuestions = [
         "page": "20",
         "question": "29",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       },
       {
         "file": "Lipids MCQs.pdf",
         "page": "4",
         "question": "16",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -373,21 +373,21 @@ window.practiceQuestions = [
         "page": "18",
         "question": "5",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       },
       {
         "file": "Lipids MCQs.pdf",
         "page": "1",
         "question": "5",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "2",
         "question": "46",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "importance": 3,
@@ -431,14 +431,14 @@ window.practiceQuestions = [
         "page": "18",
         "question": "2",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       },
       {
         "file": "Lipids MCQs.pdf",
         "page": "1",
         "question": "2",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -481,21 +481,21 @@ window.practiceQuestions = [
         "page": "18",
         "question": "11",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       },
       {
         "file": "Lipids MCQs.pdf",
         "page": "2",
         "question": "8",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "2",
         "question": "45",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "importance": 3,
@@ -539,7 +539,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "18",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -582,14 +582,14 @@ window.practiceQuestions = [
         "page": "18",
         "question": "3",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       },
       {
         "file": "Lipids MCQs.pdf",
         "page": "1",
         "question": "3",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -632,7 +632,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "17",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -675,14 +675,14 @@ window.practiceQuestions = [
         "page": "19",
         "question": "17",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       },
       {
         "file": "Lipids MCQs.pdf",
         "page": "3",
         "question": "11",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -725,7 +725,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "6",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -768,7 +768,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "12",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -811,7 +811,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "13",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -855,7 +855,7 @@ window.practiceQuestions = [
         "page": "26",
         "question": "29",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -900,7 +900,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "20",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -944,7 +944,7 @@ window.practiceQuestions = [
         "page": "27",
         "question": "32",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -989,7 +989,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "27",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -1033,7 +1033,7 @@ window.practiceQuestions = [
         "page": "27",
         "question": "33",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1072,14 +1072,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Cellulose consists of chains of β-D-glucose units, so it is a homopolymer.",
+    "explanation": "Cellulose consists of chains of \u03b2-D-glucose units, so it is a homopolymer.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "28",
         "question": "38",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1125,7 +1125,7 @@ window.practiceQuestions = [
         "page": "27",
         "question": "34",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1170,7 +1170,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "25",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -1213,7 +1213,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "21",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -1256,7 +1256,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "26",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -1300,7 +1300,7 @@ window.practiceQuestions = [
         "page": "28",
         "question": "37",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1345,7 +1345,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "29",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -1388,7 +1388,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "28",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -1431,7 +1431,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "19",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -1475,7 +1475,7 @@ window.practiceQuestions = [
         "page": "17",
         "question": "21",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1494,7 +1494,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Starch forms an α-glucosidic chain called:",
+    "question": "Starch forms an \u03b1-glucosidic chain called:",
     "options": [
       {
         "id": "A",
@@ -1514,14 +1514,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Starch is described as a homopolymer of α-D-glucose that forms an α-glucosidic chain called a glucosan.",
+    "explanation": "Starch is described as a homopolymer of \u03b1-D-glucose that forms an \u03b1-glucosidic chain called a glucosan.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "20",
         "question": "2",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1560,14 +1560,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Starch is explicitly described as a homopolymer of α-D-glucose.",
+    "explanation": "Starch is explicitly described as a homopolymer of \u03b1-D-glucose.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "unknown",
         "question": "1",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1606,14 +1606,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Maltose is listed as glucose α1→4 glucose, matching the 1,4 linkage in option C.",
+    "explanation": "Maltose is listed as glucose \u03b11\u21924 glucose, matching the 1,4 linkage in option C.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "14",
         "question": "11",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1659,7 +1659,7 @@ window.practiceQuestions = [
         "page": "18",
         "question": "24",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1678,7 +1678,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Which polysaccharide is composed of chains of D-glucose units joined by β-1,4-glycosidic linkages?",
+    "question": "Which polysaccharide is composed of chains of D-glucose units joined by \u03b2-1,4-glycosidic linkages?",
     "options": [
       {
         "id": "A",
@@ -1698,14 +1698,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Cellulose is made of β-D-glucose units joined by β-1,4 glycosidic linkages.",
+    "explanation": "Cellulose is made of \u03b2-D-glucose units joined by \u03b2-1,4 glycosidic linkages.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "22",
         "question": "11",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1728,30 +1728,30 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "α-1,2-glycosidic linkages"
+        "text": "\u03b1-1,2-glycosidic linkages"
       },
       {
         "id": "B",
-        "text": "α-1,3-glycosidic linkages"
+        "text": "\u03b1-1,3-glycosidic linkages"
       },
       {
         "id": "C",
-        "text": "α-1,4-glycosidic linkages"
+        "text": "\u03b1-1,4-glycosidic linkages"
       },
       {
         "id": "D",
-        "text": "α-1,6-glycosidic linkages"
+        "text": "\u03b1-1,6-glycosidic linkages"
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Amylose has repeating α-1,4 glycosidic linkages.",
+    "explanation": "Amylose has repeating \u03b1-1,4 glycosidic linkages.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "20",
         "question": "5",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1770,7 +1770,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Which of the following is a branched polymer of α-D-glucose?",
+    "question": "Which of the following is a branched polymer of \u03b1-D-glucose?",
     "options": [
       {
         "id": "A",
@@ -1790,14 +1790,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Amylopectin is the branched α-D-glucose polymer; amylose is the linear starch component.",
+    "explanation": "Amylopectin is the branched \u03b1-D-glucose polymer; amylose is the linear starch component.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "20",
         "question": "6",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1843,7 +1843,7 @@ window.practiceQuestions = [
         "page": "24",
         "question": "22",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1862,7 +1862,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "How often do α-1,6 branching points occur in amylopectin?",
+    "question": "How often do \u03b1-1,6 branching points occur in amylopectin?",
     "options": [
       {
         "id": "A",
@@ -1882,14 +1882,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The amylopectin passage states that its α-1,6 branch points occur every 25–30 α-D-glucose units.",
+    "explanation": "The amylopectin passage states that its \u03b1-1,6 branch points occur every 25\u201330 \u03b1-D-glucose units.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "21",
         "question": "7",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1935,7 +1935,7 @@ window.practiceQuestions = [
         "page": "25",
         "question": "24",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -1974,14 +1974,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The reference says levorotatory fructose reverses sucrose’s dextrorotatory optical effect, making the invert-sugar mixture more levorotatory.",
+    "explanation": "The reference says levorotatory fructose reverses sucrose\u2019s dextrorotatory optical effect, making the invert-sugar mixture more levorotatory.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "18",
         "question": "26",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2027,7 +2027,7 @@ window.practiceQuestions = [
         "page": "15",
         "question": "12",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2066,14 +2066,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Sucrose joins the anomeric C1 of α-glucose to C2 of β-fructose in a 1,2 linkage.",
+    "explanation": "Sucrose joins the anomeric C1 of \u03b1-glucose to C2 of \u03b2-fructose in a 1,2 linkage.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "16",
         "question": "17",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2119,7 +2119,7 @@ window.practiceQuestions = [
         "page": "unknown",
         "question": "14",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2165,7 +2165,7 @@ window.practiceQuestions = [
         "page": "25",
         "question": "26",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2211,7 +2211,7 @@ window.practiceQuestions = [
         "page": "19",
         "question": "30",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2257,7 +2257,7 @@ window.practiceQuestions = [
         "page": "14",
         "question": "10",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2303,7 +2303,7 @@ window.practiceQuestions = [
         "page": "19",
         "question": "29",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2342,14 +2342,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The carbohydrate reference explains that glycosides form at a sugar’s anomeric hydroxyl and that an O-glycosidic bond with a hydroxyl-containing compound is an acetal link.",
+    "explanation": "The carbohydrate reference explains that glycosides form at a sugar\u2019s anomeric hydroxyl and that an O-glycosidic bond with a hydroxyl-containing compound is an acetal link.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "16",
         "question": "18",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2395,7 +2395,7 @@ window.practiceQuestions = [
         "page": "23",
         "question": "17",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2434,14 +2434,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture gives heparin’s units as sulfated glucosamine and sulfated iduronic acid.",
+    "explanation": "The lecture gives heparin\u2019s units as sulfated glucosamine and sulfated iduronic acid.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "25",
         "question": "25",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2460,7 +2460,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Which of the following sugars will not reduce Fehling’s solution?",
+    "question": "Which of the following sugars will not reduce Fehling\u2019s solution?",
     "options": [
       {
         "id": "A",
@@ -2487,7 +2487,7 @@ window.practiceQuestions = [
         "page": "15",
         "question": "14",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2533,7 +2533,7 @@ window.practiceQuestions = [
         "page": "16",
         "question": "16",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2572,14 +2572,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture identifies milk sugar as the disaccharide formed from α-glucose and β-galactose; the Library’s disaccharide table names lactose as milk sugar.",
+    "explanation": "The lecture identifies milk sugar as the disaccharide formed from \u03b1-glucose and \u03b2-galactose; the Library\u2019s disaccharide table names lactose as milk sugar.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "17",
         "question": "22",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2625,7 +2625,7 @@ window.practiceQuestions = [
         "page": "24",
         "question": "20",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2671,7 +2671,7 @@ window.practiceQuestions = [
         "page": "25",
         "question": "27",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2690,7 +2690,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Which of the following is a linear unbranched polymer of α-D-glucose?",
+    "question": "Which of the following is a linear unbranched polymer of \u03b1-D-glucose?",
     "options": [
       {
         "id": "A",
@@ -2710,14 +2710,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Amylose is the linear, unbranched α-D-glucose polymer in starch.",
+    "explanation": "Amylose is the linear, unbranched \u03b1-D-glucose polymer in starch.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "20",
         "question": "4",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2740,30 +2740,30 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "β-glucuronic acid and N-acetyl glucosamine"
+        "text": "\u03b2-glucuronic acid and N-acetyl glucosamine"
       },
       {
         "id": "B",
-        "text": "β-glucuronic acid and N-acetyl galactosamine sulfate"
+        "text": "\u03b2-glucuronic acid and N-acetyl galactosamine sulfate"
       },
       {
         "id": "C",
-        "text": "α-glucuronic acid and N-acetyl glucosamine"
+        "text": "\u03b1-glucuronic acid and N-acetyl glucosamine"
       },
       {
         "id": "D",
-        "text": "α-glucuronic acid and N-acetyl galactosamine sulfate"
+        "text": "\u03b1-glucuronic acid and N-acetyl galactosamine sulfate"
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Chondroitin sulfate is composed of β-glucuronic acid and N-acetyl galactosamine sulfate.",
+    "explanation": "Chondroitin sulfate is composed of \u03b2-glucuronic acid and N-acetyl galactosamine sulfate.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "unknown",
         "question": "23",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2809,7 +2809,7 @@ window.practiceQuestions = [
         "page": "21",
         "question": "8",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2848,14 +2848,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The Library states that humans cannot hydrolyze cellulose’s β-1,4 bonds.",
+    "explanation": "The Library states that humans cannot hydrolyze cellulose\u2019s \u03b2-1,4 bonds.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "22",
         "question": "12",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2901,7 +2901,7 @@ window.practiceQuestions = [
         "page": "26",
         "question": "28",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2947,7 +2947,7 @@ window.practiceQuestions = [
         "page": "23",
         "question": "16",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -2993,7 +2993,7 @@ window.practiceQuestions = [
         "page": "23",
         "question": "15",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3032,14 +3032,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Maltose consists of two α-glucose units joined by a 1,4 glycosidic linkage.",
+    "explanation": "Maltose consists of two \u03b1-glucose units joined by a 1,4 glycosidic linkage.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "18",
         "question": "25",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3085,7 +3085,7 @@ window.practiceQuestions = [
         "page": "20",
         "question": "3",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3108,30 +3108,30 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "β-glucuronic acid and N-acetyl glucosamine"
+        "text": "\u03b2-glucuronic acid and N-acetyl glucosamine"
       },
       {
         "id": "B",
-        "text": "α-glucuronic acid and N-acetyl glucosamine"
+        "text": "\u03b1-glucuronic acid and N-acetyl glucosamine"
       },
       {
         "id": "C",
-        "text": "β-glucuronic acid and N-acetyl galactosamine"
+        "text": "\u03b2-glucuronic acid and N-acetyl galactosamine"
       },
       {
         "id": "D",
-        "text": "α-glucuronic acid and N-acetyl galactosamine"
+        "text": "\u03b1-glucuronic acid and N-acetyl galactosamine"
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Hyaluronic acid is formed from β-glucuronic acid and N-acetyl glucosamine.",
+    "explanation": "Hyaluronic acid is formed from \u03b2-glucuronic acid and N-acetyl glucosamine.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "24",
         "question": "21",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3150,7 +3150,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "How often do α-1,6 branching points occur in glycogen?",
+    "question": "How often do \u03b1-1,6 branching points occur in glycogen?",
     "options": [
       {
         "id": "A",
@@ -3170,14 +3170,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture states that glycogen branches through α-1,6 linkages every 25–30 α-D-glucose units.",
+    "explanation": "The lecture states that glycogen branches through \u03b1-1,6 linkages every 25\u201330 \u03b1-D-glucose units.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "21",
         "question": "10",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3223,7 +3223,7 @@ window.practiceQuestions = [
         "page": "22",
         "question": "13",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3262,14 +3262,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Sucrose joins α-glucose and β-fructose through a 1,2 glycosidic linkage.",
+    "explanation": "Sucrose joins \u03b1-glucose and \u03b2-fructose through a 1,2 glycosidic linkage.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "15",
         "question": "13",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3315,7 +3315,7 @@ window.practiceQuestions = [
         "page": "17",
         "question": "20",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3361,7 +3361,7 @@ window.practiceQuestions = [
         "page": "21",
         "question": "9",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3407,7 +3407,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "15",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3453,7 +3453,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "1",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3499,7 +3499,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "1",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3522,15 +3522,15 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "2 units of α-glucose"
+        "text": "2 units of \u03b1-glucose"
       },
       {
         "id": "B",
-        "text": "1 unit of α-glucose and 1 unit of β-galactose"
+        "text": "1 unit of \u03b1-glucose and 1 unit of \u03b2-galactose"
       },
       {
         "id": "C",
-        "text": "1 unit of α-glucose and 1 unit of β-fructose"
+        "text": "1 unit of \u03b1-glucose and 1 unit of \u03b2-fructose"
       },
       {
         "id": "D",
@@ -3538,14 +3538,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Lactose hydrolysis yields α-glucose and β-galactose.",
+    "explanation": "Lactose hydrolysis yields \u03b1-glucose and \u03b2-galactose.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "13",
         "question": "4",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3591,7 +3591,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "7",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3637,7 +3637,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "10",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3683,7 +3683,7 @@ window.practiceQuestions = [
         "page": "11",
         "question": "26",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3729,7 +3729,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "9",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3748,7 +3748,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Why is invert sugar called ‘invert’?",
+    "question": "Why is invert sugar called \u2018invert\u2019?",
     "options": [
       {
         "id": "A",
@@ -3775,7 +3775,7 @@ window.practiceQuestions = [
         "page": "14",
         "question": "8",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3821,7 +3821,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "3",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3867,7 +3867,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "12",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3913,7 +3913,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "2",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -3959,7 +3959,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "6",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4005,7 +4005,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "21",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4051,7 +4051,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "7",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4097,7 +4097,7 @@ window.practiceQuestions = [
         "page": "14",
         "question": "9",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4143,7 +4143,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "22",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4189,7 +4189,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "13",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4235,7 +4235,7 @@ window.practiceQuestions = [
         "page": "unknown",
         "question": "7",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4281,7 +4281,7 @@ window.practiceQuestions = [
         "page": "11",
         "question": "27",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4327,7 +4327,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "19",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4373,7 +4373,7 @@ window.practiceQuestions = [
         "page": "12",
         "question": "1",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4419,7 +4419,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "20",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4458,14 +4458,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Sucrose is formed by condensation of α-glucose and β-fructose.",
+    "explanation": "Sucrose is formed by condensation of \u03b1-glucose and \u03b2-fructose.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "13",
         "question": "5",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4511,7 +4511,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "4",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4534,30 +4534,30 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "It is in the β-position"
+        "text": "It is in the \u03b2-position"
       },
       {
         "id": "B",
-        "text": "It is in the γ-position"
+        "text": "It is in the \u03b3-position"
       },
       {
         "id": "C",
-        "text": "It is in the α-position"
+        "text": "It is in the \u03b1-position"
       },
       {
         "id": "D",
-        "text": "It is in the δ-position"
+        "text": "It is in the \u03b4-position"
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The Library places the anomeric OH on the right in the α position.",
+    "explanation": "The Library places the anomeric OH on the right in the \u03b1 position.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "5",
         "question": "2",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4603,7 +4603,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "8",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4649,7 +4649,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "4",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4695,7 +4695,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "17",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4741,7 +4741,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "10",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4787,7 +4787,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "18",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4833,7 +4833,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "5",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4879,7 +4879,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "11",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4925,7 +4925,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "8",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -4971,7 +4971,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "24",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5017,7 +5017,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "23",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5063,7 +5063,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "9",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5109,7 +5109,7 @@ window.practiceQuestions = [
         "page": "12",
         "question": "30",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5148,14 +5148,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Glucuronic acid is formed when glucose’s C6 hydroxyl carbon is oxidized.",
+    "explanation": "Glucuronic acid is formed when glucose\u2019s C6 hydroxyl carbon is oxidized.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "8",
         "question": "14",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5200,14 +5200,14 @@ window.practiceQuestions = [
         "page": "18",
         "question": "6",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       },
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "6",
         "question": "28",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "importance": 3,
@@ -5251,7 +5251,7 @@ window.practiceQuestions = [
         "page": "18",
         "question": "1",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -5294,7 +5294,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "50",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -5332,7 +5332,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "11",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5370,7 +5370,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "12",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5408,7 +5408,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "13",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5446,7 +5446,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "14",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5484,7 +5484,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "15",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5522,7 +5522,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "16",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5560,7 +5560,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "17",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5598,7 +5598,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "18",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5636,7 +5636,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "19",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5674,7 +5674,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "20",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5712,7 +5712,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "21",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5750,7 +5750,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "22",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5788,7 +5788,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "23",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5826,7 +5826,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "24",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5864,7 +5864,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "25",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5902,7 +5902,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "26",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5940,7 +5940,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "27",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -5978,7 +5978,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "28",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6009,14 +6009,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture assigns l/− to rotation left and d/+ to rotation right, contradicting the statement.",
+    "explanation": "The lecture assigns l/\u2212 to rotation left and d/+ to rotation right, contradicting the statement.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "5",
         "question": "29",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6054,7 +6054,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "30",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6093,14 +6093,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Pentoses); competing alternatives A Tetroses, C Hexoses, D Heptoses are not the lecture-supported answer to this specific question. Library evidence: “Ribose (aldo-pentose)”.",
+    "explanation": "The lecture wording supports B (Pentoses); competing alternatives A Tetroses, C Hexoses, D Heptoses are not the lecture-supported answer to this specific question. Library evidence: \u201cRibose (aldo-pentose)\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "7",
         "question": "12",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6139,14 +6139,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Ribitol); competing alternatives A Sorbitol, B Mannitol, D Dulcitol are not the lecture-supported answer to this specific question. Library evidence: “D-ribitol is a constituent of riboflavin (vitamin B2) and in hydrogen carriers FAD and FMN.”.",
+    "explanation": "The lecture wording supports C (Ribitol); competing alternatives A Sorbitol, B Mannitol, D Dulcitol are not the lecture-supported answer to this specific question. Library evidence: \u201cD-ribitol is a constituent of riboflavin (vitamin B2) and in hydrogen carriers FAD and FMN.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "11",
         "question": "28",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6192,7 +6192,7 @@ window.practiceQuestions = [
         "page": "12",
         "question": "29",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6215,15 +6215,15 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "2 units of α-glucose"
+        "text": "2 units of \u03b1-glucose"
       },
       {
         "id": "B",
-        "text": "1 unit of α-glucose and 1 unit of β-galactose"
+        "text": "1 unit of \u03b1-glucose and 1 unit of \u03b2-galactose"
       },
       {
         "id": "C",
-        "text": "1 unit of α-glucose and 1 unit of β-fructose"
+        "text": "1 unit of \u03b1-glucose and 1 unit of \u03b2-fructose"
       },
       {
         "id": "D",
@@ -6231,14 +6231,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (2 units of α-glucose); competing alternatives B 1 unit of α-glucose and 1 unit of β-galactose, C 1 unit of α-glucose and 1 unit of β-fructose, D 1 unit of glucose and 1 unit of fructose are not the lecture-supported answer to this specific question. Library evidence: “Condensation of 2 units of α-glucose by 1,4 glycosidic linkage.”.",
+    "explanation": "The lecture wording supports A (2 units of \u03b1-glucose); competing alternatives B 1 unit of \u03b1-glucose and 1 unit of \u03b2-galactose, C 1 unit of \u03b1-glucose and 1 unit of \u03b2-fructose, D 1 unit of glucose and 1 unit of fructose are not the lecture-supported answer to this specific question. Library evidence: \u201cCondensation of 2 units of \u03b1-glucose by 1,4 glycosidic linkage.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "12",
         "question": "2",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6277,14 +6277,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Lactose); competing alternatives A Sucrose, C Maltose, D Invert sugar are not the lecture-supported answer to this specific question. Library evidence: “Milk sugar Condensation of 2 units of α-glucose & β-galactose by 1,4 glycosidic linkage.”.",
+    "explanation": "The lecture wording supports B (Lactose); competing alternatives A Sucrose, C Maltose, D Invert sugar are not the lecture-supported answer to this specific question. Library evidence: \u201cMilk sugar Condensation of 2 units of \u03b1-glucose & \u03b2-galactose by 1,4 glycosidic linkage.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "13",
         "question": "3",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6323,14 +6323,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (A mixture of glucose and fructose); competing alternatives A A mixture of glucose and galactose, C A mixture of glucose and maltose, D A mixture of galactose and fructose are not the lecture-supported answer to this specific question. Library evidence: “Hydrolysis of sucrose yields a mixture of glucose and fructose”.",
+    "explanation": "The lecture wording supports B (A mixture of glucose and fructose); competing alternatives A A mixture of glucose and galactose, C A mixture of glucose and maltose, D A mixture of galactose and fructose are not the lecture-supported answer to this specific question. Library evidence: \u201cHydrolysis of sucrose yields a mixture of glucose and fructose\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "unknown",
         "question": "7",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6369,14 +6369,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Sucrose); competing alternatives A Maltose, B Lactose, D Glucose are not the lecture-supported answer to this specific question. Library evidence: “On hydrolysis by sucrase it gives: α-glucose and β-fructose.”.",
+    "explanation": "The lecture wording supports C (Sucrose); competing alternatives A Maltose, B Lactose, D Glucose are not the lecture-supported answer to this specific question. Library evidence: \u201cOn hydrolysis by sucrase it gives: \u03b1-glucose and \u03b2-fructose.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "18",
         "question": "27",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6395,7 +6395,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Which of the following is a branched polymer of α-D-glucose?",
+    "question": "Which of the following is a branched polymer of \u03b1-D-glucose?",
     "options": [
       {
         "id": "A",
@@ -6415,14 +6415,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Amylopectin); competing alternatives A Amylose, C Cellulose, D Inulin are not the lecture-supported answer to this specific question. Library evidence: “It is a branched polymer of α-D-glucose with α-1,4 glycosidic linkages”.",
+    "explanation": "The lecture wording supports B (Amylopectin); competing alternatives A Amylose, C Cellulose, D Inulin are not the lecture-supported answer to this specific question. Library evidence: \u201cIt is a branched polymer of \u03b1-D-glucose with \u03b1-1,4 glycosidic linkages\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "20",
         "question": "6",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6461,14 +6461,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Proteoglycan); competing alternatives A Glycoprotein, B Lipoprotein, D Nucleoprotein are not the lecture-supported answer to this specific question. Library evidence: “When attached to a protein molecule, the result is a proteoglycan.”.",
+    "explanation": "The lecture wording supports C (Proteoglycan); competing alternatives A Glycoprotein, B Lipoprotein, D Nucleoprotein are not the lecture-supported answer to this specific question. Library evidence: \u201cWhen attached to a protein molecule, the result is a proteoglycan.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "23",
         "question": "18",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6507,14 +6507,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Connective tissues); competing alternatives A Muscle tissues, B Nervous tissues, D Epithelial tissues are not the lecture-supported answer to this specific question. Library evidence: “Proteoglycans provide ground or packing substance of connective tissues.”.",
+    "explanation": "The lecture wording supports C (Connective tissues); competing alternatives A Muscle tissues, B Nervous tissues, D Epithelial tissues are not the lecture-supported answer to this specific question. Library evidence: \u201cProteoglycans provide ground or packing substance of connective tissues.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "24",
         "question": "19",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6537,30 +6537,30 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "β-glucuronic acid and N-acetyl glucosamine"
+        "text": "\u03b2-glucuronic acid and N-acetyl glucosamine"
       },
       {
         "id": "B",
-        "text": "β-glucuronic acid and N-acetyl galactosamine sulfate"
+        "text": "\u03b2-glucuronic acid and N-acetyl galactosamine sulfate"
       },
       {
         "id": "C",
-        "text": "α-glucuronic acid and N-acetyl glucosamine"
+        "text": "\u03b1-glucuronic acid and N-acetyl glucosamine"
       },
       {
         "id": "D",
-        "text": "α-glucuronic acid and N-acetyl galactosamine sulfate"
+        "text": "\u03b1-glucuronic acid and N-acetyl galactosamine sulfate"
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (β-glucuronic acid and N-acetyl galactosamine sulfate); competing alternatives A β-glucuronic acid and N-acetyl glucosamine, C α-glucuronic acid and N-acetyl glucosamine, D α-glucuronic acid and N-acetyl galactosamine sulfate are not the lecture-supported answer to this specific question. Library evidence: “Formed of: β-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage.”.",
+    "explanation": "The lecture wording supports B (\u03b2-glucuronic acid and N-acetyl galactosamine sulfate); competing alternatives A \u03b2-glucuronic acid and N-acetyl glucosamine, C \u03b1-glucuronic acid and N-acetyl glucosamine, D \u03b1-glucuronic acid and N-acetyl galactosamine sulfate are not the lecture-supported answer to this specific question. Library evidence: \u201cFormed of: \u03b2-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "24",
         "question": "23",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6583,30 +6583,30 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "α-1,4-glycosidic linkages"
+        "text": "\u03b1-1,4-glycosidic linkages"
       },
       {
         "id": "B",
-        "text": "β-1,4-glycosidic linkages"
+        "text": "\u03b2-1,4-glycosidic linkages"
       },
       {
         "id": "C",
-        "text": "α-1,6-glycosidic linkages"
+        "text": "\u03b1-1,6-glycosidic linkages"
       },
       {
         "id": "D",
-        "text": "β-1,6-glycosidic linkages"
+        "text": "\u03b2-1,6-glycosidic linkages"
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (β-1,4-glycosidic linkages); competing alternatives A α-1,4-glycosidic linkages, C α-1,6-glycosidic linkages, D β-1,6-glycosidic linkages are not the lecture-supported answer to this specific question. Library evidence: “Composed of chains of β – D – glucose units joined by β – 1 , 4 glycosidic linkages.”.",
+    "explanation": "The lecture wording supports B (\u03b2-1,4-glycosidic linkages); competing alternatives A \u03b1-1,4-glycosidic linkages, C \u03b1-1,6-glycosidic linkages, D \u03b2-1,6-glycosidic linkages are not the lecture-supported answer to this specific question. Library evidence: \u201cComposed of chains of \u03b2 \u2013 D \u2013 glucose units joined by \u03b2 \u2013 1 , 4 glycosidic linkages.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "27",
         "question": "35",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6645,14 +6645,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Heparin); competing alternatives A Hyaluronic acid, C Chondroitin sulfate, D Dermatan sulfate are not the lecture-supported answer to this specific question. Library evidence: “It is an important anticoagulant.”.",
+    "explanation": "The lecture wording supports B (Heparin); competing alternatives A Hyaluronic acid, C Chondroitin sulfate, D Dermatan sulfate are not the lecture-supported answer to this specific question. Library evidence: \u201cIt is an important anticoagulant.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "28",
         "question": "36",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6691,14 +6691,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Cellulose); competing alternatives A Starch, B Glycogen, D Inulin are not the lecture-supported answer to this specific question. Library evidence: “Cellulose is a structural polysaccharide in plant cells wall. Composed of chains of β – D – glucose units joined by β – 1 , 4 glycosidic linkages. It is unbranched. It…”.",
+    "explanation": "The lecture wording supports C (Cellulose); competing alternatives A Starch, B Glycogen, D Inulin are not the lecture-supported answer to this specific question. Library evidence: \u201cCellulose is a structural polysaccharide in plant cells wall. Composed of chains of \u03b2 \u2013 D \u2013 glucose units joined by \u03b2 \u2013 1 , 4 glycosidic linkages. It is unbranched. It\u2026\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "28",
         "question": "39",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6717,7 +6717,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Which glycosaminoglycan is a prominent component of cartilage and formed by β-glucuronic acid and N-acetyl galactosamine sulfate?",
+    "question": "Which glycosaminoglycan is a prominent component of cartilage and formed by \u03b2-glucuronic acid and N-acetyl galactosamine sulfate?",
     "options": [
       {
         "id": "A",
@@ -6737,14 +6737,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Chondroitin sulfate); competing alternatives A Hyaluronic acid, C Heparin, D Keratan sulfate are not the lecture-supported answer to this specific question. Library evidence: “-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage.”.",
+    "explanation": "The lecture wording supports B (Chondroitin sulfate); competing alternatives A Hyaluronic acid, C Heparin, D Keratan sulfate are not the lecture-supported answer to this specific question. Library evidence: \u201c-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage.\u201d.",
     "sources": [
       {
         "file": "Biochemistry Carbohydrates.pdf",
         "page": "29",
         "question": "40",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1,
@@ -6782,14 +6782,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Steroid); competing alternatives A Benzene derivative, B Quinoline derivative, D Straight chain acid are not the lecture-supported answer to this specific question. Library evidence: “Cholesterol is the most important steroid (27 carbons)”.",
+    "explanation": "The lecture wording supports C (Steroid); competing alternatives A Benzene derivative, B Quinoline derivative, D Straight chain acid are not the lecture-supported answer to this specific question. Library evidence: \u201cCholesterol is the most important steroid (27 carbons)\u201d.",
     "sources": [
       {
         "file": "Lipids MCQs.pdf",
         "page": "unknown",
         "question": "9",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -6825,14 +6825,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Linolenic acid); competing alternatives A Linoleic acid, C Arachidonic acid, D None of the above are not the lecture-supported answer to this specific question. Library evidence: “18:3; Δ9,12,15 ω3 α-Linolenic”.",
+    "explanation": "The lecture wording supports B (Linolenic acid); competing alternatives A Linoleic acid, C Arachidonic acid, D None of the above are not the lecture-supported answer to this specific question. Library evidence: \u201c18:3; \u03949,12,15 \u03c93 \u03b1-Linolenic\u201d.",
     "sources": [
       {
         "file": "Lipids MCQs.pdf",
         "page": "3",
         "question": "10",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -6868,14 +6868,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Phospholipids); competing alternatives B Nitrolipids, C Alcohols, D None of these are not the lecture-supported answer to this specific question. Library evidence: “Sphingophospholipids”.",
+    "explanation": "The lecture wording supports A (Phospholipids); competing alternatives B Nitrolipids, C Alcohols, D None of these are not the lecture-supported answer to this specific question. Library evidence: \u201cSphingophospholipids\u201d.",
     "sources": [
       {
         "file": "Lipids MCQs.pdf",
         "page": "unknown",
         "question": "14",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -6918,7 +6918,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "15",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -6954,14 +6954,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Organic solvents); competing alternatives A Water, C Inorganic solvents, D Polar solvents are not the lecture-supported answer to this specific question. Library evidence: “They are soluble in non-polar solvents such as ether, or benzene”.",
+    "explanation": "The lecture wording supports B (Organic solvents); competing alternatives A Water, C Inorganic solvents, D Polar solvents are not the lecture-supported answer to this specific question. Library evidence: \u201cThey are soluble in non-polar solvents such as ether, or benzene\u201d.",
     "sources": [
       {
         "file": "Lipids MCQs.pdf",
         "page": "unknown",
         "question": "22",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -6989,7 +6989,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "β sitosterol"
+        "text": "\u03b2 sitosterol"
       },
       {
         "id": "D",
@@ -6997,14 +6997,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Cholesterol); competing alternatives A Ergosterol, C β sitosterol, D Stigmasterol are not the lecture-supported answer to this specific question. Library evidence: “Cholesterol is the most important steroid (27 carbons)”.",
+    "explanation": "The lecture wording supports B (Cholesterol); competing alternatives A Ergosterol, C \u03b2 sitosterol, D Stigmasterol are not the lecture-supported answer to this specific question. Library evidence: \u201cCholesterol is the most important steroid (27 carbons)\u201d.",
     "sources": [
       {
         "file": "Lipids MCQs.pdf",
         "page": "5",
         "question": "23",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -7047,7 +7047,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "29",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -7067,7 +7067,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Only L-α-amino acids"
+        "text": "Only L-\u03b1-amino acids"
       },
       {
         "id": "B",
@@ -7083,14 +7083,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Only L-α-amino acids); competing alternatives B Only D-amino acids, C DL-Amino acids, D Both (A) and(B) are not the lecture-supported answer to this specific question. Library evidence: “All amino acids that are involved into proteins in human body are of L-configuration”.",
+    "explanation": "The lecture wording supports A (Only L-\u03b1-amino acids); competing alternatives B Only D-amino acids, C DL-Amino acids, D Both (A) and(B) are not the lecture-supported answer to this specific question. Library evidence: \u201cAll amino acids that are involved into proteins in human body are of L-configuration\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "1",
         "question": "2",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7128,14 +7128,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Glycine); competing alternatives B Serine, C Threonine, D Valine are not the lecture-supported answer to this specific question. Library evidence: “With exception of glycine; all amino acids are optically active”.",
+    "explanation": "The lecture wording supports A (Glycine); competing alternatives B Serine, C Threonine, D Valine are not the lecture-supported answer to this specific question. Library evidence: \u201cWith exception of glycine; all amino acids are optically active\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "1",
         "question": "3",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7173,14 +7173,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Dipolar ions); competing alternatives B Nonpolar molecules, C Positive and monovalent, D Hydrophobic are not the lecture-supported answer to this specific question. Library evidence: “the amino acid act as dipolar molecules (Zwitterions)”.",
+    "explanation": "The lecture wording supports A (Dipolar ions); competing alternatives B Nonpolar molecules, C Positive and monovalent, D Hydrophobic are not the lecture-supported answer to this specific question. Library evidence: \u201cthe amino acid act as dipolar molecules (Zwitterions)\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "1",
         "question": "4",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7225,7 +7225,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "5",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7263,14 +7263,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Methionine); competing alternatives B Leucine, C Valine, D Asparagine are not the lecture-supported answer to this specific question. Library evidence: “Sulfur “S” containing side chains:- methionine, cysteine, cystine”.",
+    "explanation": "The lecture wording supports A (Methionine); competing alternatives B Leucine, C Valine, D Asparagine are not the lecture-supported answer to this specific question. Library evidence: \u201cSulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "1",
         "question": "7",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7315,7 +7315,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "8",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7353,14 +7353,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Tyrosine); competing alternatives A Lysine, C Taurine, D Arginine are not the lecture-supported answer to this specific question. Library evidence: “Aromatic side chains:- phenylalanine, tyrosine, tryptophan”.",
+    "explanation": "The lecture wording supports B (Tyrosine); competing alternatives A Lysine, C Taurine, D Arginine are not the lecture-supported answer to this specific question. Library evidence: \u201cAromatic side chains:- phenylalanine, tyrosine, tryptophan\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "1",
         "question": "9",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7398,14 +7398,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Lysine); competing alternatives A Valine, B Proline, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: “Basic side chains:- lysine, arginine, histidine”.",
+    "explanation": "The lecture wording supports C (Lysine); competing alternatives A Valine, B Proline, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: \u201cBasic side chains:- lysine, arginine, histidine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "2",
         "question": "11",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7443,14 +7443,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Methionine); competing alternatives A Aspartate, B Tyrosine, D Serine are not the lecture-supported answer to this specific question. Library evidence: “Isoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine”.",
+    "explanation": "The lecture wording supports C (Methionine); competing alternatives A Aspartate, B Tyrosine, D Serine are not the lecture-supported answer to this specific question. Library evidence: \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "2",
         "question": "12",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7488,14 +7488,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Arginine); competing alternatives A Valine, C Lysine, D Tyrosine are not the lecture-supported answer to this specific question. Library evidence: “Example: “Arginine””.",
+    "explanation": "The lecture wording supports B (Arginine); competing alternatives A Valine, C Lysine, D Tyrosine are not the lecture-supported answer to this specific question. Library evidence: \u201cExample: \u201cArginine\u201d\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "2",
         "question": "14",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7540,7 +7540,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "15",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7578,14 +7578,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Valine); competing alternatives A Serine, C Asparagine, D Threonine are not the lecture-supported answer to this specific question. Library evidence: “Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine”.",
+    "explanation": "The lecture wording supports B (Valine); competing alternatives A Serine, C Asparagine, D Threonine are not the lecture-supported answer to this specific question. Library evidence: \u201cAliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "2",
         "question": "16",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7623,14 +7623,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Leucine); competing alternatives A Valine, B Cysteine, D Threonine are not the lecture-supported answer to this specific question. Library evidence: “Ketogenic amino acids:- those when catabolized they give ketone bodies e.g. “leucine, lysine””.",
+    "explanation": "The lecture wording supports C (Leucine); competing alternatives A Valine, B Cysteine, D Threonine are not the lecture-supported answer to this specific question. Library evidence: \u201cKetogenic amino acids:- those when catabolized they give ketone bodies e.g. \u201cleucine, lysine\u201d\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "2",
         "question": "17",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7652,7 +7652,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "β-Alanine"
+        "text": "\u03b2-Alanine"
       },
       {
         "id": "B",
@@ -7675,7 +7675,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "18",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7713,14 +7713,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Glutathione); competing alternatives A Anserine, B Oxytocin, D Kallidin are not the lecture-supported answer to this specific question. Library evidence: “Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine).”.",
+    "explanation": "The lecture wording supports C (Glutathione); competing alternatives A Anserine, B Oxytocin, D Kallidin are not the lecture-supported answer to this specific question. Library evidence: \u201cGlutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine).\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "2",
         "question": "20",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7758,14 +7758,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Ceruloplasmin); competing alternatives A Casein, C Gelatin, D Salmine are not the lecture-supported answer to this specific question. Library evidence: “Ceruloplasmin (protein contains copper)”.",
+    "explanation": "The lecture wording supports B (Ceruloplasmin); competing alternatives A Casein, C Gelatin, D Salmine are not the lecture-supported answer to this specific question. Library evidence: \u201cCeruloplasmin (protein contains copper)\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "2",
         "question": "22",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7803,14 +7803,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Keratin); competing alternatives A Zein, C Glutenin, D Ovoglobulin are not the lecture-supported answer to this specific question. Library evidence: “e.g. collagen, keratin, elastin”.",
+    "explanation": "The lecture wording supports B (Keratin); competing alternatives A Zein, C Glutenin, D Ovoglobulin are not the lecture-supported answer to this specific question. Library evidence: \u201ce.g. collagen, keratin, elastin\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "23",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7848,14 +7848,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Phosphoprotein); competing alternatives A Nucleoprotein, B Chromoprotein, D Glycoprotein are not the lecture-supported answer to this specific question. Library evidence: “Proteins associated with phosphates, e.g. casein of milk III.”.",
+    "explanation": "The lecture wording supports C (Phosphoprotein); competing alternatives A Nucleoprotein, B Chromoprotein, D Glycoprotein are not the lecture-supported answer to this specific question. Library evidence: \u201cProteins associated with phosphates, e.g. casein of milk III.\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "24",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7893,14 +7893,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Ovo-albumin); competing alternatives B Ovoglobulin, C Ovo-vitellin, D Avidin are not the lecture-supported answer to this specific question. Library evidence: “e.g. serum albumin, lact albumin and egg albumin”.",
+    "explanation": "The lecture wording supports A (Ovo-albumin); competing alternatives B Ovoglobulin, C Ovo-vitellin, D Avidin are not the lecture-supported answer to this specific question. Library evidence: \u201ce.g. serum albumin, lact albumin and egg albumin\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "25",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7938,14 +7938,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Protamine); competing alternatives A Prolamine, C Glutelin, D Globulin are not the lecture-supported answer to this specific question. Library evidence: “Present with nucleic acid in the cell”.",
+    "explanation": "The lecture wording supports B (Protamine); competing alternatives A Prolamine, C Glutelin, D Globulin are not the lecture-supported answer to this specific question. Library evidence: \u201cPresent with nucleic acid in the cell\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "26",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -7983,14 +7983,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Cystine); competing alternatives A Alanine, B Methionine, D Hydroxyproline are not the lecture-supported answer to this specific question. Library evidence: “Rich in cystine”.",
+    "explanation": "The lecture wording supports C (Cystine); competing alternatives A Alanine, B Methionine, D Hydroxyproline are not the lecture-supported answer to this specific question. Library evidence: \u201cRich in cystine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "28",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8028,14 +8028,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Keratin); competing alternatives B Elastin, C Myosin, D Tropocollagen are not the lecture-supported answer to this specific question. Library evidence: “They are present in protein of hairs and nails”.",
+    "explanation": "The lecture wording supports A (Keratin); competing alternatives B Elastin, C Myosin, D Tropocollagen are not the lecture-supported answer to this specific question. Library evidence: \u201cThey are present in protein of hairs and nails\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "29",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8053,19 +8053,19 @@ window.practiceQuestions = [
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "After releasing O₂ at the tissues, hemoglobin transports",
+    "question": "After releasing O\u2082 at the tissues, hemoglobin transports",
     "options": [
       {
         "id": "A",
-        "text": "CO₂ to the lungs"
+        "text": "CO\u2082 to the lungs"
       },
       {
         "id": "B",
-        "text": "O₂ to the lungs"
+        "text": "O\u2082 to the lungs"
       },
       {
         "id": "C",
-        "text": "CO₂ and protons to the tissues"
+        "text": "CO\u2082 and protons to the tissues"
       },
       {
         "id": "D",
@@ -8073,14 +8073,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (CO₂ to the lungs); competing alternatives B O₂ to the lungs, C CO₂ and protons to the tissues, D Nutrient are not the lecture-supported answer to this specific question. Library evidence: “transports O2 to the tissues and returns CO2 to the lungs”.",
+    "explanation": "The lecture wording supports A (CO\u2082 to the lungs); competing alternatives B O\u2082 to the lungs, C CO\u2082 and protons to the tissues, D Nutrient are not the lecture-supported answer to this specific question. Library evidence: \u201ctransports O2 to the tissues and returns CO2 to the lungs\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "30",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8102,7 +8102,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Less than 10 and generally not greater than 3–4"
+        "text": "Less than 10 and generally not greater than 3\u20134"
       },
       {
         "id": "B",
@@ -8118,14 +8118,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Less than 10 and generally not greater than 3–4); competing alternatives B Generally 10, C Greater than 10 and generally 20, D Greater than 10 are not the lecture-supported answer to this specific question. Library evidence: “They have axial ratio (length:width) less than 10.”.",
+    "explanation": "The lecture wording supports A (Less than 10 and generally not greater than 3\u20134); competing alternatives B Generally 10, C Greater than 10 and generally 20, D Greater than 10 are not the lecture-supported answer to this specific question. Library evidence: \u201cThey have axial ratio (length:width) less than 10.\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "31",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8151,7 +8151,7 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "Less than 10 and generally not greater than 3–4"
+        "text": "Less than 10 and generally not greater than 3\u20134"
       },
       {
         "id": "C",
@@ -8163,14 +8163,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Greater than 10); competing alternatives A Less than 10, B Less than 10 and generally not greater than 3–4, C Generally 10 are not the lecture-supported answer to this specific question. Library evidence: “They have axial ratio (length:width) more than 10.”.",
+    "explanation": "The lecture wording supports D (Greater than 10); competing alternatives A Less than 10, B Less than 10 and generally not greater than 3\u20134, C Generally 10 are not the lecture-supported answer to this specific question. Library evidence: \u201cThey have axial ratio (length:width) more than 10.\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "32",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8208,14 +8208,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (3); competing alternatives A 1, B 2, D 4 are not the lecture-supported answer to this specific question. Library evidence: “Mature collagen has a triple helix structure”.",
+    "explanation": "The lecture wording supports C (3); competing alternatives A 1, B 2, D 4 are not the lecture-supported answer to this specific question. Library evidence: \u201cMature collagen has a triple helix structure\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "33",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8233,7 +8233,7 @@ window.practiceQuestions = [
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "In proteins the α-helix and β-pleated sheet are examples of",
+    "question": "In proteins the \u03b1-helix and \u03b2-pleated sheet are examples of",
     "options": [
       {
         "id": "A",
@@ -8253,14 +8253,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Secondary structure); competing alternatives A Primary structure, C Tertiary structure, D Quaternary structure are not the lecture-supported answer to this specific question. Library evidence: “The two most common types of secondary structure are the α-helix and the β-pleated sheet”.",
+    "explanation": "The lecture wording supports B (Secondary structure); competing alternatives A Primary structure, C Tertiary structure, D Quaternary structure are not the lecture-supported answer to this specific question. Library evidence: \u201cThe two most common types of secondary structure are the \u03b1-helix and the \u03b2-pleated sheet\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "3",
         "question": "34",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8278,7 +8278,7 @@ window.practiceQuestions = [
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "The α-helix of proteins is",
+    "question": "The \u03b1-helix of proteins is",
     "options": [
       {
         "id": "A",
@@ -8298,14 +8298,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Stabilized by hydrogen bonds between NH and CO groups of the main chain); competing alternatives A A pleated structure, B Made periodic by disulfide bridges, C A non-periodic structure are not the lecture-supported answer to this specific question. Library evidence: “The amino acids joined together by hydrogen bonds”.",
+    "explanation": "The lecture wording supports D (Stabilized by hydrogen bonds between NH and CO groups of the main chain); competing alternatives A A pleated structure, B Made periodic by disulfide bridges, C A non-periodic structure are not the lecture-supported answer to this specific question. Library evidence: \u201cThe amino acids joined together by hydrogen bonds\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "4",
         "question": "35",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8343,14 +8343,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (The ways of protein folding); competing alternatives A The order of amino acids, B Location of disulfide bonds, C Loop regions of proteins are not the lecture-supported answer to this specific question. Library evidence: “Folding on the secondary structural features “helices or sheets” to form domains”.",
+    "explanation": "The lecture wording supports D (The ways of protein folding); competing alternatives A The order of amino acids, B Location of disulfide bonds, C Loop regions of proteins are not the lecture-supported answer to this specific question. Library evidence: \u201cFolding on the secondary structural features \u201chelices or sheets\u201d to form domains\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "4",
         "question": "36",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8388,14 +8388,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Lysine); competing alternatives B Bile acids, C Glycine, D Alanine are not the lecture-supported answer to this specific question. Library evidence: “Basic side chains:- lysine, arginine, histidine”.",
+    "explanation": "The lecture wording supports A (Lysine); competing alternatives B Bile acids, C Glycine, D Alanine are not the lecture-supported answer to this specific question. Library evidence: \u201cBasic side chains:- lysine, arginine, histidine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "4",
         "question": "40",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8433,14 +8433,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Zwitterion); competing alternatives A Anion, B Cation, D None of these are not the lecture-supported answer to this specific question. Library evidence: “the amino acid act as dipolar molecules (Zwitterions)”.",
+    "explanation": "The lecture wording supports C (Zwitterion); competing alternatives A Anion, B Cation, D None of these are not the lecture-supported answer to this specific question. Library evidence: \u201cthe amino acid act as dipolar molecules (Zwitterions)\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "4",
         "question": "41",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8478,14 +8478,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Two cysteine residues); competing alternatives A Two methionine residues, C A methionine and a cysteine residue, D All of these are not the lecture-supported answer to this specific question. Library evidence: “It is link between the sulf-hydryl groups –SH of two cysteine residues”.",
+    "explanation": "The lecture wording supports B (Two cysteine residues); competing alternatives A Two methionine residues, C A methionine and a cysteine residue, D All of these are not the lecture-supported answer to this specific question. Library evidence: \u201cIt is link between the sulf-hydryl groups \u2013SH of two cysteine residues\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "4",
         "question": "42",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8523,14 +8523,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Cation); competing alternatives B Anion, C Zwitterion, D Undissociated molecule are not the lecture-supported answer to this specific question. Library evidence: “At low pH “acid”; The carboxyl group accepts a proton”.",
+    "explanation": "The lecture wording supports A (Cation); competing alternatives B Anion, C Zwitterion, D Undissociated molecule are not the lecture-supported answer to this specific question. Library evidence: \u201cAt low pH \u201cacid\u201d; The carboxyl group accepts a proton\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "44",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8568,14 +8568,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Serine); competing alternatives A Alanine, B Proline, C Methionine are not the lecture-supported answer to this specific question. Library evidence: “Hydroxyl “OH” containing side chains:- serine, threonine”.",
+    "explanation": "The lecture wording supports D (Serine); competing alternatives A Alanine, B Proline, C Methionine are not the lecture-supported answer to this specific question. Library evidence: \u201cHydroxyl \u201cOH\u201d containing side chains:- serine, threonine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "45",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8613,14 +8613,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Keratin); competing alternatives A Collagen, C Hemoglobin, D Gelatin are not the lecture-supported answer to this specific question. Library evidence: “Rich in cystine”.",
+    "explanation": "The lecture wording supports B (Keratin); competing alternatives A Collagen, C Hemoglobin, D Gelatin are not the lecture-supported answer to this specific question. Library evidence: \u201cRich in cystine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "46",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8658,14 +8658,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Collagen); competing alternatives A Albumin, B Hemoglobin, D Elastin are not the lecture-supported answer to this specific question. Library evidence: “the most abundant protein in the body”.",
+    "explanation": "The lecture wording supports C (Collagen); competing alternatives A Albumin, B Hemoglobin, D Elastin are not the lecture-supported answer to this specific question. Library evidence: \u201cthe most abundant protein in the body\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "47",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8703,14 +8703,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Peptide bonds); competing alternatives A Hydrogen bonds, C Disulfide bonds, D All of these are not the lecture-supported answer to this specific question. Library evidence: “The amino acids joined together by peptide bonds”.",
+    "explanation": "The lecture wording supports B (Peptide bonds); competing alternatives A Hydrogen bonds, C Disulfide bonds, D All of these are not the lecture-supported answer to this specific question. Library evidence: \u201cThe amino acids joined together by peptide bonds\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "48",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8728,7 +8728,7 @@ window.practiceQuestions = [
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "α-Helix is formed by",
+    "question": "\u03b1-Helix is formed by",
     "options": [
       {
         "id": "A",
@@ -8748,14 +8748,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Hydrogen bonds); competing alternatives B Hydrophobic bonds, C Electrostatic bonds, D Disulfide bonds are not the lecture-supported answer to this specific question. Library evidence: “The amino acids joined together by hydrogen bonds”.",
+    "explanation": "The lecture wording supports A (Hydrogen bonds); competing alternatives B Hydrophobic bonds, C Electrostatic bonds, D Disulfide bonds are not the lecture-supported answer to this specific question. Library evidence: \u201cThe amino acids joined together by hydrogen bonds\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "49",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8793,14 +8793,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Primary structure); competing alternatives B Secondary structure, C Tertiary structure, D Quaternary structure are not the lecture-supported answer to this specific question. Library evidence: “The change in the secondary, tertiary and quaternary structure of protein; but primary structure of protein is preserved”.",
+    "explanation": "The lecture wording supports A (Primary structure); competing alternatives B Secondary structure, C Tertiary structure, D Quaternary structure are not the lecture-supported answer to this specific question. Library evidence: \u201cThe change in the secondary, tertiary and quaternary structure of protein; but primary structure of protein is preserved\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "51",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8838,14 +8838,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Alanine); competing alternatives A Isoleucine, C Leucine, D Valine are not the lecture-supported answer to this specific question. Library evidence: “Branched amino acids:- valine, leucine, isoleucine”.",
+    "explanation": "The lecture wording supports B (Alanine); competing alternatives A Isoleucine, C Leucine, D Valine are not the lecture-supported answer to this specific question. Library evidence: \u201cBranched amino acids:- valine, leucine, isoleucine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "52",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8863,7 +8863,7 @@ window.practiceQuestions = [
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "An –OH group is present in the side chain of",
+    "question": "An \u2013OH group is present in the side chain of",
     "options": [
       {
         "id": "A",
@@ -8883,14 +8883,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Serine); competing alternatives B Arginine, C Lysine, D Proline are not the lecture-supported answer to this specific question. Library evidence: “Hydroxyl “OH” containing side chains:- serine, threonine”.",
+    "explanation": "The lecture wording supports A (Serine); competing alternatives B Arginine, C Lysine, D Proline are not the lecture-supported answer to this specific question. Library evidence: \u201cHydroxyl \u201cOH\u201d containing side chains:- serine, threonine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "53",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8928,14 +8928,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Collagen); competing alternatives A Prolamin, B Procollagen, D Proinsulin are not the lecture-supported answer to this specific question. Library evidence: “It is also rich in proline and hydroxyl proline”.",
+    "explanation": "The lecture wording supports C (Collagen); competing alternatives A Prolamin, B Procollagen, D Proinsulin are not the lecture-supported answer to this specific question. Library evidence: \u201cIt is also rich in proline and hydroxyl proline\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "5",
         "question": "55",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -8973,14 +8973,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Both (A) and (B)); competing alternatives A Positive ion, B Negative ion, D None of these are not the lecture-supported answer to this specific question. Library evidence: “The carboxyl group is dissociated and negatively charged. The amino group is protonated and positively charged.”.",
+    "explanation": "The lecture wording supports C (Both (A) and (B)); competing alternatives A Positive ion, B Negative ion, D None of these are not the lecture-supported answer to this specific question. Library evidence: \u201cThe carboxyl group is dissociated and negatively charged. The amino group is protonated and positively charged.\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "57",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9018,14 +9018,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Casein); competing alternatives B Albumin, C Ovoglobulin, D Ovovitellin are not the lecture-supported answer to this specific question. Library evidence: “Proteins associated with phosphates, e.g. casein of milk III.”.",
+    "explanation": "The lecture wording supports A (Casein); competing alternatives B Albumin, C Ovoglobulin, D Ovovitellin are not the lecture-supported answer to this specific question. Library evidence: \u201cProteins associated with phosphates, e.g. casein of milk III.\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "58",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9063,14 +9063,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Tryptophan); competing alternatives A Alanine, B Glycine, C Tyrosine are not the lecture-supported answer to this specific question. Library evidence: “Isoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine”.",
+    "explanation": "The lecture wording supports D (Tryptophan); competing alternatives A Alanine, B Glycine, C Tyrosine are not the lecture-supported answer to this specific question. Library evidence: \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "61",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9108,14 +9108,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Arginine); competing alternatives A Asparagine, C Proline, D Alanine are not the lecture-supported answer to this specific question. Library evidence: “Example: “Arginine””.",
+    "explanation": "The lecture wording supports B (Arginine); competing alternatives A Asparagine, C Proline, D Alanine are not the lecture-supported answer to this specific question. Library evidence: \u201cExample: \u201cArginine\u201d\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "62",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9153,14 +9153,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Glycine); competing alternatives A Alanine, B Histidine, C Threonine are not the lecture-supported answer to this specific question. Library evidence: “With exception of glycine; all amino acids are optically active”.",
+    "explanation": "The lecture wording supports D (Glycine); competing alternatives A Alanine, B Histidine, C Threonine are not the lecture-supported answer to this specific question. Library evidence: \u201cWith exception of glycine; all amino acids are optically active\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "63",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9198,14 +9198,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Histidine); competing alternatives B Arginine, C Citrulline, D Ornithine are not the lecture-supported answer to this specific question. Library evidence: “Histidine amino acid contain imidazole ring”.",
+    "explanation": "The lecture wording supports A (Histidine); competing alternatives B Arginine, C Citrulline, D Ornithine are not the lecture-supported answer to this specific question. Library evidence: \u201cHistidine amino acid contain imidazole ring\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "64",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9243,14 +9243,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Tryptophan); competing alternatives A Histidine, B Arginine, C Glycine are not the lecture-supported answer to this specific question. Library evidence: “Tryptophan amino acid contain indole ring”.",
+    "explanation": "The lecture wording supports D (Tryptophan); competing alternatives A Histidine, B Arginine, C Glycine are not the lecture-supported answer to this specific question. Library evidence: \u201cTryptophan amino acid contain indole ring\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "65",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9288,14 +9288,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Histidine); competing alternatives B Tryptophan, C Proline, D Hydroxy proline are not the lecture-supported answer to this specific question. Library evidence: “Histidine amino acid contain imidazole ring”.",
+    "explanation": "The lecture wording supports A (Histidine); competing alternatives B Tryptophan, C Proline, D Hydroxy proline are not the lecture-supported answer to this specific question. Library evidence: \u201cHistidine amino acid contain imidazole ring\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "66",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9333,14 +9333,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (neutral solution); competing alternatives A solid state, B acidic solution, C alkaline solution are not the lecture-supported answer to this specific question. Library evidence: “the amino acid act as dipolar molecules (Zwitterions)”.",
+    "explanation": "The lecture wording supports D (neutral solution); competing alternatives A solid state, B acidic solution, C alkaline solution are not the lecture-supported answer to this specific question. Library evidence: \u201cthe amino acid act as dipolar molecules (Zwitterions)\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "67",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9385,7 +9385,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "68",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9423,14 +9423,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Cystine); competing alternatives A Lysine, B Methionine, C Homocysteine are not the lecture-supported answer to this specific question. Library evidence: “It is link between the sulf-hydryl groups –SH of two cysteine residues”.",
+    "explanation": "The lecture wording supports D (Cystine); competing alternatives A Lysine, B Methionine, C Homocysteine are not the lecture-supported answer to this specific question. Library evidence: \u201cIt is link between the sulf-hydryl groups \u2013SH of two cysteine residues\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "69",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9468,14 +9468,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (tyrosine); competing alternatives A Histidine, B Hydroxy lysine, D Hydroxy proline are not the lecture-supported answer to this specific question. Library evidence: “Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin”.",
+    "explanation": "The lecture wording supports C (tyrosine); competing alternatives A Histidine, B Hydroxy lysine, D Hydroxy proline are not the lecture-supported answer to this specific question. Library evidence: \u201cAromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "6",
         "question": "70",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9513,14 +9513,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Valine, Leucine and Isoleucine); competing alternatives A Cysteine and cystine, B Tyrosine and Tryptophan, C Glycine and Serine are not the lecture-supported answer to this specific question. Library evidence: “Branched amino acids:- valine, leucine, isoleucine”.",
+    "explanation": "The lecture wording supports D (Valine, Leucine and Isoleucine); competing alternatives A Cysteine and cystine, B Tyrosine and Tryptophan, C Glycine and Serine are not the lecture-supported answer to this specific question. Library evidence: \u201cBranched amino acids:- valine, leucine, isoleucine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "7",
         "question": "71",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9565,7 +9565,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "72",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9587,15 +9587,15 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Vitamin B₁"
+        "text": "Vitamin B\u2081"
       },
       {
         "id": "B",
-        "text": "Vitamin B₂"
+        "text": "Vitamin B\u2082"
       },
       {
         "id": "C",
-        "text": "Vitamin B₆"
+        "text": "Vitamin B\u2086"
       },
       {
         "id": "D",
@@ -9603,14 +9603,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Vitamin C); competing alternatives A Vitamin B₁, B Vitamin B₂, C Vitamin B₆ are not the lecture-supported answer to this specific question. Library evidence: “Vitamin C required for hydroxylation of proline and lysine”.",
+    "explanation": "The lecture wording supports D (Vitamin C); competing alternatives A Vitamin B\u2081, B Vitamin B\u2082, C Vitamin B\u2086 are not the lecture-supported answer to this specific question. Library evidence: \u201cVitamin C required for hydroxylation of proline and lysine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "7",
         "question": "73",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9655,7 +9655,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "74",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9693,14 +9693,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Glycine); competing alternatives B Serine, C Threonine, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: “With exception of glycine; all amino acids are optically active”.",
+    "explanation": "The lecture wording supports A (Glycine); competing alternatives B Serine, C Threonine, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: \u201cWith exception of glycine; all amino acids are optically active\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "7",
         "question": "75",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9738,14 +9738,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (20); competing alternatives B 25, C 40, D 35 are not the lecture-supported answer to this specific question. Library evidence: “Formed from 20 different amino acids encoded in the DNA of the genome”.",
+    "explanation": "The lecture wording supports A (20); competing alternatives B 25, C 40, D 35 are not the lecture-supported answer to this specific question. Library evidence: \u201cFormed from 20 different amino acids encoded in the DNA of the genome\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "7",
         "question": "76",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9783,14 +9783,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Threonine); competing alternatives A Alanine, B Isoleucine, C Arginine are not the lecture-supported answer to this specific question. Library evidence: “Hydroxyl “OH” containing side chains:- serine, threonine”.",
+    "explanation": "The lecture wording supports D (Threonine); competing alternatives A Alanine, B Isoleucine, C Arginine are not the lecture-supported answer to this specific question. Library evidence: \u201cHydroxyl \u201cOH\u201d containing side chains:- serine, threonine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "7",
         "question": "78",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9828,14 +9828,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Methionine); competing alternatives A Homoserine, B Serine, D Valine are not the lecture-supported answer to this specific question. Library evidence: “Sulfur “S” containing side chains:- methionine, cysteine, cystine”.",
+    "explanation": "The lecture wording supports C (Methionine); competing alternatives A Homoserine, B Serine, D Valine are not the lecture-supported answer to this specific question. Library evidence: \u201cSulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "7",
         "question": "79",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9873,14 +9873,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Histidine); competing alternatives A Glycine, B Leucine, D Proline are not the lecture-supported answer to this specific question. Library evidence: “Basic side chains:- lysine, arginine, histidine”.",
+    "explanation": "The lecture wording supports C (Histidine); competing alternatives A Glycine, B Leucine, D Proline are not the lecture-supported answer to this specific question. Library evidence: \u201cBasic side chains:- lysine, arginine, histidine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "7",
         "question": "80",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9918,14 +9918,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (SDS-gel Electrophoresis); competing alternatives A Isoelectric focusing, B Dialysis, D Western blotting are not the lecture-supported answer to this specific question. Library evidence: “It separates proteins on the basis of their molecular weight”.",
+    "explanation": "The lecture wording supports C (SDS-gel Electrophoresis); competing alternatives A Isoelectric focusing, B Dialysis, D Western blotting are not the lecture-supported answer to this specific question. Library evidence: \u201cIt separates proteins on the basis of their molecular weight\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "7",
         "question": "81",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -9963,14 +9963,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Glycine); competing alternatives A Alanine, C Glutamine, D Lysine are not the lecture-supported answer to this specific question. Library evidence: “With exception of glycine; all amino acids are optically active”.",
+    "explanation": "The lecture wording supports B (Glycine); competing alternatives A Alanine, C Glutamine, D Lysine are not the lecture-supported answer to this specific question. Library evidence: \u201cWith exception of glycine; all amino acids are optically active\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "7",
         "question": "82",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10015,7 +10015,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "83",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10053,14 +10053,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (No net charge); competing alternatives A Positive charge, B Negative charge, D All of these are not the lecture-supported answer to this specific question. Library evidence: “the mono-amino mono-carboxylic amino acid carries no net charge”.",
+    "explanation": "The lecture wording supports C (No net charge); competing alternatives A Positive charge, B Negative charge, D All of these are not the lecture-supported answer to this specific question. Library evidence: \u201cthe mono-amino mono-carboxylic amino acid carries no net charge\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "84",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10098,14 +10098,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Beta chain); competing alternatives A Alpha chain, C Gama chain, D Delta chain are not the lecture-supported answer to this specific question. Library evidence: “valine replaces glutamic in position 6 of the β subunit”.",
+    "explanation": "The lecture wording supports B (Beta chain); competing alternatives A Alpha chain, C Gama chain, D Delta chain are not the lecture-supported answer to this specific question. Library evidence: \u201cvaline replaces glutamic in position 6 of the \u03b2 subunit\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "85",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10143,14 +10143,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Alanine); competing alternatives A Pheynlalanine, C Tyrosine, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: “Aromatic side chains:- phenylalanine, tyrosine, tryptophan”.",
+    "explanation": "The lecture wording supports B (Alanine); competing alternatives A Pheynlalanine, C Tyrosine, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: \u201cAromatic side chains:- phenylalanine, tyrosine, tryptophan\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "86",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10188,14 +10188,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Disulphide); competing alternatives B Peptide, C Electrostatic, D Hydrophobic are not the lecture-supported answer to this specific question. Library evidence: “It is link between the sulf-hydryl groups –SH of two cysteine residues”.",
+    "explanation": "The lecture wording supports A (Disulphide); competing alternatives B Peptide, C Electrostatic, D Hydrophobic are not the lecture-supported answer to this specific question. Library evidence: \u201cIt is link between the sulf-hydryl groups \u2013SH of two cysteine residues\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "87",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10233,14 +10233,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Aspargine); competing alternatives A Glutamine, B Arginine, D Ornithine are not the lecture-supported answer to this specific question. Library evidence: “Amidic amino acids:- asparagine, glutamine”.",
+    "explanation": "The lecture wording supports C (Aspargine); competing alternatives A Glutamine, B Arginine, D Ornithine are not the lecture-supported answer to this specific question. Library evidence: \u201cAmidic amino acids:- asparagine, glutamine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "88",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10278,14 +10278,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Histidine); competing alternatives A Proline, B Leucine, C Arginine are not the lecture-supported answer to this specific question. Library evidence: “Rich in histidine and lysine”.",
+    "explanation": "The lecture wording supports D (Histidine); competing alternatives A Proline, B Leucine, C Arginine are not the lecture-supported answer to this specific question. Library evidence: \u201cRich in histidine and lysine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "89",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10323,14 +10323,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Methionine); competing alternatives B Threonine, C Leucine, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: “Sulfur “S” containing side chains:- methionine, cysteine, cystine”.",
+    "explanation": "The lecture wording supports A (Methionine); competing alternatives B Threonine, C Leucine, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: \u201cSulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "90",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10368,14 +10368,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Glycine); competing alternatives A Serine, C Leucine, D Phenyl alanine are not the lecture-supported answer to this specific question. Library evidence: “Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine).”.",
+    "explanation": "The lecture wording supports B (Glycine); competing alternatives A Serine, C Leucine, D Phenyl alanine are not the lecture-supported answer to this specific question. Library evidence: \u201cGlutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine).\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "91",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10413,14 +10413,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Glycine); competing alternatives A Arginine, B Asparagine, C Histidine are not the lecture-supported answer to this specific question. Library evidence: “With exception of glycine; all amino acids are optically active”.",
+    "explanation": "The lecture wording supports D (Glycine); competing alternatives A Arginine, B Asparagine, C Histidine are not the lecture-supported answer to this specific question. Library evidence: \u201cWith exception of glycine; all amino acids are optically active\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "92",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10458,14 +10458,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (20); competing alternatives B 80, C 150, D 200 are not the lecture-supported answer to this specific question. Library evidence: “Formed from 20 different amino acids encoded in the DNA of the genome”.",
+    "explanation": "The lecture wording supports A (20); competing alternatives B 80, C 150, D 200 are not the lecture-supported answer to this specific question. Library evidence: \u201cFormed from 20 different amino acids encoded in the DNA of the genome\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "93",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10503,14 +10503,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (20); competing alternatives A 22, B 23, D 19 are not the lecture-supported answer to this specific question. Library evidence: “Formed from 20 different amino acids encoded in the DNA of the genome”.",
+    "explanation": "The lecture wording supports C (20); competing alternatives A 22, B 23, D 19 are not the lecture-supported answer to this specific question. Library evidence: \u201cFormed from 20 different amino acids encoded in the DNA of the genome\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "8",
         "question": "94",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10555,7 +10555,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "95",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10593,14 +10593,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Tryptophan); competing alternatives B Arginine, C Threonine, D Phenylalanine are not the lecture-supported answer to this specific question. Library evidence: “Tryptophan amino acid contain indole ring”.",
+    "explanation": "The lecture wording supports A (Tryptophan); competing alternatives B Arginine, C Threonine, D Phenylalanine are not the lecture-supported answer to this specific question. Library evidence: \u201cTryptophan amino acid contain indole ring\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "unknown",
         "question": "96",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10638,14 +10638,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (L); competing alternatives B D, C For some amino acids it is either of two, D Neither L nor D are not the lecture-supported answer to this specific question. Library evidence: “All amino acids that are involved into proteins in human body are of L-configuration”.",
+    "explanation": "The lecture wording supports A (L); competing alternatives B D, C For some amino acids it is either of two, D Neither L nor D are not the lecture-supported answer to this specific question. Library evidence: \u201cAll amino acids that are involved into proteins in human body are of L-configuration\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "9",
         "question": "97",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10683,14 +10683,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Cysteine); competing alternatives B Methionine, C Arginine, D Leucine are not the lecture-supported answer to this specific question. Library evidence: “It is link between the sulf-hydryl groups –SH of two cysteine residues”.",
+    "explanation": "The lecture wording supports A (Cysteine); competing alternatives B Methionine, C Arginine, D Leucine are not the lecture-supported answer to this specific question. Library evidence: \u201cIt is link between the sulf-hydryl groups \u2013SH of two cysteine residues\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "9",
         "question": "98",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10728,14 +10728,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Cysteine); competing alternatives A Arginine, C Glycine, D Arginine are not the lecture-supported answer to this specific question. Library evidence: “Rich in cystine”.",
+    "explanation": "The lecture wording supports B (Cysteine); competing alternatives A Arginine, C Glycine, D Arginine are not the lecture-supported answer to this specific question. Library evidence: \u201cRich in cystine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "9",
         "question": "99",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10773,14 +10773,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (L-Configuration); competing alternatives B D-Configuration, C DL-Configuration, D None of these are not the lecture-supported answer to this specific question. Library evidence: “All amino acids that are involved into proteins in human body are of L-configuration”.",
+    "explanation": "The lecture wording supports A (L-Configuration); competing alternatives B D-Configuration, C DL-Configuration, D None of these are not the lecture-supported answer to this specific question. Library evidence: \u201cAll amino acids that are involved into proteins in human body are of L-configuration\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "9",
         "question": "102",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10818,14 +10818,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Lysine); competing alternatives B Alanine, C Valine, D Glutamate are not the lecture-supported answer to this specific question. Library evidence: “Ketogenic amino acids:- those when catabolized they give ketone bodies e.g. “leucine, lysine””.",
+    "explanation": "The lecture wording supports A (Lysine); competing alternatives B Alanine, C Valine, D Glutamate are not the lecture-supported answer to this specific question. Library evidence: \u201cKetogenic amino acids:- those when catabolized they give ketone bodies e.g. \u201cleucine, lysine\u201d\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "9",
         "question": "103",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10847,30 +10847,30 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "α-chain"
+        "text": "\u03b1-chain"
       },
       {
         "id": "B",
-        "text": "β-chain"
+        "text": "\u03b2-chain"
       },
       {
         "id": "C",
-        "text": "γ-chain"
+        "text": "\u03b3-chain"
       },
       {
         "id": "D",
-        "text": "δ-chain"
+        "text": "\u03b4-chain"
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (β-chain); competing alternatives A α-chain, C γ-chain, D δ-chain are not the lecture-supported answer to this specific question. Library evidence: “valine replaces glutamic in position 6 of the β subunit”.",
+    "explanation": "The lecture wording supports B (\u03b2-chain); competing alternatives A \u03b1-chain, C \u03b3-chain, D \u03b4-chain are not the lecture-supported answer to this specific question. Library evidence: \u201cvaline replaces glutamic in position 6 of the \u03b2 subunit\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "9",
         "question": "104",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10908,14 +10908,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (No charge); competing alternatives A Positive charge, B Negative charge, D None of these are not the lecture-supported answer to this specific question. Library evidence: “the mono-amino mono-carboxylic amino acid carries no net charge”.",
+    "explanation": "The lecture wording supports C (No charge); competing alternatives A Positive charge, B Negative charge, D None of these are not the lecture-supported answer to this specific question. Library evidence: \u201cthe mono-amino mono-carboxylic amino acid carries no net charge\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "10",
         "question": "105",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -10953,14 +10953,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Keratin); competing alternatives A Elastine, B Collagen, C Fibrin are not the lecture-supported answer to this specific question. Library evidence: “Rich in cystine”.",
+    "explanation": "The lecture wording supports D (Keratin); competing alternatives A Elastine, B Collagen, C Fibrin are not the lecture-supported answer to this specific question. Library evidence: \u201cRich in cystine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "10",
         "question": "106",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11005,7 +11005,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "108",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11043,14 +11043,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Elastin); competing alternatives A Glutamin, B Giladin, C Salmine are not the lecture-supported answer to this specific question. Library evidence: “e.g. collagen, keratin, elastin”.",
+    "explanation": "The lecture wording supports D (Elastin); competing alternatives A Glutamin, B Giladin, C Salmine are not the lecture-supported answer to this specific question. Library evidence: \u201ce.g. collagen, keratin, elastin\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "10",
         "question": "112",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11072,11 +11072,11 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Two α and two γ chains"
+        "text": "Two \u03b1 and two \u03b3 chains"
       },
       {
         "id": "B",
-        "text": "Two β and two γ chains"
+        "text": "Two \u03b2 and two \u03b3 chains"
       },
       {
         "id": "C",
@@ -11088,14 +11088,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Two α and two γ chains); competing alternatives B Two β and two γ chains, C Both (A) and (B), D None of these are not the lecture-supported answer to this specific question. Library evidence: “It has 2 identical α-chains and 2 identical  chains”.",
+    "explanation": "The lecture wording supports A (Two \u03b1 and two \u03b3 chains); competing alternatives B Two \u03b2 and two \u03b3 chains, C Both (A) and (B), D None of these are not the lecture-supported answer to this specific question. Library evidence: \u201cIt has 2 identical \u03b1-chains and 2 identical \uf067 chains\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "10",
         "question": "114",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11113,7 +11113,7 @@ window.practiceQuestions = [
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "α-helix is stabilized by",
+    "question": "\u03b1-helix is stabilized by",
     "options": [
       {
         "id": "A",
@@ -11133,14 +11133,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Hydrogen bonds); competing alternatives B Disulphide bonds, C Salt bonds, D Non-polar bonds are not the lecture-supported answer to this specific question. Library evidence: “The amino acids joined together by hydrogen bonds”.",
+    "explanation": "The lecture wording supports A (Hydrogen bonds); competing alternatives B Disulphide bonds, C Salt bonds, D Non-polar bonds are not the lecture-supported answer to this specific question. Library evidence: \u201cThe amino acids joined together by hydrogen bonds\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "10",
         "question": "115",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11178,14 +11178,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Tripeptide); competing alternatives A Dipeptide, C Polypeptide, D None of these are not the lecture-supported answer to this specific question. Library evidence: “Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine).”.",
+    "explanation": "The lecture wording supports B (Tripeptide); competing alternatives A Dipeptide, C Polypeptide, D None of these are not the lecture-supported answer to this specific question. Library evidence: \u201cGlutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine).\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "10",
         "question": "116",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11203,7 +11203,7 @@ window.practiceQuestions = [
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "All α-amino acids have one asymmetric carbon atom except",
+    "question": "All \u03b1-amino acids have one asymmetric carbon atom except",
     "options": [
       {
         "id": "A",
@@ -11223,14 +11223,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Glycine); competing alternatives A Arginine, C Aspartic acid, D Histidine are not the lecture-supported answer to this specific question. Library evidence: “With exception of glycine; all amino acids are optically active”.",
+    "explanation": "The lecture wording supports B (Glycine); competing alternatives A Arginine, C Aspartic acid, D Histidine are not the lecture-supported answer to this specific question. Library evidence: \u201cWith exception of glycine; all amino acids are optically active\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "10",
         "question": "118",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11275,7 +11275,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "119",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11313,14 +11313,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Nil net charge); competing alternatives A Positive charge, B Negative charge, D None of these are not the lecture-supported answer to this specific question. Library evidence: “the mono-amino mono-carboxylic amino acid carries no net charge”.",
+    "explanation": "The lecture wording supports C (Nil net charge); competing alternatives A Positive charge, B Negative charge, D None of these are not the lecture-supported answer to this specific question. Library evidence: \u201cthe mono-amino mono-carboxylic amino acid carries no net charge\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "120",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11358,14 +11358,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Glycine); competing alternatives B Arginine, C Alanine, D Hydroxy proline are not the lecture-supported answer to this specific question. Library evidence: “With exception of glycine; all amino acids are optically active”.",
+    "explanation": "The lecture wording supports A (Glycine); competing alternatives B Arginine, C Alanine, D Hydroxy proline are not the lecture-supported answer to this specific question. Library evidence: \u201cWith exception of glycine; all amino acids are optically active\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "121",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11403,14 +11403,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Scleroproteins); competing alternatives A Protamines, B Phosphol proteins, D Metaproteins are not the lecture-supported answer to this specific question. Library evidence: “e.g. collagen, keratin, elastin”.",
+    "explanation": "The lecture wording supports C (Scleroproteins); competing alternatives A Protamines, B Phosphol proteins, D Metaproteins are not the lecture-supported answer to this specific question. Library evidence: \u201ce.g. collagen, keratin, elastin\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "122",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11448,14 +11448,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Alanine); competing alternatives A Phenylalanine, C Tyrosine, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: “Aromatic side chains:- phenylalanine, tyrosine, tryptophan”.",
+    "explanation": "The lecture wording supports B (Alanine); competing alternatives A Phenylalanine, C Tyrosine, D Tryptophan are not the lecture-supported answer to this specific question. Library evidence: \u201cAromatic side chains:- phenylalanine, tyrosine, tryptophan\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "123",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11500,7 +11500,7 @@ window.practiceQuestions = [
         "page": "11",
         "question": "124",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11545,7 +11545,7 @@ window.practiceQuestions = [
         "page": "11",
         "question": "125",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11590,7 +11590,7 @@ window.practiceQuestions = [
         "page": "11",
         "question": "126",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11628,14 +11628,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Precipitation); competing alternatives A Crystallisation, C Solubility, D Reactivity are not the lecture-supported answer to this specific question. Library evidence: “Every protein has its own specific PI at this PI the protein is best precipitated & separated”.",
+    "explanation": "The lecture wording supports B (Precipitation); competing alternatives A Crystallisation, C Solubility, D Reactivity are not the lecture-supported answer to this specific question. Library evidence: \u201cEvery protein has its own specific PI at this PI the protein is best precipitated & separated\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "128",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11653,7 +11653,7 @@ window.practiceQuestions = [
     "topic": "Proteins",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "In protein structure the α-helix and β-pleated sheets are example of",
+    "question": "In protein structure the \u03b1-helix and \u03b2-pleated sheets are example of",
     "options": [
       {
         "id": "A",
@@ -11673,14 +11673,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Secondary structure); competing alternatives A Primary structure, C Tertiary structure, D Quaternary structure are not the lecture-supported answer to this specific question. Library evidence: “The two most common types of secondary structure are the α-helix and the β-pleated sheet”.",
+    "explanation": "The lecture wording supports B (Secondary structure); competing alternatives A Primary structure, C Tertiary structure, D Quaternary structure are not the lecture-supported answer to this specific question. Library evidence: \u201cThe two most common types of secondary structure are the \u03b1-helix and the \u03b2-pleated sheet\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "129",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11718,14 +11718,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Threonine); competing alternatives A Proline, C Asparagine, D Tyrosine are not the lecture-supported answer to this specific question. Library evidence: “Isoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine”.",
+    "explanation": "The lecture wording supports B (Threonine); competing alternatives A Proline, C Asparagine, D Tyrosine are not the lecture-supported answer to this specific question. Library evidence: \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "131",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11763,14 +11763,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Histidine); competing alternatives A Alanine, C Cysteine, D Proline are not the lecture-supported answer to this specific question. Library evidence: “Isoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine”.",
+    "explanation": "The lecture wording supports B (Histidine); competing alternatives A Alanine, C Cysteine, D Proline are not the lecture-supported answer to this specific question. Library evidence: \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "132",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11808,14 +11808,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Cysteine); competing alternatives B Methionine, C Both (A) and (B), D None of these are not the lecture-supported answer to this specific question. Library evidence: “OO−; NH3+ Sulphur containing Essential Glucogenic Cysteine HS–CH2–CH–COO−; NH3+ Sulphur containing Non-Essential Glucogenic Cystine Sulphur containing Aspartate −OOC–C…”.",
+    "explanation": "The lecture wording supports A (Cysteine); competing alternatives B Methionine, C Both (A) and (B), D None of these are not the lecture-supported answer to this specific question. Library evidence: \u201cOO\u2212; NH3+ Sulphur containing Essential Glucogenic Cysteine HS\u2013CH2\u2013CH\u2013COO\u2212; NH3+ Sulphur containing Non-Essential Glucogenic Cystine Sulphur containing Aspartate \u2212OOC\u2013C\u2026\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "133",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11853,14 +11853,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Keratin); competing alternatives A Elastin, B Prolamine, D Gliadin are not the lecture-supported answer to this specific question. Library evidence: “They are present in protein of hairs and nails”.",
+    "explanation": "The lecture wording supports C (Keratin); competing alternatives A Elastin, B Prolamine, D Gliadin are not the lecture-supported answer to this specific question. Library evidence: \u201cThey are present in protein of hairs and nails\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "11",
         "question": "134",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11898,14 +11898,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Triacylglycerol); competing alternatives A Phospholipid, B Cholesterol, C Sphingolipids are not the lecture-supported answer to this specific question. Library evidence: “Triacylglycerols are the main storage form of fatty acids”.",
+    "explanation": "The lecture wording supports D (Triacylglycerol); competing alternatives A Phospholipid, B Cholesterol, C Sphingolipids are not the lecture-supported answer to this specific question. Library evidence: \u201cTriacylglycerols are the main storage form of fatty acids\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "18",
         "question": "7",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11941,14 +11941,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (20 carbon atoms); competing alternatives A 12 carbon atoms, B 16 carbon atoms, D 24 carbon atoms are not the lecture-supported answer to this specific question. Library evidence: “They are synthesized from 20-carbon (eicosanoic) arachidonic acid”.",
+    "explanation": "The lecture wording supports C (20 carbon atoms); competing alternatives A 12 carbon atoms, B 16 carbon atoms, D 24 carbon atoms are not the lecture-supported answer to this specific question. Library evidence: \u201cThey are synthesized from 20-carbon (eicosanoic) arachidonic acid\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "18",
         "question": "8",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -11976,11 +11976,11 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Phospholipase A₁"
+        "text": "Phospholipase A\u2081"
       },
       {
         "id": "D",
-        "text": "Phospholipase A₂"
+        "text": "Phospholipase A\u2082"
       }
     ],
     "correctOptionId": "B",
@@ -11991,7 +11991,7 @@ window.practiceQuestions = [
         "page": "18",
         "question": "9",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12027,14 +12027,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Tocopherol Vit E); competing alternatives A Lead, B Copper, D Ergosterol are not the lecture-supported answer to this specific question. Library evidence: “Vitamin E the most potent”.",
+    "explanation": "The lecture wording supports C (Tocopherol Vit E); competing alternatives A Lead, B Copper, D Ergosterol are not the lecture-supported answer to this specific question. Library evidence: \u201cVitamin E the most potent\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "18",
         "question": "10",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12070,14 +12070,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Linoleic acid); competing alternatives A Palmitic acid, B Palmitoleic acid, D Oleic acid are not the lecture-supported answer to this specific question. Library evidence: “18:2; Δ9,12 ω6 Linoleic”.",
+    "explanation": "The lecture wording supports C (Linoleic acid); competing alternatives A Palmitic acid, B Palmitoleic acid, D Oleic acid are not the lecture-supported answer to this specific question. Library evidence: \u201c18:2; \u03949,12 \u03c96 Linoleic\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "18",
         "question": "12",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12101,11 +12101,11 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "α-Linolenic acid"
+        "text": "\u03b1-Linolenic acid"
       },
       {
         "id": "C",
-        "text": "γ-Linolenic acid"
+        "text": "\u03b3-Linolenic acid"
       },
       {
         "id": "D",
@@ -12113,14 +12113,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (α-Linolenic acid); competing alternatives A Linoleic acid, C γ-Linolenic acid, D Arachidonic acid are not the lecture-supported answer to this specific question. Library evidence: “18:3; Δ9,12,15 ω3 α-Linolenic”.",
+    "explanation": "The lecture wording supports B (\u03b1-Linolenic acid); competing alternatives A Linoleic acid, C \u03b3-Linolenic acid, D Arachidonic acid are not the lecture-supported answer to this specific question. Library evidence: \u201c18:3; \u03949,12,15 \u03c93 \u03b1-Linolenic\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "19",
         "question": "13",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12156,14 +12156,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Non-polar); competing alternatives A Heavier than water, B Major constituents of membranes, D Hydrophilic are not the lecture-supported answer to this specific question. Library evidence: “Neutral lipids uncharged acylglycerols (glycerides)”.",
+    "explanation": "The lecture wording supports C (Non-polar); competing alternatives A Heavier than water, B Major constituents of membranes, D Hydrophilic are not the lecture-supported answer to this specific question. Library evidence: \u201cNeutral lipids uncharged acylglycerols (glycerides)\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "19",
         "question": "14",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12199,14 +12199,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Triglycerides); competing alternatives A Esterified cholesterol, B Glycerophospholipids, D Sphingolipids are not the lecture-supported answer to this specific question. Library evidence: “Triacylglycerols are the main storage form of fatty acids”.",
+    "explanation": "The lecture wording supports C (Triglycerides); competing alternatives A Esterified cholesterol, B Glycerophospholipids, D Sphingolipids are not the lecture-supported answer to this specific question. Library evidence: \u201cTriacylglycerols are the main storage form of fatty acids\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "19",
         "question": "15",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12230,11 +12230,11 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "α-Linolenic acid"
+        "text": "\u03b1-Linolenic acid"
       },
       {
         "id": "C",
-        "text": "γ-Linolenic acid"
+        "text": "\u03b3-Linolenic acid"
       },
       {
         "id": "D",
@@ -12242,14 +12242,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (α-Linolenic acid); competing alternatives A Linoleic acid, C γ-Linolenic acid, D Arachidonic acid are not the lecture-supported answer to this specific question. Library evidence: “18:3; Δ9,12,15 ω3 α-Linolenic”.",
+    "explanation": "The lecture wording supports B (\u03b1-Linolenic acid); competing alternatives A Linoleic acid, C \u03b3-Linolenic acid, D Arachidonic acid are not the lecture-supported answer to this specific question. Library evidence: \u201c18:3; \u03949,12,15 \u03c93 \u03b1-Linolenic\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "19",
         "question": "16",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12273,11 +12273,11 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "α-Linolenic acid"
+        "text": "\u03b1-Linolenic acid"
       },
       {
         "id": "C",
-        "text": "β-Linolenic acid"
+        "text": "\u03b2-Linolenic acid"
       },
       {
         "id": "D",
@@ -12285,14 +12285,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (Arachidonic acid); competing alternatives A Linoleic acid, B α-Linolenic acid, C β-Linolenic acid are not the lecture-supported answer to this specific question. Library evidence: “20:4; Δ5,8,11,14 ω6 Arachidonic”.",
+    "explanation": "The lecture wording supports D (Arachidonic acid); competing alternatives A Linoleic acid, B \u03b1-Linolenic acid, C \u03b2-Linolenic acid are not the lecture-supported answer to this specific question. Library evidence: \u201c20:4; \u03945,8,11,14 \u03c96 Arachidonic\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "19",
         "question": "18",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12328,14 +12328,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Platelet aggregation); competing alternatives A Vasodilation, B Bronchoconstriction, D All of these are not the lecture-supported answer to this specific question. Library evidence: “Cause vasoconstriction and platelet aggregation”.",
+    "explanation": "The lecture wording supports C (Platelet aggregation); competing alternatives A Vasodilation, B Bronchoconstriction, D All of these are not the lecture-supported answer to this specific question. Library evidence: \u201cCause vasoconstriction and platelet aggregation\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "19",
         "question": "19",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12371,14 +12371,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Leukotrienes); competing alternatives A Prostaglandins, C Thromboxanes, D All of these are not the lecture-supported answer to this specific question. Library evidence: “Lipoxygenase pathway formed via the (lipoxygenase pathway)”.",
+    "explanation": "The lecture wording supports B (Leukotrienes); competing alternatives A Prostaglandins, C Thromboxanes, D All of these are not the lecture-supported answer to this specific question. Library evidence: \u201cLipoxygenase pathway formed via the (lipoxygenase pathway)\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "20",
         "question": "21",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12421,7 +12421,7 @@ window.practiceQuestions = [
         "page": "20",
         "question": "22",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12437,7 +12437,7 @@ window.practiceQuestions = [
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Δ⁹ indicates a double bond between carbon atoms of the fatty acids",
+    "question": "\u0394\u2079 indicates a double bond between carbon atoms of the fatty acids",
     "options": [
       {
         "id": "A",
@@ -12457,14 +12457,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (9 and 10); competing alternatives A 8 and 9, C 9 and 11, D 9 and 12 are not the lecture-supported answer to this specific question. Library evidence: “a double bond between carbons 9 and 10”.",
+    "explanation": "The lecture wording supports B (9 and 10); competing alternatives A 8 and 9, C 9 and 11, D 9 and 12 are not the lecture-supported answer to this specific question. Library evidence: \u201ca double bond between carbons 9 and 10\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "20",
         "question": "24",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12500,14 +12500,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (4); competing alternatives A 2, B 3, D 5 are not the lecture-supported answer to this specific question. Library evidence: “20:4; Δ5,8,11,14 ω6 Arachidonic”.",
+    "explanation": "The lecture wording supports C (4); competing alternatives A 2, B 3, D 5 are not the lecture-supported answer to this specific question. Library evidence: \u201c20:4; \u03945,8,11,14 \u03c96 Arachidonic\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "20",
         "question": "25",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12543,14 +12543,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Arachidonic acid); competing alternatives B Oleic acid, C Linoleic acid, D Linolenic acid are not the lecture-supported answer to this specific question. Library evidence: “They are synthesized from 20-carbon (eicosanoic) arachidonic acid”.",
+    "explanation": "The lecture wording supports A (Arachidonic acid); competing alternatives B Oleic acid, C Linoleic acid, D Linolenic acid are not the lecture-supported answer to this specific question. Library evidence: \u201cThey are synthesized from 20-carbon (eicosanoic) arachidonic acid\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "20",
         "question": "26",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12586,14 +12586,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The lecture wording supports D (20); competing alternatives A 12, B 16, C 18 are not the lecture-supported answer to this specific question. Library evidence: “: signals from C20 polyunsaturated acids Source: C20 polyunsaturated fatty acids e.g., arachidonic acid (20:4 ω6) Prostanoids formed via the (cyclooxygenase pathway) L…”; “C20 arachidonic acid”.",
+    "explanation": "The lecture wording supports D (20); competing alternatives A 12, B 16, C 18 are not the lecture-supported answer to this specific question. Library evidence: \u201c: signals from C20 polyunsaturated acids Source: C20 polyunsaturated fatty acids e.g., arachidonic acid (20:4 \u03c96) Prostanoids formed via the (cyclooxygenase pathway) L\u2026\u201d; \u201cC20 arachidonic acid\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "20",
         "question": "27",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12636,7 +12636,7 @@ window.practiceQuestions = [
         "page": "20",
         "question": "31",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12672,14 +12672,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The lecture wording supports A (Hydrolysis of fats by alkali); competing alternatives B Hydrolysis of glycerol by liposes, C Esterification, D Reduction are not the lecture-supported answer to this specific question. Library evidence: “Hydrolysis of fat by alkali e.g. NaoH or KoH will lead to formation”.",
+    "explanation": "The lecture wording supports A (Hydrolysis of fats by alkali); competing alternatives B Hydrolysis of glycerol by liposes, C Esterification, D Reduction are not the lecture-supported answer to this specific question. Library evidence: \u201cHydrolysis of fat by alkali e.g. NaoH or KoH will lead to formation\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "20",
         "question": "32",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12715,14 +12715,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Triacylglycerol); competing alternatives A Cholesterol, B Cholesterol esters, D Phospholipids are not the lecture-supported answer to this specific question. Library evidence: “Triacylglycerols are the main storage form of fatty acids”.",
+    "explanation": "The lecture wording supports C (Triacylglycerol); competing alternatives A Cholesterol, B Cholesterol esters, D Phospholipids are not the lecture-supported answer to this specific question. Library evidence: \u201cTriacylglycerols are the main storage form of fatty acids\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "21",
         "question": "33",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12758,14 +12758,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lecture wording supports C (Linoleic acid); competing alternatives A Palmitic acid, B Oleic acid, D Stearic acid are not the lecture-supported answer to this specific question. Library evidence: “ω6 (Linoleic acid) 18:2; Δ9,12 ω3 (α-Linolenic acid) 18:3; Δ9,12,15”.",
+    "explanation": "The lecture wording supports C (Linoleic acid); competing alternatives A Palmitic acid, B Oleic acid, D Stearic acid are not the lecture-supported answer to this specific question. Library evidence: \u201c\u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic acid) 18:3; \u03949,12,15\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "21",
         "question": "34",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12797,18 +12797,18 @@ window.practiceQuestions = [
       },
       {
         "id": "D",
-        "text": "Presence of ‘Cu’"
+        "text": "Presence of \u2018Cu\u2019"
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The lecture wording supports B (Tocopherols); competing alternatives A Vitamin D, C Presence of priotin, D Presence of ‘Cu’ are not the lecture-supported answer to this specific question. Library evidence: “Vitamin E the most potent”.",
+    "explanation": "The lecture wording supports B (Tocopherols); competing alternatives A Vitamin D, C Presence of priotin, D Presence of \u2018Cu\u2019 are not the lecture-supported answer to this specific question. Library evidence: \u201cVitamin E the most potent\u201d.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "21",
         "question": "36",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12851,7 +12851,7 @@ window.practiceQuestions = [
         "page": "21",
         "question": "37",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3,
@@ -12895,7 +12895,7 @@ window.practiceQuestions = [
         "page": "11",
         "question": "1",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -12938,7 +12938,7 @@ window.practiceQuestions = [
         "page": "11",
         "question": "2",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -12954,7 +12954,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
-    "question": "α-D-glucose and β-D-glucose are:",
+    "question": "\u03b1-D-glucose and \u03b2-D-glucose are:",
     "options": [
       {
         "id": "A",
@@ -12974,14 +12974,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The Library identifies α- and β-glucopyranose as the two anomers of glucose.",
+    "explanation": "The Library identifies \u03b1- and \u03b2-glucopyranose as the two anomers of glucose.",
     "sources": [
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "11",
         "question": "3",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -12997,7 +12997,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
-    "question": "α-D-glucose and β-D-fructose are:",
+    "question": "\u03b1-D-glucose and \u03b2-D-fructose are:",
     "options": [
       {
         "id": "A",
@@ -13017,14 +13017,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The Library identifies glucose and fructose as an aldose–ketose isomer pair.",
+    "explanation": "The Library identifies glucose and fructose as an aldose\u2013ketose isomer pair.",
     "sources": [
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "11",
         "question": "4",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13067,7 +13067,7 @@ window.practiceQuestions = [
         "page": "11",
         "question": "5",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13110,7 +13110,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "6",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13153,7 +13153,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "7",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13196,7 +13196,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "8",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13239,7 +13239,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "9",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13282,7 +13282,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "10",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13325,7 +13325,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "11",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13368,7 +13368,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "12",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13411,7 +13411,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "13",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13454,7 +13454,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "15",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13497,7 +13497,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "16",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13513,7 +13513,7 @@ window.practiceQuestions = [
     "topic": "Carbohydrates",
     "examStages": [],
     "showInExamPractice": false,
-    "question": "Which of the following is not a polymer of α-glucose:",
+    "question": "Which of the following is not a polymer of \u03b1-glucose:",
     "options": [
       {
         "id": "A",
@@ -13533,14 +13533,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Cellulose is formed from β-D-glucose, whereas amylose and starch are α-glucose polymers.",
+    "explanation": "Cellulose is formed from \u03b2-D-glucose, whereas amylose and starch are \u03b1-glucose polymers.",
     "sources": [
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "8",
         "question": "17",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13583,7 +13583,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "18",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13603,11 +13603,11 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "N-acetyl glucosamine and β-glucuronic acid"
+        "text": "N-acetyl glucosamine and \u03b2-glucuronic acid"
       },
       {
         "id": "B",
-        "text": "N-acetyl galactosamine and β-glucuronic acid"
+        "text": "N-acetyl galactosamine and \u03b2-glucuronic acid"
       },
       {
         "id": "C",
@@ -13619,14 +13619,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Hyaluronic acid consists of β-glucuronic acid and N-acetyl glucosamine.",
+    "explanation": "Hyaluronic acid consists of \u03b2-glucuronic acid and N-acetyl glucosamine.",
     "sources": [
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "7",
         "question": "19",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13669,7 +13669,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "20",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13712,7 +13712,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "21",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13755,7 +13755,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "22",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13791,14 +13791,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The Library identifies β-glucuronic acid in hyaluronic acid and chondroitin sulfate; its heparin passage instead names sulfated iduronic acid.",
+    "explanation": "The Library identifies \u03b2-glucuronic acid in hyaluronic acid and chondroitin sulfate; its heparin passage instead names sulfated iduronic acid.",
     "sources": [
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "7",
         "question": "23",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13841,7 +13841,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "24",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13884,7 +13884,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "25",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13904,11 +13904,11 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "α-glucose"
+        "text": "\u03b1-glucose"
       },
       {
         "id": "B",
-        "text": "β-glucose"
+        "text": "\u03b2-glucose"
       },
       {
         "id": "C",
@@ -13920,14 +13920,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Cellulose is composed of β-D-glucose units.",
+    "explanation": "Cellulose is composed of \u03b2-D-glucose units.",
     "sources": [
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "6",
         "question": "26",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13950,11 +13950,11 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "ω6 fatty acids only are essential"
+        "text": "\u03c96 fatty acids only are essential"
       },
       {
         "id": "C",
-        "text": "Both ω6 and ω3 fatty acids are essential"
+        "text": "Both \u03c96 and \u03c93 fatty acids are essential"
       },
       {
         "id": "D",
@@ -13962,14 +13962,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Both ω6 linoleic acid and ω3 α-linolenic acid are listed as essential fatty acids.",
+    "explanation": "Both \u03c96 linoleic acid and \u03c93 \u03b1-linolenic acid are listed as essential fatty acids.",
     "sources": [
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "6",
         "question": "27",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -13992,11 +13992,11 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "α-linoleic acid"
+        "text": "\u03b1-linoleic acid"
       },
       {
         "id": "C",
-        "text": "β-linoleic acid"
+        "text": "\u03b2-linoleic acid"
       },
       {
         "id": "D",
@@ -14011,7 +14011,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "29",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14053,7 +14053,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "30",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14095,7 +14095,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "31",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14137,7 +14137,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "32",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14160,7 +14160,7 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "α-linolenic acid"
+        "text": "\u03b1-linolenic acid"
       },
       {
         "id": "C",
@@ -14172,14 +14172,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The scanned source’s struck-through word is omitted from the cleaned question; the remaining wording asks for the omega-3 polyunsaturated fatty acid. The Library identifies α-linolenic acid as ω3, while the other choices are ω6 or monounsaturated.",
+    "explanation": "The scanned source\u2019s struck-through word is omitted from the cleaned question; the remaining wording asks for the omega-3 polyunsaturated fatty acid. The Library identifies \u03b1-linolenic acid as \u03c93, while the other choices are \u03c96 or monounsaturated.",
     "sources": [
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "4",
         "question": "35",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14221,7 +14221,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "36",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14263,7 +14263,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "37",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14305,7 +14305,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "38",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14347,7 +14347,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "39",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14389,7 +14389,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "40",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14424,14 +14424,14 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The Library classifies 2–6-carbon fatty acids as short-chain; butyric acid has four carbons.",
+    "explanation": "The Library classifies 2\u20136-carbon fatty acids as short-chain; butyric acid has four carbons.",
     "sources": [
       {
         "file": "Bio MCQ_20181125235427.pdf",
         "page": "3",
         "question": "41",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14446,7 +14446,7 @@ window.practiceQuestions = [
     "topic": "Lipids",
     "examStages": [],
     "showInExamPractice": false,
-    "question": "All of the following fatty acids contain ≤3 double bonds EXCEPT:",
+    "question": "All of the following fatty acids contain \u22643 double bonds EXCEPT:",
     "options": [
       {
         "id": "A",
@@ -14454,7 +14454,7 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "α-linolenic acid"
+        "text": "\u03b1-linolenic acid"
       },
       {
         "id": "C",
@@ -14473,7 +14473,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "42",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14515,7 +14515,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "43",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14557,7 +14557,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "44",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14599,7 +14599,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "47",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14641,7 +14641,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "48",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true
@@ -14683,7 +14683,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "49",
         "driveId": "1j_c0GXdIc7x4HW7ODUVpPSFgDTebZyIi",
-        "label": "ريتن"
+        "label": "\u0631\u064a\u062a\u0646"
       }
     ],
     "showAsWritten": true,
@@ -14719,21 +14719,21 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The Library identifies the ω3 and ω6 fatty-acid families as essential (must be obtained from the diet). Linoleic (ω6), linolenic (ω3) and arachidonic (ω6) acids all belong to these essential families, so \"All these\" is correct.",
+    "explanation": "The Library identifies the \u03c93 and \u03c96 fatty-acid families as essential (must be obtained from the diet). Linoleic (\u03c96), linolenic (\u03c93) and arachidonic (\u03c96) acids all belong to these essential families, so \"All these\" is correct.",
     "sources": [
       {
         "file": "MCQs on Protein&Lipids.pdf",
         "page": "18",
         "question": "4",
         "driveId": "19IESY9Xtr13bMnWW0mEKvgKQ_iHwqPnt",
-        "label": "مهمه جدا جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627 \u062c\u062f\u0627"
       },
       {
         "file": "Lipids MCQs.pdf",
         "page": "unknown",
         "question": "4",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 3
@@ -14776,7 +14776,7 @@ window.practiceQuestions = [
         "page": "26",
         "question": "30",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "pastExam": true
@@ -14818,7 +14818,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "24",
         "driveId": "1kNjb8hBiPvw3C2DCzIcaBhnIwdSj5LDm",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -14861,7 +14861,7 @@ window.practiceQuestions = [
         "page": "17",
         "question": "23",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "pastExam": true
@@ -14904,7 +14904,7 @@ window.practiceQuestions = [
         "page": "unknown",
         "question": "16",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "pastExam": true
@@ -14947,7 +14947,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "5",
         "driveId": "1XK-jhrJGf7zIA4W54HeUoYnZ8iNkvQjz",
-        "label": "امتحانات سنين فاتت مهمه"
+        "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
     "pastExam": true
@@ -14990,7 +14990,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "12",
         "driveId": "1fLZa1bAHYdkFv6QKahvXacGu18mrAIE9",
-        "label": "مهمه جدا بتتكرر"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u0628\u062a\u062a\u0643\u0631\u0631"
       }
     ],
     "importance": 2,
@@ -15032,7 +15032,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "6",
         "driveId": "1fLZa1bAHYdkFv6QKahvXacGu18mrAIE9",
-        "label": "مهمه جدا بتتكرر"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u0628\u062a\u062a\u0643\u0631\u0631"
       }
     ],
     "importance": 2,
@@ -15076,7 +15076,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "18",
         "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -15116,7 +15116,7 @@ window.practiceQuestions = [
         "page": "50",
         "question": "46",
         "driveId": "1LhsXey2GysMOdEyxAISJDN1YEy8SmWeV",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -15156,7 +15156,7 @@ window.practiceQuestions = [
         "page": "30",
         "question": "38",
         "driveId": "1LhsXey2GysMOdEyxAISJDN1YEy8SmWeV",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -15301,7 +15301,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "39",
         "driveId": "10i0CXAKpV9xRk9JrU3VwjcztTjMKnumx",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -15343,7 +15343,7 @@ window.practiceQuestions = [
         "page": "1",
         "question": "2",
         "driveId": "1Fm0HZ-pzq_v-FqbIyPHDzC2QqUBZ_aiM",
-        "label": "مهمه جدا جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627 \u062c\u062f\u0627"
       }
     ],
     "importance": 3
@@ -15386,7 +15386,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "33",
         "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2,
@@ -15439,7 +15439,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "29",
         "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -15481,7 +15481,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "21",
         "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -15523,7 +15523,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "12",
         "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -15565,7 +15565,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "11",
         "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -15602,18 +15602,18 @@ window.practiceQuestions = [
     "explanation": "The motor end plate of skeletal muscle carries nicotinic (Nm) cholinergic receptors.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "2",
         "question": "13",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "2",
         "question": "13",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -15623,7 +15623,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Found on the heart and binds to norepinephrine",
@@ -15649,18 +15649,18 @@ window.practiceQuestions = [
     "explanation": "Cardiac beta-1 adrenergic receptors bind norepinephrine (and epinephrine) to increase cardiac activity.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "2",
         "question": "10",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "2",
         "question": "10",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -15700,18 +15700,18 @@ window.practiceQuestions = [
     "explanation": "Systemic arteriolar tone is maintained by postganglionic sympathetic vasoconstrictor (alpha-1) activity, so decreasing it produces vasodilation.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "2",
         "question": "7",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "2",
         "question": "7",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -15747,18 +15747,18 @@ window.practiceQuestions = [
     "explanation": "Muscarinic cholinergic receptors on the heart (SA/AV nodes, atria) bind acetylcholine released from vagal postganglionic fibers.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "2",
         "question": "11",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "2",
         "question": "11",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -15768,7 +15768,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Found on postganglionic sympathetic neurons and binds to acetylcholine",
@@ -15794,18 +15794,18 @@ window.practiceQuestions = [
     "explanation": "Autonomic ganglia, including the cell bodies of postganglionic sympathetic neurons, carry nicotinic (Nn) cholinergic receptors.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "2",
         "question": "12",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "2",
         "question": "12",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -15815,7 +15815,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Found on the lung bronchi & bronchioles and binds to norepinephrine",
@@ -15841,18 +15841,18 @@ window.practiceQuestions = [
     "explanation": "Bronchial smooth muscle carries beta-2 adrenergic receptors that bind norepinephrine/epinephrine; adrenergic is the receptor family.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "2",
         "question": "14",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "2",
         "question": "14",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -15892,14 +15892,14 @@ window.practiceQuestions = [
         "page": "11",
         "question": "75",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "11",
         "question": "78",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -15940,7 +15940,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "23",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -15985,7 +15985,7 @@ window.practiceQuestions = [
         "page": "15",
         "question": "104",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -15996,7 +15996,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "All the following statements are true except:",
@@ -16026,7 +16026,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "25",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16067,7 +16067,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "14",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16112,7 +16112,7 @@ window.practiceQuestions = [
         "page": "15",
         "question": "105",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16153,7 +16153,7 @@ window.practiceQuestions = [
         "page": "13",
         "question": "86",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16164,7 +16164,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which autonomic receptor mediates an increase in heart rate?",
@@ -16194,7 +16194,7 @@ window.practiceQuestions = [
         "page": "12",
         "question": "79",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16205,7 +16205,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-d95d05c76e"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Concerning the adrenal medulla, all the following is true except:",
@@ -16235,7 +16235,7 @@ window.practiceQuestions = [
         "page": "12",
         "question": "83",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16246,7 +16246,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "It is true to say that nicotine in small dose has an excitatory influence on the:",
@@ -16276,7 +16276,7 @@ window.practiceQuestions = [
         "page": "14",
         "question": "93",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16287,7 +16287,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "The alpha adrenergic receptors:",
@@ -16317,7 +16317,7 @@ window.practiceQuestions = [
         "page": "15",
         "question": "102",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16358,7 +16358,7 @@ window.practiceQuestions = [
         "page": "13",
         "question": "88",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16399,7 +16399,7 @@ window.practiceQuestions = [
         "page": "12",
         "question": "81",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16440,7 +16440,7 @@ window.practiceQuestions = [
         "page": "15",
         "question": "103",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16481,7 +16481,7 @@ window.practiceQuestions = [
         "page": "12",
         "question": "84",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16522,7 +16522,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "69",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16563,7 +16563,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "51",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16604,14 +16604,14 @@ window.practiceQuestions = [
         "page": "8",
         "question": "53",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "8",
         "question": "53",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16622,7 +16622,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Autonomic transmission:",
@@ -16652,7 +16652,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "65",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16663,7 +16663,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Adrenergic fibers:",
@@ -16693,7 +16693,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "63",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16704,7 +16704,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-d95d05c76e"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Beta-adrenoceptor, when activated, it will:",
@@ -16734,7 +16734,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "66",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16775,7 +16775,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "62",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16816,7 +16816,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "52",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16857,7 +16857,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "31",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16898,7 +16898,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "46",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16939,7 +16939,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "45",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -16980,7 +16980,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "42",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17021,7 +17021,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "37",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17032,7 +17032,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-54d8bb03c5"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Stimulation of the sympathetic N.S. causes:",
@@ -17062,7 +17062,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "22",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17103,7 +17103,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "8",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17114,7 +17114,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-61aa382f8b"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which of the following is a feature of the sympathetic, but not the parasympathetic, nervous system?",
@@ -17148,21 +17148,21 @@ window.practiceQuestions = [
         "page": "2",
         "question": "8",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "2025 - Nageh Notes MCQs ANS - Important.pdf",
         "page": "2",
         "question": "7",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "3",
         "question": "9",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17207,42 +17207,42 @@ window.practiceQuestions = [
         "page": "2",
         "question": "unknown",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "training MCQs on MAK101-2 - Copy.pdf",
         "page": "2",
         "question": "7",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "2025 - Nageh Notes MCQs ANS - Important.pdf",
         "page": "1",
         "question": "unknown",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "2025 - Nageh Notes MCQs ANS - Important.pdf",
         "page": "1",
         "question": "1",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "3",
         "question": "unknown",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "3",
         "question": "8",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17256,27 +17256,27 @@ window.practiceQuestions = [
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "On their actions on α- and ß-adrenergic receptors:",
+    "question": "On their actions on \u03b1- and \u00df-adrenergic receptors:",
     "options": [
       {
         "id": "A",
-        "text": "noradrenaline is stronger on α than on ß."
+        "text": "noradrenaline is stronger on \u03b1 than on \u00df."
       },
       {
         "id": "B",
-        "text": "adrenaline is stronger on ß than on α."
+        "text": "adrenaline is stronger on \u00df than on \u03b1."
       },
       {
         "id": "C",
-        "text": "both adrenaline and noradrenaline are equally potent on ß2."
+        "text": "both adrenaline and noradrenaline are equally potent on \u00df2."
       },
       {
         "id": "D",
-        "text": "both adrenaline and noradrenaline are equally potent on α2."
+        "text": "both adrenaline and noradrenaline are equally potent on \u03b12."
       },
       {
         "id": "E",
-        "text": "adrenaline is more potent than noradrenaline on ß1."
+        "text": "adrenaline is more potent than noradrenaline on \u00df1."
       }
     ],
     "correctOptionId": "A",
@@ -17287,14 +17287,14 @@ window.practiceQuestions = [
         "page": "1",
         "question": "2",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "1",
         "question": "3",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17305,7 +17305,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which of the following statements is true?",
@@ -17339,42 +17339,42 @@ window.practiceQuestions = [
         "page": "1",
         "question": "unknown",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "training MCQs on MAK101-2 - Copy.pdf",
         "page": "1",
         "question": "3",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "2025 - Nageh Notes MCQs ANS - Important.pdf",
         "page": "1",
         "question": "unknown",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "2025 - Nageh Notes MCQs ANS - Important.pdf",
         "page": "1",
         "question": "2",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "1",
         "question": "unknown",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "1",
         "question": "4",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17385,7 +17385,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which of these is not a neurotransmitter in the autonomic nervous system?",
@@ -17415,7 +17415,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "11",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -17425,7 +17425,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which of these is not a neurotransmitter in the autonomic nervous system?",
@@ -17459,21 +17459,21 @@ window.practiceQuestions = [
         "page": "3",
         "question": "10",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "2025 - Nageh Notes MCQs ANS - Important.pdf",
         "page": "2",
         "question": "9",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "4",
         "question": "12",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17518,21 +17518,21 @@ window.practiceQuestions = [
         "page": "2",
         "question": "6",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "1",
         "question": "1",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "1",
         "question": "6",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17573,7 +17573,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "41",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17607,7 +17607,7 @@ window.practiceQuestions = [
       },
       {
         "id": "E",
-        "text": "Increase cardiac properties8 Dr. Amr Shams ANS – Important"
+        "text": "Increase cardiac properties8 Dr. Amr Shams ANS \u2013 Important"
       }
     ],
     "correctOptionId": "D",
@@ -17618,7 +17618,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "46",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17632,27 +17632,27 @@ window.practiceQuestions = [
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "On their actions on α- and ß-adrenergic receptors:",
+    "question": "On their actions on \u03b1- and \u00df-adrenergic receptors:",
     "options": [
       {
         "id": "A",
-        "text": "noradrenaline is stronger on α than on ß."
+        "text": "noradrenaline is stronger on \u03b1 than on \u00df."
       },
       {
         "id": "B",
-        "text": "adrenaline is stronger on ß than on α."
+        "text": "adrenaline is stronger on \u00df than on \u03b1."
       },
       {
         "id": "C",
-        "text": "both adrenaline and noradrenaline are equally potent on ß2."
+        "text": "both adrenaline and noradrenaline are equally potent on \u00df2."
       },
       {
         "id": "D",
-        "text": "both adrenaline and noradrenaline are equally potent on α2."
+        "text": "both adrenaline and noradrenaline are equally potent on \u03b12."
       },
       {
         "id": "E",
-        "text": "adrenaline is more potent than noradrenaline on ß14 Dr. Amr Shams"
+        "text": "adrenaline is more potent than noradrenaline on \u00df14 Dr. Amr Shams"
       }
     ],
     "correctOptionId": "A",
@@ -17663,7 +17663,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "16",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17674,7 +17674,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Beta adrenergic receptors are generally:",
@@ -17704,7 +17704,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "31",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17745,7 +17745,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "28",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17756,7 +17756,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Sweat glands are supplied by:",
@@ -17786,7 +17786,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "36",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17827,7 +17827,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "19",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -17872,28 +17872,28 @@ window.practiceQuestions = [
         "page": "10",
         "question": "68",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "19",
         "question": "59",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "19",
         "question": "59",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "10",
         "question": "68",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -17904,7 +17904,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which of the following is a G protein coupled receptor:",
@@ -17930,25 +17930,25 @@ window.practiceQuestions = [
     "explanation": "Muscarinic receptors are G protein-coupled; nicotinic receptors are ligand-gated ion channels, glucocorticoid receptors are intracellular, and insulin receptors are enzyme-coupled.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "18",
         "question": "50",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "15",
         "question": "43",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "15",
         "question": "43",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -17989,14 +17989,14 @@ window.practiceQuestions = [
         "page": "5",
         "question": "10",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "5",
         "question": "10",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18036,14 +18036,14 @@ window.practiceQuestions = [
         "page": "16",
         "question": "50",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "16",
         "question": "50",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18053,7 +18053,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Two drugs having opposite action on different receptors are which type of antagonism?",
@@ -18083,14 +18083,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "18",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "7",
         "question": "18",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18100,7 +18100,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
     ],
-    "topic": "Pharmacodynamics — Part 2",
+    "topic": "Pharmacodynamics \u2014 Part 2",
     "examStages": [],
     "showInExamPractice": true,
     "question": "If the effect of combination of two drugs is equal to the sum of their individual effects, the two drugs are exhibiting:",
@@ -18130,14 +18130,14 @@ window.practiceQuestions = [
         "page": "15",
         "question": "46",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "15",
         "question": "46",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18150,7 +18150,7 @@ window.practiceQuestions = [
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Synthetic phase II reaction for drug detoxification don’t include:",
+    "question": "Synthetic phase II reaction for drug detoxification don\u2019t include:",
     "options": [
       {
         "id": "A",
@@ -18177,14 +18177,14 @@ window.practiceQuestions = [
         "page": "12",
         "question": "34",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "12",
         "question": "34",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18194,7 +18194,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
     ],
-    "topic": "Pharmacodynamics — Part 2",
+    "topic": "Pharmacodynamics \u2014 Part 2",
     "examStages": [],
     "showInExamPractice": true,
     "question": "The following property of the drug will enable it to be used in low concentration ?",
@@ -18224,14 +18224,14 @@ window.practiceQuestions = [
         "page": "3",
         "question": "4",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "3",
         "question": "4",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18267,25 +18267,25 @@ window.practiceQuestions = [
     "explanation": "Passive diffusion is affected by the degree of ionization (only the non-ionized fraction crosses); it needs no metabolic energy, shows no saturation and is not competitively inhibited.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "unknown",
         "question": "43",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "13",
         "question": "35",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "13",
         "question": "35",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -18326,14 +18326,14 @@ window.practiceQuestions = [
         "page": "10",
         "question": "28",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "10",
         "question": "28",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18377,14 +18377,14 @@ window.practiceQuestions = [
         "page": "18",
         "question": "58",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "18",
         "question": "58",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18420,25 +18420,25 @@ window.practiceQuestions = [
     "explanation": "Oral administration passes through the gut wall and portal circulation to the liver, so it is subject to first-pass metabolism.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "10",
         "question": "26",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "9",
         "question": "25",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "9",
         "question": "25",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -18479,14 +18479,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "7",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "4",
         "question": "7",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18496,7 +18496,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "A partial agonist has:",
@@ -18526,42 +18526,42 @@ window.practiceQuestions = [
         "page": "unknown",
         "question": "unknown",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacodynamic Mcqs.pdf",
         "page": "5",
         "question": "33",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "unknown",
         "question": "unknown",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "3",
         "question": "6",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "unknown",
         "question": "unknown",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "3",
         "question": "6",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -18602,14 +18602,14 @@ window.practiceQuestions = [
         "page": "13",
         "question": "38",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "13",
         "question": "38",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18619,7 +18619,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "What is true in relation to drug receptors:",
@@ -18649,14 +18649,14 @@ window.practiceQuestions = [
         "page": "14",
         "question": "42",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "14",
         "question": "42",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18696,14 +18696,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "3",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "2",
         "question": "3",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18739,25 +18739,25 @@ window.practiceQuestions = [
     "explanation": "AUC reflects the total amount of drug reaching the systemic circulation (extent of exposure) after oral administration.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "unknown",
         "question": "59",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "11",
         "question": "29",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "11",
         "question": "29",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -18768,10 +18768,10 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "The antagonism between adrenaline and histamine is called ‘physiological antagonism’ because:",
+    "question": "The antagonism between adrenaline and histamine is called \u2018physiological antagonism\u2019 because:",
     "options": [
       {
         "id": "A",
@@ -18798,14 +18798,14 @@ window.practiceQuestions = [
         "page": "16",
         "question": "47",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "16",
         "question": "47",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -18815,7 +18815,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "What term is used to describe a more gradual decrease in responsiveness to a drug, taking days or weeks to develop?",
@@ -18841,53 +18841,53 @@ window.practiceQuestions = [
     "explanation": "A gradual decrease in responsiveness over days to weeks is tolerance; tachyphylaxis is the rapid form.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "14",
         "question": "38",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacodynamic Mcqs.pdf",
         "page": "7",
         "question": "unknown",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacodynamic Mcqs.pdf",
         "page": "7",
         "question": "47",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "11",
         "question": "unknown",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "11",
         "question": "31",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "11",
         "question": "unknown",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "11",
         "question": "31",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -18924,25 +18924,25 @@ window.practiceQuestions = [
     "explanation": "Percutaneous absorption is governed mainly by lipid solubility, since the stratum corneum is a lipid barrier.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "16",
         "question": "44",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "17",
         "question": "51",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "17",
         "question": "51",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -18983,14 +18983,14 @@ window.practiceQuestions = [
         "page": "17",
         "question": "54",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "17",
         "question": "54",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19000,7 +19000,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
     ],
-    "topic": "Pharmacodynamics — Part 2",
+    "topic": "Pharmacodynamics \u2014 Part 2",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Bioavailability is 100% for:",
@@ -19030,14 +19030,14 @@ window.practiceQuestions = [
         "page": "18",
         "question": "55",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "18",
         "question": "55",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19047,10 +19047,10 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Drug efficacy’ refers to:",
+    "question": "Drug efficacy\u2019 refers to:",
     "options": [
       {
         "id": "A",
@@ -19077,14 +19077,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "9",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "4",
         "question": "9",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19124,42 +19124,42 @@ window.practiceQuestions = [
         "page": "unknown",
         "question": "unknown",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacodynamic Mcqs.pdf",
         "page": "6",
         "question": "39",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "unknown",
         "question": "unknown",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "6",
         "question": "15",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "unknown",
         "question": "unknown",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "6",
         "question": "15",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -19200,14 +19200,14 @@ window.practiceQuestions = [
         "page": "12",
         "question": "32",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "12",
         "question": "32",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19224,7 +19224,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Are bound primarily to α1 acid glycoprotein in plasma"
+        "text": "Are bound primarily to \u03b11 acid glycoprotein in plasma"
       },
       {
         "id": "B",
@@ -19247,14 +19247,14 @@ window.practiceQuestions = [
         "page": "17",
         "question": "52",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "17",
         "question": "52",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19294,14 +19294,14 @@ window.practiceQuestions = [
         "page": "12",
         "question": "33",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "12",
         "question": "33",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19311,7 +19311,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Regarding a partial agonist, which of the following is/are incorrect?",
@@ -19345,42 +19345,42 @@ window.practiceQuestions = [
         "page": "unknown",
         "question": "unknown",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacodynamic Mcqs.pdf",
         "page": "2",
         "question": "4",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "19",
         "question": "unknown",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "19",
         "question": "61",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "19",
         "question": "unknown",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "19",
         "question": "61",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -19421,14 +19421,14 @@ window.practiceQuestions = [
         "page": "14",
         "question": "41",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "14",
         "question": "41",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19468,14 +19468,14 @@ window.practiceQuestions = [
         "page": "13",
         "question": "37",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "13",
         "question": "37",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19515,21 +19515,21 @@ window.practiceQuestions = [
         "page": "5",
         "question": "34",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "5",
         "question": "11",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "5",
         "question": "11",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -19570,42 +19570,42 @@ window.practiceQuestions = [
         "page": "6",
         "question": "unknown",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacodynamic Mcqs.pdf",
         "page": "6",
         "question": "38",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "6",
         "question": "unknown",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "6",
         "question": "14",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "6",
         "question": "unknown",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "6",
         "question": "14",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -19642,25 +19642,25 @@ window.practiceQuestions = [
     "explanation": "Acidifying the urine ionizes weak bases, REDUCING their tubular reabsorption (and increasing excretion), so D is the incorrect statement; A, B and C are true. Source key B is corrected to D.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "19",
         "question": "53",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "11",
         "question": "30",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "11",
         "question": "30",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -19671,7 +19671,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "All of the following agents act by intracellular receptors Except:",
@@ -19701,14 +19701,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "2",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "2",
         "question": "2",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19718,7 +19718,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
     ],
-    "topic": "Pharmacodynamics — Part 2",
+    "topic": "Pharmacodynamics \u2014 Part 2",
     "examStages": [],
     "showInExamPractice": true,
     "question": "The ability of a drug to induce fetal malformation when given to pregnant mother is termed:",
@@ -19744,25 +19744,25 @@ window.practiceQuestions = [
     "explanation": "Drug-induced fetal malformation is teratogenicity.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "19",
         "question": "54",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "8",
         "question": "20",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "8",
         "question": "20",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -19803,14 +19803,14 @@ window.practiceQuestions = [
         "page": "10",
         "question": "27",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "10",
         "question": "27",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19850,14 +19850,14 @@ window.practiceQuestions = [
         "page": "13",
         "question": "36",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "13",
         "question": "36",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19901,14 +19901,14 @@ window.practiceQuestions = [
         "page": "20",
         "question": "65",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "20",
         "question": "65",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19918,7 +19918,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
     ],
-    "topic": "Pharmacodynamics — Part 2",
+    "topic": "Pharmacodynamics \u2014 Part 2",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Type B adverse drug reaction is ?",
@@ -19948,14 +19948,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "17",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "7",
         "question": "17",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -19965,7 +19965,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which of the following is always true:",
@@ -19995,14 +19995,14 @@ window.practiceQuestions = [
         "page": "15",
         "question": "44",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "15",
         "question": "44",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -20042,42 +20042,42 @@ window.practiceQuestions = [
         "page": "5",
         "question": "unknown",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacodynamic Mcqs.pdf",
         "page": "5",
         "question": "32",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "4",
         "question": "unknown",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram).pdf",
         "page": "4",
         "question": "8",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "4",
         "question": "unknown",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "4",
         "question": "8",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
     "importance": 2
@@ -20091,7 +20091,7 @@ window.practiceQuestions = [
     "topic": "5-MSK_101_2_Pharmacodynamics_2",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Which of the following is true of ‘placebos’:",
+    "question": "Which of the following is true of \u2018placebos\u2019:",
     "options": [
       {
         "id": "A",
@@ -20118,14 +20118,14 @@ window.practiceQuestions = [
         "page": "16",
         "question": "48",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "16",
         "question": "48",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -20169,14 +20169,14 @@ window.practiceQuestions = [
         "page": "6",
         "question": "40",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "6",
         "question": "40",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20221,28 +20221,28 @@ window.practiceQuestions = [
         "page": "10",
         "question": "70",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "msq mid101.pdf",
         "page": "11",
         "question": "77",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "10",
         "question": "70",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "11",
         "question": "77",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20283,14 +20283,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "44",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "7",
         "question": "44",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20331,14 +20331,14 @@ window.practiceQuestions = [
         "page": "9",
         "question": "60",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "9",
         "question": "60",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20368,7 +20368,7 @@ window.practiceQuestions = [
       },
       {
         "id": "D",
-        "text": "First – pass metabolism is the destruction of drug in gut or liver before reaching systemic circulation."
+        "text": "First \u2013 pass metabolism is the destruction of drug in gut or liver before reaching systemic circulation."
       }
     ],
     "correctOptionId": "C",
@@ -20379,14 +20379,14 @@ window.practiceQuestions = [
         "page": "10",
         "question": "71",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "10",
         "question": "71",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20427,14 +20427,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "47",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "7",
         "question": "47",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20479,14 +20479,14 @@ window.practiceQuestions = [
         "page": "10",
         "question": "72",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "10",
         "question": "72",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20531,14 +20531,14 @@ window.practiceQuestions = [
         "page": "9",
         "question": "61",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "9",
         "question": "61",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20583,14 +20583,14 @@ window.practiceQuestions = [
         "page": "12",
         "question": "83",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "12",
         "question": "83",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20631,42 +20631,42 @@ window.practiceQuestions = [
         "page": "unknown",
         "question": "unknown",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "msq mid101.pdf",
         "page": "8",
         "question": "51",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "msq mid101.pdf",
         "page": "11",
         "question": "76",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "unknown",
         "question": "unknown",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "8",
         "question": "51",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "11",
         "question": "76",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20707,14 +20707,14 @@ window.practiceQuestions = [
         "page": "11",
         "question": "74",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "11",
         "question": "74",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20755,14 +20755,14 @@ window.practiceQuestions = [
         "page": "8",
         "question": "52",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "8",
         "question": "52",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20803,14 +20803,14 @@ window.practiceQuestions = [
         "page": "11",
         "question": "79",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "11",
         "question": "79",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20851,14 +20851,14 @@ window.practiceQuestions = [
         "page": "11",
         "question": "75",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "11",
         "question": "75",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20903,14 +20903,14 @@ window.practiceQuestions = [
         "page": "8",
         "question": "55",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "8",
         "question": "55",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20951,14 +20951,14 @@ window.practiceQuestions = [
         "page": "12",
         "question": "81",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "12",
         "question": "81",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -20999,14 +20999,14 @@ window.practiceQuestions = [
         "page": "12",
         "question": "86",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "12",
         "question": "86",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21051,14 +21051,14 @@ window.practiceQuestions = [
         "page": "9",
         "question": "65",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "9",
         "question": "65",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21099,14 +21099,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "50",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "7",
         "question": "50",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21147,14 +21147,14 @@ window.practiceQuestions = [
         "page": "12",
         "question": "84",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "12",
         "question": "84",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21195,14 +21195,14 @@ window.practiceQuestions = [
         "page": "7",
         "question": "49",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "7",
         "question": "49",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21243,14 +21243,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "25",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "4",
         "question": "25",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21291,7 +21291,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "59",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21305,7 +21305,7 @@ window.practiceQuestions = [
     "topic": "2-MSK 101-2 Pharmacokinetics-2",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "What does “pharmacokinetics” include?",
+    "question": "What does \u201cpharmacokinetics\u201d include?",
     "options": [
       {
         "id": "A",
@@ -21332,14 +21332,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "3",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "2",
         "question": "3",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21376,25 +21376,25 @@ window.practiceQuestions = [
     "explanation": "Biotransformation generally converts drugs to more polar, less lipid-soluble metabolites that are easily excreted.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "11",
         "question": "29",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "msq mid101.pdf",
         "page": "5",
         "question": "32",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "5",
         "question": "32",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21435,14 +21435,14 @@ window.practiceQuestions = [
         "page": "3",
         "question": "10",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "3",
         "question": "10",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21483,7 +21483,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "54",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21524,14 +21524,14 @@ window.practiceQuestions = [
         "page": "5",
         "question": "29",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "5",
         "question": "29",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21572,14 +21572,14 @@ window.practiceQuestions = [
         "page": "3",
         "question": "13",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "3",
         "question": "13",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21620,14 +21620,14 @@ window.practiceQuestions = [
         "page": "5",
         "question": "31",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "5",
         "question": "31",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21668,14 +21668,14 @@ window.practiceQuestions = [
         "page": "6",
         "question": "39",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "6",
         "question": "39",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21716,14 +21716,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "22",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "4",
         "question": "22",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21768,14 +21768,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "20",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "4",
         "question": "20",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21816,14 +21816,14 @@ window.practiceQuestions = [
         "page": "5",
         "question": "28",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "5",
         "question": "28",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21837,7 +21837,7 @@ window.practiceQuestions = [
     "topic": "General Pharmacology",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "What does “pharmacokinetics” include?",
+    "question": "What does \u201cpharmacokinetics\u201d include?",
     "options": [
       {
         "id": "A",
@@ -21864,14 +21864,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "4",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "2",
         "question": "4",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21916,14 +21916,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "24",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "4",
         "question": "24",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -21937,7 +21937,7 @@ window.practiceQuestions = [
     "topic": "1-MSK101-2 Pharmacokinetics-1",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "What does “pharmacokinetics” include?",
+    "question": "What does \u201cpharmacokinetics\u201d include?",
     "options": [
       {
         "id": "A",
@@ -21964,14 +21964,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "2",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "2",
         "question": "2",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22012,14 +22012,14 @@ window.practiceQuestions = [
         "page": "5",
         "question": "27",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "5",
         "question": "27",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22056,25 +22056,25 @@ window.practiceQuestions = [
     "explanation": "Vd relates the amount of drug in the body to its plasma concentration.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "2",
         "question": "4",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "msq mid101.pdf",
         "page": "2",
         "question": "9",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "2",
         "question": "9",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22085,7 +22085,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Pharmacodynamics involves the study of the following:",
@@ -22115,7 +22115,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "52",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22126,7 +22126,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-11b1m3-c23lxtahbtz-4worz0yia8rmwg"
     ],
-    "topic": "📌Autonomic Drugs (Not official)",
+    "topic": "\ud83d\udcccAutonomic Drugs (Not official)",
     "examStages": [],
     "showInExamPractice": true,
     "question": "When bromocriptine (a partial agonist) is given in presence of dopamine (a full agonist) it will",
@@ -22156,7 +22156,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "58",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22197,14 +22197,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "5",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "2",
         "question": "5",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22215,7 +22215,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "The following is incorrect concerning ED50 of drugs",
@@ -22245,7 +22245,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "11",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22256,7 +22256,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Drugs X and Y are oral hypoglycemic agents. Drug X at a dose of 50 mg reduces the serum blood glucose by 50 mg/dl. Drug Y at a dose of 5 mg reduces the serum blood glucose by 50 mg/dl. Therefore:",
@@ -22286,7 +22286,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "13",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22327,7 +22327,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "37",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22368,7 +22368,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "21",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22379,14 +22379,14 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Regarding the receptors, the incorrect statement is ..",
     "options": [
       {
         "id": "A",
-        "text": "β receptors are receptors for slow transmission"
+        "text": "\u03b2 receptors are receptors for slow transmission"
       },
       {
         "id": "B",
@@ -22394,7 +22394,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "M3 receptors vascular smooth muscles act by ↓calcium release"
+        "text": "M3 receptors vascular smooth muscles act by \u2193calcium release"
       },
       {
         "id": "D",
@@ -22409,7 +22409,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "29",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22420,7 +22420,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "A drug that compete for active binding site is called:",
@@ -22450,7 +22450,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "42",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22461,7 +22461,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Pharmacokinetic tolerance may occur due to all the following except",
@@ -22491,7 +22491,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "23",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22502,7 +22502,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which of the following is a wrong statement?",
@@ -22532,7 +22532,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "20",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22573,7 +22573,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "12",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22584,7 +22584,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Choose the incorrect statement",
@@ -22618,7 +22618,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "31",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22629,7 +22629,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which of the following is always true about a more potent drug?",
@@ -22659,7 +22659,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "5",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22670,7 +22670,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Agonist is having",
@@ -22700,7 +22700,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "35",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22711,7 +22711,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "The following are possible causes of pharmacodynamic tolerance except",
@@ -22741,7 +22741,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "7",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22782,7 +22782,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "18",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22793,7 +22793,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Regarding competitive antagonist, which statement is correct?",
@@ -22804,7 +22804,7 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "It ↓ maximum effect induced by agonist."
+        "text": "It \u2193 maximum effect induced by agonist."
       },
       {
         "id": "C",
@@ -22827,7 +22827,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "30",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22838,10 +22838,10 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "A drug (X) does not produce any action on the receptor by itself but ↓ the slope of dose response curve and suppresses the maximal response to another drug, Drug X is…..",
+    "question": "A drug (X) does not produce any action on the receptor by itself but \u2193 the slope of dose response curve and suppresses the maximal response to another drug, Drug X is\u2026..",
     "options": [
       {
         "id": "A",
@@ -22868,7 +22868,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "6",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22909,7 +22909,7 @@ window.practiceQuestions = [
         "page": "8",
         "question": "51",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22920,7 +22920,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "A 55 years old women with congestive heart failure is to be treated with a diuretic drug. Drugs X and Y have the same mechanism of diuretic action. Drug X in a dose of 5 mg produces the same magnitude of diuresis as 500 mg of drug y. This suggests that",
@@ -22954,7 +22954,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "22",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -22965,14 +22965,14 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Regarding the receptors, the incorrect statement is ..",
     "options": [
       {
         "id": "A",
-        "text": "β receptors are receptors for slow transmission"
+        "text": "\u03b2 receptors are receptors for slow transmission"
       },
       {
         "id": "B",
@@ -22995,7 +22995,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "9",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23036,7 +23036,7 @@ window.practiceQuestions = [
         "page": "6",
         "question": "41",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23077,7 +23077,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "46",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23088,7 +23088,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Regarding a competitive antagonist, which statement is correct ?",
@@ -23122,7 +23122,7 @@ window.practiceQuestions = [
         "page": "2",
         "question": "3",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23133,7 +23133,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "The potent drugs have",
@@ -23163,7 +23163,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "19",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23204,7 +23204,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "45",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23215,7 +23215,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Partial agonist possess:",
@@ -23245,7 +23245,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "43",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23256,7 +23256,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which of the following receptor types mediate the slowest transmission of impulses ?",
@@ -23286,7 +23286,7 @@ window.practiceQuestions = [
         "page": "3",
         "question": "14",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23297,7 +23297,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Regarding a partial agonist, which of the following is correct",
@@ -23327,7 +23327,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "24",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23368,7 +23368,7 @@ window.practiceQuestions = [
         "page": "5",
         "question": "28",
         "driveId": "1U1APbxEwx5PRstMp0nbMTpNWLWn9MEhE",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23379,7 +23379,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Regarding competitive antagonist, which statement is correct?",
@@ -23413,14 +23413,14 @@ window.practiceQuestions = [
         "page": "19",
         "question": "60",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "19",
         "question": "60",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -23464,14 +23464,14 @@ window.practiceQuestions = [
         "page": "20",
         "question": "66",
         "driveId": "1iwfvTSVDIrVmjmykVbrpiKcQgxtb4bl5",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "General Pharma MCQs - Mohamed Eissa (PentaGram)_25_251019_133115.pdf",
         "page": "20",
         "question": "66",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -23515,14 +23515,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "11",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "4",
         "question": "13",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -23548,7 +23548,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Pilomotor smooth muscle: ß2-adrenergic receptors."
+        "text": "Pilomotor smooth muscle: \u00df2-adrenergic receptors."
       },
       {
         "id": "D",
@@ -23556,7 +23556,7 @@ window.practiceQuestions = [
       },
       {
         "id": "E",
-        "text": "Sweat glands: α2-adrenergic receptors."
+        "text": "Sweat glands: \u03b12-adrenergic receptors."
       }
     ],
     "correctOptionId": "D",
@@ -23567,14 +23567,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "13",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "ANSWERS OF training MCQs on MAK101-2.pdf",
         "page": "5",
         "question": "15",
         "driveId": "1sfdW8lz2AOFMrPouFnMSxzrU0SdjVIWI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -23585,7 +23585,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-d95d05c76e"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Atropine (which blocks muscarinic receptors) causes:",
@@ -23619,28 +23619,28 @@ window.practiceQuestions = [
         "page": "7",
         "question": "24",
         "driveId": "10AnW9Bf_WYEd_UNOWmXLQ98tBX3SWHTf",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
         "file": "Physiology MSK101-2 Training Questions Editied.pdf",
         "page": "7",
         "question": "24",
         "driveId": "1kTXPfeKxqfkqaTrFxhKjkwslv1OZOVFk",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "5",
         "question": "33",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "4",
         "question": "33",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -23650,7 +23650,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
     ],
-    "topic": "Pharmacodynamics — Part 2",
+    "topic": "Pharmacodynamics \u2014 Part 2",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Pharmacokinetics is:",
@@ -23680,14 +23680,14 @@ window.practiceQuestions = [
         "page": "2",
         "question": "1",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "2",
         "question": "1",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23701,7 +23701,7 @@ window.practiceQuestions = [
     "topic": "3-MSK 101-2 Pharmacokinetics-3",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "Half-life (t ½) is the time required to:",
+    "question": "Half-life (t \u00bd) is the time required to:",
     "options": [
       {
         "id": "A",
@@ -23728,14 +23728,14 @@ window.practiceQuestions = [
         "page": "3",
         "question": "17",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "3",
         "question": "17",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23776,14 +23776,14 @@ window.practiceQuestions = [
         "page": "8",
         "question": "58",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "8",
         "question": "58",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23828,14 +23828,14 @@ window.practiceQuestions = [
         "page": "10",
         "question": "73",
         "driveId": "1SV4oPdVkSBlD6WvMY1i8Za46Kztex0q5",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       },
       {
         "file": "Pharmacokinetics Mcqs.pdf",
         "page": "10",
         "question": "73",
         "driveId": "1znq-CV_yiPgHuvAvjqTH_z2SJsZ8Cm-U",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -23876,7 +23876,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "20",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -23887,22 +23887,22 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Increased heart rate.",
     "options": [
       {
         "id": "A",
-        "text": "adrenergic α receptors."
+        "text": "adrenergic \u03b1 receptors."
       },
       {
         "id": "B",
-        "text": "adrenergic ß1 receptors."
+        "text": "adrenergic \u00df1 receptors."
       },
       {
         "id": "C",
-        "text": "adrenergic ß2 receptors."
+        "text": "adrenergic \u00df2 receptors."
       },
       {
         "id": "D",
@@ -23921,7 +23921,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "21",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -23939,15 +23939,15 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "adrenergic α receptors."
+        "text": "adrenergic \u03b1 receptors."
       },
       {
         "id": "B",
-        "text": "adrenergic ß1 receptors."
+        "text": "adrenergic \u00df1 receptors."
       },
       {
         "id": "C",
-        "text": "adrenergic ß2 receptors."
+        "text": "adrenergic \u00df2 receptors."
       },
       {
         "id": "D",
@@ -23966,7 +23966,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "22",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -23984,15 +23984,15 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "adrenergic α receptors."
+        "text": "adrenergic \u03b1 receptors."
       },
       {
         "id": "B",
-        "text": "adrenergic ß1 receptors."
+        "text": "adrenergic \u00df1 receptors."
       },
       {
         "id": "C",
-        "text": "adrenergic ß2 receptors."
+        "text": "adrenergic \u00df2 receptors."
       },
       {
         "id": "D",
@@ -24011,7 +24011,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "23",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -24029,15 +24029,15 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "adrenergic α receptors."
+        "text": "adrenergic \u03b1 receptors."
       },
       {
         "id": "B",
-        "text": "adrenergic ß1 receptors."
+        "text": "adrenergic \u00df1 receptors."
       },
       {
         "id": "C",
-        "text": "adrenergic ß2 receptors."
+        "text": "adrenergic \u00df2 receptors."
       },
       {
         "id": "D",
@@ -24056,7 +24056,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "24",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -24074,15 +24074,15 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "adrenergic α receptors."
+        "text": "adrenergic \u03b1 receptors."
       },
       {
         "id": "B",
-        "text": "adrenergic ß1 receptors."
+        "text": "adrenergic \u00df1 receptors."
       },
       {
         "id": "C",
-        "text": "adrenergic ß2 receptors."
+        "text": "adrenergic \u00df2 receptors."
       },
       {
         "id": "D",
@@ -24101,7 +24101,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "25",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -24112,22 +24112,22 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "low concentrations of epinephrine released from the adrenal medulla cause",
     "options": [
       {
         "id": "A",
-        "text": "adrenergic α receptors."
+        "text": "adrenergic \u03b1 receptors."
       },
       {
         "id": "B",
-        "text": "adrenergic ß1 receptors."
+        "text": "adrenergic \u00df1 receptors."
       },
       {
         "id": "C",
-        "text": "adrenergic ß2 receptors."
+        "text": "adrenergic \u00df2 receptors."
       },
       {
         "id": "D",
@@ -24146,7 +24146,7 @@ window.practiceQuestions = [
         "page": "4",
         "question": "26",
         "driveId": "1mjETRhG-muK_2SnPAt9n54BCSFFtgJgp",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -24183,11 +24183,11 @@ window.practiceQuestions = [
     "explanation": "Celecoxib is 5 times as potent as naproxen, so the equivalent dose is 500/5 = 100 mg.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "unknown",
         "question": "9",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24224,11 +24224,11 @@ window.practiceQuestions = [
     "explanation": "Vd = dose / plasma concentration = 100 mg / 20 mg/L = 5 L.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "unknown",
         "question": "14",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24265,11 +24265,11 @@ window.practiceQuestions = [
     "explanation": "Following the stem premise of a weak acid, bicarbonate alkalinizes the urine and ion-traps the drug there to hasten elimination (option C). In reality amitriptyline is a weak base and bicarbonate is given in TCA overdose to counter cardiac sodium-channel blockade, not for ion trapping.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "8",
         "question": "20",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24280,7 +24280,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg"
     ],
-    "topic": "Pharmacodynamics — Part 2",
+    "topic": "Pharmacodynamics \u2014 Part 2",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Which is NOT a disadvantage of administering a drug intravenously?",
@@ -24306,11 +24306,11 @@ window.practiceQuestions = [
     "explanation": "Immediate onset is an ADVANTAGE of IV administration, so C is not a disadvantage; hematoma, intra-arterial injection and difficult-to-reverse toxicity are disadvantages.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "9",
         "question": "22",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24347,11 +24347,11 @@ window.practiceQuestions = [
     "explanation": "The nicotinic receptor is a ligand-gated ion channel.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "9",
         "question": "23",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24362,7 +24362,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr"
     ],
-    "topic": "Pharmacodynamics — Part 1",
+    "topic": "Pharmacodynamics \u2014 Part 1",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Drug receptors are usually found in which part of a cell?",
@@ -24388,11 +24388,11 @@ window.practiceQuestions = [
     "explanation": "Most drug receptors are on the plasma membrane (some are intracellular).",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "9",
         "question": "24",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24429,11 +24429,11 @@ window.practiceQuestions = [
     "explanation": "The sublingual route gives fast absorption and avoids both gastric secretions and first-pass hepatic metabolism.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "10",
         "question": "27",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24470,11 +24470,11 @@ window.practiceQuestions = [
     "explanation": "Vd = amount in body / plasma concentration, so plasma concentration is required.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "unknown",
         "question": "28",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24511,11 +24511,11 @@ window.practiceQuestions = [
     "explanation": "Phase I metabolism comprises oxidation, reduction and hydrolysis; acetylation, methylation and glucuronidation are phase II.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "12",
         "question": "32",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24552,11 +24552,11 @@ window.practiceQuestions = [
     "explanation": "A Vd of 30 L/kg means azithromycin is extensively distributed into tissues outside the vascular and interstitial spaces.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "14",
         "question": "39",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24593,11 +24593,11 @@ window.practiceQuestions = [
     "explanation": "Alkalinizing the urine ionizes weakly acidic drugs, increasing their excretion.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "15",
         "question": "41",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24634,11 +24634,11 @@ window.practiceQuestions = [
     "explanation": "High plasma protein binding creates a reservoir that generally makes the drug long acting; it lowers Vd, hinders filtration and increases interactions.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "16",
         "question": "45",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24668,18 +24668,18 @@ window.practiceQuestions = [
       },
       {
         "id": "D",
-        "text": "It will be completely eliminated from the body in 2 × half-life period"
+        "text": "It will be completely eliminated from the body in 2 \u00d7 half-life period"
       }
     ],
     "correctOptionId": "B",
     "explanation": "In first-order kinetics clearance is constant (concentration-independent); a constant FRACTION is eliminated per unit time and half-life is dose-independent.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "17",
         "question": "47",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24709,18 +24709,18 @@ window.practiceQuestions = [
       },
       {
         "id": "D",
-        "text": "Affinity and intrinsic activity with a − sign"
+        "text": "Affinity and intrinsic activity with a \u2212 sign"
       }
     ],
     "correctOptionId": "D",
     "explanation": "Inverse agonists have affinity and NEGATIVE intrinsic activity (they reduce constitutive receptor activity).",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "17",
         "question": "49",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24757,11 +24757,11 @@ window.practiceQuestions = [
     "explanation": "The hydrocortisone (glucocorticoid) receptor is intracellular, not membrane-bound.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "20",
         "question": "56",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24798,11 +24798,11 @@ window.practiceQuestions = [
     "explanation": "Vd relates the amount of drug in the body to its plasma concentration.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "20",
         "question": "57",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24839,11 +24839,11 @@ window.practiceQuestions = [
     "explanation": "Pharmacodynamics is about the actions/effects of drugs; absorption, distribution and biotransformation are pharmacokinetics.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "21",
         "question": "61",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24880,11 +24880,11 @@ window.practiceQuestions = [
     "explanation": "A non-competitive antagonist lowers Emax (depresses the maximum); it does not bind the active site reversibly and cannot be overcome by more agonist.",
     "sources": [
       {
-        "file": "#2 pharma.msk-2 ⭐MCQs⭐ Mid - answered (1).pdf",
+        "file": "#2 pharma.msk-2 \u2b50MCQs\u2b50 Mid - answered (1).pdf",
         "page": "22",
         "question": "63",
         "driveId": "1ArertByPhNp8Zj4umeEIz8r96IvjGbbV",
-        "label": "مهمه جدا"
+        "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
     "importance": 2
@@ -24895,7 +24895,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-d95d05c76e"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "The sweat glands and piloerector muscles of hairy skin are innervated by which type of fibers?",
@@ -24925,18 +24925,18 @@ window.practiceQuestions = [
     "explanation": "Both are postganglionic sympathetic; the classic textbook answer is the cholinergic postganglionic sympathetic option (sweat glands are cholinergic; piloerector fibers are adrenergic).",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "1",
         "question": "2",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "1",
         "question": "2",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -24946,7 +24946,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Nasal, lacrimal, salivary and gastrointestinal glands are stimulated by which substance?",
@@ -24976,18 +24976,18 @@ window.practiceQuestions = [
     "explanation": "These exocrine glands are stimulated by acetylcholine (parasympathetic).",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "1",
         "question": "5",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "1",
         "question": "5",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25027,18 +25027,18 @@ window.practiceQuestions = [
     "explanation": "Systemic blood vessels are dominated by sympathetic (vasoconstrictor) control; the others have prominent parasympathetic influence.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "1",
         "question": "6",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "1",
         "question": "6",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25048,7 +25048,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-61aa382f8b"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "The autonomic nervous system consists of two neurons. Where does the second neuron start and where does it end?",
@@ -25074,18 +25074,18 @@ window.practiceQuestions = [
     "explanation": "The postganglionic neuron starts in a ganglion and runs to the effector organ.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "3",
         "question": "17",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "3",
         "question": "17",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25113,18 +25113,18 @@ window.practiceQuestions = [
     "explanation": "Bronchial smooth muscle relaxation (bronchodilatation) is a sympathetic (beta-2) effect.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "3",
         "question": "18",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "18",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25152,18 +25152,18 @@ window.practiceQuestions = [
     "explanation": "Gallbladder contraction is a parasympathetic (vagal/CCK-muscarinic) effect.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "3",
         "question": "19",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "19",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25191,18 +25191,18 @@ window.practiceQuestions = [
     "explanation": "Heart rate increase is a sympathetic (beta-1) effect.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "3",
         "question": "20",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "20",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25230,18 +25230,18 @@ window.practiceQuestions = [
     "explanation": "Pupil dilatation is sympathetic (alpha-1 dilator pupillae).",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "3",
         "question": "21",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "21",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25269,18 +25269,18 @@ window.practiceQuestions = [
     "explanation": "Contraction of intestinal smooth muscle is parasympathetic.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "3",
         "question": "22",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "22",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25308,18 +25308,18 @@ window.practiceQuestions = [
     "explanation": "Glycogenolysis with raised blood glucose is a sympathetic (beta-2) effect.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "3",
         "question": "23",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "23",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25347,18 +25347,18 @@ window.practiceQuestions = [
     "explanation": "GIT sphincter contraction is sympathetic (alpha-1).",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "3",
         "question": "24",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "24",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25398,18 +25398,18 @@ window.practiceQuestions = [
     "explanation": "Sympathetic fibers to sweat glands act on muscarinic receptors.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "4",
         "question": "36",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "36",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25419,7 +25419,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Contraction of plain muscles of arterioles",
@@ -25449,18 +25449,18 @@ window.practiceQuestions = [
     "explanation": "Arteriolar smooth muscle contraction is mediated by alpha adrenergic receptors.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "4",
         "question": "37",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "37",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25470,7 +25470,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Relaxation of plain muscles of bronchi & bronchioles",
@@ -25500,18 +25500,18 @@ window.practiceQuestions = [
     "explanation": "Bronchial relaxation is mediated by beta (beta-2) adrenergic receptors.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "4",
         "question": "38",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "38",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25521,7 +25521,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Stimulation of all cardiac properties",
@@ -25551,18 +25551,18 @@ window.practiceQuestions = [
     "explanation": "All cardiac properties (rate, contractility, conduction, excitability) are stimulated via beta-1 receptors.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "4",
         "question": "39",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "39",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25602,18 +25602,18 @@ window.practiceQuestions = [
     "explanation": "Nicotinic (Nn) receptors are present in all autonomic ganglia.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "4",
         "question": "40",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "40",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25653,18 +25653,18 @@ window.practiceQuestions = [
     "explanation": "Constrictor pupillae contraction (miosis) is muscarinic.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "4",
         "question": "41",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "41",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25674,7 +25674,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Contraction of sphincters of GIT",
@@ -25704,18 +25704,18 @@ window.practiceQuestions = [
     "explanation": "GIT sphincter contraction is mediated by alpha adrenergic receptors.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "4",
         "question": "42",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "unknown",
         "question": "42",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25751,18 +25751,18 @@ window.practiceQuestions = [
     "explanation": "Preganglionic fibers release acetylcholine, not norepinephrine, so B is not a sympathetic characteristic.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "4",
         "question": "43",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "5",
         "question": "43",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25798,18 +25798,18 @@ window.practiceQuestions = [
     "explanation": "Sympathetic activity RAISES blood glucose, so a fall in blood glucose is the exception.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "4",
         "question": "45",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "5",
         "question": "45",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25819,7 +25819,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "About acetylcholine all the following is true, except:",
@@ -25845,18 +25845,18 @@ window.practiceQuestions = [
     "explanation": "Ganglia carry Nn and the neuromuscular junction Nm receptors, so C is the exception; A, B and D are true.",
     "sources": [
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - answered(1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - answered(1).pdf",
         "page": "5",
         "question": "31",
         "driveId": "1r8sSFh_V2OEcK6vIn2LIWYBsFgMzHDYv",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       },
       {
-        "file": "Physio.msk-2 ⭐MCQs⭐ Mid - not answer (1).pdf",
+        "file": "Physio.msk-2 \u2b50MCQs\u2b50 Mid - not answer (1).pdf",
         "page": "4",
         "question": "31",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
-        "label": "تدريب"
+        "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ]
   },
@@ -25896,7 +25896,7 @@ window.practiceQuestions = [
         "page": "7",
         "question": "46",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -25937,7 +25937,7 @@ window.practiceQuestions = [
         "page": "11",
         "question": "75",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -25982,7 +25982,7 @@ window.practiceQuestions = [
         "page": "15",
         "question": "104",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26027,7 +26027,7 @@ window.practiceQuestions = [
         "page": "15",
         "question": "105",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26038,7 +26038,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "Noradrenaline (norepinephrine):",
@@ -26072,14 +26072,14 @@ window.practiceQuestions = [
         "page": "16",
         "question": "107",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "16",
         "question": "107",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26090,7 +26090,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-54d8bb03c5"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "The vagus nerve:",
@@ -26116,7 +26116,7 @@ window.practiceQuestions = [
         "page": "9",
         "question": "57",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26157,7 +26157,7 @@ window.practiceQuestions = [
         "page": "10",
         "question": "70",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26198,21 +26198,21 @@ window.practiceQuestions = [
         "page": "8",
         "question": "55",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "8",
         "question": "55",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "8",
         "question": "55",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26253,21 +26253,21 @@ window.practiceQuestions = [
         "page": "11",
         "question": "72",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "11",
         "question": "72",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "11",
         "question": "72",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26308,21 +26308,21 @@ window.practiceQuestions = [
         "page": "11",
         "question": "71",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "11",
         "question": "71",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "11",
         "question": "71",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26333,7 +26333,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "58-Which of the following is a feature of the sympathetic, but not the parasympathetic nervous system?",
@@ -26363,21 +26363,21 @@ window.practiceQuestions = [
         "page": "9",
         "question": "58",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "9",
         "question": "58",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "9",
         "question": "58",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26418,21 +26418,21 @@ window.practiceQuestions = [
         "page": "5",
         "question": "30",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "5",
         "question": "30",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "5",
         "question": "30",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26471,21 +26471,21 @@ window.practiceQuestions = [
         "page": "7",
         "question": "47",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "7",
         "question": "47",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "7",
         "question": "47",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26526,21 +26526,21 @@ window.practiceQuestions = [
         "page": "4",
         "question": "24",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "4",
         "question": "24",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "4",
         "question": "24",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26551,7 +26551,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-d95d05c76e"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "15-In Horner's syndrome, all correct, except:",
@@ -26581,21 +26581,21 @@ window.practiceQuestions = [
         "page": "3",
         "question": "15",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "3",
         "question": "15",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "3",
         "question": "15",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26634,21 +26634,21 @@ window.practiceQuestions = [
         "page": "1",
         "question": "2",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "1",
         "question": "2",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "1",
         "question": "2",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26687,21 +26687,21 @@ window.practiceQuestions = [
         "page": "1",
         "question": "3",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "1",
         "question": "3",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "1",
         "question": "3",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26742,21 +26742,21 @@ window.practiceQuestions = [
         "page": "1",
         "question": "5",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "1",
         "question": "5",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "1",
         "question": "5",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26767,7 +26767,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-d95d05c76e"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "13- Regarding the Greater splanchnic nerve, all are true EXCEPT:",
@@ -26797,21 +26797,21 @@ window.practiceQuestions = [
         "page": "2",
         "question": "13",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "2",
         "question": "13",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "2",
         "question": "13",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26822,7 +26822,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-54d8bb03c5"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "21-The sympathetic nervous system has all of the following characters except:",
@@ -26852,21 +26852,21 @@ window.practiceQuestions = [
         "page": "3",
         "question": "21",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "3",
         "question": "21",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "3",
         "question": "21",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26877,7 +26877,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-d95d05c76e"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "examStages": [],
     "showInExamPractice": true,
     "question": "20-Stimulation of lesser splanchnic nerve produces",
@@ -26907,21 +26907,21 @@ window.practiceQuestions = [
         "page": "3",
         "question": "20",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "3",
         "question": "20",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "3",
         "question": "20",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -26962,21 +26962,21 @@ window.practiceQuestions = [
         "page": "10",
         "question": "64",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "10",
         "question": "64",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "10",
         "question": "64",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -27015,21 +27015,21 @@ window.practiceQuestions = [
         "page": "16",
         "question": "108",
         "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa-.pdf",
         "page": "16",
         "question": "108",
         "driveId": "1Pf7exRPOb2GJrxJKntS910IG0f2oJ6WI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       },
       {
         "file": "Physiology ANS MCQs (Kasreiny) -Mohamed Eissa- 2.pdf",
         "page": "16",
         "question": "108",
         "driveId": "1oRSn0jS3PlAgNe8MMXOkCC28JryxqxGI",
-        "label": "مهمه"
+        "label": "\u0645\u0647\u0645\u0647"
       }
     ],
     "importance": 1
@@ -27139,7 +27139,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The medial cord gives five branches. The other options agree with the lecture’s descriptions of the roots and trunks.",
+    "explanation": "The medial cord gives five branches. The other options agree with the lecture\u2019s descriptions of the roots and trunks.",
     "sources": [
       {
         "file": "4_5953808116687577059.pdf",
@@ -27618,7 +27618,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-1efpi7b4qvzgwcrjswakakh1r56wspueu",
         "lectureTitle": "4. Shoulder region and back muscles",
         "blockIndex": 21,
-        "excerpt": "glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.• Muscles of the backTrapezius"
+        "excerpt": "glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.\u2022 Muscles of the backTrapezius"
       }
     ]
   },
@@ -28298,7 +28298,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
         "lectureTitle": "5. Axilla, Axillary artery, vein, lymph",
         "blockIndex": 16,
-        "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
+        "excerpt": "\u2022BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor \u2022 PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1nvoifwxf44wpwlwidygvu5muk7z5guix",
@@ -28781,7 +28781,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
         "lectureTitle": "5. Axilla, Axillary artery, vein, lymph",
         "blockIndex": 16,
-        "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
+        "excerpt": "\u2022BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor \u2022 PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
@@ -29475,7 +29475,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
         "lectureTitle": "7.Muscles of backand shoulder region",
         "blockIndex": 57,
-        "excerpt": "2–They also assist in bracing the shoulder backwards (l column).Rhomboideus major Origin: spines of the 2 nd ,3 rd ,4 th and 5th thoracic vertebrae. insertion: the back of the medial border of the scapula from the root of the spine to the inferior angle of the scapula. Nerve supply: dorsal scapular nerve. Action:"
+        "excerpt": "2\u2013They also assist in bracing the shoulder backwards (l column).Rhomboideus major Origin: spines of the 2 nd ,3 rd ,4 th and 5th thoracic vertebrae. insertion: the back of the medial border of the scapula from the root of the spine to the inferior angle of the scapula. Nerve supply: dorsal scapular nerve. Action:"
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
@@ -29565,7 +29565,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Behind the middle ⅓ of the clavicle."
+        "text": "Behind the middle \u2153 of the clavicle."
       },
       {
         "id": "D",
@@ -29694,7 +29694,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
         "lectureTitle": "5. Axilla, Axillary artery, vein, lymph",
         "blockIndex": 16,
-        "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
+        "excerpt": "\u2022BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor \u2022 PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
       }
     ]
   },
@@ -30236,7 +30236,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
         "lectureTitle": "7 AAxillary Artery",
         "blockIndex": 11,
-        "excerpt": "* Anteriorly: • Medial root of median nerve crossing from medial to lateral. • Pectoralis major muscle covers the upper half only * Posteriorly: • Radial and axillary nerves • The posterior wall of axilla: subscapularis, teres major and latissimus dorsi"
+        "excerpt": "* Anteriorly: \u2022 Medial root of median nerve crossing from medial to lateral. \u2022 Pectoralis major muscle covers the upper half only * Posteriorly: \u2022 Radial and axillary nerves \u2022 The posterior wall of axilla: subscapularis, teres major and latissimus dorsi"
       }
     ]
   },
@@ -30287,7 +30287,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-1vuwxh4rcb42oqwzhf8a3b8pgyejd2-u",
         "lectureTitle": "5. Axilla, Axillary artery, vein, lymph",
         "blockIndex": 16,
-        "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
+        "excerpt": "\u2022BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor \u2022 PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
       }
     ]
   },
@@ -30502,19 +30502,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Above the middle ⅓ of the clavicle."
+        "text": "Above the middle \u2153 of the clavicle."
       },
       {
         "id": "B",
-        "text": "Below the middle ⅓ of the clavicle."
+        "text": "Below the middle \u2153 of the clavicle."
       },
       {
         "id": "C",
-        "text": "Behind the middle ⅓ of the clavicle."
+        "text": "Behind the middle \u2153 of the clavicle."
       },
       {
         "id": "D",
-        "text": "Infront of the middle ⅓ of the clavicle."
+        "text": "Infront of the middle \u2153 of the clavicle."
       }
     ],
     "correctOptionId": "C",
@@ -30644,7 +30644,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
         "lectureTitle": "7 AAxillary Artery",
         "blockIndex": 8,
-        "excerpt": "* Medially: axillary vein * Laterally: the lateral and posterior cords of brachial plexus. * Anteriorly: • Clavicular part of pectoralis major muscle • Subclavius muscle • Clavipectoral fascia * Posteriorly: • First intercostal space • First digitations of serratus anterior • Nerve to serratus anterior (long thoracic nerve) • Medial cord of brachial plexus"
+        "excerpt": "* Medially: axillary vein * Laterally: the lateral and posterior cords of brachial plexus. * Anteriorly: \u2022 Clavicular part of pectoralis major muscle \u2022 Subclavius muscle \u2022 Clavipectoral fascia * Posteriorly: \u2022 First intercostal space \u2022 First digitations of serratus anterior \u2022 Nerve to serratus anterior (long thoracic nerve) \u2022 Medial cord of brachial plexus"
       }
     ]
   },
@@ -30691,7 +30691,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
         "lectureTitle": "7.Muscles of backand shoulder region",
         "blockIndex": 59,
-        "excerpt": "2–They also assist in bracing the shoulder backwards (l column).SHOULDER REGION AND THE BACK MUSCLES A• Muscles connecting the scapula to the trunk: Serratus anterior: to the front of the medial margin of the scapula. Trapezius: to the acromion and spine of the scapula. Rhomboids: to the back of the medial margin of the scapula. Levator scapulae: to the back of the medial margin of the scapula. Pectoralis minor: to the coracoid process. B • Muscles connecting the scapula to the humerus: Deltoid: from the acromion and spine of the scapula. Supraspinatus: from the supraspinous fossa. Infraspinatus: from the infraspinous fossa. Subscapularis: from the subscapular fossa. Teres major: from the back of the lateral margin of the scapula. Teres minor: from the back of the lateral margin of the scapula. Coracobrachialis: from the coracoid process. C• Muscles connecting the humerus to the trunk:"
+        "excerpt": "2\u2013They also assist in bracing the shoulder backwards (l column).SHOULDER REGION AND THE BACK MUSCLES A\u2022 Muscles connecting the scapula to the trunk: Serratus anterior: to the front of the medial margin of the scapula. Trapezius: to the acromion and spine of the scapula. Rhomboids: to the back of the medial margin of the scapula. Levator scapulae: to the back of the medial margin of the scapula. Pectoralis minor: to the coracoid process. B \u2022 Muscles connecting the scapula to the humerus: Deltoid: from the acromion and spine of the scapula. Supraspinatus: from the supraspinous fossa. Infraspinatus: from the infraspinous fossa. Subscapularis: from the subscapular fossa. Teres major: from the back of the lateral margin of the scapula. Teres minor: from the back of the lateral margin of the scapula. Coracobrachialis: from the coracoid process. C\u2022 Muscles connecting the humerus to the trunk:"
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
@@ -30769,7 +30769,7 @@ window.practiceQuestions = [
     "topic": "Upper limb anatomy",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "The muscle pair which assists in abduction of shoulder joint more than 90º:",
+    "question": "The muscle pair which assists in abduction of shoulder joint more than 90\u00ba:",
     "options": [
       {
         "id": "A",
@@ -31109,7 +31109,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
         "lectureTitle": "7.Muscles of backand shoulder region",
         "blockIndex": 59,
-        "excerpt": "2–They also assist in bracing the shoulder backwards (l column).SHOULDER REGION AND THE BACK MUSCLES A• Muscles connecting the scapula to the trunk: Serratus anterior: to the front of the medial margin of the scapula. Trapezius: to the acromion and spine of the scapula. Rhomboids: to the back of the medial margin of the scapula. Levator scapulae: to the back of the medial margin of the scapula. Pectoralis minor: to the coracoid process. B • Muscles connecting the scapula to the humerus: Deltoid: from the acromion and spine of the scapula. Supraspinatus: from the supraspinous fossa. Infraspinatus: from the infraspinous fossa. Subscapularis: from the subscapular fossa. Teres major: from the back of the lateral margin of the scapula. Teres minor: from the back of the lateral margin of the scapula. Coracobrachialis: from the coracoid process. C• Muscles connecting the humerus to the trunk:"
+        "excerpt": "2\u2013They also assist in bracing the shoulder backwards (l column).SHOULDER REGION AND THE BACK MUSCLES A\u2022 Muscles connecting the scapula to the trunk: Serratus anterior: to the front of the medial margin of the scapula. Trapezius: to the acromion and spine of the scapula. Rhomboids: to the back of the medial margin of the scapula. Levator scapulae: to the back of the medial margin of the scapula. Pectoralis minor: to the coracoid process. B \u2022 Muscles connecting the scapula to the humerus: Deltoid: from the acromion and spine of the scapula. Supraspinatus: from the supraspinous fossa. Infraspinatus: from the infraspinous fossa. Subscapularis: from the subscapular fossa. Teres major: from the back of the lateral margin of the scapula. Teres minor: from the back of the lateral margin of the scapula. Coracobrachialis: from the coracoid process. C\u2022 Muscles connecting the humerus to the trunk:"
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-11xu1cm-ff1zyi9x4i6sul7t4houzzarq",
@@ -31215,7 +31215,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9",
         "lectureTitle": "7 AAxillary Artery",
         "blockIndex": 10,
-        "excerpt": "* Anteriorly: Pectoralis major and minor muscles. * Posteriorly: • Posterior cord of brachial plexus • Subscapularis muscle * Medially: • Medial cord of brachial plexus • Axillary vein * Laterally: • Lateral cord • Coraco-brachialis muscle❖ Relations of the third part: its lower part is superficial and its pulsations can be felt at"
+        "excerpt": "* Anteriorly: Pectoralis major and minor muscles. * Posteriorly: \u2022 Posterior cord of brachial plexus \u2022 Subscapularis muscle * Medially: \u2022 Medial cord of brachial plexus \u2022 Axillary vein * Laterally: \u2022 Lateral cord \u2022 Coraco-brachialis muscle\u2756 Relations of the third part: its lower part is superficial and its pulsations can be felt at"
       }
     ]
   },
@@ -31338,7 +31338,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Medial ½ of the anterior surface of the clavicle."
+        "text": "Medial \u00bd of the anterior surface of the clavicle."
       },
       {
         "id": "B",
@@ -31346,11 +31346,11 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Medial ½ of the posterior surface of the clavicle."
+        "text": "Medial \u00bd of the posterior surface of the clavicle."
       },
       {
         "id": "D",
-        "text": "Lateral ½ of the anterior surface of the clavicle."
+        "text": "Lateral \u00bd of the anterior surface of the clavicle."
       }
     ],
     "correctOptionId": "A",
@@ -31474,7 +31474,7 @@ window.practiceQuestions = [
     "citations": [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1i1yjlp0-an1zamjudsqbe6-rhdkop1fg",
-        "lectureTitle": "❗Handout Lectures Anatomy MSK101 Part One",
+        "lectureTitle": "\u2757Handout Lectures Anatomy MSK101 Part One",
         "blockIndex": 92,
         "excerpt": "Posterior wall: 3 muscles; subscapularis, teres major and latissimus dorsi."
       }
@@ -31529,9 +31529,9 @@ window.practiceQuestions = [
     "citations": [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1i1yjlp0-an1zamjudsqbe6-rhdkop1fg",
-        "lectureTitle": "❗Handout Lectures Anatomy MSK101 Part One",
+        "lectureTitle": "\u2757Handout Lectures Anatomy MSK101 Part One",
         "blockIndex": 92,
-        "excerpt": "Lateral wall: bone and 2 muscles; upper⅟4 of the humerus, coracobrachialis and\nbiceps muscles"
+        "excerpt": "Lateral wall: bone and 2 muscles; upper\u215f4 of the humerus, coracobrachialis and\nbiceps muscles"
       }
     ]
   },
@@ -31564,7 +31564,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "The upper trunk lesion (C5–C6) is identified as Erb-Duchenne paralysis in the brachial-plexus lecture.",
+    "explanation": "The upper trunk lesion (C5\u2013C6) is identified as Erb-Duchenne paralysis in the brachial-plexus lecture.",
     "sources": [
       {
         "file": "4_5953808116687577059.pdf",
@@ -31611,7 +31611,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "The lower trunk lesion (C8–T1) is identified as Klumpke paralysis in the brachial-plexus lecture.",
+    "explanation": "The lower trunk lesion (C8\u2013T1) is identified as Klumpke paralysis in the brachial-plexus lecture.",
     "sources": [
       {
         "file": "4_5953808116687577059.pdf",
@@ -31819,13 +31819,13 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
         "lectureTitle": "Autonomic Summary",
         "blockIndex": 20,
-        "excerpt": "Motor constrictor pupillae muscle “miosis”."
+        "excerpt": "Motor constrictor pupillae muscle \u201cmiosis\u201d."
       },
       {
         "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
         "lectureTitle": "Autonomic Summary",
         "blockIndex": 18,
-        "excerpt": "➤Salivary glands → Trophic secretion = small in volume, viscid, rich in enzymes)"
+        "excerpt": "\u27a4Salivary glands \u2192 Trophic secretion = small in volume, viscid, rich in enzymes)"
       }
     ]
   },
@@ -32346,7 +32346,7 @@ window.practiceQuestions = [
         "lectureId": "101-msk101-1-anatomy-drive-1efpi7b4qvzgwcrjswakakh1r56wspueu",
         "lectureTitle": "4. Shoulder region and back muscles",
         "blockIndex": 21,
-        "excerpt": "glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.• Muscles of the backTrapezius"
+        "excerpt": "glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.\u2022 Muscles of the backTrapezius"
       }
     ]
   },
@@ -32754,7 +32754,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p001-q003",
@@ -32762,7 +32762,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-golgi-apparatus-and-secretory-granules-0b00186740"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — Golgi Apparatus and Secretory Granules",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 Golgi Apparatus and Secretory Granules",
     "examStages": [
       "final"
     ],
@@ -32790,7 +32790,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 — Golgi Apparatus and Secretory Granules) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 \u2014 Golgi Apparatus and Secretory Granules) and is marked unverified.",
     "sources": [
       {
         "file": "Fhb exam 2026.pdf",
@@ -32800,7 +32800,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p001-q004",
@@ -32846,7 +32846,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p001-q005",
@@ -32892,7 +32892,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p001-q006",
@@ -32900,7 +32900,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-ff978a6426"
     ],
-    "topic": "Blood Physiology — Immunity",
+    "topic": "Blood Physiology \u2014 Immunity",
     "examStages": [
       "final"
     ],
@@ -32928,7 +32928,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood Physiology — Immunity) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood Physiology \u2014 Immunity) and is marked unverified.",
     "sources": [
       {
         "file": "Fhb exam 2026.pdf",
@@ -32938,7 +32938,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p001-q007",
@@ -32984,7 +32984,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p002-q001",
@@ -32996,7 +32996,7 @@ window.practiceQuestions = [
     "examStages": [
       "final"
     ],
-    "question": "A patient suffered from severe problems, led to gastrectomy, after the surgery and doing some follow – up tests, it was found an increased mean corpuscular volume, what is the type of anemia?",
+    "question": "A patient suffered from severe problems, led to gastrectomy, after the surgery and doing some follow \u2013 up tests, it was found an increased mean corpuscular volume, what is the type of anemia?",
     "options": [
       {
         "id": "A",
@@ -33030,7 +33030,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p002-q002",
@@ -33042,7 +33042,7 @@ window.practiceQuestions = [
     "examStages": [
       "final"
     ],
-    "question": "What are the cells responsible for the platelets’ formation?",
+    "question": "What are the cells responsible for the platelets\u2019 formation?",
     "options": [
       {
         "id": "A",
@@ -33076,7 +33076,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p002-q003",
@@ -33122,7 +33122,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p002-q004",
@@ -33168,7 +33168,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p002-q005",
@@ -33214,7 +33214,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p003-q006",
@@ -33260,7 +33260,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p003-q007",
@@ -33268,7 +33268,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis",
     "examStages": [
       "final"
     ],
@@ -33296,7 +33296,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis) and is marked unverified.",
     "sources": [
       {
         "file": "Fhb exam 2026.pdf",
@@ -33306,7 +33306,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p003-q009",
@@ -33318,7 +33318,7 @@ window.practiceQuestions = [
     "examStages": [
       "final"
     ],
-    "question": "A patient suffered from severe problems, led to gastrectomy, after the surgery and doing some follow – up tests, it was found an decreased MCV & MCH, what is the type of anemia?",
+    "question": "A patient suffered from severe problems, led to gastrectomy, after the surgery and doing some follow \u2013 up tests, it was found an decreased MCV & MCH, what is the type of anemia?",
     "options": [
       {
         "id": "A",
@@ -33352,7 +33352,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p003-q010",
@@ -33398,7 +33398,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p005-q001",
@@ -33444,7 +33444,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p005-q002",
@@ -33490,7 +33490,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p005-q003",
@@ -33536,7 +33536,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p005-q004",
@@ -33582,7 +33582,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p005-q005",
@@ -33628,7 +33628,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p006-q006",
@@ -33674,7 +33674,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p006-q007",
@@ -33682,7 +33682,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch1-preparation-of-tissues-for-study-76efd255ee"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 1 — Preparation of Tissues for Study",
+    "topic": "Junqueira Histology (FHB) Ch 1 \u2014 Preparation of Tissues for Study",
     "examStages": [
       "final"
     ],
@@ -33710,7 +33710,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 1 — Preparation of Tissues for Study) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 1 \u2014 Preparation of Tissues for Study) and is marked unverified.",
     "sources": [
       {
         "file": "Fhb exam 2026.pdf",
@@ -33720,7 +33720,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p006-q008",
@@ -33766,7 +33766,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p006-q009",
@@ -33812,7 +33812,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p007-q010",
@@ -33820,7 +33820,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch4-characteristic-features-basement-membranes-and-jun-fefd548bc8"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 4 — Characteristic Features, Basement Membranes, and Junctions",
+    "topic": "Junqueira Histology (FHB) Ch 4 \u2014 Characteristic Features, Basement Membranes, and Junctions",
     "examStages": [
       "final"
     ],
@@ -33848,7 +33848,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 4 — Characteristic Features, Basement Membranes, and Junctions) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 4 \u2014 Characteristic Features, Basement Membranes, and Junctions) and is marked unverified.",
     "sources": [
       {
         "file": "Fhb exam 2026.pdf",
@@ -33858,7 +33858,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p007-q011",
@@ -33870,7 +33870,7 @@ window.practiceQuestions = [
     "examStages": [
       "final"
     ],
-    "question": "Change in chromosome’s structure usually forming DNA chromosomes aberrations is due to ..................",
+    "question": "Change in chromosome\u2019s structure usually forming DNA chromosomes aberrations is due to ..................",
     "options": [
       {
         "id": "A",
@@ -33904,7 +33904,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1jytY2-p008-q004",
@@ -33950,7 +33950,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Fhb exam 2026 · 2026"
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p001-q001",
@@ -33966,23 +33966,23 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "– 40"
+        "text": "\u2013 40"
       },
       {
         "id": "B",
-        "text": "– 70"
+        "text": "\u2013 70"
       },
       {
         "id": "C",
-        "text": "– 40"
+        "text": "\u2013 40"
       },
       {
         "id": "D",
-        "text": "– 100"
+        "text": "\u2013 100"
       },
       {
         "id": "E",
-        "text": "– 54"
+        "text": "\u2013 54"
       }
     ],
     "correctOptionId": "B",
@@ -33996,7 +33996,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p001-q002",
@@ -34042,7 +34042,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p001-q003",
@@ -34050,7 +34050,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -34088,7 +34088,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p001-q004",
@@ -34130,7 +34130,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p001-q005",
@@ -34176,7 +34176,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p002-q006",
@@ -34222,7 +34222,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p002-q007",
@@ -34268,7 +34268,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p002-q008",
@@ -34314,7 +34314,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p002-q009",
@@ -34322,7 +34322,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -34360,7 +34360,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p002-q010",
@@ -34368,7 +34368,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -34406,7 +34406,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p003-q011",
@@ -34430,7 +34430,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Supra – threshold"
+        "text": "Supra \u2013 threshold"
       },
       {
         "id": "D",
@@ -34452,7 +34452,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p003-q011x",
@@ -34476,7 +34476,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Supra – threshold"
+        "text": "Supra \u2013 threshold"
       },
       {
         "id": "D",
@@ -34498,7 +34498,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p003-q012",
@@ -34506,11 +34506,11 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis",
     "examStages": [
       "final"
     ],
-    "question": "The maximums strength (Supra – threshold) cannot stimulate a nerve in the state of?",
+    "question": "The maximums strength (Supra \u2013 threshold) cannot stimulate a nerve in the state of?",
     "options": [
       {
         "id": "A",
@@ -34544,7 +34544,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p003-q013",
@@ -34552,7 +34552,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -34580,7 +34580,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Night exam physio 101 final 2026.pdf",
@@ -34590,7 +34590,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p004-q013",
@@ -34598,7 +34598,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-lysosomes-and-proteasomes-e495dbf2ab"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — Lysosomes and Proteasomes",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 Lysosomes and Proteasomes",
     "examStages": [
       "final"
     ],
@@ -34636,7 +34636,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p004-q014",
@@ -34644,7 +34644,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
     ],
-    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "topic": "FHB 101 Anatomy \u2014 Lecture 1 (2025)",
     "examStages": [
       "final"
     ],
@@ -34682,7 +34682,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p004-q015",
@@ -34728,7 +34728,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p004-q016",
@@ -34774,7 +34774,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p004-q017",
@@ -34782,7 +34782,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -34820,7 +34820,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p004-q018",
@@ -34828,7 +34828,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -34866,7 +34866,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p004-q019",
@@ -34874,7 +34874,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-stem-cells-tissue-renewal-and-meiosis-baeb64550f"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — Stem Cells, Tissue Renewal, and Meiosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 Stem Cells, Tissue Renewal, and Meiosis",
     "examStages": [
       "final"
     ],
@@ -34912,7 +34912,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1QECGo-p004-q020",
@@ -34944,7 +34944,7 @@ window.practiceQuestions = [
       },
       {
         "id": "E",
-        "text": "Phenylephrine By Dr/ Mohamed Haitham Enumerate the names of the points numbered in the curve 1 Stimulus artifact 2 Latent period 3 Gradual depolarization 4 Rapid depolarization 5 Repolarization 6 Overshooting 7 negative after potential 8 Hyper polarization 9 Firing level 1-Define Chronaxie *Chronaxie is*: Minimum *time* required for a stimulus of *double* the rheobase strength to excite a tissue 3-Mention Causes of RMP - Selective permeability - Na – K ATPase pump"
+        "text": "Phenylephrine By Dr/ Mohamed Haitham Enumerate the names of the points numbered in the curve 1 Stimulus artifact 2 Latent period 3 Gradual depolarization 4 Rapid depolarization 5 Repolarization 6 Overshooting 7 negative after potential 8 Hyper polarization 9 Firing level 1-Define Chronaxie *Chronaxie is*: Minimum *time* required for a stimulus of *double* the rheobase strength to excite a tissue 3-Mention Causes of RMP - Selective permeability - Na \u2013 K ATPase pump"
       }
     ],
     "correctOptionId": "C",
@@ -34958,7 +34958,7 @@ window.practiceQuestions = [
       }
     ],
     "pastExam": true,
-    "subtopic": "Night exam physio 101 final 2026 · 2026"
+    "subtopic": "Night exam physio 101 final 2026 \u00b7 2026"
   },
   {
     "id": "exam101-1FyuDC-p001-q001",
@@ -36054,7 +36054,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -36078,7 +36078,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "General Embryology 101 Final night exams questions.pdf",
@@ -37146,7 +37146,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -37170,7 +37170,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "General Embryology 101 Final night exams questions.pdf",
@@ -37188,7 +37188,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-golgi-apparatus-and-secretory-granules-0b00186740"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — Golgi Apparatus and Secretory Granules",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 Golgi Apparatus and Secretory Granules",
     "examStages": [
       "final"
     ],
@@ -37212,7 +37212,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 — Golgi Apparatus and Secretory Granules) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 \u2014 Golgi Apparatus and Secretory Granules) and is marked unverified.",
     "sources": [
       {
         "file": "General Embryology 101 Final night exams questions.pdf",
@@ -37314,7 +37314,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -37338,7 +37338,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "General Embryology 101 Final night exams questions.pdf",
@@ -37356,7 +37356,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -37380,7 +37380,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "General Embryology 101 Final night exams questions.pdf",
@@ -37482,7 +37482,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -37506,7 +37506,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "General Embryology 101 Final night exams questions.pdf",
@@ -37570,7 +37570,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -37598,7 +37598,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "E",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "General Embryology 101 Final night exams questions.pdf",
@@ -38404,7 +38404,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-the-cytoskeleton-3072cf68e1"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — The Cytoskeleton",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 The Cytoskeleton",
     "examStages": [
       "final"
     ],
@@ -38582,7 +38582,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Na+, Cl−, HCO3−"
+        "text": "Na+, Cl\u2212, HCO3\u2212"
       },
       {
         "id": "B",
@@ -38590,11 +38590,11 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Ca2+, Na+, Cl−"
+        "text": "Ca2+, Na+, Cl\u2212"
       },
       {
         "id": "D",
-        "text": "Na+, K+, Cl−"
+        "text": "Na+, K+, Cl\u2212"
       }
     ],
     "correctOptionId": "B",
@@ -38703,7 +38703,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch4-covering-or-lining-epithelia-68969b8b80"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 4 — Covering or Lining Epithelia",
+    "topic": "Junqueira Histology (FHB) Ch 4 \u2014 Covering or Lining Epithelia",
     "examStages": [
       "final"
     ],
@@ -39184,19 +39184,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "10–12 g/dl Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+        "text": "10\u201312 g/dl Dr / Ammar Elgohary FHB FINAL QUESTIONS"
       },
       {
         "id": "B",
-        "text": "11–13 g/dl"
+        "text": "11\u201313 g/dl"
       },
       {
         "id": "C",
-        "text": "12–14 g/dl"
+        "text": "12\u201314 g/dl"
       },
       {
         "id": "D",
-        "text": "14–16 g/dl"
+        "text": "14\u201316 g/dl"
       }
     ],
     "correctOptionId": "C",
@@ -39356,19 +39356,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "α2γ2"
+        "text": "\u03b12\u03b32"
       },
       {
         "id": "B",
-        "text": "α2β2"
+        "text": "\u03b12\u03b22"
       },
       {
         "id": "C",
-        "text": "β4"
+        "text": "\u03b24"
       },
       {
         "id": "D",
-        "text": "α4"
+        "text": "\u03b14"
       }
     ],
     "correctOptionId": "B",
@@ -39778,7 +39778,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-9aa505d61b"
     ],
-    "topic": "Blood Physiology — Plasma",
+    "topic": "Blood Physiology \u2014 Plasma",
     "examStages": [
       "final"
     ],
@@ -39821,7 +39821,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-9aa505d61b"
     ],
-    "topic": "Blood Physiology — Plasma",
+    "topic": "Blood Physiology \u2014 Plasma",
     "examStages": [
       "final"
     ],
@@ -39864,7 +39864,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch1-light-microscopy-bffcbade11"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 1 — Light Microscopy",
+    "topic": "Junqueira Histology (FHB) Ch 1 \u2014 Light Microscopy",
     "examStages": [
       "final"
     ],
@@ -39872,19 +39872,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "0.5–1.0"
+        "text": "0.5\u20131.0"
       },
       {
         "id": "B",
-        "text": "1.0–1.2"
+        "text": "1.0\u20131.2"
       },
       {
         "id": "C",
-        "text": "1.2–1.6"
+        "text": "1.2\u20131.6"
       },
       {
         "id": "D",
-        "text": "2.0–2.5 Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+        "text": "2.0\u20132.5 Dr / Ammar Elgohary FHB FINAL QUESTIONS"
       }
     ],
     "correctOptionId": "C",
@@ -40208,7 +40208,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -40552,7 +40552,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-ac3feb739a"
     ],
-    "topic": "Blood Physiology — Anemias",
+    "topic": "Blood Physiology \u2014 Anemias",
     "examStages": [
       "final"
     ],
@@ -40576,7 +40576,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood Physiology — Anemias) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Blood Physiology \u2014 Anemias) and is marked unverified.",
     "sources": [
       {
         "file": "FHB FINAL QUESTIONS Answers.pdf",
@@ -40947,19 +40947,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "50,000–150,000/μl"
+        "text": "50,000\u2013150,000/\u03bcl"
       },
       {
         "id": "B",
-        "text": "100,000–300,000/μl"
+        "text": "100,000\u2013300,000/\u03bcl"
       },
       {
         "id": "C",
-        "text": "150,000–450,000/μl"
+        "text": "150,000\u2013450,000/\u03bcl"
       },
       {
         "id": "D",
-        "text": "300,000–600,000/μl Dr / Ammar Elgohary FHB FINAL QUESTIONS"
+        "text": "300,000\u2013600,000/\u03bcl Dr / Ammar Elgohary FHB FINAL QUESTIONS"
       }
     ],
     "correctOptionId": "C",
@@ -41033,19 +41033,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "3–5 days"
+        "text": "3\u20135 days"
       },
       {
         "id": "B",
-        "text": "5–7 days"
+        "text": "5\u20137 days"
       },
       {
         "id": "C",
-        "text": "7–10 days"
+        "text": "7\u201310 days"
       },
       {
         "id": "D",
-        "text": "14–21 days"
+        "text": "14\u201321 days"
       }
     ],
     "correctOptionId": "C",
@@ -41326,7 +41326,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch1-light-microscopy-bffcbade11"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 1 — Light Microscopy",
+    "topic": "Junqueira Histology (FHB) Ch 1 \u2014 Light Microscopy",
     "examStages": [
       "final"
     ],
@@ -41350,7 +41350,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 1 — Light Microscopy) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 1 \u2014 Light Microscopy) and is marked unverified.",
     "sources": [
       {
         "file": "FHB FINAL QUESTIONS Answers.pdf",
@@ -41412,7 +41412,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-ribosomes-and-endoplasmic-reticulum-760f428893"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — Ribosomes and Endoplasmic Reticulum",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 Ribosomes and Endoplasmic Reticulum",
     "examStages": [
       "final"
     ],
@@ -41436,7 +41436,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 — Ribosomes and Endoplasmic Reticulum) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 \u2014 Ribosomes and Endoplasmic Reticulum) and is marked unverified.",
     "sources": [
       {
         "file": "FHB FINAL QUESTIONS Answers.pdf",
@@ -42143,7 +42143,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-apoptosis-4bd430e112"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — Apoptosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 Apoptosis",
     "examStages": [
       "final"
     ],
@@ -42487,7 +42487,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -42530,7 +42530,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch1-visualizing-specific-molecules-c4ec3a433c"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 1 — Visualizing Specific Molecules",
+    "topic": "Junqueira Histology (FHB) Ch 1 \u2014 Visualizing Specific Molecules",
     "examStages": [
       "final"
     ],
@@ -42554,7 +42554,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 1 — Visualizing Specific Molecules) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 1 \u2014 Visualizing Specific Molecules) and is marked unverified.",
     "sources": [
       {
         "file": "FHB FINAL QUESTIONS Answers.pdf",
@@ -42878,7 +42878,7 @@ window.practiceQuestions = [
     "examStages": [
       "final"
     ],
-    "question": "What percentage of the body’s total iron is found in hemoglobin?",
+    "question": "What percentage of the body\u2019s total iron is found in hemoglobin?",
     "options": [
       {
         "id": "A",
@@ -43089,7 +43089,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-inclusions-9e22e67777"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — Inclusions",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 Inclusions",
     "examStages": [
       "final"
     ],
@@ -43269,19 +43269,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "2 μg/day"
+        "text": "2 \u03bcg/day"
       },
       {
         "id": "B",
-        "text": "5 μg/day"
+        "text": "5 \u03bcg/day"
       },
       {
         "id": "C",
-        "text": "10 μg/day"
+        "text": "10 \u03bcg/day"
       },
       {
         "id": "D",
-        "text": "15 μg/day"
+        "text": "15 \u03bcg/day"
       }
     ],
     "correctOptionId": "B",
@@ -43519,7 +43519,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -44035,7 +44035,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis",
     "examStages": [
       "final"
     ],
@@ -44172,15 +44172,15 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "(Hb content × 10) / RBC count"
+        "text": "(Hb content \u00d7 10) / RBC count"
       },
       {
         "id": "B",
-        "text": "(Hematocrit × 10) / RBC count"
+        "text": "(Hematocrit \u00d7 10) / RBC count"
       },
       {
         "id": "C",
-        "text": "(Hb content × 100) / Hematocrit"
+        "text": "(Hb content \u00d7 100) / Hematocrit"
       },
       {
         "id": "D",
@@ -44215,19 +44215,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "25–32 pg"
+        "text": "25\u201332 pg"
       },
       {
         "id": "B",
-        "text": "32–38 g/dL"
+        "text": "32\u201338 g/dL"
       },
       {
         "id": "C",
-        "text": "80–95 μ3"
+        "text": "80\u201395 \u03bc3"
       },
       {
         "id": "D",
-        "text": "1.0–2.0"
+        "text": "1.0\u20132.0"
       }
     ],
     "correctOptionId": "C",
@@ -44293,7 +44293,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis",
     "examStages": [
       "final"
     ],
@@ -44938,7 +44938,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-ac3feb739a"
     ],
-    "topic": "Blood Physiology — Anemias",
+    "topic": "Blood Physiology \u2014 Anemias",
     "examStages": [
       "final"
     ],
@@ -44946,15 +44946,15 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Greater than 95 μ3"
+        "text": "Greater than 95 \u03bc3"
       },
       {
         "id": "B",
-        "text": "Less than 80 μ3"
+        "text": "Less than 80 \u03bc3"
       },
       {
         "id": "C",
-        "text": "80–95 μ3"
+        "text": "80\u201395 \u03bc3"
       },
       {
         "id": "D",
@@ -45419,19 +45419,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "50,000 – 150,000 / mm3"
+        "text": "50,000 \u2013 150,000 / mm3"
       },
       {
         "id": "B",
-        "text": "100,000 – 300,000 / mm3"
+        "text": "100,000 \u2013 300,000 / mm3"
       },
       {
         "id": "C",
-        "text": "150,000 – 500,000 / mm3"
+        "text": "150,000 \u2013 500,000 / mm3"
       },
       {
         "id": "D",
-        "text": "500,000 – 1,000,000 / mm3"
+        "text": "500,000 \u2013 1,000,000 / mm3"
       }
     ],
     "correctOptionId": "C",
@@ -45497,7 +45497,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-c6bf0db118"
     ],
-    "topic": "Blood Physiology — Hemostasis and Platelets",
+    "topic": "Blood Physiology \u2014 Hemostasis and Platelets",
     "examStages": [
       "final"
     ],
@@ -45540,7 +45540,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-c6bf0db118"
     ],
-    "topic": "Blood Physiology — Hemostasis and Platelets",
+    "topic": "Blood Physiology \u2014 Hemostasis and Platelets",
     "examStages": [
       "final"
     ],
@@ -45712,7 +45712,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-c6bf0db118"
     ],
-    "topic": "Blood Physiology — Hemostasis and Platelets",
+    "topic": "Blood Physiology \u2014 Hemostasis and Platelets",
     "examStages": [
       "final"
     ],
@@ -46056,7 +46056,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -46142,7 +46142,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -46572,7 +46572,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-c6bf0db118"
     ],
-    "topic": "Blood Physiology — Hemostasis and Platelets",
+    "topic": "Blood Physiology \u2014 Hemostasis and Platelets",
     "examStages": [
       "final"
     ],
@@ -46744,7 +46744,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -46959,7 +46959,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -47303,7 +47303,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-stem-cells-tissue-renewal-and-meiosis-baeb64550f"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — Stem Cells, Tissue Renewal, and Meiosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 Stem Cells, Tissue Renewal, and Meiosis",
     "examStages": [
       "final"
     ],
@@ -47311,19 +47311,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "XII → XI → IX → VIII → X"
+        "text": "XII \u2192 XI \u2192 IX \u2192 VIII \u2192 X"
       },
       {
         "id": "B",
-        "text": "XII → IX → XI → X"
+        "text": "XII \u2192 IX \u2192 XI \u2192 X"
       },
       {
         "id": "C",
-        "text": "XI → XII → IX → VIII → X"
+        "text": "XI \u2192 XII \u2192 IX \u2192 VIII \u2192 X"
       },
       {
         "id": "D",
-        "text": "IX → VIII → X → XI → XII"
+        "text": "IX \u2192 VIII \u2192 X \u2192 XI \u2192 XII"
       }
     ],
     "correctOptionId": "A",
@@ -47604,7 +47604,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -47647,7 +47647,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -47690,7 +47690,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -47991,7 +47991,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -48163,7 +48163,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -48421,7 +48421,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -49066,7 +49066,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -49238,7 +49238,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch4-covering-or-lining-epithelia-68969b8b80"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 4 — Covering or Lining Epithelia",
+    "topic": "Junqueira Histology (FHB) Ch 4 \u2014 Covering or Lining Epithelia",
     "examStages": [
       "final"
     ],
@@ -49281,7 +49281,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-ribosomes-and-endoplasmic-reticulum-760f428893"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — Ribosomes and Endoplasmic Reticulum",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 Ribosomes and Endoplasmic Reticulum",
     "examStages": [
       "final"
     ],
@@ -49711,7 +49711,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -49840,7 +49840,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch1-visualizing-specific-molecules-c4ec3a433c"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 1 — Visualizing Specific Molecules",
+    "topic": "Junqueira Histology (FHB) Ch 1 \u2014 Visualizing Specific Molecules",
     "examStages": [
       "final"
     ],
@@ -50442,7 +50442,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
     ],
-    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "topic": "FHB 101 Anatomy \u2014 Lecture 1 (2025)",
     "examStages": [
       "final"
     ],
@@ -50571,7 +50571,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
     ],
-    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "topic": "FHB 101 Anatomy \u2014 Lecture 1 (2025)",
     "examStages": [
       "final"
     ],
@@ -50614,7 +50614,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -50657,7 +50657,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -50700,7 +50700,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -50743,7 +50743,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -50786,7 +50786,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -50872,7 +50872,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -50915,7 +50915,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -50927,7 +50927,7 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "Langer’s lines"
+        "text": "Langer\u2019s lines"
       },
       {
         "id": "C",
@@ -50958,7 +50958,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
     ],
-    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "topic": "FHB 101 Anatomy \u2014 Lecture 1 (2025)",
     "examStages": [
       "final"
     ],
@@ -51001,7 +51001,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51044,7 +51044,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-1-fhb-101-anatomy-lec-1-2025-26521620"
     ],
-    "topic": "FHB 101 Anatomy — Lecture 1 (2025)",
+    "topic": "FHB 101 Anatomy \u2014 Lecture 1 (2025)",
     "examStages": [
       "final"
     ],
@@ -51087,7 +51087,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51130,7 +51130,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51173,7 +51173,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51216,7 +51216,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51302,7 +51302,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51345,7 +51345,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51388,7 +51388,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51431,7 +51431,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51517,7 +51517,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51560,7 +51560,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51646,7 +51646,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51732,7 +51732,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51775,7 +51775,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51818,7 +51818,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51904,7 +51904,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -51990,7 +51990,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -52119,7 +52119,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -52436,11 +52436,11 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Cl−"
+        "text": "Cl\u2212"
       },
       {
         "id": "D",
-        "text": "HCO3− 34"
+        "text": "HCO3\u2212 34"
       }
     ],
     "correctOptionId": "B",
@@ -52471,19 +52471,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "200–220 mOsm/L"
+        "text": "200\u2013220 mOsm/L"
       },
       {
         "id": "B",
-        "text": "240–260 mOsm/L"
+        "text": "240\u2013260 mOsm/L"
       },
       {
         "id": "C",
-        "text": "290–300 mOsm/L"
+        "text": "290\u2013300 mOsm/L"
       },
       {
         "id": "D",
-        "text": "310–350 mOsm/L"
+        "text": "310\u2013350 mOsm/L"
       }
     ],
     "correctOptionId": "C",
@@ -52643,19 +52643,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "250–260 mOsm/L"
+        "text": "250\u2013260 mOsm/L"
       },
       {
         "id": "B",
-        "text": "270–280 mOsm/L"
+        "text": "270\u2013280 mOsm/L"
       },
       {
         "id": "C",
-        "text": "290–300 mOsm/L"
+        "text": "290\u2013300 mOsm/L"
       },
       {
         "id": "D",
-        "text": "310–330 mOsm/L"
+        "text": "310\u2013330 mOsm/L"
       }
     ],
     "correctOptionId": "C",
@@ -52815,19 +52815,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "7–10 nm"
+        "text": "7\u201310 nm"
       },
       {
         "id": "B",
-        "text": "50–70 nm"
+        "text": "50\u201370 nm"
       },
       {
         "id": "C",
-        "text": "100–200 nm"
+        "text": "100\u2013200 nm"
       },
       {
         "id": "D",
-        "text": "1 μm"
+        "text": "1 \u03bcm"
       }
     ],
     "correctOptionId": "A",
@@ -53065,7 +53065,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -53073,19 +53073,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "A–U, G–C"
+        "text": "A\u2013U, G\u2013C"
       },
       {
         "id": "B",
-        "text": "A–T, G–C"
+        "text": "A\u2013T, G\u2013C"
       },
       {
         "id": "C",
-        "text": "A–G, T–C"
+        "text": "A\u2013G, T\u2013C"
       },
       {
         "id": "D",
-        "text": "A–C, G–T"
+        "text": "A\u2013C, G\u2013T"
       }
     ],
     "correctOptionId": "B",
@@ -53194,7 +53194,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "examStages": [
       "final"
     ],
@@ -53374,19 +53374,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "0°C"
+        "text": "0\u00b0C"
       },
       {
         "id": "B",
-        "text": "–10°C"
+        "text": "\u201310\u00b0C"
       },
       {
         "id": "C",
-        "text": "–100°C"
+        "text": "\u2013100\u00b0C"
       },
       {
         "id": "D",
-        "text": "–273°C (absolute zero)"
+        "text": "\u2013273\u00b0C (absolute zero)"
       }
     ],
     "correctOptionId": "D",
@@ -53409,7 +53409,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-the-plasma-membrane-359e318a40"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — The Plasma Membrane",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 The Plasma Membrane",
     "examStages": [
       "final"
     ],
@@ -53452,7 +53452,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -53538,7 +53538,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-blood-e6d8e4b8da"
     ],
-    "topic": "Blood Physiology — Blood Coagulation",
+    "topic": "Blood Physiology \u2014 Blood Coagulation",
     "examStages": [
       "final"
     ],
@@ -53624,7 +53624,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch1-preparation-of-tissues-for-study-76efd255ee"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 1 — Preparation of Tissues for Study",
+    "topic": "Junqueira Histology (FHB) Ch 1 \u2014 Preparation of Tissues for Study",
     "examStages": [
       "final"
     ],
@@ -53714,7 +53714,7 @@ window.practiceQuestions = [
     "examStages": [
       "final"
     ],
-    "question": "The Na+–K+ pump transports:",
+    "question": "The Na+\u2013K+ pump transports:",
     "options": [
       {
         "id": "A",
@@ -53761,11 +53761,11 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Na+–K+ pump directly"
+        "text": "Na+\u2013K+ pump directly"
       },
       {
         "id": "B",
-        "text": "Na+–glucose symport"
+        "text": "Na+\u2013glucose symport"
       },
       {
         "id": "C",
@@ -54067,7 +54067,7 @@ window.practiceQuestions = [
       },
       {
         "id": "D",
-        "text": "-Lipoprotein"
+        "text": "\uf062-Lipoprotein"
       }
     ],
     "correctOptionId": "A",
@@ -54092,7 +54092,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch6-white-adipose-tissue-d18448329d"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 6 — White Adipose Tissue",
+    "topic": "Junqueira Histology (MSK) Ch 6 \u2014 White Adipose Tissue",
     "question": "A tripeptide functioning as an important reducing agent in the tissues is",
     "options": [
       {
@@ -54677,7 +54677,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": "Which amino acid is present at 6th position of -chain of Hbs instead of glutamate in HbA?",
+    "question": "Which amino acid is present at 6th position of \uf062-chain of Hbs instead of glutamate in HbA?",
     "options": [
       {
         "id": "A",
@@ -54718,7 +54718,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-the-plasma-membrane-359e318a40"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — The Plasma Membrane",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 The Plasma Membrane",
     "question": "Polymers of more than 100 amino acids are termed",
     "options": [
       {
@@ -54735,7 +54735,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 — The Plasma Membrane) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 2 \u2014 The Plasma Membrane) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -55130,7 +55130,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": " Acylsphingosine is also known as",
     "options": [
       {
@@ -55151,7 +55151,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -55500,7 +55500,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Cerebrosides may also be classified as",
     "options": [
       {
@@ -55521,7 +55521,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -55954,7 +55954,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Cerebrosides are composed of",
     "options": [
       {
@@ -55975,7 +55975,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -56794,7 +56794,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "DNA rich in G-C pairs have",
     "options": [
       {
@@ -56815,7 +56815,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -57462,7 +57462,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch18-epidermis-ad1930c4d5"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 18 — Epidermis",
+    "topic": "Junqueira Histology (MSK) Ch 18 \u2014 Epidermis",
     "question": " Transfer RNA transfers",
     "options": [
       {
@@ -57483,7 +57483,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 18 — Epidermis) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 18 \u2014 Epidermis) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -57920,8 +57920,8 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
-    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
-    "question": "Isomers differing as a result of variations in configuration of the —OH and —H on carbon atoms 2, 3 and 4 of glucose are known as",
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "Isomers differing as a result of variations in configuration of the \u2014OH and \u2014H on carbon atoms 2, 3 and 4 of glucose are known as",
     "options": [
       {
         "id": "A",
@@ -57941,7 +57941,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -58005,7 +58005,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": "In glucose the orientation of the —H and —OH groups around the carbon atom 5 adjacent to the terminal primary alcohol carbon determines",
+    "question": "In glucose the orientation of the \u2014H and \u2014OH groups around the carbon atom 5 adjacent to the terminal primary alcohol carbon determines",
     "options": [
       {
         "id": "A",
@@ -58123,7 +58123,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": "The monosaccharide units are linked by 1 →4 glycosidic linkage in",
+    "question": "The monosaccharide units are linked by 1 \u21924 glycosidic linkage in",
     "options": [
       {
         "id": "A",
@@ -58374,7 +58374,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
-    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
     "question": "The predominant form of glucose in solution is",
     "options": [
       {
@@ -58395,7 +58395,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -58416,7 +58416,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Hyaluronic acid is found in",
     "options": [
       {
@@ -58437,7 +58437,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -58585,7 +58585,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": "α-Glycosidic bond is present in",
+    "question": "\u03b1-Glycosidic bond is present in",
     "options": [
       {
         "id": "A",
@@ -58669,7 +58669,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": "N–Acetyl glucosamnine is present in",
+    "question": "N\u2013Acetyl glucosamnine is present in",
     "options": [
       {
         "id": "A",
@@ -58741,11 +58741,11 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "14–20"
+        "text": "14\u201320"
       },
       {
         "id": "B",
-        "text": "24–30"
+        "text": "24\u201330"
       }
     ],
     "correctOptionId": "B",
@@ -58771,7 +58771,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": "α−D-Glucose and β−D-glucose are related by",
+    "question": "\u03b1\u2212D-Glucose and \u03b2\u2212D-glucose are related by",
     "options": [
       {
         "id": "A",
@@ -58783,11 +58783,11 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "34–40"
+        "text": "34\u201340"
       },
       {
         "id": "D",
-        "text": "44–50"
+        "text": "44\u201350"
       },
       {
         "id": "C",
@@ -58862,7 +58862,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
-    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
     "question": "Starch and glycogen are polymers of",
     "options": [
       {
@@ -58875,7 +58875,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "α−D-Glucose"
+        "text": "\u03b1\u2212D-Glucose"
       },
       {
         "id": "D",
@@ -58883,7 +58883,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -58904,8 +58904,8 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
-    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
-    "question": "α-D-glucose and β-D-fructose are considered",
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "\u03b1-D-glucose and \u03b2-D-fructose are considered",
     "options": [
       {
         "id": "A",
@@ -58933,7 +58933,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -59924,7 +59924,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
-    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
     "question": " Differences between amylose and amylopectin include",
     "options": [
       {
@@ -59945,7 +59945,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -60055,19 +60055,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "β- glucose"
+        "text": "\u03b2- glucose"
       },
       {
         "id": "B",
-        "text": "α- glucose"
+        "text": "\u03b1- glucose"
       },
       {
         "id": "C",
-        "text": "α-fructose"
+        "text": "\u03b1-fructose"
       },
       {
         "id": "D",
-        "text": "α-galactose"
+        "text": "\u03b1-galactose"
       }
     ],
     "correctOptionId": "B",
@@ -60092,7 +60092,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
-    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
     "question": " The type of bond that forms when a disaccharide is formed from two monosaccharides is called:",
     "options": [
       {
@@ -60113,7 +60113,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -60139,19 +60139,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "α-galactose and β-fructose"
+        "text": "\u03b1-galactose and \u03b2-fructose"
       },
       {
         "id": "B",
-        "text": "α -fructose and α –ribose"
+        "text": "\u03b1 -fructose and \u03b1 \u2013ribose"
       },
       {
         "id": "C",
-        "text": "α -glucose and β –glucose"
+        "text": "\u03b1 -glucose and \u03b2 \u2013glucose"
       },
       {
         "id": "D",
-        "text": "α -glucose and β –fructose 19"
+        "text": "\u03b1 -glucose and \u03b2 \u2013fructose 19"
       }
     ],
     "correctOptionId": "D",
@@ -60344,7 +60344,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "topic": "Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue",
     "question": " An important mucopolysaccharide acts as anticoagulant:-",
     "options": [
       {
@@ -60365,7 +60365,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue) and is marked unverified.",
     "sources": [
       {
         "file": "101 integrated final.pdf",
@@ -60387,7 +60387,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Human body can’t digest which of the following polysaccharides",
+    "question": " Human body can\u2019t digest which of the following polysaccharides",
     "options": [
       {
         "id": "A",
@@ -60513,7 +60513,7 @@ window.practiceQuestions = [
       "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
     ],
     "topic": "Autonomic Pharmacology (M.Haitham)",
-    "question": "Which of the following acts as combined alpha and beta – adrenergic receptor agonist?",
+    "question": "Which of the following acts as combined alpha and beta \u2013 adrenergic receptor agonist?",
     "options": [
       {
         "id": "A",
@@ -60705,7 +60705,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology — Additional points from lecture slides) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology \u2014 Additional points from lecture slides) and is marked unverified.",
     "sources": [
       {
         "file": "MSK 101-2 MCQ final.pdf",
@@ -60813,8 +60813,8 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
-    "question": "A drug is shown to activate dopaminergic D1 and D2 and adrenergic α & β1 but not β2 receptors. Which of the following can be the drug being talked about?",
+    "topic": "Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue",
+    "question": "A drug is shown to activate dopaminergic D1 and D2 and adrenergic \u03b1 & \u03b21 but not \u03b22 receptors. Which of the following can be the drug being talked about?",
     "options": [
       {
         "id": "A",
@@ -60834,7 +60834,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue) and is marked unverified.",
     "sources": [
       {
         "file": "MSK 101-2 MCQ final.pdf",
@@ -60857,7 +60857,7 @@ window.practiceQuestions = [
       "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
     ],
     "topic": "Autonomic Pharmacology (M.Haitham)",
-    "question": "A child has swallowed the contents of bottles of a nasal decongestant whose primary ingredient is α- adrenoceptor agonist drug. The signs of alpha activation the may occur in this patient include :",
+    "question": "A child has swallowed the contents of bottles of a nasal decongestant whose primary ingredient is \u03b1- adrenoceptor agonist drug. The signs of alpha activation the may occur in this patient include :",
     "options": [
       {
         "id": "A",
@@ -60899,7 +60899,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch18-skin-glands-c1b7123d8b"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 18 — Skin Glands",
+    "topic": "Junqueira Histology (MSK) Ch 18 \u2014 Skin Glands",
     "question": "B2 adrenergic selective agonists are often effective in",
     "options": [
       {
@@ -60920,7 +60920,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 18 — Skin Glands) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 18 \u2014 Skin Glands) and is marked unverified.",
     "sources": [
       {
         "file": "MSK 101-2 MCQ final.pdf",
@@ -62232,7 +62232,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-skm-1743dd95b3"
     ],
-    "topic": "Skeletal Muscle Physiology — Gradation, Fatigue and Denervation",
+    "topic": "Skeletal Muscle Physiology \u2014 Gradation, Fatigue and Denervation",
     "question": "Direct effects on the heart are determined largely by:",
     "options": [
       {
@@ -62447,7 +62447,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
-    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
     "question": "Indicate the location of beta-1 adrenergic receptor type:",
     "options": [
       {
@@ -62620,7 +62620,7 @@ window.practiceQuestions = [
       "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
     ],
     "topic": "5-Adrenergic 2",
-    "question": "The following adverse effect of B blockers is NOT due to β2 blockade:",
+    "question": "The following adverse effect of B blockers is NOT due to \u03b22 blockade:",
     "options": [
       {
         "id": "A",
@@ -62834,7 +62834,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch18-epidermis-ad1930c4d5"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 18 — Epidermis",
+    "topic": "Junqueira Histology (MSK) Ch 18 \u2014 Epidermis",
     "question": "Activation of muscarinic receptors does NOT result in:",
     "options": [
       {
@@ -62859,7 +62859,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 18 — Epidermis) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 18 \u2014 Epidermis) and is marked unverified.",
     "sources": [
       {
         "file": "MSK 101-2 MCQ final.pdf",
@@ -63894,7 +63894,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis",
     "question": "The following agent does not stimulate B1 receptors:",
     "options": [
       {
@@ -63915,7 +63915,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis) and is marked unverified.",
     "sources": [
       {
         "file": "MSK 101-2 MCQ final.pdf",
@@ -63937,7 +63937,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis",
     "question": "The following agent does not stimulate B2-receptors:",
     "options": [
       {
@@ -63958,7 +63958,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis) and is marked unverified.",
     "sources": [
       {
         "file": "MSK 101-2 MCQ final.pdf",
@@ -64161,7 +64161,7 @@ window.practiceQuestions = [
       "101-msk101-2-pharmacology-drive-1fxi90diudow5eh3awf2gbn5zk018xhos"
     ],
     "topic": "2-Pharmacodynamics part 2",
-    "question": "The following indication/s of epinephrine is/ are entirely due to its α effect",
+    "question": "The following indication/s of epinephrine is/ are entirely due to its \u03b1 effect",
     "options": [
       {
         "id": "A",
@@ -64294,7 +64294,7 @@ window.practiceQuestions = [
       "101-msk101-2-pharmacology-drive-1fxi90diudow5eh3awf2gbn5zk018xhos"
     ],
     "topic": "2-Pharmacodynamics part 2",
-    "question": "The following is not an adverse effect of α blockers:",
+    "question": "The following is not an adverse effect of \u03b1 blockers:",
     "options": [
       {
         "id": "A",
@@ -64658,7 +64658,7 @@ window.practiceQuestions = [
       "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
     ],
     "topic": "5-Adrenergic 2",
-    "question": "Non- selective BB with vasodilator effect 2ry to α blockade:",
+    "question": "Non- selective BB with vasodilator effect 2ry to \u03b1 blockade:",
     "options": [
       {
         "id": "A",
@@ -64881,7 +64881,7 @@ window.practiceQuestions = [
       "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
     ],
     "topic": "Autonomic Pharmacology (M.Haitham)",
-    "question": "The following is/are not true concerning anti-anginal effects of β-blockers",
+    "question": "The following is/are not true concerning anti-anginal effects of \u03b2-blockers",
     "options": [
       {
         "id": "A",
@@ -64928,7 +64928,7 @@ window.practiceQuestions = [
       "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
     ],
     "topic": "Autonomic Pharmacology (M.Haitham)",
-    "question": "The following is/are true concerning anti-arrhythmic effects of β-blockers:",
+    "question": "The following is/are true concerning anti-arrhythmic effects of \u03b2-blockers:",
     "options": [
       {
         "id": "A",
@@ -64971,7 +64971,7 @@ window.practiceQuestions = [
       "101-msk101-2-pharmacology-drive-1wqwl05wugptkxleoc7j-pp4bichpqv0l"
     ],
     "topic": "7-Adrenergic Receptors Blockers",
-    "question": "In prophylaxis of esophageal varices, β2 blocking effect (s) of non-selective B blockers reduce (s) portal blood flow 2ry to:",
+    "question": "In prophylaxis of esophageal varices, \u03b22 blocking effect (s) of non-selective B blockers reduce (s) portal blood flow 2ry to:",
     "options": [
       {
         "id": "A",
@@ -65051,7 +65051,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p001-q002",
@@ -65059,7 +65059,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-psy101-psychology-introduction-and-doctor-patient-relationship-5ff15324"
     ],
-    "topic": "Introduction to Psychology and the Doctor–Patient Relationship",
+    "topic": "Introduction to Psychology and the Doctor\u2013Patient Relationship",
     "question": "Sympathectomy is used to cure which of the following",
     "options": [
       {
@@ -65097,7 +65097,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p001-q003",
@@ -65143,7 +65143,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p002-q004",
@@ -65189,7 +65189,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p002-q005",
@@ -65235,7 +65235,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p002-q006",
@@ -65243,7 +65243,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following is the sympathetic nerve supply motor to?",
     "options": [
       {
@@ -65281,7 +65281,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p003-q007",
@@ -65327,7 +65327,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p003-q008",
@@ -65335,7 +65335,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Vagotomy may be replaced by",
     "options": [
       {
@@ -65373,7 +65373,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p003-q009",
@@ -65419,7 +65419,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p003-q010",
@@ -65461,7 +65461,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p004-q011",
@@ -65469,7 +65469,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following is one of the effects of the sympathetic supply to thoracic viscera",
     "options": [
       {
@@ -65507,7 +65507,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p004-q012",
@@ -65553,7 +65553,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p004-q013",
@@ -65561,7 +65561,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "topic": "Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue",
     "question": "Which of the following receptors is responsible for glycogenolysis",
     "options": [
       {
@@ -65599,7 +65599,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p005-q014",
@@ -65645,7 +65645,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p005-q015",
@@ -65691,7 +65691,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p005-q016",
@@ -65737,7 +65737,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p006-q017",
@@ -65783,7 +65783,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p006-q018",
@@ -65829,7 +65829,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p006-q019",
@@ -65875,7 +65875,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p007-q020",
@@ -65921,7 +65921,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p007-q021",
@@ -65967,7 +65967,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p007-q022",
@@ -65988,11 +65988,11 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Surface area × Adult dose / 1.73"
+        "text": "Surface area \u00d7 Adult dose / 1.73"
       },
       {
         "id": "D",
-        "text": "Weight × adult dose / 70"
+        "text": "Weight \u00d7 adult dose / 70"
       },
       {
         "id": "E",
@@ -66013,7 +66013,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p008-q023",
@@ -66059,7 +66059,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p008-q024",
@@ -66105,7 +66105,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p008-q025",
@@ -66151,7 +66151,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1h9FKP-p008-q026",
@@ -66193,7 +66193,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "pastExam": true,
-    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) \u00b7 2026"
   },
   {
     "id": "exam101-1WrC2g-p001-q001",
@@ -66235,7 +66235,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p001-q002",
@@ -66277,7 +66277,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p001-q003",
@@ -66319,7 +66319,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p001-q004",
@@ -66327,7 +66327,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following muscles attaches to the humerus?",
     "options": [
       {
@@ -66348,7 +66348,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -66361,7 +66361,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p001-q005",
@@ -66403,7 +66403,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p001-q006",
@@ -66411,7 +66411,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-ul-anatomy-72a7fa28e8"
     ],
-    "topic": "Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery",
+    "topic": "Upper Limb Anatomy \u2014 Pectoral Region, Axilla and Axillary Artery",
     "question": "The following muscles have double nerve supply:",
     "options": [
       {
@@ -66432,7 +66432,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy \u2014 Pectoral Region, Axilla and Axillary Artery) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -66445,7 +66445,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p001-q007",
@@ -66487,7 +66487,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p001-q008",
@@ -66495,7 +66495,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-ul-anatomy-20245fe0d5"
     ],
-    "topic": "Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
+    "topic": "Upper Limb Anatomy \u2014 The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
     "question": "Which of the following muscles is innervated by the anterior interosseous nerve?",
     "options": [
       {
@@ -66520,7 +66520,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy \u2014 The Hand: Synovial Sheaths, Muscles and Flexor Sheaths) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -66533,7 +66533,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p001-q009",
@@ -66575,7 +66575,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p001-q010",
@@ -66617,7 +66617,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q011",
@@ -66659,7 +66659,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q012",
@@ -66701,7 +66701,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q013",
@@ -66743,7 +66743,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q014",
@@ -66772,7 +66772,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology — Additional points from lecture slides) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology \u2014 Additional points from lecture slides) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -66785,7 +66785,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q015",
@@ -66827,7 +66827,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q016",
@@ -66869,7 +66869,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q017",
@@ -66911,7 +66911,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q018",
@@ -66919,7 +66919,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-ul-anatomy-72a7fa28e8"
     ],
-    "topic": "Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery",
+    "topic": "Upper Limb Anatomy \u2014 Pectoral Region, Axilla and Axillary Artery",
     "question": "The cephalic vein pierces the clavipectoral fascia to drain into which of these vein?",
     "options": [
       {
@@ -66940,7 +66940,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy \u2014 Pectoral Region, Axilla and Axillary Artery) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -66953,7 +66953,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q019",
@@ -66995,7 +66995,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q020",
@@ -67037,7 +67037,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p002-q021",
@@ -67045,7 +67045,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-ul-anatomy-98b63468f0"
     ],
-    "topic": "Upper Limb Anatomy — Bones of the Upper Limb",
+    "topic": "Upper Limb Anatomy \u2014 Bones of the Upper Limb",
     "question": "The lateral cutaneous nerve of the forearm is derived from the.................. nerve:",
     "options": [
       {
@@ -67058,7 +67058,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Bones of the Upper Limb) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy \u2014 Bones of the Upper Limb) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -67071,7 +67071,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q022",
@@ -67113,7 +67113,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q023",
@@ -67155,7 +67155,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q024",
@@ -67197,7 +67197,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q025",
@@ -67239,7 +67239,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q026",
@@ -67281,7 +67281,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q027",
@@ -67323,7 +67323,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q028",
@@ -67331,7 +67331,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "The movements of supination and pronation occur at the following joint:",
     "options": [
       {
@@ -67352,7 +67352,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -67365,7 +67365,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q029",
@@ -67407,7 +67407,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q030",
@@ -67449,7 +67449,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q031",
@@ -67491,7 +67491,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p003-q032",
@@ -67525,7 +67525,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q033",
@@ -67533,7 +67533,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-ul-anatomy-98b63468f0"
     ],
-    "topic": "Upper Limb Anatomy — Bones of the Upper Limb",
+    "topic": "Upper Limb Anatomy \u2014 Bones of the Upper Limb",
     "question": "The lateral cutaneous nerve of the forearm is derived from:",
     "options": [
       {
@@ -67554,7 +67554,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Bones of the Upper Limb) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy \u2014 Bones of the Upper Limb) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -67567,7 +67567,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q034",
@@ -67580,7 +67580,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Arises from the upper 1⁄2 of the front of the humerus."
+        "text": "Arises from the upper 1\u20442 of the front of the humerus."
       },
       {
         "id": "B",
@@ -67609,7 +67609,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q035",
@@ -67651,7 +67651,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q036",
@@ -67693,7 +67693,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q038",
@@ -67735,7 +67735,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q039",
@@ -67777,7 +67777,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q040",
@@ -67819,7 +67819,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q041",
@@ -67827,7 +67827,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-ul-anatomy-20245fe0d5"
     ],
-    "topic": "Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
+    "topic": "Upper Limb Anatomy \u2014 The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
     "question": "Which of the following muscles, is innervated by anterior interosseous nerve:",
     "options": [
       {
@@ -67848,7 +67848,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy \u2014 The Hand: Synovial Sheaths, Muscles and Flexor Sheaths) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -67861,7 +67861,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q042",
@@ -67903,7 +67903,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p004-q043",
@@ -67920,7 +67920,7 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "Loss of sensation of the little finger & medial 1⁄2 of the ring finger."
+        "text": "Loss of sensation of the little finger & medial 1\u20442 of the ring finger."
       },
       {
         "id": "C",
@@ -67945,7 +67945,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p005-q044",
@@ -67987,7 +67987,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p005-q045",
@@ -68029,7 +68029,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p005-q047",
@@ -68071,7 +68071,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p005-q048",
@@ -68113,7 +68113,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p005-q049",
@@ -68155,7 +68155,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p005-q050",
@@ -68197,7 +68197,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p005-q051",
@@ -68239,7 +68239,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p005-q052",
@@ -68268,7 +68268,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ❗Handout Lectures Anatomy MSK101 Part One) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \u2757Handout Lectures Anatomy MSK101 Part One) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -68281,7 +68281,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p005-q053",
@@ -68323,7 +68323,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q055",
@@ -68365,7 +68365,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q056",
@@ -68373,7 +68373,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Muscles acting on the shoulder joint include the following except:",
     "options": [
       {
@@ -68394,7 +68394,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -68407,7 +68407,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q057",
@@ -68415,7 +68415,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "The wrist joint, one of the following is correct:",
     "options": [
       {
@@ -68436,7 +68436,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -68449,7 +68449,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q058",
@@ -68491,7 +68491,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q059",
@@ -68533,7 +68533,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q060",
@@ -68575,7 +68575,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q061",
@@ -68617,7 +68617,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q062",
@@ -68659,7 +68659,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q063",
@@ -68701,7 +68701,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p006-q064",
@@ -68743,7 +68743,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q065",
@@ -68785,7 +68785,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q066",
@@ -68827,7 +68827,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q067",
@@ -68869,7 +68869,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q068",
@@ -68911,7 +68911,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q069",
@@ -68953,7 +68953,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q070",
@@ -68995,7 +68995,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q071",
@@ -69024,7 +69024,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology — Additional points from lecture slides) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology \u2014 Additional points from lecture slides) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -69037,7 +69037,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q072",
@@ -69079,7 +69079,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q073",
@@ -69121,7 +69121,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q074",
@@ -69163,7 +69163,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p007-q075",
@@ -69205,7 +69205,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q077",
@@ -69247,7 +69247,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q078",
@@ -69289,7 +69289,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q079",
@@ -69331,7 +69331,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q080",
@@ -69373,7 +69373,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q081",
@@ -69415,7 +69415,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q082",
@@ -69457,7 +69457,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q083",
@@ -69499,7 +69499,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q084",
@@ -69541,7 +69541,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q085",
@@ -69583,7 +69583,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p008-q086",
@@ -69625,7 +69625,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q087",
@@ -69667,7 +69667,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q088",
@@ -69709,7 +69709,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q089",
@@ -69730,7 +69730,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Medial 1⁄2 of flexor digitorum superficialis muscle."
+        "text": "Medial 1\u20442 of flexor digitorum superficialis muscle."
       },
       {
         "id": "D",
@@ -69751,7 +69751,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q090",
@@ -69793,7 +69793,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q091",
@@ -69835,7 +69835,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q092",
@@ -69877,7 +69877,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q093",
@@ -69919,7 +69919,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q094",
@@ -69961,7 +69961,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q095",
@@ -70003,7 +70003,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q096",
@@ -70045,7 +70045,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p009-q097",
@@ -70087,7 +70087,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q098",
@@ -70129,7 +70129,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q099",
@@ -70137,7 +70137,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "The muscles that produce pronation are supplied by:",
     "options": [
       {
@@ -70158,7 +70158,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -70171,7 +70171,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q100",
@@ -70213,7 +70213,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q101",
@@ -70221,7 +70221,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-ul-anatomy-72a7fa28e8"
     ],
-    "topic": "Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery",
+    "topic": "Upper Limb Anatomy \u2014 Pectoral Region, Axilla and Axillary Artery",
     "question": "The radial artery where it can be felt pulsating lies lateral to which tendon:",
     "options": [
       {
@@ -70242,7 +70242,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy \u2014 Pectoral Region, Axilla and Axillary Artery) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -70255,7 +70255,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q102",
@@ -70297,7 +70297,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q104",
@@ -70339,7 +70339,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q105",
@@ -70381,7 +70381,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q106",
@@ -70423,7 +70423,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q107",
@@ -70465,7 +70465,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p010-q108",
@@ -70507,7 +70507,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q109",
@@ -70549,7 +70549,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q110",
@@ -70591,7 +70591,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q111",
@@ -70633,7 +70633,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q112",
@@ -70675,7 +70675,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q114",
@@ -70717,7 +70717,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q115",
@@ -70742,7 +70742,7 @@ window.practiceQuestions = [
       },
       {
         "id": "D",
-        "text": "The medial intermụscular septum separates it from the axilla to the elbow"
+        "text": "The medial intermu\u0323scular septum separates it from the axilla to the elbow"
       }
     ],
     "correctOptionId": "C",
@@ -70759,7 +70759,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q116",
@@ -70801,7 +70801,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q117",
@@ -70843,7 +70843,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q118",
@@ -70851,7 +70851,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "One of the following is correct in the forearm:",
     "options": [
       {
@@ -70872,7 +70872,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -70885,7 +70885,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p011-q119",
@@ -70927,7 +70927,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q120",
@@ -70969,7 +70969,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q121",
@@ -71011,7 +71011,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q122",
@@ -71053,7 +71053,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q123",
@@ -71095,7 +71095,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q124",
@@ -71137,7 +71137,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q125",
@@ -71179,7 +71179,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q126",
@@ -71221,7 +71221,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q127",
@@ -71263,7 +71263,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q128",
@@ -71305,7 +71305,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p012-q129",
@@ -71347,7 +71347,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p013-q130",
@@ -71389,7 +71389,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p013-q131",
@@ -71431,7 +71431,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p013-q132",
@@ -71473,7 +71473,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p013-q133",
@@ -71515,7 +71515,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p013-q134",
@@ -71523,7 +71523,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following is true about biceps muscle:",
     "options": [
       {
@@ -71544,7 +71544,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -71557,7 +71557,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p013-q135",
@@ -71565,7 +71565,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following statements is true regarding the wrist joint?",
     "options": [
       {
@@ -71586,7 +71586,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -71599,7 +71599,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p013-q137",
@@ -71641,7 +71641,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p013-q138",
@@ -71683,7 +71683,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p013-q139",
@@ -71725,7 +71725,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p014-q140",
@@ -71767,7 +71767,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p014-q143",
@@ -71809,7 +71809,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p014-q145",
@@ -71851,7 +71851,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p014-q146",
@@ -71893,7 +71893,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p014-q147",
@@ -71935,7 +71935,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p014-q148",
@@ -71977,7 +71977,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p014-q149",
@@ -72019,7 +72019,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p014-q150",
@@ -72061,7 +72061,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p015-q151",
@@ -72103,7 +72103,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p015-q152",
@@ -72145,7 +72145,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p015-q153",
@@ -72153,7 +72153,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following muscles takes origin from the ulna?",
     "options": [
       {
@@ -72174,7 +72174,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -72187,7 +72187,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p015-q155",
@@ -72195,7 +72195,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following is true about the wrist joint?",
     "options": [
       {
@@ -72216,7 +72216,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -72229,7 +72229,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p015-q157",
@@ -72271,7 +72271,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p015-q158",
@@ -72313,7 +72313,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p015-q161",
@@ -72355,7 +72355,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p016-q164",
@@ -72363,7 +72363,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "topic": "Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue",
     "question": "UInar nerve injury might produce:",
     "options": [
       {
@@ -72384,7 +72384,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -72397,7 +72397,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p016-q166",
@@ -72405,7 +72405,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "As regard supination, which of the following statements is true?",
     "options": [
       {
@@ -72426,7 +72426,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -72439,7 +72439,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p016-q168",
@@ -72481,7 +72481,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p016-q169",
@@ -72523,7 +72523,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p016-q170",
@@ -72531,7 +72531,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "In the forearm which one of the following statements is true:",
     "options": [
       {
@@ -72552,7 +72552,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -72565,7 +72565,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p016-q171",
@@ -72607,7 +72607,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p016-q172",
@@ -72615,7 +72615,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-ul-anatomy-20245fe0d5"
     ],
-    "topic": "Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
+    "topic": "Upper Limb Anatomy \u2014 The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
     "question": "Which muscle is innervated by the radial nerve?",
     "options": [
       {
@@ -72636,7 +72636,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy \u2014 The Hand: Synovial Sheaths, Muscles and Flexor Sheaths) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -72649,7 +72649,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p017-q173",
@@ -72691,7 +72691,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p017-q174",
@@ -72733,7 +72733,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p017-q175",
@@ -72775,7 +72775,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p017-q176",
@@ -72817,7 +72817,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p017-q177",
@@ -72859,7 +72859,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p017-q178",
@@ -72901,7 +72901,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p017-q179",
@@ -72943,7 +72943,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p017-q181",
@@ -72989,7 +72989,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p017-q182",
@@ -73035,7 +73035,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p018-q183",
@@ -73081,7 +73081,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p018-q184",
@@ -73127,7 +73127,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p018-q185",
@@ -73173,7 +73173,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p018-q186",
@@ -73219,7 +73219,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p018-q187",
@@ -73252,7 +73252,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology — Additional points from lecture slides) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology \u2014 Additional points from lecture slides) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -73265,7 +73265,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p018-q188",
@@ -73311,7 +73311,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p018-q189",
@@ -73357,7 +73357,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p018-q190",
@@ -73403,7 +73403,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p019-q191",
@@ -73449,7 +73449,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p019-q192",
@@ -73495,7 +73495,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p019-q193",
@@ -73541,7 +73541,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p019-q195",
@@ -73587,7 +73587,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p019-q197",
@@ -73633,7 +73633,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p019-q198",
@@ -73679,7 +73679,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p019-q199",
@@ -73687,7 +73687,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following is correct about the elbow Joint?",
     "options": [
       {
@@ -73712,7 +73712,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
@@ -73725,7 +73725,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p020-q200",
@@ -73771,7 +73771,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "exam101-1WrC2g-p020-q201",
@@ -73817,7 +73817,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) \u00b7 2025"
   },
   {
     "id": "bank101-1P_umi-p002-q016",
@@ -73877,7 +73877,7 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "Loss of sensation of the little finger & medial 1⁄2 of the ring finger."
+        "text": "Loss of sensation of the little finger & medial 1\u20442 of the ring finger."
       },
       {
         "id": "C",
@@ -73932,7 +73932,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ❗Handout Lectures Anatomy MSK101 Part One) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \u2757Handout Lectures Anatomy MSK101 Part One) and is marked unverified.",
     "sources": [
       {
         "file": "MSK FINAL questions answers ....pdf",
@@ -74040,7 +74040,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "topic": "Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue",
     "question": " Inar nerve injury might produce U :",
     "options": [
       {
@@ -74061,7 +74061,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue) and is marked unverified.",
     "sources": [
       {
         "file": "MSK FINAL questions answers ....pdf",
@@ -74126,7 +74126,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": " of the following is true about biceps muscle Which :",
     "options": [
       {
@@ -74147,7 +74147,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "MSK FINAL questions answers ....pdf",
@@ -74169,7 +74169,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": " statements is true regarding the Which of the following wrist joint:",
     "options": [
       {
@@ -74190,7 +74190,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
     "sources": [
       {
         "file": "MSK FINAL questions answers ....pdf",
@@ -74685,7 +74685,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "topic": "Junqueira Histology (MSK) Ch 5 \u2014 Cells of Connective Tissue",
     "question": "What is the main component of the cell membrane among phospholipids?",
     "options": [
       {
@@ -75244,7 +75244,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
-    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
     "question": "What is the major sterol found in animals?",
     "options": [
       {
@@ -75373,7 +75373,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "From which of the following is Glycerophospholipid derived?",
     "options": [
       {
@@ -76496,19 +76496,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "β-carbon"
+        "text": "\u03b2-carbon"
       },
       {
         "id": "B",
-        "text": "α-carbon"
+        "text": "\u03b1-carbon"
       },
       {
         "id": "C",
-        "text": "γ-carbon"
+        "text": "\u03b3-carbon"
       },
       {
         "id": "D",
-        "text": "δ-carbon"
+        "text": "\u03b4-carbon"
       }
     ],
     "correctOptionId": "B",
@@ -77050,7 +77050,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch5-fibers-of-connective-tissue-d25cefe26e"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 5 — Fibers of Connective Tissue",
+    "topic": "Junqueira Histology (MSK) Ch 5 \u2014 Fibers of Connective Tissue",
     "question": "What property makes glycine unique among amino acids?",
     "options": [
       {
@@ -77532,7 +77532,7 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "Bond between the α-carboxyl group of one amino acid and the α-amino group of another"
+        "text": "Bond between the \u03b1-carboxyl group of one amino acid and the \u03b1-amino group of another"
       },
       {
         "id": "C",
@@ -77661,7 +77661,7 @@ window.practiceQuestions = [
       },
       {
         "id": "B",
-        "text": "Folding of the polypeptide chain into α-helix or β-sheet"
+        "text": "Folding of the polypeptide chain into \u03b1-helix or \u03b2-sheet"
       },
       {
         "id": "C",
@@ -77739,7 +77739,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": "What characterizes the α-helix structure of proteins?",
+    "question": "What characterizes the \u03b1-helix structure of proteins?",
     "options": [
       {
         "id": "A",
@@ -77953,7 +77953,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch2-the-plasma-membrane-359e318a40"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 2 — The Plasma Membrane",
+    "topic": "Junqueira Histology (FHB) Ch 2 \u2014 The Plasma Membrane",
     "question": "What defines a polypeptide chain in a protein?",
     "options": [
       {
@@ -78267,7 +78267,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Formation of β-pleated sheets"
+        "text": "Formation of \u03b2-pleated sheets"
       },
       {
         "id": "D",
@@ -78341,15 +78341,15 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": "Which protein conformation change is associated with Alzheimer’s disease?",
+    "question": "Which protein conformation change is associated with Alzheimer\u2019s disease?",
     "options": [
       {
         "id": "A",
-        "text": "β-sheet to α-helix"
+        "text": "\u03b2-sheet to \u03b1-helix"
       },
       {
         "id": "B",
-        "text": "α-helix to β-sheet"
+        "text": "\u03b1-helix to \u03b2-sheet"
       },
       {
         "id": "C",
@@ -78384,19 +78384,19 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": "Which characteristic senile protein increases in Alzheimer’s disease?",
+    "question": "Which characteristic senile protein increases in Alzheimer\u2019s disease?",
     "options": [
       {
         "id": "A",
-        "text": "γ-amyloid"
+        "text": "\u03b3-amyloid"
       },
       {
         "id": "B",
-        "text": "β-amyloid"
+        "text": "\u03b2-amyloid"
       },
       {
         "id": "C",
-        "text": "α-amyloid"
+        "text": "\u03b1-amyloid"
       },
       {
         "id": "D",
@@ -78598,7 +78598,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following is an example of a metalloprotein?",
     "options": [
       {
@@ -78727,7 +78727,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which cells are responsible for synthesizing collagen in teeth?",
     "options": [
       {
@@ -78813,7 +78813,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch5-summary-of-key-points-552c880d91"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 5 — Connective Tissue: Summary of Key Points",
+    "topic": "Junqueira Histology (MSK) Ch 5 \u2014 Connective Tissue: Summary of Key Points",
     "question": "Elastin is primarily found in which tissues?",
     "options": [
       {
@@ -78990,11 +78990,11 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "It has γ chains instead of β chains"
+        "text": "It has \u03b3 chains instead of \u03b2 chains"
       },
       {
         "id": "B",
-        "text": "It contains no α chains"
+        "text": "It contains no \u03b1 chains"
       },
       {
         "id": "C",
@@ -79033,7 +79033,7 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Mutation in α-chain of hemoglobin"
+        "text": "Mutation in \u03b1-chain of hemoglobin"
       },
       {
         "id": "B",
@@ -79463,11 +79463,11 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "Excess production of α and β subunits"
+        "text": "Excess production of \u03b1 and \u03b2 subunits"
       },
       {
         "id": "B",
-        "text": "Reduced production of α and β subunits"
+        "text": "Reduced production of \u03b1 and \u03b2 subunits"
       },
       {
         "id": "C",
@@ -80061,7 +80061,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": "What is the last nucleotide sequence at the 3’ terminus of tRNA?",
+    "question": "What is the last nucleotide sequence at the 3\u2019 terminus of tRNA?",
     "options": [
       {
         "id": "A",
@@ -80847,7 +80847,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Single-strand binding protein (DNA β Protein)"
+        "text": "Single-strand binding protein (DNA \u03b2 Protein)"
       },
       {
         "id": "D",
@@ -81269,11 +81269,11 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "3’ to 5’"
+        "text": "3\u2019 to 5\u2019"
       },
       {
         "id": "B",
-        "text": "5’ to 3’"
+        "text": "5\u2019 to 3\u2019"
       },
       {
         "id": "C",
@@ -81437,7 +81437,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
     ],
     "topic": "Nucleic acid Chemistry & Molecular biology",
-    "question": "Which RNA polymerase is inhibited by α-amanitin?",
+    "question": "Which RNA polymerase is inhibited by \u03b1-amanitin?",
     "options": [
       {
         "id": "A",
@@ -81952,7 +81952,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-ul-anatomy-72a7fa28e8"
     ],
-    "topic": "Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery",
+    "topic": "Upper Limb Anatomy \u2014 Pectoral Region, Axilla and Axillary Artery",
     "question": "One of Freud's major contributions was his",
     "options": [
       {
@@ -82601,7 +82601,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-psy101-psychology-introduction-and-doctor-patient-relationship-5ff15324"
     ],
-    "topic": "Introduction to Psychology and the Doctor–Patient Relationship",
+    "topic": "Introduction to Psychology and the Doctor\u2013Patient Relationship",
     "question": "Models of the doctor patient relationship include",
     "options": [
       {
@@ -83606,7 +83606,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-skm-068c657e99"
     ],
-    "topic": "Skeletal Muscle Physiology — Neuromuscular Junction and Motor Unit",
+    "topic": "Skeletal Muscle Physiology \u2014 Neuromuscular Junction and Motor Unit",
     "question": "In evolutional theory",
     "options": [
       {
@@ -83666,7 +83666,7 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "Müller-Lyer illusion."
+        "text": "Mu\u0308ller-Lyer illusion."
       },
       {
         "id": "D",
@@ -84311,7 +84311,7 @@ window.practiceQuestions = [
       "101-psy101-psychology-introduction-to-psychology-beb4cad1"
     ],
     "topic": "Introduction to Psychology",
-    "question": "Generating a large number of possible solutions is✓",
+    "question": "Generating a large number of possible solutions is\u2713",
     "options": [
       {
         "id": "A",
@@ -84357,7 +84357,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-psy101-psychology-introduction-and-doctor-patient-relationship-5ff15324"
     ],
-    "topic": "Introduction to Psychology and the Doctor–Patient Relationship",
+    "topic": "Introduction to Psychology and the Doctor\u2013Patient Relationship",
     "question": "In the teacher student model of doctor patient relationship",
     "options": [
       {
@@ -84378,7 +84378,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology and the Doctor–Patient Relationship) and is marked unverified.",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology and the Doctor\u2013Patient Relationship) and is marked unverified.",
     "sources": [
       {
         "file": "PSY MCQ final.pdf",
@@ -84983,7 +84983,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-2-ans-48ff1a64d7"
     ],
-    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
     "question": "When the adrenal medulla is activated by the sympathetic nervous system----- ---- -is secreted",
     "options": [
       {
@@ -85332,7 +85332,7 @@ window.practiceQuestions = [
       "101-psy101-psychology-6-aggression-and-violence-96a72757"
     ],
     "topic": "6. Aggression and violence",
-    "question": "Low levels of which neurotransmitter has been implicated in studies of aggression✓",
+    "question": "Low levels of which neurotransmitter has been implicated in studies of aggression\u2713",
     "options": [
       {
         "id": "A",
@@ -85374,7 +85374,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
-    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "topic": "Carbohydrates of Physiological Significance \u2014 1. Carbohydrates of Physiological Significance [Reference]",
     "question": "Hereditary is responsible for",
     "options": [
       {
@@ -85508,7 +85508,7 @@ window.practiceQuestions = [
       "101-fhb101-histology-histology-course-notes-372278e5"
     ],
     "topic": "Histology Course Notes",
-    "question": "The definition of memory is that it is an active system that receives, organizes, and✓",
+    "question": "The definition of memory is that it is an active system that receives, organizes, and\u2713",
     "options": [
       {
         "id": "A",
@@ -85813,7 +85813,7 @@ window.practiceQuestions = [
       "101-psy101-psychology-introduction-to-psychology-beb4cad1"
     ],
     "topic": "Introduction to Psychology",
-    "question": "A child who occasionally gets rewarded with candy after asking her grandmother for a✓ treat\" is being rewarded on a schedule",
+    "question": "A child who occasionally gets rewarded with candy after asking her grandmother for a\u2713 treat\" is being rewarded on a schedule",
     "options": [
       {
         "id": "A",
@@ -86027,7 +86027,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch6-white-adipose-tissue-d18448329d"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 6 — White Adipose Tissue",
+    "topic": "Junqueira Histology (MSK) Ch 6 \u2014 White Adipose Tissue",
     "question": "Physical growth and development is called",
     "options": [
       {
@@ -86422,7 +86422,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis",
     "question": "Phases of concept formation include",
     "options": [
       {
@@ -86512,7 +86512,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
     ],
-    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "topic": "Junqueira Histology (FHB) Ch 3 \u2014 The Cell Cycle and Mitosis",
     "question": "Compliance of patients may be improved by",
     "options": [
       {
@@ -86890,7 +86890,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p002-q002",
@@ -86932,7 +86932,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p003-q003",
@@ -86974,7 +86974,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p004-q004",
@@ -87016,7 +87016,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p005-q005",
@@ -87058,7 +87058,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p006-q006",
@@ -87100,7 +87100,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p007-q007",
@@ -87142,7 +87142,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p008-q008",
@@ -87184,7 +87184,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p009-q009",
@@ -87226,7 +87226,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p010-q010",
@@ -87268,7 +87268,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p011-q011",
@@ -87310,7 +87310,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p012-q012",
@@ -87352,7 +87352,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p013-q013",
@@ -87394,7 +87394,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p014-q015",
@@ -87436,7 +87436,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p015-q016",
@@ -87478,7 +87478,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p016-q017",
@@ -87520,7 +87520,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p017-q018",
@@ -87562,7 +87562,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p018-q019",
@@ -87604,7 +87604,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p019-q020",
@@ -87646,7 +87646,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p020-q021",
@@ -87680,7 +87680,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p021-q022",
@@ -87714,7 +87714,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p022-q023",
@@ -87748,7 +87748,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p023-q024",
@@ -87782,7 +87782,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p024-q025",
@@ -87816,7 +87816,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p025-q026",
@@ -87850,7 +87850,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p026-q027",
@@ -87858,7 +87858,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
-    "topic": "️FHB 101 General anatomy new",
+    "topic": "\ufe0fFHB 101 General anatomy new",
     "question": "Which of the following statements is properly describing compact bone?",
     "options": [
       {
@@ -87892,7 +87892,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p027-q028",
@@ -87934,7 +87934,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p028-q029",
@@ -87976,7 +87976,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p029-q030",
@@ -88018,7 +88018,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p030-q031",
@@ -88060,7 +88060,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p031-q032",
@@ -88102,7 +88102,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p032-q033",
@@ -88110,7 +88110,7 @@ window.practiceQuestions = [
     "lectureIds": [
       "101-msk101-1-histology-junqueira-ch8-osteogenesis-fd8491dc01"
     ],
-    "topic": "Junqueira Histology (MSK) Ch 8 — Osteogenesis",
+    "topic": "Junqueira Histology (MSK) Ch 8 \u2014 Osteogenesis",
     "question": "During which stage of ossification do chondrocytes enlarge in size?",
     "options": [
       {
@@ -88144,7 +88144,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p033-q034",
@@ -88186,7 +88186,7 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
   },
   {
     "id": "exam101-15xBv--p034-q035",
@@ -88228,6 +88228,1212 @@ window.practiceQuestions = [
       "final"
     ],
     "pastExam": true,
-    "subtopic": "MSK101-1 final ex 2020 · 2020"
+    "subtopic": "MSK101-1 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p001-q001",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
+    "topic": "4-MSK 101-2 Pharmacodynamics-1",
+    "question": "The drug of choice for the treatment of anaphylactic shock is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "B",
+        "text": "Norepinephrine"
+      },
+      {
+        "id": "C",
+        "text": "Isoproterenol"
+      },
+      {
+        "id": "D",
+        "text": "Atropine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 4-MSK 101-2 Pharmacodynamics-1) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p002-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-1-cytology-1-26-27-intro-basic-info-3a8e15a4"
+    ],
+    "topic": "Cytology (1): Introduction and Basic Information",
+    "question": "Indicate the alpha-1-selective receptor antagonist:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenylephrine"
+      },
+      {
+        "id": "B",
+        "text": "Prazosin"
+      },
+      {
+        "id": "C",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "D",
+        "text": "Dopamine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytology (1): Introduction and Basic Information) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "2",
+        "question": "2",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p004-q004",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
+    "topic": "9-Cholinergic drugs",
+    "question": "Chronic long-term therapy of myasthenia gravis is usually done with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edrophonium"
+      },
+      {
+        "id": "B",
+        "text": "Neostigmine"
+      },
+      {
+        "id": "C",
+        "text": "Echothiophate"
+      },
+      {
+        "id": "D",
+        "text": "Carbachol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "4",
+        "question": "4",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p005-q005",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wqwl05wugptkxleoc7j-pp4bichpqv0l"
+    ],
+    "topic": "7-Adrenergic Receptors Blockers",
+    "question": "Contraindication of beta adrenergic receptor blockers is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchial asthma"
+      },
+      {
+        "id": "B",
+        "text": "Ischemic heart disease"
+      },
+      {
+        "id": "C",
+        "text": "Hypertension"
+      },
+      {
+        "id": "D",
+        "text": "Cardiac arrhythmia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "5",
+        "question": "5",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p006-q006",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "Heart rate is decreased by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propranolol"
+      },
+      {
+        "id": "B",
+        "text": "Isoprenaline"
+      },
+      {
+        "id": "C",
+        "text": "Dopamine"
+      },
+      {
+        "id": "D",
+        "text": "Dobutamine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Lipids of Physiological Significance) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "6",
+        "question": "6",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p007-q007",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
+    "topic": "1-MSK101-2 Pharmacokinetics-1",
+    "question": "Drug administered through the following route is most likely to be subjected to first-pass metabolism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral"
+      },
+      {
+        "id": "B",
+        "text": "Sublingual"
+      },
+      {
+        "id": "C",
+        "text": "Subcutaneous"
+      },
+      {
+        "id": "D",
+        "text": "Intramuscular"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1-MSK101-2 Pharmacokinetics-1) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "7",
+        "question": "7",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p008-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "\ufe0fFHB 101 General anatomy new",
+    "question": "Antagonist is a substance that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interacts with the receptor without producing any effect"
+      },
+      {
+        "id": "B",
+        "text": "Interacts with the receptor and initiates changes in cell function, producing various effects"
+      },
+      {
+        "id": "C",
+        "text": "Increases concentration of another substance to produce effect"
+      },
+      {
+        "id": "D",
+        "text": "Interacts with plasma proteins and doesn't produce any effect"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: \ufe0fFHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "8",
+        "question": "8",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p010-q010",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
+    "topic": "1-MSK101-2 Pharmacokinetics-1",
+    "question": "The following route of drug administration avoid first-pass metabolism:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral route."
+      },
+      {
+        "id": "B",
+        "text": "Sublingual administration"
+      },
+      {
+        "id": "C",
+        "text": "Inhalation"
+      },
+      {
+        "id": "D",
+        "text": "High rectal administration"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "10",
+        "question": "10",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p011-q011",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-general-pharmacology-ed5ced1d5a"
+    ],
+    "topic": "General Pharmacology",
+    "question": "Pharmacodynamics include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Absorption of drugs"
+      },
+      {
+        "id": "B",
+        "text": "Actions of drugs"
+      },
+      {
+        "id": "C",
+        "text": "Distribution of drugs"
+      },
+      {
+        "id": "D",
+        "text": "Biotransformation of drugs"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "11",
+        "question": "11",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p012-q012",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fxi90diudow5eh3awf2gbn5zk018xhos"
+    ],
+    "topic": "2-Pharmacodynamics part 2",
+    "question": "Type B or bizarre adverse drug reaction is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Augmented effect of the drug"
+      },
+      {
+        "id": "B",
+        "text": "Allergic effect of the drug"
+      },
+      {
+        "id": "C",
+        "text": "Effect seen on chronic use of the drug"
+      },
+      {
+        "id": "D",
+        "text": "Delayed effect of the drug"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "12",
+        "question": "12",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p013-q014",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8"
+    ],
+    "topic": "6-Adrenergic - Sympathomimetic drugs-1",
+    "question": "Dopamine is preferred in shock associated with renal impairment",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "13",
+        "question": "14",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p014-q015",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1il4yz6xn-wxqks0bjz6zflvgy7ztqqph"
+    ],
+    "topic": "8- Cholinergic 2",
+    "question": "Hyoscine transdermal patch can be used for motion sickness",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "14",
+        "question": "15",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p015-q016",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1il4yz6xn-wxqks0bjz6zflvgy7ztqqph"
+    ],
+    "topic": "8- Cholinergic 2",
+    "question": "Atropine can be used as preanesthetic medication",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "15",
+        "question": "16",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p016-q017",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wqwl05wugptkxleoc7j-pp4bichpqv0l"
+    ],
+    "topic": "7-Adrenergic Receptors Blockers",
+    "question": "Beta adrenergic receptor blockers are contraindicated in vasospastic (Prinzmetal's) angina pectoris",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "16",
+        "question": "17",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p017-q018",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "Epinephrine is contraindicated in hypertensive patients.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "17",
+        "question": "18",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p018-q019",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-ans-48ff1a64d7"
+    ],
+    "topic": "Autonomic Nervous System (ANS) Physiology \u2014 Department Book",
+    "question": "Actin acts as ATPase enzyme to hydrolyze ATP during contraction.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "18",
+        "question": "19",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p019-q020",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1f5f4d-goxwyihtxg7ou4pidrd5piti"
+    ],
+    "topic": "3. Physiology NERVE",
+    "question": "When the membrane potential reaches + 35 mv during action potential the inactivation gates of Na+ voltage gated channels close while the activation gates are still open.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 3. Physiology NERVE) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "19",
+        "question": "20",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p020-q021",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-skm-1743dd95b3"
+    ],
+    "topic": "Skeletal Muscle Physiology \u2014 Gradation, Fatigue and Denervation",
+    "question": "Glycogen can be used for both aerobic and anaerobic energy production by the muscle.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "20",
+        "question": "21",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p021-q022",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1f5f4d-goxwyihtxg7ou4pidrd5piti"
+    ],
+    "topic": "3. Physiology NERVE",
+    "question": "The absolute refractory period of skeletal muscle action potential coincides with most of muscle contraction period.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "21",
+        "question": "22",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p022-q023",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1f5f4d-goxwyihtxg7ou4pidrd5piti"
+    ],
+    "topic": "3. Physiology NERVE",
+    "question": "Conduction of action potential is faster in myelinated nerves.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "22",
+        "question": "23",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p023-q024",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "Parasympathetic stimulation decreases the secretion of digestive glands.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "23",
+        "question": "24",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p024-q025",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx"
+    ],
+    "topic": "Autonomic Summary",
+    "question": "Sympathetic stimulation produces dilatation of bronchi and bronchioles.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Summary) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "24",
+        "question": "25",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p025-q026",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-drive-1qjr1czvdf8ptnrdpne-ebwedzkf2lxfg"
+    ],
+    "topic": "5- Skeletal Muscles",
+    "question": "Which of the following is NOT associated with fatigue of skeletal muscle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreased force of contraction."
+      },
+      {
+        "id": "B",
+        "text": "Incomplete relaxation."
+      },
+      {
+        "id": "C",
+        "text": "Prolonged simple muscle twitch."
+      },
+      {
+        "id": "D",
+        "text": "Tetanic contraction needs higher frequency of stimulation than normal."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 5- Skeletal Muscles) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "25",
+        "question": "26",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p026-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "What is the best description of a tetanic contraction in a skeletal muscle fiber?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single action potential in the motor neuron causes a sustained contraction."
+      },
+      {
+        "id": "B",
+        "text": "Multiple action potentials in the motor neuron cause a sustained contraction."
+      },
+      {
+        "id": "C",
+        "text": "The action potential in the muscle cell is prolonged to last as long as the contraction."
+      },
+      {
+        "id": "D",
+        "text": "The action potential in the muscle cell is prolonged to last as long as the contraction."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "26",
+        "question": "27",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p027-q028",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch10-smooth-muscle-and-regeneration-647c9c7352"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 10 \u2014 Smooth Muscle and Regeneration",
+    "question": "The function of tropomyosin in skeletal muscle is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "binding to myosin during contraction."
+      },
+      {
+        "id": "B",
+        "text": "acting as a relaxing protein at rest by covering the binding sites on actin."
+      },
+      {
+        "id": "C",
+        "text": "sliding on actin to produce shortening."
+      },
+      {
+        "id": "D",
+        "text": "releasing Ca++ after propagation of action potential."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "27",
+        "question": "28",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p028-q029",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1doajpvsnguu3ylpqv4rgujuofq7gmzcr"
+    ],
+    "topic": "3. Nerve",
+    "question": "Regarding local excitatory state (local response) in nerve fiber:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amplitude does not depend on the intensity of the stimulus."
+      },
+      {
+        "id": "B",
+        "text": "Shows small reversal of polarity."
+      },
+      {
+        "id": "C",
+        "text": "It is accompanied by refractory period."
+      },
+      {
+        "id": "D",
+        "text": "It is accompanied by opening of some Na+ voltage-gated channels."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 3. Nerve) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "28",
+        "question": "29",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p029-q030",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch8-summary-of-key-points-d2acdd8630"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 8 \u2014 Bone: Summary of Key Points",
+    "question": "At resting membrane potential:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The membrane is more permeable to K+ than Na+"
+      },
+      {
+        "id": "B",
+        "text": "K+ voltage-gated channels are open."
+      },
+      {
+        "id": "C",
+        "text": "Na+ voltage-gated channels are open."
+      },
+      {
+        "id": "D",
+        "text": "The inner gate of Na+ voltage-gated channel is closed."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "29",
+        "question": "30",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p030-q031",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-ans-518ff464d3"
+    ],
+    "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
+    "question": "Regarding electrical stimulation of nerve fibers, which of the following statements is NOT correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supra-minimal electric stimulus is more effective than threshold stimulus."
+      },
+      {
+        "id": "B",
+        "text": "Rheobase is the minimal strength of current needed to stimulate the nerve."
+      },
+      {
+        "id": "C",
+        "text": "Stimuli of very short duration cannot stimulate the nerve."
+      },
+      {
+        "id": "D",
+        "text": "Within limits, the duration of application of the stimulus is inversely proportional to the strength of the stimulus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "30",
+        "question": "31",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p032-q033",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "question": "Which of the following can increase heart rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Drug that inhibits beta adrenergic receptors."
+      },
+      {
+        "id": "B",
+        "text": "Stimulation of the vagus."
+      },
+      {
+        "id": "C",
+        "text": "Drug that inhibits muscarinic receptor of acetylcholine."
+      },
+      {
+        "id": "D",
+        "text": "Drug that stimulates muscarinic receptor of acetylcholine."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytogenetics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "32",
+        "question": "33",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p033-q034",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Vagal parasympathetic fibers have the following function:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchodilatation."
+      },
+      {
+        "id": "B",
+        "text": "Constriction of pupils of the eyes."
+      },
+      {
+        "id": "C",
+        "text": "Motor to the stomach."
+      },
+      {
+        "id": "D",
+        "text": "Contraction of pyloric sphincter."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "33",
+        "question": "34",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
+  },
+  {
+    "id": "exam101-1B56gl-p034-q035",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "The autonomic nervous system:",
+    "options": [
+      {
+        "id": "A",
+        "text": "controls contraction of skeletal muscles."
+      },
+      {
+        "id": "B",
+        "text": "is voluntary."
+      },
+      {
+        "id": "C",
+        "text": "regulates smooth and cardiac muscles contraction."
+      },
+      {
+        "id": "D",
+        "text": "arises from anterior horn of grey matter of spinal cord."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK101-2 final ex 2020.pdf",
+        "page": "34",
+        "question": "35",
+        "driveId": "1B56gluDwjMsypqNvEx1vqPUDOtKaQLze"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-2 final ex 2020 \u00b7 2020"
   }
 ];
