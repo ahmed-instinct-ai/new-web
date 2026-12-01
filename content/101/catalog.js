@@ -4142,26 +4142,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-msk101-2-physiology-drive-1gzculpk1bfvtoohng6llg67tixbpkm-w",
-      "title": "4. Physiology SKELETAL MUSCLE",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 16,
-      "file": "101-msk101-2-physiology-drive-1gzculpk1bfvtoohng6llg67tixbpkm-w.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk101-2",
-        "title": "Musculoskeletal 101-2",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 1
-      }
-    },
-    {
       "id": "101-fhb101-physiology-physiology-of-blood-and-body-fluids-a4ed9a3f",
       "title": "Physiology of Blood and Body Fluids",
       "subjectId": "physiology",
@@ -4765,6 +4745,7 @@ window.libraryCatalog = {
     "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
     "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
     "101-msk101-2-physiology-drive-1xlinw54cf-gzfm-8lgvhyzf6vo0czicr": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
-    "101-msk101-2-physiology-drive-15626zo9kptwr4kjf6c7gbyhpdttvszz9": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
+    "101-msk101-2-physiology-drive-15626zo9kptwr4kjf6c7gbyhpdttvszz9": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
+    "101-msk101-2-physiology-drive-1gzculpk1bfvtoohng6llg67tixbpkm-w": "101-msk101-2-skeletal-muscle-physiology-department-book-377e47e1d8"
   }
 };
