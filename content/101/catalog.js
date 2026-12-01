@@ -3782,26 +3782,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-msk101-2-physiology-drive-1nhkuimulgcbg9xywj163ohacpociq75p",
-      "title": "1. ANS Lec 1 PDF",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 1,
-      "file": "101-msk101-2-physiology-drive-1nhkuimulgcbg9xywj163ohacpociq75p.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk101-2",
-        "title": "Musculoskeletal 101-2",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 1
-      }
-    },
-    {
       "id": "101-msk101-2-physiology-drive-1u3kntbps-6sxpic2wyqaklpa9cf3w3wm",
       "title": "1. ANS Lec 1 PowerPoint",
       "subjectId": "physiology",
@@ -3869,26 +3849,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 4,
       "file": "101-msk101-2-physiology-drive-1dshydlvdxmbsavjz1dzr9bjdimvvoxd7.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk101-2",
-        "title": "Musculoskeletal 101-2",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 1
-      }
-    },
-    {
-      "id": "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm",
-      "title": "2. ANS Lec 2 PDF",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 5,
-      "file": "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "msk101-2",
@@ -4022,26 +3982,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e",
-      "title": "3. ANS 3 Lec 3 [PDF]",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 9,
-      "file": "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk101-2",
-        "title": "Musculoskeletal 101-2",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 1
-      }
-    },
-    {
       "id": "101-fhb101-physiology-5-iron-191c52e3",
       "title": "5. Iron",
       "subjectId": "physiology",
@@ -4162,26 +4102,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa",
-      "title": "4. ANS Lec 4 [PDF]",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 14,
-      "file": "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk101-2",
-        "title": "Musculoskeletal 101-2",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 1
-      }
-    },
-    {
       "id": "101-fhb101-physiology-blood-2025-part-2-5352f778",
       "title": "Blood 2025 part 2",
       "subjectId": "physiology",
@@ -4219,26 +4139,6 @@ window.libraryCatalog = {
         "id": "physiology",
         "title": "Physiology",
         "order": 5
-      }
-    },
-    {
-      "id": "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry",
-      "title": "4. ANS Lec 4 [PowerPoint]",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 15,
-      "file": "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk101-2",
-        "title": "Musculoskeletal 101-2",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 1
       }
     },
     {
@@ -4342,26 +4242,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-msk101-2-physiology-drive-1xlinw54cf-gzfm-8lgvhyzf6vo0czicr",
-      "title": "ANS 1",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 19,
-      "file": "101-msk101-2-physiology-drive-1xlinw54cf-gzfm-8lgvhyzf6vo0czicr.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk101-2",
-        "title": "Musculoskeletal 101-2",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 1
-      }
-    },
-    {
       "id": "101-msk101-2-physiology-drive-1d4pcrea1if0sjfyvc-zaqyjchntqpukp",
       "title": "ANS 2",
       "subjectId": "physiology",
@@ -4369,26 +4249,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 20,
       "file": "101-msk101-2-physiology-drive-1d4pcrea1if0sjfyvc-zaqyjchntqpukp.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk101-2",
-        "title": "Musculoskeletal 101-2",
-        "order": 2
-      },
-      "subject": {
-        "id": "physiology",
-        "title": "Physiology",
-        "order": 1
-      }
-    },
-    {
-      "id": "101-msk101-2-physiology-drive-15626zo9kptwr4kjf6c7gbyhpdttvszz9",
-      "title": "ANS 3",
-      "subjectId": "physiology",
-      "subjectTitle": "Physiology",
-      "branch": null,
-      "order": 21,
-      "file": "101-msk101-2-physiology-drive-15626zo9kptwr4kjf6c7gbyhpdttvszz9.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "msk101-2",
@@ -4898,6 +4758,13 @@ window.libraryCatalog = {
     "101-msk101-1-anatomy-drive-1dukmzul5iqd6-azxljjz5mkl9azcu4ji": "101-msk101-1-upper-limb-anatomy-fawzi-gaballah-textbook-2196354ec4",
     "101-msk101-1-anatomy-drive-1t18-hzmjorlrznojhlu8w9sm07eu818o": "101-msk101-1-upper-limb-anatomy-fawzi-gaballah-textbook-2196354ec4",
     "101-msk101-1-anatomy-drive-1gzpk1bwftnnxjax6rzuj-4yu8i7woaag": "101-msk101-1-upper-limb-anatomy-fawzi-gaballah-textbook-2196354ec4",
-    "101-msk101-1-anatomy-drive-10ghpg3-obkfmpxwzoj3cjwid-ods-lh": "101-msk101-1-upper-limb-anatomy-fawzi-gaballah-textbook-2196354ec4"
+    "101-msk101-1-anatomy-drive-10ghpg3-obkfmpxwzoj3cjwid-ods-lh": "101-msk101-1-upper-limb-anatomy-fawzi-gaballah-textbook-2196354ec4",
+    "101-msk101-2-physiology-drive-1nhkuimulgcbg9xywj163ohacpociq75p": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
+    "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
+    "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
+    "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
+    "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
+    "101-msk101-2-physiology-drive-1xlinw54cf-gzfm-8lgvhyzf6vo0czicr": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
+    "101-msk101-2-physiology-drive-15626zo9kptwr4kjf6c7gbyhpdttvszz9": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
   }
 };

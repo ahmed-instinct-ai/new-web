@@ -15574,7 +15574,7 @@ window.practiceQuestions = [
     "id": "must101_7fc6ad9893db6c989cd4",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -15719,7 +15719,7 @@ window.practiceQuestions = [
     "id": "must101_944b7c747814116a2763",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -15860,7 +15860,7 @@ window.practiceQuestions = [
     "id": "must101_f259da69a0c6963e41ab",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
@@ -16076,7 +16076,7 @@ window.practiceQuestions = [
     "id": "must101_7ba8bc2d9e5142cd689c",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "2\\. ANS Lec 2 PDF",
     "examStages": [],
@@ -16326,7 +16326,7 @@ window.practiceQuestions = [
     "id": "must101_83460c173a7231894305",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -16367,7 +16367,7 @@ window.practiceQuestions = [
     "id": "must101_595a8e9b6555a70ecb25",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
@@ -16449,7 +16449,7 @@ window.practiceQuestions = [
     "id": "must101_e5b3b74f91c35b38e75e",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -16490,7 +16490,7 @@ window.practiceQuestions = [
     "id": "must101_f9e7f04dad1d331b540d",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -16743,7 +16743,7 @@ window.practiceQuestions = [
     "id": "must101_f63bba1eb4349e182d72",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
@@ -16825,7 +16825,7 @@ window.practiceQuestions = [
     "id": "must101_5383be6c58ff1d86441e",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "3\\. ANS 3 Lec 3 \\[PDF\\]",
     "examStages": [],
@@ -16866,7 +16866,7 @@ window.practiceQuestions = [
     "id": "must101_473315c3e2a6daed73f2",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -16989,7 +16989,7 @@ window.practiceQuestions = [
     "id": "must101_b8d3269886e23edfe19a",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "3\\. ANS 3 Lec 3 \\[PDF\\]",
     "examStages": [],
@@ -17071,7 +17071,7 @@ window.practiceQuestions = [
     "id": "must101_213091ec5eecc133bdbc",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -17171,7 +17171,7 @@ window.practiceQuestions = [
     "id": "must101_7062a56e43aa3e490c94",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "3\\. ANS 3 Lec 3 \\[PDF\\]",
     "examStages": [],
@@ -17251,7 +17251,7 @@ window.practiceQuestions = [
     "id": "must101_db6b8e04d645f28e237f",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
@@ -17582,7 +17582,7 @@ window.practiceQuestions = [
     "id": "must101_b31dd3f13f66734ddc69",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "3\\. ANS 3 Lec 3 \\[PDF\\]",
     "examStages": [],
@@ -17627,7 +17627,7 @@ window.practiceQuestions = [
     "id": "must101_9938d20231a626aa5639",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
@@ -17795,7 +17795,7 @@ window.practiceQuestions = [
     "id": "must101_30bc98eb66746fc658e7",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "2\\. ANS Lec 2 PDF",
     "examStages": [],
@@ -23479,7 +23479,7 @@ window.practiceQuestions = [
     "id": "must101_c5d5f61ef546802919f7",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -25366,7 +25366,7 @@ window.practiceQuestions = [
     "id": "must101_ba6cc7cacd98c2e56c48",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -25570,7 +25570,7 @@ window.practiceQuestions = [
     "id": "must101_01ca6281a566965cc853",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -25621,7 +25621,7 @@ window.practiceQuestions = [
     "id": "must101_7276382afacd24243665",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -25723,7 +25723,7 @@ window.practiceQuestions = [
     "id": "must101_6f9e318abe1d66a9adf3",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -25864,7 +25864,7 @@ window.practiceQuestions = [
     "id": "must101_c5843bba1f88792f560e",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -25905,7 +25905,7 @@ window.practiceQuestions = [
     "id": "must101_13894594f14719529bb7",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1iwyg3cgm4nrfcjja32hlc8iyz4fub4fa"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PDF\\]",
     "examStages": [],
@@ -25991,7 +25991,7 @@ window.practiceQuestions = [
     "id": "must101_1a58d42e687ce5fa121a",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "2\\. ANS Lec 2 PDF",
     "examStages": [],
@@ -26166,7 +26166,7 @@ window.practiceQuestions = [
     "id": "must101_e1b4af1356ace2758af2",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1rsbscd6epstxothtoc34b8c6klphfcbm"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "2\\. ANS Lec 2 PDF",
     "examStages": [],
@@ -26276,7 +26276,7 @@ window.practiceQuestions = [
     "id": "must101_c73b43d9a54d55c8dbf1",
     "moduleId": "msk101-2",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
     "examStages": [],
@@ -31727,7 +31727,7 @@ window.practiceQuestions = [
     "id": "must101_a509aab09e948def6710",
     "moduleId": "msk101-1",
     "lectureIds": [
-      "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e"
+      "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d"
     ],
     "topic": "Unresolved topic",
     "examStages": [],
@@ -31763,7 +31763,7 @@ window.practiceQuestions = [
     ],
     "citations": [
       {
-        "lectureId": "101-msk101-2-physiology-drive-1egc-arw1vizcmiemydmyxsinj0p4xl-e",
+        "lectureId": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
         "lectureTitle": "3. ANS 3 Lec 3 [PDF]",
         "blockIndex": 27,
         "excerpt": "e. Sympathetic & parasympathetic supply to the organs are usually\nantagonistic i.e., one is excitatory and the other is inhibitory. However, there\nare exceptions in which the actions of the two systems are complementary"
