@@ -1042,13 +1042,213 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-msk101-1-upper-limb-anatomy-fawzi-gaballah-textbook-2196354ec4",
-      "title": "Upper Limb Anatomy — Fawzi Gaballah Textbook",
+      "id": "101-msk101-1-ul-anatomy-98b63468f0",
+      "title": "Upper Limb Anatomy — Bones of the Upper Limb",
       "subjectId": "anatomy",
       "subjectTitle": "Anatomy",
       "branch": null,
       "order": 58,
-      "file": "101-msk101-1-upper-limb-anatomy-fawzi-gaballah-textbook-2196354ec4.json",
+      "file": "101-msk101-1-ul-anatomy-98b63468f0.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-72a7fa28e8",
+      "title": "Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-72a7fa28e8.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-58baa2b40a",
+      "title": "Upper Limb Anatomy — Muscles of the Shoulder and Back",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-58baa2b40a.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-9af897d634",
+      "title": "Upper Limb Anatomy — Muscles of the Arm and Forearm",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-9af897d634.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-342d0ddf53",
+      "title": "Upper Limb Anatomy — Extensor Retinaculum and Posterior Interosseous Nerve",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-342d0ddf53.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-f9238d82f2",
+      "title": "Upper Limb Anatomy — Median and Ulnar Nerves",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-f9238d82f2.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-602688b60f",
+      "title": "Upper Limb Anatomy — Radial and Ulnar Arteries",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-602688b60f.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-20245fe0d5",
+      "title": "Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-20245fe0d5.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-695b287b0a",
+      "title": "Upper Limb Anatomy — Movements of the Scapula and Shoulder Joint",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-695b287b0a.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-f553087187",
+      "title": "Upper Limb Anatomy — Wrist and Radio-ulnar Joints",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-f553087187.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-1",
+        "title": "Musculoskeletal 101-1",
+        "order": 1
+      },
+      "subject": {
+        "id": "anatomy",
+        "title": "Anatomy",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-1-ul-anatomy-0a7393db64",
+      "title": "Upper Limb Anatomy — Superficial Veins and Lymph Vessels",
+      "subjectId": "anatomy",
+      "subjectTitle": "Anatomy",
+      "branch": null,
+      "order": 58,
+      "file": "101-msk101-1-ul-anatomy-0a7393db64.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "msk101-1",
@@ -5130,6 +5330,7 @@ window.libraryCatalog = {
     "101-fhb101-blood-physiology-department-book-d007157b72": "101-fhb101-blood-80c1f08018",
     "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d": "101-msk101-2-ans-61aa382f8b",
     "101-msk101-2-skeletal-muscle-physiology-department-book-377e47e1d8": "101-msk101-2-skm-068c657e99",
-    "101-msk101-2-nerve-physiology-department-book-bae6d3fde4": "101-msk101-2-nerve-cd35592420"
+    "101-msk101-2-nerve-physiology-department-book-bae6d3fde4": "101-msk101-2-nerve-cd35592420",
+    "101-msk101-1-upper-limb-anatomy-fawzi-gaballah-textbook-2196354ec4": "101-msk101-1-ul-anatomy-98b63468f0"
   }
 };
