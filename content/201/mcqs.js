@@ -20355,9 +20355,9 @@ window.practiceQuestions = [
     ],
     "citations": [
       {
-        "lectureId": "201-res-histology-3-bronchi-and-bronchioles-pptx-456a6ecc",
+        "lectureId": "201-res-histology-3-bronchi-and-bronchioles-26eb9d6b",
         "lectureTitle": "[3] Bronchi and bronchioles",
-        "blockIndex": 39,
+        "blockIndex": 37,
         "excerpt": "Dome-shaped non-ciliated cells. Their cytoplasm contains basal rER, apical sER and many mitochondria and glycogen granules. secretory vesicles Golgi apparatus junctional complex SER nucleus ER -mitochondrion Clara cells SM basal lamina Capillary B Ci L 0000 Functions"
       },
       {
@@ -20672,9 +20672,9 @@ window.practiceQuestions = [
         "excerpt": "They are bipolar nerve cells. Their nuclei have intermediate level. Their dendrites extend downwards and end in olfactory vesicle (swelling) with many cilia."
       },
       {
-        "lectureId": "201-res-histology-1-nasal-cavity-05a1cfdd",
+        "lectureId": "201-res-histology-1-introduction-and-nasal-cavity-8ec65a35",
         "lectureTitle": "1. Nasal Cavity",
-        "blockIndex": 102,
+        "blockIndex": 80,
         "excerpt": "They are bipolar nerve cells. Their nuclei have intermediate level. Their dendrites extend downwards and end in olfactory vesicle (swelling) with many cilia."
       }
     ],
@@ -50892,9 +50892,9 @@ window.practiceQuestions = [
         "excerpt": "Fe deficiency anaemia (Hb 5gm/dl, decreased MCV, decreased MCHC) when the patient walks barefooted in infected soil? Ancylostoma duodenale Leishmania donovani Diphyllobothrium latum Babesia microti Which parasite causes Vitamin B12 deficiency anaemia (decreased RBCs count and Hb level, increased MCV and MCHC) after imported infected fish consumption (sushi and sashimi)? Ancylostoma duodenale Leishmania donovani Diphyllobothrium latum Babesia microti Which gold standard laboratory test you choose in a case of anaemi"
       },
       {
-        "lectureId": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
+        "lectureId": "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
         "lectureTitle": "parasites causing anaemia 201",
-        "blockIndex": 23,
+        "blockIndex": 109,
         "excerpt": "Babesia microti Which parasite causes Vitamin B12 deficiency anaemia (decreased RBCs count and Hb level, increased MCV and MCHC) after imported infected fish consumption (sushi and sashimi)? Ancylostoma duodenale Leishmania donovani Diphyllobothrium latum Babesia microti Which gold standard laboratory test you choose in a case of anaemia to exclude ancylostomiasis? Complete blood cout Stool examination Rapid diagnostic test (antigen) Polymerase chain reaction What is the feasible method you choose to"
       }
     ]
@@ -51205,9 +51205,9 @@ window.practiceQuestions = [
         "excerpt": "of blood elements of RBCs, WBCs and platelets If $1^{st}$ CBC done to this patient showed decreased erythrocytic count and Hb with normal MCV and MCHC (normocytic normochromic) and increased reticulocytic count. What is the most probable type of anaemia? Acute haemolytic anaemia Iron deficiency anaemia Hypoplastic anaemia Vitamin B12 deficiency anaemia If RDT (Antigen) revealed underlying parasitic aetiology in this patient, what is the underlying parasite? Plasmodium falciparum Plasmodium"
       },
       {
-        "lectureId": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
+        "lectureId": "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
         "lectureTitle": "parasites causing anaemia 201",
-        "blockIndex": 22,
+        "blockIndex": 39,
         "excerpt": "If $1^{st}$ CBC done to this patient showed decreased erythrocytic count and Hb with normal MCV and MCHC (normocytic normochromic) and increased reticulocytic count. What is the most probable type of anaemia? Acute haemolytic anaemia Iron deficiency anaemia Hypoplastic anaemia Vitamin B12 deficiency anaemia If RDT (Antigen) revealed underlying parasitic aetiology in this patient, what is the underlying parasite? Plasmodium falciparum Plasmodium vivax Plasmodium ovale Plasmodium malariae Which parasite causes"
       }
     ]
@@ -51329,9 +51329,9 @@ window.practiceQuestions = [
         "excerpt": "of blood elements of RBCs, WBCs and platelets If $1^{st}$ CBC done to this patient showed decreased erythrocytic count and Hb with normal MCV and MCHC (normocytic normochromic) and increased reticulocytic count. What is the most probable type of anaemia? Acute haemolytic anaemia Iron deficiency anaemia Hypoplastic anaemia Vitamin B12 deficiency anaemia If RDT (Antigen) revealed underlying parasitic aetiology in this patient, what is the underlying parasite? Plasmodium falciparum Plasmodium"
       },
       {
-        "lectureId": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
+        "lectureId": "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
         "lectureTitle": "parasites causing anaemia 201",
-        "blockIndex": 22,
+        "blockIndex": 39,
         "excerpt": "If $1^{st}$ CBC done to this patient showed decreased erythrocytic count and Hb with normal MCV and MCHC (normocytic normochromic) and increased reticulocytic count. What is the most probable type of anaemia? Acute haemolytic anaemia Iron deficiency anaemia Hypoplastic anaemia Vitamin B12 deficiency anaemia If RDT (Antigen) revealed underlying parasitic aetiology in this patient, what is the underlying parasite? Plasmodium falciparum Plasmodium vivax Plasmodium ovale Plasmodium malariae Which parasite causes"
       }
     ]
@@ -51416,9 +51416,9 @@ window.practiceQuestions = [
         "excerpt": "to exclude ancylostomiasis? Complete blood cout Stool examination Rapid diagnostic test (antigen) Polymerase chain reaction What is the feasible method you choose to avoid malaria infection on a long stay trip in an endemic area of malaria? Chemoprophylaxis Impregnated mosquito nets Integrated vector control Anti- mosquito Repellents Which parasite drastically cause pancytopenia? Leishmania donovani complex Plasmodium falciparum Ancylostoma duodenale Babesia bovis Hypersplenism and pancytopenia happens with which p"
       },
       {
-        "lectureId": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
+        "lectureId": "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
         "lectureTitle": "parasites causing anaemia 201",
-        "blockIndex": 24,
+        "blockIndex": 109,
         "excerpt": "Which parasite drastically cause pancytopenia? Leishmania donovani complex Plasmodium falciparum Ancylostoma duodenale Babesia bovis Hypersplenism and pancytopenia happens with which parasite? Schistosoma mansoni Diphyllobothrium latum Ancylostoma dodenale Trypanosoma b. rhodesiense Mention another parasite causing hypersplenism?"
       }
     ]
