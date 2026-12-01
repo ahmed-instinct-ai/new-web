@@ -53668,15 +53668,15 @@ window.practiceQuestions = [
     ],
     "citations": [
       {
-        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureId": "201-him-junqueira-histology-ch14-immune-system-lymphoid-organs-192af583",
         "lectureTitle": "Junqueira Histology - HIM Book",
-        "blockIndex": 910,
+        "blockIndex": 377,
         "excerpt": "The red pulp is composed almost entirely of splenic cords (of Billroth) and splenic sinusoids and is the site where effete RBCs in blood are removed (Figure 14–24). The splenic cords contain a network of reticular cells and fibers filled with T and B lymphocytes, macrophages, other leukocytes, and red blood cells. The splenic cords are separated by the sinusoids (Figure 14–25). Unusual elongated endothelial cells called stave cells line"
       },
       {
-        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureId": "201-him-junqueira-histology-ch14-immune-system-lymphoid-organs-192af583",
         "lectureTitle": "Junqueira Histology - HIM Book",
-        "blockIndex": 923,
+        "blockIndex": 390,
         "excerpt": "(a) The splenic red pulp is composed entirely of sinusoids (S) and splenic cords (C), both of which contain blood cells of all types. The cords, often called cords of Billroth, are reticular tissue rich in macrophages and lymphocytes. (×140; H&E)"
       }
     ]
@@ -54402,9 +54402,9 @@ window.practiceQuestions = [
     ],
     "citations": [
       {
-        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureId": "201-him-junqueira-histology-ch14-immune-system-lymphoid-organs-192af583",
         "lectureTitle": "Junqueira Histology - HIM Book",
-        "blockIndex": 825,
+        "blockIndex": 292,
         "excerpt": "Embedded in loose connective tissue, a lymph node has a convex surface where afferent lymphatics enter and a concave depression, the hilum, where an efferent lymphatic leaves and where an artery, vein, and nerve penetrate the organ (Figure 14–15). A dense connective tissue capsule surrounds the lymph node, extending trabeculae internally through which the blood vessels branch. Valves in the lymphatics ensure unidirectional lymph flow."
       },
       {
@@ -55156,9 +55156,9 @@ window.practiceQuestions = [
     ],
     "citations": [
       {
-        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureId": "201-him-junqueira-histology-ch14-immune-system-lymphoid-organs-192af583",
         "lectureTitle": "Junqueira Histology - HIM Book",
-        "blockIndex": 741,
+        "blockIndex": 208,
         "excerpt": "FIGURE 14–10 Medulla of the thymus with Hassall corpuscles."
       }
     ]
@@ -55371,9 +55371,9 @@ window.practiceQuestions = [
     ],
     "citations": [
       {
-        "lectureId": "201-him-junqueira-histology-him-book-c0f142dd0a",
+        "lectureId": "201-him-junqueira-histology-ch14-immune-system-lymphoid-organs-192af583",
         "lectureTitle": "Junqueira Histology - HIM Book",
-        "blockIndex": 774,
+        "blockIndex": 241,
         "excerpt": "■ Palatine tonsils, located posteriorly on the soft palate, are covered by stratified squamous epithelium. The surface area of each is enlarged with 10–20 deep invaginations or tonsillar crypts in which the epithelial lining is densely infiltrated with lymphocytes and other leukocytes (Figure 14–12). The lymphoid tissue is filled diffusely with lymphocytes, with many secondary lymphoid nodules around the crypts."
       }
     ]

@@ -1083,12 +1083,52 @@ window.libraryCatalog = {
     },
     {
       "id": "201-him-junqueira-histology-him-book-c0f142dd0a",
-      "title": "Junqueira Histology - HIM Book",
+      "title": "Junqueira Histology Ch 12: Blood",
       "subjectId": "histology",
       "subjectTitle": "Histology",
       "branch": null,
       "order": 22,
       "file": "201-him-junqueira-histology-him-book-c0f142dd0a.json",
+      "reviewStatus": "source-verified",
+      "module": {
+        "id": "him",
+        "title": "Haemopoietic and Immunity Module",
+        "order": 2
+      },
+      "subject": {
+        "id": "histology",
+        "title": "Histology",
+        "order": 2
+      }
+    },
+    {
+      "id": "201-him-junqueira-histology-ch13-hemopoiesis-4523a725",
+      "title": "Junqueira Histology Ch 13: Hemopoiesis",
+      "subjectId": "histology",
+      "subjectTitle": "Histology",
+      "branch": null,
+      "order": 22.1,
+      "file": "201-him-junqueira-histology-ch13-hemopoiesis-4523a725.json",
+      "reviewStatus": "source-verified",
+      "module": {
+        "id": "him",
+        "title": "Haemopoietic and Immunity Module",
+        "order": 2
+      },
+      "subject": {
+        "id": "histology",
+        "title": "Histology",
+        "order": 2
+      }
+    },
+    {
+      "id": "201-him-junqueira-histology-ch14-immune-system-lymphoid-organs-192af583",
+      "title": "Junqueira Histology Ch 14: The Immune System & Lymphoid Organs",
+      "subjectId": "histology",
+      "subjectTitle": "Histology",
+      "branch": null,
+      "order": 22.2,
+      "file": "201-him-junqueira-histology-ch14-immune-system-lymphoid-organs-192af583.json",
       "reviewStatus": "source-verified",
       "module": {
         "id": "him",
