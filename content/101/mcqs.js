@@ -60505,5 +60505,5694 @@ window.practiceQuestions = [
     ],
     "pastExam": true,
     "subtopic": "101 integrated final"
+  },
+  {
+    "id": "bank101-15ZzdL-p001-q001",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Which of the following acts as combined alpha and beta – adrenergic receptor agonist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "B",
+        "text": "Phenylephrine"
+      },
+      {
+        "id": "C",
+        "text": "Salbutamol"
+      },
+      {
+        "id": "D",
+        "text": "Noradrenaline"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p001-q002",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
+    ],
+    "topic": "5-Adrenergic 2",
+    "question": "Which of the following is a long- acting beta 2 agonist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Albuterol"
+      },
+      {
+        "id": "B",
+        "text": "Salmeterol"
+      },
+      {
+        "id": "C",
+        "text": "Pirbuterol"
+      },
+      {
+        "id": "D",
+        "text": "Orcipenaline"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 5-Adrenergic 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p001-q003",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Which of the following is an adverse effect of B 2 adrenergic agonists?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypoglycemia"
+      },
+      {
+        "id": "B",
+        "text": "Hypomagnesemia"
+      },
+      {
+        "id": "C",
+        "text": "Hypophosphatemia"
+      },
+      {
+        "id": "D",
+        "text": "Hypokalemia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p001-q004",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "A child on B2 adrenergic agonists for treatment of bronchial asthma may exhibit all of the following features EXCEPT :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tremors"
+      },
+      {
+        "id": "B",
+        "text": "Hypoglycemia"
+      },
+      {
+        "id": "C",
+        "text": "Hypokalemia"
+      },
+      {
+        "id": "D",
+        "text": "Bronchodilation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p001-q005",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-ans-518ff464d3"
+    ],
+    "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
+    "question": "All of the following are correct statements EXCEPTS :",
+    "options": [
+      {
+        "id": "A",
+        "text": "IV noradrenaline increases systolic and diastolic BP and causes tachycardia"
+      },
+      {
+        "id": "B",
+        "text": "IV adrenaline increases systolic , decrease diastolic BP and causes tachycardia"
+      },
+      {
+        "id": "C",
+        "text": "IV isoproterenol increase systolic, decreases diastolic BP and causes tachycardia"
+      },
+      {
+        "id": "D",
+        "text": "Dopamine improves renal perfusion"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology — Additional points from lecture slides) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p001-q006",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-drive-1kaq9vbubjr5dnfzn87u708pkc5bvwtqd"
+    ],
+    "topic": "3-Cartilage",
+    "question": "True statement out of the following is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "B 1 receptors in heart stimulate its contractions"
+      },
+      {
+        "id": "B",
+        "text": "B2 receptors in her stimulate its contraction"
+      },
+      {
+        "id": "C",
+        "text": "B1 receptors are present in smooth muscles"
+      },
+      {
+        "id": "D",
+        "text": "A1 receptors cause generalized vasodilation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 3-Cartilage) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p001-q007",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
+    "topic": "4-MSK 101-2 Pharmacodynamics-1",
+    "question": "A patient came to the emergency after receiving a pencillin injection, he was diagnosed to have anaphylactic shock. Which of the following is the only life- saving measure to treat him?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intravenous hydrocortisone hemisuccinate"
+      },
+      {
+        "id": "B",
+        "text": "Intravenous adrenaline hydrochloride"
+      },
+      {
+        "id": "C",
+        "text": "Intramuscular adrenaline hydrochloride"
+      },
+      {
+        "id": "D",
+        "text": "Intravenous glucose saline"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 4-MSK 101-2 Pharmacodynamics-1) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p002-q008",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "question": "A drug is shown to activate dopaminergic D1 and D2 and adrenergic α & β1 but not β2 receptors. Which of the following can be the drug being talked about?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dopamine"
+      },
+      {
+        "id": "B",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "C",
+        "text": "Adrenaline"
+      },
+      {
+        "id": "D",
+        "text": "Phenylephrine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p002-q009",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "A child has swallowed the contents of bottles of a nasal decongestant whose primary ingredient is α- adrenoceptor agonist drug. The signs of alpha activation the may occur in this patient include :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tachycardia"
+      },
+      {
+        "id": "B",
+        "text": "Dilatation of pupil"
+      },
+      {
+        "id": "C",
+        "text": "Vasodilation"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p002-q010",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch18-skin-glands-c1b7123d8b"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 18 — Skin Glands",
+    "question": "B2 adrenergic selective agonists are often effective in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Angina due to coronary insufficiency"
+      },
+      {
+        "id": "B",
+        "text": "Bronchial asthma"
+      },
+      {
+        "id": "C",
+        "text": "Delayed labor"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 18 — Skin Glands) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p002-q011",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "Indicate a cholinomimetic agent, which is related to direct-acting drugs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edrophonium"
+      },
+      {
+        "id": "B",
+        "text": "Physostigmine"
+      },
+      {
+        "id": "C",
+        "text": "Carbachol"
+      },
+      {
+        "id": "D",
+        "text": "Echothiophate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p002-q012",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "A patient presents at the emergency room with the following symptoms: excess salivation, lacrimation, sweating, confusion, frequent urination, diarrhea bradycardia. Which of the following agents is most likely to produce these symptoms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atropine"
+      },
+      {
+        "id": "B",
+        "text": "Malathion"
+      },
+      {
+        "id": "C",
+        "text": "Salbutamol"
+      },
+      {
+        "id": "D",
+        "text": "Edrophonium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p002-q013",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "A 35 year-old man is going to do a surgical operation, two hours before operation the anesthesiologist gave him atropine. Atropine is used as a preanesthetic medication due to all following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It corrects bradycardia during the operation."
+      },
+      {
+        "id": "B",
+        "text": "It decreases intestinal motility."
+      },
+      {
+        "id": "C",
+        "text": "It decreases post-operative vomiting."
+      },
+      {
+        "id": "D",
+        "text": "It induces bronchospasm and stimulates respiration"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p002-q014",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "A45year-old patient is going to do a surgical operation and will receive a neuromuscular blocker. At the end of the operation the action of neuromuscular blocker will be reversed by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atropine preceded by neostigmine."
+      },
+      {
+        "id": "B",
+        "text": "Neostigmine preceded by atropine."
+      },
+      {
+        "id": "C",
+        "text": "Atropine preceded by physostigmine."
+      },
+      {
+        "id": "D",
+        "text": "Physostigmine preceded by atropine."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p003-q015",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "Which of the following cholinomimetics is commonly used in the treatment of glaucoma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pilocarpine"
+      },
+      {
+        "id": "B",
+        "text": "Lobeline"
+      },
+      {
+        "id": "C",
+        "text": "Acetyl choline."
+      },
+      {
+        "id": "D",
+        "text": "Neostigmine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p003-q016",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
+    "topic": "9-Cholinergic drugs",
+    "question": "Which of the following cholinomimetics is most widely used for paralytic ileus and atony of the urinary bladder?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lobeline"
+      },
+      {
+        "id": "B",
+        "text": "Neostigmine"
+      },
+      {
+        "id": "C",
+        "text": "Pilocarpine"
+      },
+      {
+        "id": "D",
+        "text": "Echothiophate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p003-q017",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Which of the following cholinomimetics is used in the treatment of atropine intoxication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neostigmine"
+      },
+      {
+        "id": "B",
+        "text": "Carbochol"
+      },
+      {
+        "id": "C",
+        "text": "Physostigmine"
+      },
+      {
+        "id": "D",
+        "text": "Lobeline"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "3",
+        "question": "17",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p003-q018",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following drugs is used for acute toxic effects of organo- phosphorous compounds :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atropine"
+      },
+      {
+        "id": "B",
+        "text": "Pilocarpine"
+      },
+      {
+        "id": "C",
+        "text": "Labetalol."
+      },
+      {
+        "id": "D",
+        "text": "Edrophonium"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "3",
+        "question": "18",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p003-q019",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "Indicate the skeletal muscle relaxant, which is a depolarizing agent:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vecuronium"
+      },
+      {
+        "id": "B",
+        "text": "Scopolamine"
+      },
+      {
+        "id": "C",
+        "text": "Succinyicholine"
+      },
+      {
+        "id": "D",
+        "text": "Hexamethonium"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "3",
+        "question": "19",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p003-q020",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
+    "topic": "4-MSK 101-2 Pharmacodynamics-1",
+    "question": "Atropine causes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Miosis, a reduction in intraocular pressure and spasm of ciliary muscle"
+      },
+      {
+        "id": "B",
+        "text": "Mydriasis, a rise in intraocular pressure and cycloplegia"
+      },
+      {
+        "id": "C",
+        "text": "Miosis, a rise in intraocular pressure and cycloplegia"
+      },
+      {
+        "id": "D",
+        "text": "Mydriasis, increase in intraocular pressured spasm of ciliary muscle"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "3",
+        "question": "20",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p003-q021",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8"
+    ],
+    "topic": "6-Adrenergic - Sympathomimetic drugs-1",
+    "question": "A 55 year-old patient was admitted to ICU with cardiogenic shock, hypotension & renal impairment as a complication after cardiac surgery. Which of the following drugs is most likely to be given in this case?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Salbutamol."
+      },
+      {
+        "id": "B",
+        "text": "Dopamine"
+      },
+      {
+        "id": "C",
+        "text": "Prazosin"
+      },
+      {
+        "id": "D",
+        "text": "Atenolol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "3",
+        "question": "21",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p003-q022",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "All the following agents are non-selective sympathomimetic EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "B",
+        "text": "Isoprenaline."
+      },
+      {
+        "id": "C",
+        "text": "Phenylephrine"
+      },
+      {
+        "id": "D",
+        "text": "Dopamine."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "3",
+        "question": "22",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p004-q023",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "A65 year-old man suffering from hypertension & senile prostatic enlargement (SPE). He is treated with prazosin, This drug is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-selective B-adrenoceptor blocker."
+      },
+      {
+        "id": "B",
+        "text": "Alpha and beta -adrenoceptor blocker."
+      },
+      {
+        "id": "C",
+        "text": "Selective alpha 1 adrenoceptor blocker."
+      },
+      {
+        "id": "D",
+        "text": "Centrally acting alpha 2 -agonist."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "4",
+        "question": "23",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p004-q024",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8"
+    ],
+    "topic": "6-Adrenergic - Sympathomimetic drugs-1",
+    "question": "A 45 year-old patient suffering from severe hypotension is given norepinephrine, which of the following drugs can antagonize both its vascular and cardiac actions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atenolol."
+      },
+      {
+        "id": "B",
+        "text": "Carvedilol."
+      },
+      {
+        "id": "C",
+        "text": "Prazosin."
+      },
+      {
+        "id": "D",
+        "text": "Salbutamol."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p004-q025",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Patient with cardiac arrest. Which-of the following drugs is lifesaving?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propranolol."
+      },
+      {
+        "id": "B",
+        "text": "Atropine."
+      },
+      {
+        "id": "C",
+        "text": "Epinephrine."
+      },
+      {
+        "id": "D",
+        "text": "Phenylephrine."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "4",
+        "question": "25",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p004-q026",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "A65 year-old man is suffering from hypertension and angina pectoris. Beta- blocker (propranolol) is given. The following is NOT true concerning its antianginal effecis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blockade of renin release."
+      },
+      {
+        "id": "B",
+        "text": "Reduction in heart rate& myocardial contractility."
+      },
+      {
+        "id": "C",
+        "text": "Reduction in blood pressure."
+      },
+      {
+        "id": "D",
+        "text": "Coronary vasodiltation in vasospastic angina."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "4",
+        "question": "26",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p004-q027",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "An asthmatic patient suffering from moderate bronchospasm& wheezes of the chest treated by salbutamol. This drug can produce all these adverse effects EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tremors."
+      },
+      {
+        "id": "B",
+        "text": "Tachycardia in large doses."
+      },
+      {
+        "id": "C",
+        "text": "Hyperkalemia."
+      },
+      {
+        "id": "D",
+        "text": "Tolerance."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "4",
+        "question": "27",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p004-q028",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Anaphylactic shock as a complication of penicillin allergy is treated by epinephrine injection. The advantages of epinephrine include all the following",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rapid Beta-2 bronchodilation."
+      },
+      {
+        "id": "B",
+        "text": "Alpha-1, vasoconstrictor effect & maintain blood pressure."
+      },
+      {
+        "id": "C",
+        "text": "B1 cardiac stimulant effect."
+      },
+      {
+        "id": "D",
+        "text": "Wide safety margin with low risk of arrhythmias."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "4",
+        "question": "28",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p004-q029",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "Propranolol is used in the treatment of all the following diseases EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cardiovascular diseases"
+      },
+      {
+        "id": "B",
+        "text": "Hyperthyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Migraine headache"
+      },
+      {
+        "id": "D",
+        "text": "Bronchial asthma"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "4",
+        "question": "29",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p004-q030",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
+    ],
+    "topic": "5-Adrenergic 2",
+    "question": "Beta-blocker-induced adverse effects include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchoconstriction"
+      },
+      {
+        "id": "B",
+        "text": "Depression of myocardial contractility and excitability"
+      },
+      {
+        "id": "C",
+        "text": "Super sensitivity of beta-receptors associated with rapid withdrawal of drugs"
+      },
+      {
+        "id": "D",
+        "text": "Hyperglycemia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 5-Adrenergic 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "4",
+        "question": "30",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p005-q031",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Which of the following cholinomimeties is widely used for chronic long-term therapy of myasthenia Gravis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edrophonium"
+      },
+      {
+        "id": "B",
+        "text": "Neostigmine"
+      },
+      {
+        "id": "C",
+        "text": "Echothiophate"
+      },
+      {
+        "id": "D",
+        "text": "Carbachol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "5",
+        "question": "31",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p005-q032",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
+    "topic": "9-Cholinergic drugs",
+    "question": "The mechanism of action of indirect-acting cholinomimetic drugs is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binding to and activation of muscarinic & nicotinic receptors."
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of the hydrolysis of acetylcholine by choline esterase enzyme."
+      },
+      {
+        "id": "C",
+        "text": "Stimulation of the action of acetyl choline esterase."
+      },
+      {
+        "id": "D",
+        "text": "Releasing acetyl choline from storage sites."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "5",
+        "question": "32",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p005-q033",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "All the following are adverse effects of choline esterase inhibitors EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Salivation, sweating"
+      },
+      {
+        "id": "B",
+        "text": "Mydriasis"
+      },
+      {
+        "id": "C",
+        "text": "Bronchospasm"
+      },
+      {
+        "id": "D",
+        "text": "Vomiting & diarrhea"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "5",
+        "question": "33",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p005-q034",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "Neostigmine is used in all the following indications EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Myasthenia gravis"
+      },
+      {
+        "id": "B",
+        "text": "Antidote for neuromuscular biocker overdose"
+      },
+      {
+        "id": "C",
+        "text": "Peptic ulcer"
+      },
+      {
+        "id": "D",
+        "text": "Post-operative paralytic ileus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "5",
+        "question": "34",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p005-q035",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "The drugs which are contraindicated in myasthenia gravis include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Curare- like drugs"
+      },
+      {
+        "id": "B",
+        "text": "Aminoglycosides"
+      },
+      {
+        "id": "C",
+        "text": "Dantrolene"
+      },
+      {
+        "id": "D",
+        "text": "Pyridostigmine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "5",
+        "question": "35",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p005-q036",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Parasympathomimetic (cholinomimetic) drugs cause:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchodilation"
+      },
+      {
+        "id": "B",
+        "text": "Mydriasis"
+      },
+      {
+        "id": "C",
+        "text": "Bradycardia"
+      },
+      {
+        "id": "D",
+        "text": "Constipation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "5",
+        "question": "36",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p005-q037",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8"
+    ],
+    "topic": "6-Adrenergic - Sympathomimetic drugs-1",
+    "question": "Selective Beta-2 adrenergic receptor agonists cause:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchodilation"
+      },
+      {
+        "id": "B",
+        "text": "Mydriasis"
+      },
+      {
+        "id": "C",
+        "text": "Bradycardia"
+      },
+      {
+        "id": "D",
+        "text": "Hypertension"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "5",
+        "question": "37",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p005-q038",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Epinephrine is added to a local anesthetic solution for the following advantages EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduce LA systemic absorption"
+      },
+      {
+        "id": "B",
+        "text": "Reduce duration of conduction blockade"
+      },
+      {
+        "id": "C",
+        "text": "Increase duration of action of LA"
+      },
+      {
+        "id": "D",
+        "text": "Reduce local bleeding"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "5",
+        "question": "38",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p006-q039",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Epinephrine is used in the following condition:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypertension"
+      },
+      {
+        "id": "B",
+        "text": "Arrhythmia"
+      },
+      {
+        "id": "C",
+        "text": "Angina pectoris"
+      },
+      {
+        "id": "D",
+        "text": "Anaphylactic shock"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "6",
+        "question": "39",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p006-q040",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "The symptoms of cholinomimetic poisoning include all of the following",
+    "options": [
+      {
+        "id": "A",
+        "text": "Salivation, lacrimation, nausea, vomiting"
+      },
+      {
+        "id": "B",
+        "text": "Dryness of mouth, hyperpyrexia, hallucination"
+      },
+      {
+        "id": "C",
+        "text": "Abdominal colic"
+      },
+      {
+        "id": "D",
+        "text": "Bradycardia, hypotension and shock"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "6",
+        "question": "40",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p006-q041",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-skm-1743dd95b3"
+    ],
+    "topic": "Skeletal Muscle Physiology — Gradation, Fatigue and Denervation",
+    "question": "Direct effects on the heart are determined largely by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha-Ireceptor"
+      },
+      {
+        "id": "B",
+        "text": "Alpha-2 receptor"
+      },
+      {
+        "id": "C",
+        "text": "Beta-1 receptor"
+      },
+      {
+        "id": "D",
+        "text": "Beta-2 receptor"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "6",
+        "question": "41",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p006-q042",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8"
+    ],
+    "topic": "6-Adrenergic - Sympathomimetic drugs-1",
+    "question": "The mechanism of atropine action is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Competitive ganglion blockade"
+      },
+      {
+        "id": "B",
+        "text": "Competitive muscarinic blockade"
+      },
+      {
+        "id": "C",
+        "text": "Competitive neuromuscular blockade"
+      },
+      {
+        "id": "D",
+        "text": "Noncompetitive neuromuscular blockade"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "6",
+        "question": "42",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p006-q043",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "All of the following are actions of atropine EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tachycardia"
+      },
+      {
+        "id": "B",
+        "text": "Excessive salivation"
+      },
+      {
+        "id": "C",
+        "text": "Decrease gastrointestinal motility"
+      },
+      {
+        "id": "D",
+        "text": "Mydriasis (dilatation of the pupil)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "6",
+        "question": "43",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p006-q044",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "Indicate the non-selective sympathomimetic drug:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenylephrine"
+      },
+      {
+        "id": "B",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "C",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "D",
+        "text": "Salbutamol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "6",
+        "question": "44",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p006-q045",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
+    "topic": "9-Cholinergic drugs",
+    "question": "The excessive stimulation of muscarinic receptors by choline esters is blocked by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edrophonium"
+      },
+      {
+        "id": "B",
+        "text": "Atropine"
+      },
+      {
+        "id": "C",
+        "text": "Pralidoxime"
+      },
+      {
+        "id": "D",
+        "text": "Neostigmine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "6",
+        "question": "45",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p006-q046",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "Indicate the location of beta-1 adrenergic receptor type:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heart"
+      },
+      {
+        "id": "B",
+        "text": "Glands"
+      },
+      {
+        "id": "C",
+        "text": "Smooth muscle"
+      },
+      {
+        "id": "D",
+        "text": "Endothelium"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "6",
+        "question": "46",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p006-q047",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "Indicate the beta1-selective agonist:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dopamine"
+      },
+      {
+        "id": "B",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "C",
+        "text": "Norepinephrine"
+      },
+      {
+        "id": "D",
+        "text": "Epinephrine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "6",
+        "question": "47",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p007-q049",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8"
+    ],
+    "topic": "6-Adrenergic - Sympathomimetic drugs-1",
+    "question": "Indicate the alpha-1-selective agonist:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenylephrine"
+      },
+      {
+        "id": "B",
+        "text": "Epinephrine"
+      },
+      {
+        "id": "C",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "D",
+        "text": "Dopamine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "7",
+        "question": "49",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p007-q050",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Norepinephrine stimulates alpha-adrenergic receptors, it produces:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vasoconstriction"
+      },
+      {
+        "id": "B",
+        "text": "Vasodilatation"
+      },
+      {
+        "id": "C",
+        "text": "Bronchodilation"
+      },
+      {
+        "id": "D",
+        "text": "Miosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "7",
+        "question": "50",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p007-q051",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
+    ],
+    "topic": "5-Adrenergic 2",
+    "question": "The following adverse effect of B blockers is NOT due to β2 blockade:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchospasm."
+      },
+      {
+        "id": "B",
+        "text": "Prolongation of insulin-induced hypoglycemia."
+      },
+      {
+        "id": "C",
+        "text": "Cold extremities."
+      },
+      {
+        "id": "D",
+        "text": "Bradycardia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "7",
+        "question": "51",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p007-q052",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "A bronchial smooth muscle contains:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha-1 -eceptor"
+      },
+      {
+        "id": "B",
+        "text": "Alpha-2-receptor"
+      },
+      {
+        "id": "C",
+        "text": "Beta-1-receptor"
+      },
+      {
+        "id": "D",
+        "text": "Beta-2-receptor"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "7",
+        "question": "52",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p007-q053",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Epinephrine is contraindicated in the following disorder:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchospasm"
+      },
+      {
+        "id": "B",
+        "text": "Anaphylactic shock"
+      },
+      {
+        "id": "C",
+        "text": "Tachycardia"
+      },
+      {
+        "id": "D",
+        "text": "Open-angle glaucoma"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "7",
+        "question": "53",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p007-q054",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8"
+    ],
+    "topic": "6-Adrenergic - Sympathomimetic drugs-1",
+    "question": "Adverse effects of selective alpha-1 agonists may include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypotension"
+      },
+      {
+        "id": "B",
+        "text": "Atrophic rhinitis"
+      },
+      {
+        "id": "C",
+        "text": "Tachycardia"
+      },
+      {
+        "id": "D",
+        "text": "Bronchospasm"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "7",
+        "question": "54",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p007-q055",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
+    ],
+    "topic": "5-Adrenergic 2",
+    "question": "Which of the following effects is related to direct beta-1 adrenoreceptor stimulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchodilation"
+      },
+      {
+        "id": "B",
+        "text": "Vasodilatation"
+      },
+      {
+        "id": "C",
+        "text": "Tachycardia"
+      },
+      {
+        "id": "D",
+        "text": "Bradycardia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "7",
+        "question": "55",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p008-q001",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch18-epidermis-ad1930c4d5"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 18 — Epidermis",
+    "question": "Activation of muscarinic receptors does NOT result in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased secretion from sweat glands"
+      },
+      {
+        "id": "B",
+        "text": "Contraction of bronchial smooth muscle"
+      },
+      {
+        "id": "C",
+        "text": "Dilation of pupils due to relaxation of the sphincter muscle of the iris"
+      },
+      {
+        "id": "D",
+        "text": "Contraction of the detrusor muscle of the bladder"
+      },
+      {
+        "id": "E",
+        "text": "Decreased conduction velocity through the AV node"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 18 — Epidermis) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "8",
+        "question": "1",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p008-q002",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
+    "topic": "4-MSK 101-2 Pharmacodynamics-1",
+    "question": "The nicotinic receptor does not mediate the acetylcholine effect at the following site",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adrenal medullary cells"
+      },
+      {
+        "id": "B",
+        "text": "Sympathetic ganglion"
+      },
+      {
+        "id": "C",
+        "text": "Skeletal muscle"
+      },
+      {
+        "id": "D",
+        "text": "Parasympathetic ganglion"
+      },
+      {
+        "id": "E",
+        "text": "Sweat glands"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 4-MSK 101-2 Pharmacodynamics-1) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "8",
+        "question": "2",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p008-q003",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "question": "Which of the following is WRONGLY matched to its indication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Donepezil / Alzheimer dementia"
+      },
+      {
+        "id": "B",
+        "text": "Pyridostigmine / Myasthenia gravis"
+      },
+      {
+        "id": "C",
+        "text": "Cevemiline / Hair tonic"
+      },
+      {
+        "id": "D",
+        "text": "Bethanechol / Paralytic ileus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytogenetics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "8",
+        "question": "3",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p008-q004",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "Regarding neostigmine, which of the following is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Counteracts mydriatics."
+      },
+      {
+        "id": "B",
+        "text": "Quaternary amine & cannot cross BBB"
+      },
+      {
+        "id": "C",
+        "text": "Preceded by atropine to block muscarinic effects"
+      },
+      {
+        "id": "D",
+        "text": "Shorter duration than pyridostigmine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "8",
+        "question": "4",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p008-q005",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
+    "topic": "9-Cholinergic drugs",
+    "question": "Pyridostigmine is drug of choice in treatment of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atropine toxicity -"
+      },
+      {
+        "id": "B",
+        "text": "Myasthenia gravis"
+      },
+      {
+        "id": "C",
+        "text": "Alzheimer"
+      },
+      {
+        "id": "D",
+        "text": "Megacolon"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 9-Cholinergic drugs) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "8",
+        "question": "5",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p008-q006",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
+    "topic": "9-Cholinergic drugs",
+    "question": "The only cholinomimetic that can antagonize atropine after fundus examination is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pilocarpine"
+      },
+      {
+        "id": "B",
+        "text": "Ecothiophate"
+      },
+      {
+        "id": "C",
+        "text": "Physostigmine"
+      },
+      {
+        "id": "D",
+        "text": "Edrophonium"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 9-Cholinergic drugs) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "8",
+        "question": "6",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p008-q007",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "A patient presents at the ER with the following symptoms: rhinorrhea, salivation, confusion, lacrimation, urinary and fecal incontinence, bradycardia, muscle fasciculations and seizures. Which of the following agents is most likely to be responsible for the patient's symptoms? 9",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scopolamine"
+      },
+      {
+        "id": "B",
+        "text": "Malathion"
+      },
+      {
+        "id": "C",
+        "text": "Pralidoxime"
+      },
+      {
+        "id": "D",
+        "text": "Atropine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "8",
+        "question": "7",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p009-q008",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "The following is not an adverse effect of cholinomimetics:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchospasm"
+      },
+      {
+        "id": "B",
+        "text": "Diarrhea"
+      },
+      {
+        "id": "C",
+        "text": "Tachycardia"
+      },
+      {
+        "id": "D",
+        "text": "Aggravate peptic ulcer"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "9",
+        "question": "8",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p009-q009",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd"
+    ],
+    "topic": "9-Cholinergic drugs",
+    "question": "Which drug is WRONGLY matched to its action in organophosphorus poisoning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atropine / for CNS and muscarinic effects"
+      },
+      {
+        "id": "B",
+        "text": "Diazepam / for Convulsions"
+      },
+      {
+        "id": "C",
+        "text": "Neostigmine / for nicotinic effects"
+      },
+      {
+        "id": "D",
+        "text": "Pralidoxime / cholinesterase regenerator"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 9-Cholinergic drugs) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "9",
+        "question": "9",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p009-q010",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "Which of the following is Not a contraindication of cholinergic agonists:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Asthma"
+      },
+      {
+        "id": "B",
+        "text": "D- Myocardial infarction"
+      },
+      {
+        "id": "C",
+        "text": "Urinary retention"
+      },
+      {
+        "id": "D",
+        "text": "E. Intestinal obstruction"
+      },
+      {
+        "id": "E",
+        "text": "Peptic ulcer"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "9",
+        "question": "10",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p009-q011",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Hyoscine differs from atropine in all the following Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "More CNS depression"
+      },
+      {
+        "id": "B",
+        "text": "More effective antiemetic."
+      },
+      {
+        "id": "C",
+        "text": "Longer acting mydriatic."
+      },
+      {
+        "id": "D",
+        "text": "Pure antagonist thus does not induce initial bradycardia."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "9",
+        "question": "11",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p009-q012",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "The following are therapeutic uses of atropine rather than atropine substitutes except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Organophosphate poisoning."
+      },
+      {
+        "id": "B",
+        "text": "Asthma & COPD."
+      },
+      {
+        "id": "C",
+        "text": "Hyperactive carotid sinus - heart block."
+      },
+      {
+        "id": "D",
+        "text": "Travellers diarrhea"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "9",
+        "question": "12",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p009-q013",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "Atropine is used as pre-anesthetic medication due to all the following",
+    "options": [
+      {
+        "id": "A",
+        "text": "It blocks the cardiac muscarinic receptors."
+      },
+      {
+        "id": "B",
+        "text": "It decreases blood pressure."
+      },
+      {
+        "id": "C",
+        "text": "It decreases vomiting."
+      },
+      {
+        "id": "D",
+        "text": "It induces bronchodilatation and stimulates respiration."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "9",
+        "question": "13",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p009-q014",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
+    "topic": "4-MSK 101-2 Pharmacodynamics-1",
+    "question": "The following is not an adverse effects of atropine",
+    "options": [
+      {
+        "id": "A",
+        "text": "Confusion."
+      },
+      {
+        "id": "B",
+        "text": "Dry mouth."
+      },
+      {
+        "id": "C",
+        "text": "Bradycardia."
+      },
+      {
+        "id": "D",
+        "text": "Blurred vision"
+      },
+      {
+        "id": "E",
+        "text": "Urine retention"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 4-MSK 101-2 Pharmacodynamics-1) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "9",
+        "question": "14",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p010-q015",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "Treatment of atropine poisoning does not include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gastric lavage."
+      },
+      {
+        "id": "B",
+        "text": "Diazepam."
+      },
+      {
+        "id": "C",
+        "text": "Neostigmine."
+      },
+      {
+        "id": "D",
+        "text": "Cooling blankets"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "10",
+        "question": "15",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p010-q016",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "Which of the following adverse effects would NOT be expected with scopolamine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blurred vision"
+      },
+      {
+        "id": "B",
+        "text": "Diaphoresis (increased sweating)"
+      },
+      {
+        "id": "C",
+        "text": "Constipation"
+      },
+      {
+        "id": "D",
+        "text": "Confusion"
+      },
+      {
+        "id": "E",
+        "text": "Xerostomia (dry mouth)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "10",
+        "question": "16",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p010-q017",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "Neuromuscular blocker(s) used for endotracheal intubation is/are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pancuronium"
+      },
+      {
+        "id": "B",
+        "text": "Succinylcholine"
+      },
+      {
+        "id": "C",
+        "text": "Rocuronuim"
+      },
+      {
+        "id": "D",
+        "text": "B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "10",
+        "question": "17",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p010-q018",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "Competitive neuromuscular blockers) used for endotracheal intubation is/are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gantacurium"
+      },
+      {
+        "id": "B",
+        "text": "Succinylcholine"
+      },
+      {
+        "id": "C",
+        "text": "Rocuronuim"
+      },
+      {
+        "id": "D",
+        "text": "A and B"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "10",
+        "question": "18",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p010-q019",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "Regarding the management of succinylcholine apnea, which isCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dantrolene preceded by atropine in Phase II block"
+      },
+      {
+        "id": "B",
+        "text": "Neostigmine preceded by atropine in Phase I block"
+      },
+      {
+        "id": "C",
+        "text": "Neostigmine preceded by atropine in Phase II block"
+      },
+      {
+        "id": "D",
+        "text": "Physostigmine preceded by atropine in Phase II block"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "10",
+        "question": "19",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p010-q020",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "Fasciculations produced by succinylcholine do not induce",
+    "options": [
+      {
+        "id": "A",
+        "text": "Postoperative muscle pain"
+      },
+      {
+        "id": "B",
+        "text": "Hypokalemia"
+      },
+      {
+        "id": "C",
+        "text": "Vomiting and aspiration pneumonia"
+      },
+      {
+        "id": "D",
+        "text": "Increase intraocular pressure"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "10",
+        "question": "20",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p010-q021",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "At the end of operation, the action of neuromuscular blocker is reversedby:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atropine preceded by neostigmine"
+      },
+      {
+        "id": "B",
+        "text": "Neostigmine preceded by atropine"
+      },
+      {
+        "id": "C",
+        "text": "Atropine preceded by physostigmine"
+      },
+      {
+        "id": "D",
+        "text": "Physostigmine preceded by atropine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "10",
+        "question": "21",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p011-q022",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
+    ],
+    "topic": "5-Adrenergic 2",
+    "question": "All the following are contraindications to succinylcholine EXCEPT;",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extensive muscle trauma"
+      },
+      {
+        "id": "B",
+        "text": "Burns"
+      },
+      {
+        "id": "C",
+        "text": "Family history of malignant hyperthermia"
+      },
+      {
+        "id": "D",
+        "text": "During electroconvulsive therapy"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 5-Adrenergic 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "11",
+        "question": "22",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p011-q023",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "A medication/s that triggers malignant hyperthermia in susceptible individuals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Halothane"
+      },
+      {
+        "id": "B",
+        "text": "Rocuronium"
+      },
+      {
+        "id": "C",
+        "text": "A and B"
+      },
+      {
+        "id": "D",
+        "text": "Succinylcholine"
+      },
+      {
+        "id": "E",
+        "text": "D.Atracurium"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "11",
+        "question": "23",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p011-q024",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-cytogenetics-6e1e18c7"
+    ],
+    "topic": "Cytogenetics",
+    "question": "Which of the following drags is not correctly matched to its clinical use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atropine/ paroxysmal supraventricular tachycardia."
+      },
+      {
+        "id": "B",
+        "text": "Bethanechol/ post-operative paralytic ileus & urine retention"
+      },
+      {
+        "id": "C",
+        "text": "Pilocarpine/ xerostomia associated with Sjogren's syndrome"
+      },
+      {
+        "id": "D",
+        "text": "A and C"
+      },
+      {
+        "id": "E",
+        "text": "A and B"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Cytogenetics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "11",
+        "question": "24",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p011-q025",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "question": "The following agent does not stimulate B1 receptors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isoprenaline"
+      },
+      {
+        "id": "B",
+        "text": "Dopexamine"
+      },
+      {
+        "id": "C",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "D",
+        "text": "Dopamine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "11",
+        "question": "25",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p011-q026",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "question": "The following agent does not stimulate B2-receptors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ritodrine"
+      },
+      {
+        "id": "B",
+        "text": "Dopexamine"
+      },
+      {
+        "id": "C",
+        "text": "Celiprolol"
+      },
+      {
+        "id": "D",
+        "text": "Dobutamine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "11",
+        "question": "26",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p011-q027",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The following agent does not act on A1 receptors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tamsulosin"
+      },
+      {
+        "id": "B",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "C",
+        "text": "Carvedilol"
+      },
+      {
+        "id": "D",
+        "text": "Labetalol"
+      },
+      {
+        "id": "E",
+        "text": "Dopamine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "11",
+        "question": "27",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p011-q028",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The following agent does not act on dopaminergic receptors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "B",
+        "text": "Dopamine"
+      },
+      {
+        "id": "C",
+        "text": "Dopexamine"
+      },
+      {
+        "id": "D",
+        "text": "Fenoldopam"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "11",
+        "question": "28",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p012-q029",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1grvsd5ibntztgdmmu8hwy03h1o-grabq"
+    ],
+    "topic": "4-Adrenergic 1",
+    "question": "In paroxysmal supraventricular tachycardia with hypotension, reflex bradycardia may be induced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isoprenaline"
+      },
+      {
+        "id": "B",
+        "text": "Dobutamine"
+      },
+      {
+        "id": "C",
+        "text": "Clonidine"
+      },
+      {
+        "id": "D",
+        "text": "Phenylephrine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 4-Adrenergic 1) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "12",
+        "question": "29",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p012-q030",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-16d5mx8mchptrnh0ry0ycm1csxl57u07o"
+    ],
+    "topic": "Autonomic Drugs (M.Haitham)",
+    "question": "Salbutamol replaced epinephrine in treatment of bronchial asthma because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It seldom induces tremors or tolerance on long term use."
+      },
+      {
+        "id": "B",
+        "text": "Longer duration of action since it is not metabolized by MAO or COMT."
+      },
+      {
+        "id": "C",
+        "text": "No cardiac complications in regular doses."
+      },
+      {
+        "id": "D",
+        "text": "Can be given by many routes"
+      },
+      {
+        "id": "E",
+        "text": "All except A"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Drugs (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "12",
+        "question": "30",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p012-q031",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fxi90diudow5eh3awf2gbn5zk018xhos"
+    ],
+    "topic": "2-Pharmacodynamics part 2",
+    "question": "The following indication/s of epinephrine is/ are entirely due to its α effect",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anaphylactic shock"
+      },
+      {
+        "id": "B",
+        "text": "Prolong action of local Anesthetics"
+      },
+      {
+        "id": "C",
+        "text": "Cardiac Arrest"
+      },
+      {
+        "id": "D",
+        "text": "Epistaxis"
+      },
+      {
+        "id": "E",
+        "text": "C and D"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2-Pharmacodynamics part 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "12",
+        "question": "31",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p012-q032",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8"
+    ],
+    "topic": "6-Adrenergic - Sympathomimetic drugs-1",
+    "question": "Dopamine is preferred to dobutamine in cardiogenic shock with hypotension or renal impairment because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "D-1 effect of dopamine induces renal vasodilation & increases renal blood flow."
+      },
+      {
+        "id": "B",
+        "text": "Dopamine induces alpha- mediated vasopressor effect"
+      },
+      {
+        "id": "C",
+        "text": "Beta-1 effect of dobutamine increases arrhythmia compared to dopamine."
+      },
+      {
+        "id": "D",
+        "text": "A and B."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 6-Adrenergic - Sympathomimetic drugs-1) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "12",
+        "question": "32",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p012-q033",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Regarding prazosin, the following is not true",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is used in benign prostatic hyperplasia."
+      },
+      {
+        "id": "B",
+        "text": "Doxazocin is preferred to it as itis longer acting with less 1st dose hypotension"
+      },
+      {
+        "id": "C",
+        "text": "Tamsulosin is preferred to it in benign prostatic hyperplasia as it induces minimal change in BP."
+      },
+      {
+        "id": "D",
+        "text": "It causes mydriasis."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "12",
+        "question": "33",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p012-q034",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fxi90diudow5eh3awf2gbn5zk018xhos"
+    ],
+    "topic": "2-Pharmacodynamics part 2",
+    "question": "The following is not an adverse effect of α blockers:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st dose postural hypotension."
+      },
+      {
+        "id": "B",
+        "text": "Tachycardia, marked with non-selective agents"
+      },
+      {
+        "id": "C",
+        "text": "Fluid retention."
+      },
+      {
+        "id": "D",
+        "text": "Hyper-triglyceridaemia"
+      },
+      {
+        "id": "E",
+        "text": "Impaired ejaculation and sexual dysfunction"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2-Pharmacodynamics part 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "12",
+        "question": "34",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p013-q035",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "The following is not correctly matched to its adverse effect",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clonidine/ rebound hypertension even on missing a single dose"
+      },
+      {
+        "id": "B",
+        "text": "Bisoprolol/ rebound tachycardia & anginal pain on sudden withdrawal"
+      },
+      {
+        "id": "C",
+        "text": "Phenylephrine/ rebound nasal congestion"
+      },
+      {
+        "id": "D",
+        "text": "Midodrine/ hypotension and tachycardia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Histology Course Notes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "13",
+        "question": "35",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p013-q036",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1qthxkxtzbgvbwen3rh6echhk-lmbj4db"
+    ],
+    "topic": "8-Anti-Cholinergics",
+    "question": "The following agent/s is/are a prodrug:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clonidine"
+      },
+      {
+        "id": "B",
+        "text": "Midodrine"
+      },
+      {
+        "id": "C",
+        "text": "Pseudoephedrine"
+      },
+      {
+        "id": "D",
+        "text": "a-methyl dopa."
+      },
+      {
+        "id": "E",
+        "text": "C and D"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 8-Anti-Cholinergics) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "13",
+        "question": "36",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p013-q037",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1fxi90diudow5eh3awf2gbn5zk018xhos"
+    ],
+    "topic": "2-Pharmacodynamics part 2",
+    "question": "The following adverse effects are seen with both methyl dopa &clonidine:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sedation, dry mouth and sexual dysfunction"
+      },
+      {
+        "id": "B",
+        "text": "Bradycardia and salt and water retention"
+      },
+      {
+        "id": "C",
+        "text": "Depression, parkinsonism & hyperprolactinemia"
+      },
+      {
+        "id": "D",
+        "text": "Hepatitis, hemolytic anemia, systemic lupus"
+      },
+      {
+        "id": "E",
+        "text": "A and B"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2-Pharmacodynamics part 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "13",
+        "question": "37",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p013-q038",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "The following difference/s between propranolol &other P- blockers is/are True",
+    "options": [
+      {
+        "id": "A",
+        "text": "Betaxolol has no membrane-stabilizing activity, thus preferred in glaucoma as it does not induce corneal anesthesia."
+      },
+      {
+        "id": "B",
+        "text": "Pindolol has intrinsic sympathomimetic activity, induces less bradycardia thus preferred in hypertensives with low resting heart rate, but not in angina."
+      },
+      {
+        "id": "C",
+        "text": "Carvedilol has vasodilator & antioxidant effects, useful in hypertension & in chronic heart failure."
+      },
+      {
+        "id": "D",
+        "text": "Bisoprolol is cardio selective with less risk of Raynaud's phenomenon and less delay in recovery from hypoglycemia."
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "13",
+        "question": "38",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p013-q039",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
+    ],
+    "topic": "5-Adrenergic 2",
+    "question": "The following adverse effect of B blockers is not due to B-1 blockade:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bradycardia."
+      },
+      {
+        "id": "B",
+        "text": "Heart failure."
+      },
+      {
+        "id": "C",
+        "text": "Hypotension."
+      },
+      {
+        "id": "D",
+        "text": "Prolongation of insulin-induced hypoglycemia."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 5-Adrenergic 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "13",
+        "question": "39",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p013-q040",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
+    ],
+    "topic": "5-Adrenergic 2",
+    "question": "The following adverse effect of B blockers is not due to B2 blockade:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchospasm."
+      },
+      {
+        "id": "B",
+        "text": "Cold extremities."
+      },
+      {
+        "id": "C",
+        "text": "Prolong insulin-induced hypoglycemia."
+      },
+      {
+        "id": "D",
+        "text": "Hypotension"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 5-Adrenergic 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "13",
+        "question": "40",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p014-q041",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
+    ],
+    "topic": "5-Adrenergic 2",
+    "question": "Esmolol is used in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perioperative hypertension"
+      },
+      {
+        "id": "B",
+        "text": "Supraventricular arrhythmias"
+      },
+      {
+        "id": "C",
+        "text": "Chronic heart failure"
+      },
+      {
+        "id": "D",
+        "text": "A and B"
+      },
+      {
+        "id": "E",
+        "text": "A and C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 5-Adrenergic 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "14",
+        "question": "41",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p014-q042",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-15khgbdcqewnkbgkaehy5jzfz6lthfhz8"
+    ],
+    "topic": "5-Adrenergic 2",
+    "question": "Non- selective BB with vasodilator effect 2ry to α blockade:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Labetalol"
+      },
+      {
+        "id": "B",
+        "text": "Nebivolol"
+      },
+      {
+        "id": "C",
+        "text": "Carvedilol"
+      },
+      {
+        "id": "D",
+        "text": "Celiprolol"
+      },
+      {
+        "id": "E",
+        "text": "A and B"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 5-Adrenergic 2) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "14",
+        "question": "42",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p014-q043",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "A patient with severe hypotension is given norepinephrine. Which of the following drags antagonizes both its vascular and cardiac actions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atenolol"
+      },
+      {
+        "id": "B",
+        "text": "Carvedilol"
+      },
+      {
+        "id": "C",
+        "text": "Esmolol"
+      },
+      {
+        "id": "D",
+        "text": "Celiprolol"
+      },
+      {
+        "id": "E",
+        "text": "Prazosin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "14",
+        "question": "43",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p014-q044",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wqwl05wugptkxleoc7j-pp4bichpqv0l"
+    ],
+    "topic": "7-Adrenergic Receptors Blockers",
+    "question": "Hydrophilic beta blockers have a long duration of action Except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Esmolol"
+      },
+      {
+        "id": "B",
+        "text": "Nadolol"
+      },
+      {
+        "id": "C",
+        "text": "Atenolol"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 7-Adrenergic Receptors Blockers) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "14",
+        "question": "44",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p014-q045",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Esmolol has an ultra-short duration of action due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its lipophilic nature."
+      },
+      {
+        "id": "B",
+        "text": "Its hydrophilic nature"
+      },
+      {
+        "id": "C",
+        "text": "Hydrolysis by plasma esterases."
+      },
+      {
+        "id": "D",
+        "text": "A and C"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "14",
+        "question": "45",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p014-q046",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
+    "topic": "4-MSK 101-2 Pharmacodynamics-1",
+    "question": "B-mediated anti-hypertensive effects of bisoprolol do not include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease renin release"
+      },
+      {
+        "id": "B",
+        "text": "Resetting of baroreceptors"
+      },
+      {
+        "id": "C",
+        "text": "Negative inotropic &chronotropic effects"
+      },
+      {
+        "id": "D",
+        "text": "Vasodilatation of skeletal blood vessels"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 4-MSK 101-2 Pharmacodynamics-1) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "14",
+        "question": "46",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p014-q047",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "The following is/are not true concerning anti-anginal effects of β-blockers",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blockade of renin release."
+      },
+      {
+        "id": "B",
+        "text": "Reduction in heart rate & myocardial contractility."
+      },
+      {
+        "id": "C",
+        "text": "Reduction in blood pressure"
+      },
+      {
+        "id": "D",
+        "text": "Coronary vasodilation in vasospastic angina"
+      },
+      {
+        "id": "E",
+        "text": "Inhibition of lipolysis resulting in decreased fatty acid utilization."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "14",
+        "question": "47",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p015-q048",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "The following is/are true concerning anti-arrhythmic effects of β-blockers:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease SAN rate & AVN conduction"
+      },
+      {
+        "id": "B",
+        "text": "Slow automaticity of sympathetically-induced ectopic focus."
+      },
+      {
+        "id": "C",
+        "text": "Both of the above"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Autonomic Pharmacology (M.Haitham)) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "15",
+        "question": "48",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-15ZzdL-p015-q049",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wqwl05wugptkxleoc7j-pp4bichpqv0l"
+    ],
+    "topic": "7-Adrenergic Receptors Blockers",
+    "question": "In prophylaxis of esophageal varices, β2 blocking effect (s) of non-selective B blockers reduce (s) portal blood flow 2ry to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Splanchnic vasoconstriction"
+      },
+      {
+        "id": "B",
+        "text": "Both of the above"
+      },
+      {
+        "id": "C",
+        "text": "Reduction of cardiac output"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 7-Adrenergic Receptors Blockers) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK 101-2 MCQ final.pdf",
+        "page": "15",
+        "question": "49",
+        "driveId": "15ZzdLQPcg4HDGSIc6m--4bv_zNLK2gM3"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "exam101-1h9FKP-p001-q001",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1u3kntbps-6sxpic2wyqaklpa9cf3w3wm"
+    ],
+    "topic": "1\\. ANS Lec 1 PowerPoint",
+    "question": "Sympathetic nerve supply to the pelvic region arises from",
+    "options": [
+      {
+        "id": "A",
+        "text": "All thoracic segments and L1, L2, L3"
+      },
+      {
+        "id": "B",
+        "text": "T1 and T2"
+      },
+      {
+        "id": "C",
+        "text": "Lower six thoracic segments"
+      },
+      {
+        "id": "D",
+        "text": "T12 and L1, L2, L3"
+      },
+      {
+        "id": "E",
+        "text": "T1 - T4"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p001-q002",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-and-doctor-patient-relationship-5ff15324"
+    ],
+    "topic": "Introduction to Psychology and the Doctor–Patient Relationship",
+    "question": "Sympathectomy is used to cure which of the following",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ptosis"
+      },
+      {
+        "id": "B",
+        "text": "Hyperthyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Horner's syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Increased HCI secretion"
+      },
+      {
+        "id": "E",
+        "text": "Hyperhydrosis"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p001-q003",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k"
+    ],
+    "topic": "1\\. Physiology Autonomic",
+    "question": "Vasodilatation of parotid gland is produced by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Short ciliary nerves"
+      },
+      {
+        "id": "B",
+        "text": "Chorda tympani"
+      },
+      {
+        "id": "C",
+        "text": "Nerves relaying in sphenopalatine ganglion"
+      },
+      {
+        "id": "D",
+        "text": "Glossopharyngeal nerve"
+      },
+      {
+        "id": "E",
+        "text": "Vagus nerve 2"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p002-q004",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Which of the following receptors is responsible for increasing heart rate",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha-1"
+      },
+      {
+        "id": "B",
+        "text": "Alpha-2"
+      },
+      {
+        "id": "C",
+        "text": "Beta-1"
+      },
+      {
+        "id": "D",
+        "text": "Beta-2"
+      },
+      {
+        "id": "E",
+        "text": "Beta-3"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "2",
+        "question": "4",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p002-q005",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-drive-1-gyakpkbmsw3fmahl1z7z7fxlwbcvodm"
+    ],
+    "topic": "Connective Tissue (I & II)",
+    "question": "Which of the following secrete Epinephrine",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sympathetic nerve supply to sweat glands"
+      },
+      {
+        "id": "B",
+        "text": "Parasympathetic nerve supply to stomach"
+      },
+      {
+        "id": "C",
+        "text": "Sympathetic nerve supply to skeletal muscle blood vessels"
+      },
+      {
+        "id": "D",
+        "text": "Motor nerve supply to skeletal muscle"
+      },
+      {
+        "id": "E",
+        "text": "Adrenal medulla"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "2",
+        "question": "5",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p002-q006",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following is the sympathetic nerve supply motor to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stomach wall"
+      },
+      {
+        "id": "B",
+        "text": "Ciliary muscle"
+      },
+      {
+        "id": "C",
+        "text": "Trabeculae of spleen"
+      },
+      {
+        "id": "D",
+        "text": "Gall bladder"
+      },
+      {
+        "id": "E",
+        "text": "Smooth muscles of skeletal blood vessels 3"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "2",
+        "question": "6",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p003-q007",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1u3kntbps-6sxpic2wyqaklpa9cf3w3wm"
+    ],
+    "topic": "1\\. ANS Lec 1 PowerPoint",
+    "question": "Cranial nerve VII arises from where",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superior salivary nucleus"
+      },
+      {
+        "id": "B",
+        "text": "Inferior salivary nucleus"
+      },
+      {
+        "id": "C",
+        "text": "Edinger and Westphal nucleus"
+      },
+      {
+        "id": "D",
+        "text": "Vagus nucleus"
+      },
+      {
+        "id": "E",
+        "text": "Lateral horn cells of S2, S3, S4"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "3",
+        "question": "7",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p003-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Vagotomy may be replaced by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sympathectomy"
+      },
+      {
+        "id": "B",
+        "text": "Giving Atropine"
+      },
+      {
+        "id": "C",
+        "text": "Cutting of pelvic nerve"
+      },
+      {
+        "id": "D",
+        "text": "Cutting of Occulomotor"
+      },
+      {
+        "id": "E",
+        "text": "Cutting of glossopharyngeal nerve"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "3",
+        "question": "8",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p003-q009",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam"
+    ],
+    "topic": "Autonomic Pharmacology",
+    "question": "A receptor that inhibits Noradrenaline secretion",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha-1"
+      },
+      {
+        "id": "B",
+        "text": "Alpha-2"
+      },
+      {
+        "id": "C",
+        "text": "Beta-1"
+      },
+      {
+        "id": "D",
+        "text": "Beta-2"
+      },
+      {
+        "id": "E",
+        "text": "Beta-3"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "3",
+        "question": "9",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p003-q010",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "Which of the following can be considered a peripheral cholinergic fiber",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pre-ganglionic Sympathetic"
+      },
+      {
+        "id": "B",
+        "text": "Pre-ganglionic Parasympathetic"
+      },
+      {
+        "id": "C",
+        "text": "Post-ganglionic Sympathetic to stomach"
+      },
+      {
+        "id": "D",
+        "text": "Post-ganglionic Parasympathetic to Constructor pupillae muscle 4"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "3",
+        "question": "10",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p004-q011",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following is one of the effects of the sympathetic supply to thoracic viscera",
+    "options": [
+      {
+        "id": "A",
+        "text": "Motor to muscles of bronchi"
+      },
+      {
+        "id": "B",
+        "text": "Motor to smooth muscles of pulmonary blood vessels"
+      },
+      {
+        "id": "C",
+        "text": "Decreases 02 consumption"
+      },
+      {
+        "id": "D",
+        "text": "Increased mucus secretions"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "4",
+        "question": "11",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p004-q012",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk"
+    ],
+    "topic": "3\\. ANS Lec 3 \\[PowerPoint\\]",
+    "question": "Which of the following is responsible for increasing stomach motility",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occulomotor nerve"
+      },
+      {
+        "id": "B",
+        "text": "Facial nerve"
+      },
+      {
+        "id": "C",
+        "text": "Glossopharyngeal nerve"
+      },
+      {
+        "id": "D",
+        "text": "Vagus nerve"
+      },
+      {
+        "id": "E",
+        "text": "Pelvic nerve"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "4",
+        "question": "12",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p004-q013",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "question": "Which of the following receptors is responsible for glycogenolysis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha-1"
+      },
+      {
+        "id": "B",
+        "text": "Alpha-2"
+      },
+      {
+        "id": "C",
+        "text": "Beta-1"
+      },
+      {
+        "id": "D",
+        "text": "Beta-2"
+      },
+      {
+        "id": "E",
+        "text": "Beta-3 5"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "4",
+        "question": "13",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p005-q014",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "Absorption of drug is increased by one of the following",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ionization"
+      },
+      {
+        "id": "B",
+        "text": "Hydrophilicity"
+      },
+      {
+        "id": "C",
+        "text": "High molecular weight of the drug"
+      },
+      {
+        "id": "D",
+        "text": "Converting the drug from tablets to powder"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "5",
+        "question": "14",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p005-q015",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk"
+    ],
+    "topic": "1-MSK101-2 Pharmacokinetics-1",
+    "question": "The fastest route of administration is",
+    "options": [
+      {
+        "id": "A",
+        "text": "IV"
+      },
+      {
+        "id": "B",
+        "text": "IM"
+      },
+      {
+        "id": "C",
+        "text": "Oral"
+      },
+      {
+        "id": "D",
+        "text": "Rectal"
+      },
+      {
+        "id": "E",
+        "text": "Sublingual"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "5",
+        "question": "15",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p005-q016",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid"
+    ],
+    "topic": "4-MSK 101-2 Pharmacodynamics-1",
+    "question": "Vit D is an agonist for which of the following receptors",
+    "options": [
+      {
+        "id": "A",
+        "text": "Receptors regulating transcription"
+      },
+      {
+        "id": "B",
+        "text": "Tyrosine kinase linked receptors"
+      },
+      {
+        "id": "C",
+        "text": "G-protein coupled receptors"
+      },
+      {
+        "id": "D",
+        "text": "Ion channels"
+      },
+      {
+        "id": "E",
+        "text": "Nitric oxide receptors 6"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "5",
+        "question": "16",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p006-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "Phase I of metabolism doesn't include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduction of the drug"
+      },
+      {
+        "id": "B",
+        "text": "Binding of the drug to glutathione"
+      },
+      {
+        "id": "C",
+        "text": "Unmasking of the polar group"
+      },
+      {
+        "id": "D",
+        "text": "Oxidation of the drug by Cytochrome P450"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "6",
+        "question": "17",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p006-q018",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx"
+    ],
+    "topic": "1-Pharmacokinetics",
+    "question": "Renal dialysis is suitable for which drug",
+    "options": [
+      {
+        "id": "A",
+        "text": "A drug with high lipophilicity"
+      },
+      {
+        "id": "B",
+        "text": "A drug with high Vd"
+      },
+      {
+        "id": "C",
+        "text": "A drug with low systemic clearance (Cls)"
+      },
+      {
+        "id": "D",
+        "text": "A drug with high hydrophilicity"
+      },
+      {
+        "id": "E",
+        "text": "A drug with high plasma protein binding affinity"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "6",
+        "question": "18",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p006-q019",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-19hfk4oyrfeldfhqtqknb8fpinag8ziuo"
+    ],
+    "topic": "5-MSK_101_2_Pharmacodynamics_2",
+    "question": "Addisonian crisis occurs with end of use of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Opioids"
+      },
+      {
+        "id": "B",
+        "text": "Corticosteroids"
+      },
+      {
+        "id": "C",
+        "text": "Beta blockers"
+      },
+      {
+        "id": "D",
+        "text": "Anti-hypertensives"
+      },
+      {
+        "id": "E",
+        "text": "Anti-coagulants 7"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "6",
+        "question": "19",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p007-q020",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-19hfk4oyrfeldfhqtqknb8fpinag8ziuo"
+    ],
+    "topic": "5-MSK_101_2_Pharmacodynamics_2",
+    "question": "An example of intolerance in type A Adverse effects is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tinnitus"
+      },
+      {
+        "id": "B",
+        "text": "Dry mouth"
+      },
+      {
+        "id": "C",
+        "text": "Thrush"
+      },
+      {
+        "id": "D",
+        "text": "Hepatoxicity"
+      },
+      {
+        "id": "E",
+        "text": "Teratogenecity"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "7",
+        "question": "20",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p007-q021",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "Type C Adverse effects include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nephropathy"
+      },
+      {
+        "id": "B",
+        "text": "Mutagenecity"
+      },
+      {
+        "id": "C",
+        "text": "Carcinogenecity"
+      },
+      {
+        "id": "D",
+        "text": "Angina"
+      },
+      {
+        "id": "E",
+        "text": "Hypertension"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "7",
+        "question": "21",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p007-q022",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-6-mathematical-presentation-of-data-1-fe362bb8"
+    ],
+    "topic": "6-Mathematical presentation of data 1",
+    "question": "Vd is calculated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.693 Vd / Cls"
+      },
+      {
+        "id": "B",
+        "text": "Amount of drug in body / Plasma concentration"
+      },
+      {
+        "id": "C",
+        "text": "Surface area × Adult dose / 1.73"
+      },
+      {
+        "id": "D",
+        "text": "Weight × adult dose / 70"
+      },
+      {
+        "id": "E",
+        "text": "75 % of adult dose 8"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "7",
+        "question": "22",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p008-q023",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "Lipophilic drugs",
+    "options": [
+      {
+        "id": "A",
+        "text": "Have lower Vd"
+      },
+      {
+        "id": "B",
+        "text": "Have lower Hepatic elimination"
+      },
+      {
+        "id": "C",
+        "text": "Have higher renal excretion"
+      },
+      {
+        "id": "D",
+        "text": "Have lower passage to CNS"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "8",
+        "question": "23",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p008-q024",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-1vkh7ku2hj0bjsra5eyfvcm1uomcmjmll"
+    ],
+    "topic": "2- Pharmacodynamics part 1",
+    "question": "Pharmacokinetic tolerance includes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreased receptor sensitivity"
+      },
+      {
+        "id": "B",
+        "text": "Decreased receptor number"
+      },
+      {
+        "id": "C",
+        "text": "Decreased drug level"
+      },
+      {
+        "id": "D",
+        "text": "Depletion of endogenous compounds"
+      },
+      {
+        "id": "E",
+        "text": "Counter regulatory mechanisms"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "8",
+        "question": "24",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p008-q025",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-physiology-drive-1f5f4d-goxwyihtxg7ou4pidrd5piti"
+    ],
+    "topic": "3. Physiology NERVE",
+    "question": "Which of the following receptors when stimulated decreases Ca level in cell",
+    "options": [
+      {
+        "id": "A",
+        "text": "Receptor regulating transcription"
+      },
+      {
+        "id": "B",
+        "text": "NO receptors"
+      },
+      {
+        "id": "C",
+        "text": "Tyrosine kinase linked receptors"
+      },
+      {
+        "id": "D",
+        "text": "G-protein coupled receptors"
+      },
+      {
+        "id": "E",
+        "text": "Ion channels"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "8",
+        "question": "25",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1h9FKP-p008-q026",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-drive-1ho1hgvsn-uowxshlvhpyteypsbywcodv"
+    ],
+    "topic": "7-Integumentary system (part II)",
+    "question": "Which of the following does Gi receptors do",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase c-GMP"
+      },
+      {
+        "id": "B",
+        "text": "Increase c-AMP"
+      },
+      {
+        "id": "C",
+        "text": "Inhibit secretion of c-GMP"
+      },
+      {
+        "id": "D",
+        "text": "Inhibit secretion of c-AMP 9"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Trial Exam MSK101-2 2026 (Midterm).pdf",
+        "page": "8",
+        "question": "26",
+        "driveId": "1h9FKPnKwYQBEeDxom9cL1odHcyhavdRu"
+      }
+    ],
+    "examStages": [
+      "midterm"
+    ],
+    "pastExam": true,
+    "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
   }
 ];
