@@ -4182,13 +4182,193 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-fhb101-blood-physiology-department-book-d007157b72",
-      "title": "Blood Physiology — Department Book",
+      "id": "101-fhb101-blood-80c1f08018",
+      "title": "Blood Physiology — Blood",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
       "order": 18,
-      "file": "101-fhb101-blood-physiology-department-book-d007157b72.json",
+      "file": "101-fhb101-blood-80c1f08018.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb101",
+        "title": "FHB101 — Foundations of Human Biology",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 5
+      }
+    },
+    {
+      "id": "101-fhb101-blood-9aa505d61b",
+      "title": "Blood Physiology — Plasma",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 18,
+      "file": "101-fhb101-blood-9aa505d61b.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb101",
+        "title": "FHB101 — Foundations of Human Biology",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 5
+      }
+    },
+    {
+      "id": "101-fhb101-blood-2a4e8b28a9",
+      "title": "Blood Physiology — Red Blood Corpuscles and Hemoglobin",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 18,
+      "file": "101-fhb101-blood-2a4e8b28a9.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb101",
+        "title": "FHB101 — Foundations of Human Biology",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 5
+      }
+    },
+    {
+      "id": "101-fhb101-blood-2815d9b6c1",
+      "title": "Blood Physiology — Erythropoiesis",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 18,
+      "file": "101-fhb101-blood-2815d9b6c1.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb101",
+        "title": "FHB101 — Foundations of Human Biology",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 5
+      }
+    },
+    {
+      "id": "101-fhb101-blood-ac3feb739a",
+      "title": "Blood Physiology — Anemias",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 18,
+      "file": "101-fhb101-blood-ac3feb739a.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb101",
+        "title": "FHB101 — Foundations of Human Biology",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 5
+      }
+    },
+    {
+      "id": "101-fhb101-blood-c6bf0db118",
+      "title": "Blood Physiology — Hemostasis and Platelets",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 18,
+      "file": "101-fhb101-blood-c6bf0db118.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb101",
+        "title": "FHB101 — Foundations of Human Biology",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 5
+      }
+    },
+    {
+      "id": "101-fhb101-blood-e6d8e4b8da",
+      "title": "Blood Physiology — Blood Coagulation",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 18,
+      "file": "101-fhb101-blood-e6d8e4b8da.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb101",
+        "title": "FHB101 — Foundations of Human Biology",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 5
+      }
+    },
+    {
+      "id": "101-fhb101-blood-f0043488c8",
+      "title": "Blood Physiology — White Blood Cells",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 18,
+      "file": "101-fhb101-blood-f0043488c8.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb101",
+        "title": "FHB101 — Foundations of Human Biology",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 5
+      }
+    },
+    {
+      "id": "101-fhb101-blood-ff978a6426",
+      "title": "Blood Physiology — Immunity",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 18,
+      "file": "101-fhb101-blood-ff978a6426.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb101",
+        "title": "FHB101 — Foundations of Human Biology",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 5
+      }
+    },
+    {
+      "id": "101-fhb101-blood-262af3c7b7",
+      "title": "Blood Physiology — Blood Groups and Transfusion",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 18,
+      "file": "101-fhb101-blood-262af3c7b7.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "fhb101",
@@ -4746,6 +4926,7 @@ window.libraryCatalog = {
     "101-msk101-2-physiology-drive-1fjvbrmd2bd9fbtiavagdm7j49mnqhtry": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
     "101-msk101-2-physiology-drive-1xlinw54cf-gzfm-8lgvhyzf6vo0czicr": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
     "101-msk101-2-physiology-drive-15626zo9kptwr4kjf6c7gbyhpdttvszz9": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
-    "101-msk101-2-physiology-drive-1gzculpk1bfvtoohng6llg67tixbpkm-w": "101-msk101-2-skeletal-muscle-physiology-department-book-377e47e1d8"
+    "101-msk101-2-physiology-drive-1gzculpk1bfvtoohng6llg67tixbpkm-w": "101-msk101-2-skeletal-muscle-physiology-department-book-377e47e1d8",
+    "101-fhb101-blood-physiology-department-book-d007157b72": "101-fhb101-blood-80c1f08018"
   }
 };
