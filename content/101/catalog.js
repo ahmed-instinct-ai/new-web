@@ -4582,13 +4582,113 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
-      "title": "Autonomic Nervous System (ANS) Physiology — Department Book",
+      "id": "101-msk101-2-ans-61aa382f8b",
+      "title": "ANS Physiology — Components and Functional Anatomy of the Nervous System",
       "subjectId": "physiology",
       "subjectTitle": "Physiology",
       "branch": null,
       "order": 30,
-      "file": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d.json",
+      "file": "101-msk101-2-ans-61aa382f8b.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-ans-d95d05c76e",
+      "title": "ANS Physiology — Autonomic Ganglia and Organ Innervation",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 30,
+      "file": "101-msk101-2-ans-d95d05c76e.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-ans-54d8bb03c5",
+      "title": "ANS Physiology — Sympathetic Division and Integration of Functions",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 30,
+      "file": "101-msk101-2-ans-54d8bb03c5.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-ans-f01ebb2dfe",
+      "title": "ANS Physiology — Parasympathetic Ganglia",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 30,
+      "file": "101-msk101-2-ans-f01ebb2dfe.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-ans-48ff1a64d7",
+      "title": "ANS Physiology — Chemical Transmission and Noradrenaline",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 30,
+      "file": "101-msk101-2-ans-48ff1a64d7.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk101-2",
+        "title": "Musculoskeletal 101-2",
+        "order": 2
+      },
+      "subject": {
+        "id": "physiology",
+        "title": "Physiology",
+        "order": 1
+      }
+    },
+    {
+      "id": "101-msk101-2-ans-518ff464d3",
+      "title": "ANS Physiology — Additional points from lecture slides",
+      "subjectId": "physiology",
+      "subjectTitle": "Physiology",
+      "branch": null,
+      "order": 30,
+      "file": "101-msk101-2-ans-518ff464d3.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "msk101-2",
@@ -4927,6 +5027,7 @@ window.libraryCatalog = {
     "101-msk101-2-physiology-drive-1xlinw54cf-gzfm-8lgvhyzf6vo0czicr": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
     "101-msk101-2-physiology-drive-15626zo9kptwr4kjf6c7gbyhpdttvszz9": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
     "101-msk101-2-physiology-drive-1gzculpk1bfvtoohng6llg67tixbpkm-w": "101-msk101-2-skeletal-muscle-physiology-department-book-377e47e1d8",
-    "101-fhb101-blood-physiology-department-book-d007157b72": "101-fhb101-blood-80c1f08018"
+    "101-fhb101-blood-physiology-department-book-d007157b72": "101-fhb101-blood-80c1f08018",
+    "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d": "101-msk101-2-ans-61aa382f8b"
   }
 };
