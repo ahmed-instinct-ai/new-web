@@ -322,26 +322,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "201-res-histology-1-nasal-cavity-05a1cfdd",
-      "title": "1. Nasal Cavity",
-      "subjectId": "histology",
-      "subjectTitle": "Histology",
-      "branch": null,
-      "order": 2,
-      "file": "201-res-histology-1-nasal-cavity-05a1cfdd.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "res",
-        "title": "Respiratory System",
-        "order": 3
-      },
-      "subject": {
-        "id": "histology",
-        "title": "Histology",
-        "order": 2
-      }
-    },
-    {
       "id": "201-him-histology-2-blood-leucocytes-05e33ae9",
       "title": "2. Blood Leucocytes",
       "subjectId": "histology",
@@ -514,26 +494,6 @@ window.libraryCatalog = {
         "id": "cvs",
         "title": "Cardiovascular System",
         "order": 1
-      },
-      "subject": {
-        "id": "histology",
-        "title": "Histology",
-        "order": 2
-      }
-    },
-    {
-      "id": "201-res-histology-3-bronchi-and-bronchioles-pptx-456a6ecc",
-      "title": "[3] Bronchi and bronchioles",
-      "subjectId": "histology",
-      "subjectTitle": "Histology",
-      "branch": null,
-      "order": 6,
-      "file": "201-res-histology-3-bronchi-and-bronchioles-pptx-456a6ecc.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "res",
-        "title": "Respiratory System",
-        "order": 3
       },
       "subject": {
         "id": "histology",
@@ -802,26 +762,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "201-res-histology-4-bronchioles-lung-pleura-b8fae11c",
-      "title": "4. Bronchioles, lung pleura",
-      "subjectId": "histology",
-      "subjectTitle": "Histology",
-      "branch": null,
-      "order": 10,
-      "file": "201-res-histology-4-bronchioles-lung-pleura-b8fae11c.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "res",
-        "title": "Respiratory System",
-        "order": 3
-      },
-      "subject": {
-        "id": "histology",
-        "title": "Histology",
-        "order": 2
-      }
-    },
-    {
       "id": "201-him-histology-lec-3-plateles-bm-50ccc36e",
       "title": "LEC 3 Plateles & BM",
       "subjectId": "histology",
@@ -994,26 +934,6 @@ window.libraryCatalog = {
         "id": "res",
         "title": "Respiratory System",
         "order": 3
-      },
-      "subject": {
-        "id": "histology",
-        "title": "Histology",
-        "order": 2
-      }
-    },
-    {
-      "id": "201-him-histology-lec-6-thymus-tonsils-macrophage-system-fef75770",
-      "title": "Lec 6 Thymus, Tonsils, Macrophage system",
-      "subjectId": "histology",
-      "subjectTitle": "Histology",
-      "branch": null,
-      "order": 14,
-      "file": "201-him-histology-lec-6-thymus-tonsils-macrophage-system-fef75770.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "him",
-        "title": "Haemopoietic and Immunity Module",
-        "order": 2
       },
       "subject": {
         "id": "histology",
@@ -1562,26 +1482,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "201-him-microbiology-autoimmunity-2023-f8363c91",
-      "title": "Autoimmunity 2023",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 7,
-      "file": "201-him-microbiology-autoimmunity-2023-f8363c91.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "him",
-        "title": "Haemopoietic and Immunity Module",
-        "order": 2
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 4
-      }
-    },
-    {
       "id": "201-res-microbiology-upper-respiratory-tract-2023-ca7046f1",
       "title": "upper respiratory tract 2023",
       "subjectId": "microbiology",
@@ -1902,26 +1802,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "201-him-microbiology-immunodeficency-2023-1e8a677a",
-      "title": "immunodeficency 2023",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 20,
-      "file": "201-him-microbiology-immunodeficency-2023-1e8a677a.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "him",
-        "title": "Haemopoietic and Immunity Module",
-        "order": 2
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 4
-      }
-    },
-    {
       "id": "201-him-microbiology-immunology-lecture-one-2023-2b8f7903",
       "title": "Immunology lecture one 2023",
       "subjectId": "microbiology",
@@ -2054,26 +1934,6 @@ window.libraryCatalog = {
         "id": "him",
         "title": "Haemopoietic and Immunity Module",
         "order": 2
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 6
-      }
-    },
-    {
-      "id": "201-res-parasitology-2-parasites-causing-asthma-e8a23a10",
-      "title": "2. Parasites causing asthma",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 2,
-      "file": "201-res-parasitology-2-parasites-causing-asthma-e8a23a10.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "res",
-        "title": "Respiratory System",
-        "order": 3
       },
       "subject": {
         "id": "parasitology",
@@ -2362,46 +2222,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1",
-      "title": "parasites causing anaemia 201",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 15,
-      "file": "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "him",
-        "title": "Haemopoietic and Immunity Module",
-        "order": 2
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 6
-      }
-    },
-    {
-      "id": "201-him-parasitology-toxoplasmosis-pptx-86f2b6cc",
-      "title": "Toxoplasmosis",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 16,
-      "file": "201-him-parasitology-toxoplasmosis-pptx-86f2b6cc.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "him",
-        "title": "Haemopoietic and Immunity Module",
-        "order": 2
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 6
-      }
-    },
-    {
       "id": "201-him-parasitology-trypanosoma-cruzi-pptx-37de33e0",
       "title": "Trypanosoma cruzi",
       "subjectId": "parasitology",
@@ -2409,26 +2229,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 17,
       "file": "201-him-parasitology-trypanosoma-cruzi-pptx-37de33e0.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "him",
-        "title": "Haemopoietic and Immunity Module",
-        "order": 2
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 6
-      }
-    },
-    {
-      "id": "201-him-parasitology-wucheraria-bancrofti-pptx-7e2ed6a5",
-      "title": "Wucheraria bancrofti",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 18,
-      "file": "201-him-parasitology-wucheraria-bancrofti-pptx-7e2ed6a5.json",
       "reviewStatus": "source-verified",
       "module": {
         "id": "him",
@@ -2762,26 +2562,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "201-res-pharmacology-1-cough-28e0779a",
-      "title": "1. Cough",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 1,
-      "file": "201-res-pharmacology-1-cough-28e0779a.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "res",
-        "title": "Respiratory System",
-        "order": 3
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 3
-      }
-    },
-    {
       "id": "201-him-pharmacology-3-antiplatelets-a8ab5ed4",
       "title": "3. Antiplatelets",
       "subjectId": "pharmacology",
@@ -2794,26 +2574,6 @@ window.libraryCatalog = {
         "id": "him",
         "title": "Haemopoietic and Immunity Module",
         "order": 2
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 3
-      }
-    },
-    {
-      "id": "201-cvs-pharmacology-2-acei-arb-82037645",
-      "title": "2. ACEI & ARB",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 2,
-      "file": "201-cvs-pharmacology-2-acei-arb-82037645.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "cvs",
-        "title": "Cardiovascular System",
-        "order": 1
       },
       "subject": {
         "id": "pharmacology",
@@ -2922,26 +2682,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "201-res-pharmacology-bronchial-asthma-1-ff446f21",
-      "title": "Bronchial Asthma 1",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 4,
-      "file": "201-res-pharmacology-bronchial-asthma-1-ff446f21.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "res",
-        "title": "Respiratory System",
-        "order": 3
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 3
-      }
-    },
-    {
       "id": "201-cvs-pharmacology-3-drug-therapy-heart-failure-28a42c2b",
       "title": "3. Drug therapy heart failure",
       "subjectId": "pharmacology",
@@ -2962,26 +2702,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "201-res-pharmacology-bronchial-asthma-2-36b46425",
-      "title": "Bronchial Asthma 2",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 5,
-      "file": "201-res-pharmacology-bronchial-asthma-2-36b46425.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "res",
-        "title": "Respiratory System",
-        "order": 3
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 3
-      }
-    },
-    {
       "id": "201-cvs-pharmacology-3-hypertension-drugs-c2addec5",
       "title": "3. Hypertension Drugs",
       "subjectId": "pharmacology",
@@ -2994,26 +2714,6 @@ window.libraryCatalog = {
         "id": "cvs",
         "title": "Cardiovascular System",
         "order": 1
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 3
-      }
-    },
-    {
-      "id": "201-him-pharmacology-5-anemia-67934ab2",
-      "title": "5. Anemia",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 5,
-      "file": "201-him-pharmacology-5-anemia-67934ab2.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "him",
-        "title": "Haemopoietic and Immunity Module",
-        "order": 2
       },
       "subject": {
         "id": "pharmacology",
@@ -3054,26 +2754,6 @@ window.libraryCatalog = {
         "id": "him",
         "title": "Haemopoietic and Immunity Module",
         "order": 2
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 3
-      }
-    },
-    {
-      "id": "201-res-pharmacology-cough-therapy-31bb9af6",
-      "title": "Cough therapy",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 6,
-      "file": "201-res-pharmacology-cough-therapy-31bb9af6.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "res",
-        "title": "Respiratory System",
-        "order": 3
       },
       "subject": {
         "id": "pharmacology",
@@ -3289,66 +2969,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 12,
       "file": "201-cvs-pharmacology-angina-pectoris-mohamed-eissa-3e46d71c.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "cvs",
-        "title": "Cardiovascular System",
-        "order": 1
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 3
-      }
-    },
-    {
-      "id": "201-cvs-pharmacology-arrhythmia-1-6d751e92",
-      "title": "arrhythmia-1",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 13,
-      "file": "201-cvs-pharmacology-arrhythmia-1-6d751e92.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "cvs",
-        "title": "Cardiovascular System",
-        "order": 1
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 3
-      }
-    },
-    {
-      "id": "201-cvs-pharmacology-heart-failure-dr-abdelaziz-dcea727e",
-      "title": "Heart failure (Dr.Abdelaziz)",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 14,
-      "file": "201-cvs-pharmacology-heart-failure-dr-abdelaziz-dcea727e.json",
-      "reviewStatus": "source-verified",
-      "module": {
-        "id": "cvs",
-        "title": "Cardiovascular System",
-        "order": 1
-      },
-      "subject": {
-        "id": "pharmacology",
-        "title": "Pharmacology",
-        "order": 3
-      }
-    },
-    {
-      "id": "201-cvs-pharmacology-hypertension-a4273f66",
-      "title": "hypertension",
-      "subjectId": "pharmacology",
-      "subjectTitle": "Pharmacology",
-      "branch": null,
-      "order": 15,
-      "file": "201-cvs-pharmacology-hypertension-a4273f66.json",
       "reviewStatus": "source-verified",
       "module": {
         "id": "cvs",
@@ -4341,5 +3961,26 @@ window.libraryCatalog = {
         "order": 1
       }
     }
-  ]
+  ],
+  "aliases": {
+    "201-res-histology-1-nasal-cavity-05a1cfdd": "201-res-histology-1-introduction-and-nasal-cavity-8ec65a35",
+    "201-res-histology-3-bronchi-and-bronchioles-pptx-456a6ecc": "201-res-histology-3-bronchi-and-bronchioles-26eb9d6b",
+    "201-res-histology-4-bronchioles-lung-pleura-b8fae11c": "201-res-histology-4-bronchioles-lung-pleura-ppt-67c3efa6",
+    "201-him-histology-lec-6-thymus-tonsils-macrophage-system-fef75770": "201-him-histology-thymus-tonsils-and-macrophage-system-3820eca8",
+    "201-him-microbiology-autoimmunity-2023-f8363c91": "201-him-microbiology-chapter-9-autoimmunity-2025-938ebd83",
+    "201-him-microbiology-immunodeficency-2023-1e8a677a": "201-him-microbiology-chapter-10-immunodeficiency-2025-89042206",
+    "201-him-parasitology-wucheraria-bancrofti-pptx-7e2ed6a5": "201-him-parasitology-2-wucheraria-bancrofti-dr-eman-3c0ee010",
+    "201-res-parasitology-2-parasites-causing-asthma-e8a23a10": "201-res-parasitology-parasites-causing-asthma-201-pptx-a5832f8f",
+    "201-him-parasitology-toxoplasmosis-pptx-86f2b6cc": "201-him-parasitology-7-toxoplasma-gondii-f581b713",
+    "201-him-parasitology-parasites-causing-anaemia-201-pptx-75f6a7b1": "201-him-parasitology-8-parasites-causing-anaemia-ef82c47b",
+    "201-res-pharmacology-1-cough-28e0779a": "201-res-pharmacology-1-drug-therapy-of-cough-e273ce12",
+    "201-res-pharmacology-cough-therapy-31bb9af6": "201-res-pharmacology-1-drug-therapy-of-cough-e273ce12",
+    "201-cvs-pharmacology-heart-failure-dr-abdelaziz-dcea727e": "201-cvs-pharmacology-3-drug-therapy-heart-failure-28a42c2b",
+    "201-cvs-pharmacology-hypertension-a4273f66": "201-cvs-pharmacology-3-drug-therapy-heart-failure-28a42c2b",
+    "201-cvs-pharmacology-2-acei-arb-82037645": "201-cvs-pharmacology-3-drug-therapy-heart-failure-28a42c2b",
+    "201-res-pharmacology-bronchial-asthma-2-36b46425": "201-res-pharmacology-2-bronchial-asthma-aa3912a4",
+    "201-res-pharmacology-bronchial-asthma-1-ff446f21": "201-res-pharmacology-2-bronchial-asthma-aa3912a4",
+    "201-him-pharmacology-5-anemia-67934ab2": "201-him-pharmacology-4-anemia-drugs-f4efd22a",
+    "201-cvs-pharmacology-arrhythmia-1-6d751e92": "201-cvs-pharmacology-4-arrhythmia-c0823645"
+  }
 };
