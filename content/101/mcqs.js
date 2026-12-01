@@ -38,6 +38,14 @@ window.practiceQuestions = [
         "question": "29",
         "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "lectureTitle": "1-L1 Body Fluids",
+        "blockIndex": 23,
+        "excerpt": "\udbc0\udc84 Neutral balance: input = output \udbc0\udc84 Positive balance: input > output \udbc0\udc84 Negative balance: input < output Disorders of Water Balance"
+      }
     ]
   },
   {
@@ -120,6 +128,14 @@ window.practiceQuestions = [
         "question": "17",
         "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "lectureTitle": "1-L1 Body Fluids",
+        "blockIndex": 32,
+        "excerpt": "a.Extracellular cations: _______________ anions: _________________ a.b. Intracellular cations:_______________ anions: ________________Body Fluids \u0627\u0644\u062c\u0633\u0645 \u0633\u0648\u0627\u0626\u0644 Body water content \u0627\u0644\u0645\u0627\u0621 \u0645\u0646 \u0627\u0644\u062c\u0633\u0645 \u0645\u062d\u062a\u0648\u0649 The Interacellular fluid \u0627\u0644\u062e\u0644\u064a\u0629 \u062f\u0627\u062e\u0644 \u0627\u0644\u0633\u0648\u0626\u0644 Extra celluler fluid \u0627\u0644\u062e\u0644\u064a\u0629 \u062e\u0627\u0631\u062c \u0627\u0644\u0633\u0648\u0627\u0626\u0644 Interstitial fluid \u0627\u0644\u062e\u0644\u064a\u0629 \u0628\u064a\u0646 \u0627\u0644\u0633\u0648\u0627\u0626\u0644 Transcellular fluid \u0623\u063a\u0634\u064a\u0629 \u0623\u0634\u0628\u0647 \u0645\u0627 \u0637\u0631\u064a\u0642 \u0639\u0646 \u0627\u0644\u0645\u063a\u0644\u0642\u0629 \u0627\u0644\u0633\u0648\u0627\u0626\u0644 Distribution body fluids water among ..."
+      }
     ]
   },
   {
@@ -160,6 +176,14 @@ window.practiceQuestions = [
         "page": "4",
         "question": "25",
         "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "lectureTitle": "1-L1 Body Fluids",
+        "blockIndex": 10,
+        "excerpt": "Cellular metabolism takes place in these fluids. Function of body fluids4.Regulation of body temperature (evaporation, thirst sensation, urine formation)"
       }
     ]
   },
@@ -202,6 +226,14 @@ window.practiceQuestions = [
         "question": "26",
         "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "lectureTitle": "1-L1 Body Fluids",
+        "blockIndex": 3,
+        "excerpt": "Q1 .Enumerate 2 functions for body fluids? \u2713 Outline the distribution of body fluids (BF). \u2713 Outline the functions of fluids in the body. \u2713 Compare/contrast intracellular and extracellular fluid. \u2713 Recognize the concept of water balance. \u2713 Define the concept of fluid balance. \u2713 Define the concept of fluid imbalance. \u2713 Define dehydration and its common causes. Learning ObjectivesReferences"
+      }
     ]
   },
   {
@@ -240,6 +272,14 @@ window.practiceQuestions = [
         "page": "5",
         "question": "45",
         "driveId": "15J_TXYWhOzefJ-6U-rQIp5RyvC4CIaZ1"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-physiology-1-l1-body-fluids-6b3ac176",
+        "lectureTitle": "1-L1 Body Fluids",
+        "blockIndex": 3,
+        "excerpt": "Q1 .Enumerate 2 functions for body fluids? \u2713 Outline the distribution of body fluids (BF). \u2713 Outline the functions of fluids in the body. \u2713 Compare/contrast intracellular and extracellular fluid. \u2713 Recognize the concept of water balance. \u2713 Define the concept of fluid balance. \u2713 Define the concept of fluid imbalance. \u2713 Define dehydration and its common causes. Learning ObjectivesReferences"
       }
     ]
   },
@@ -284,7 +324,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 12,
+        "excerpt": "Fatty-acid classes: saturated and unsaturated; unsaturated fatty acids include monounsaturated, polyunsaturated, and eicosanoid precursors."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 11,
+        "excerpt": "Waxes: fatty acids + highermolecular-weight monohydric alcohols (higher than glycerol) Complex lipids Fatty acid + alcohol + other groups"
+      }
+    ]
   },
   {
     "id": "must101_e2de88f4d9533554a424",
@@ -334,7 +388,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 46,
+        "excerpt": "Eicosanoids: signals from C20 polyunsaturated acids Source: C20 polyunsaturated fatty acids e.g., arachidonic acid (20:4 \u03c96) Prostanoids formed via the (cyclooxygenase pathway) Lipoxygenase pathway formed via the (lipoxygenase pathway) Prostaglandins PGs Local hormones with important physiologic and pharmacologic activities in almost every tissue Prostacyclins PGIs Produced by blood vessel walls. Potent inhibitors ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 49,
+        "excerpt": "They act as local hormones and have important physiologic and pharmacologic activities They are synthesized from 20-carbon (eicosanoic) arachidonic acid Examples:-"
+      }
+    ]
   },
   {
     "id": "must101_aff6c7a68bbaaf482877",
@@ -392,7 +460,21 @@ window.practiceQuestions = [
     ],
     "importance": 3,
     "pastExam": false,
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 42,
+        "excerpt": "With 4 double bonds"
+      }
+    ]
   },
   {
     "id": "must101_aa6351e48eec99eba5dc",
@@ -442,7 +524,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 11,
+        "excerpt": "Waxes: fatty acids + highermolecular-weight monohydric alcohols (higher than glycerol) Complex lipids Fatty acid + alcohol + other groups"
+      }
+    ]
   },
   {
     "id": "must101_08356f2832264c4eacf1",
@@ -500,7 +590,15 @@ window.practiceQuestions = [
     ],
     "importance": 3,
     "pastExam": false,
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 76,
+        "excerpt": "1. Deterioration of foods (rancidity)"
+      }
+    ]
   },
   {
     "id": "must101_dffe431c8a45dc186215",
@@ -593,7 +691,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 45,
+        "excerpt": "All saturated and mono-unsaturated fatty acids can be synthesized in the body \u2713 Essential fatty acids"
+      }
+    ]
   },
   {
     "id": "must101_55e955bba4836852ae04",
@@ -686,7 +798,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 25,
+        "excerpt": "Numbering C1 = carboxyl carbon; C2, C3, C4 = \u03b1, \u03b2, \u03b3 carbons; terminal methyl = \u03c9- (n-) carbon. \u03949 counts from C1; \u03c99 counts from the methyl end. Example 5 Oleic acid, 18:1 \u03c99 = 18:1 \u03949Source: 6 Example: oleic acid = 18:1 \u03949 = 18:1 \u03c99 (n-9) 18 18 carbon atoms 1 One double bond \u03949 / \u03c99 Double-bond position counted from different ends Numbering conventions \u0394 (delta) system Counts from the carboxyl carbon (C1). \u03c9 / n ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 49,
+        "excerpt": "They act as local hormones and have important physiologic and pharmacologic activities They are synthesized from 20-carbon (eicosanoic) arachidonic acid Examples:-"
+      }
+    ]
   },
   {
     "id": "must101_0e3b87ebbaa0d68be538",
@@ -729,7 +855,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 60,
+        "excerpt": "Amphipathic lipids self-assemble Source: Amphipathic = part hydrophobic, part hydrophilic (fatty acids, phospholipids, sphingolipids, bile salts and, to a lesser extent, cholesterol). They orient at oil\u2013water interfaces: polar head in water, nonpolar tail in oil. Physiologic significance: bile-salt micelles help facilitate intestinal lipid absorption; liposomes can serve as drug-delivery carriers. Lipid bilayer ..."
+      }
+    ]
   },
   {
     "id": "must101_6bc87cea8bfe7e254a6a",
@@ -772,7 +906,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 49,
+        "excerpt": "They act as local hormones and have important physiologic and pharmacologic activities They are synthesized from 20-carbon (eicosanoic) arachidonic acid Examples:-"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      }
+    ]
   },
   {
     "id": "must101_a9b9d4f43c84631ae52b",
@@ -861,7 +1009,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 107,
+        "excerpt": "Present in many fluids and tissues including the cell membranes."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      }
+    ]
   },
   {
     "id": "must101_f12778f09ca3137dc958",
@@ -950,7 +1112,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 43,
+        "excerpt": "Biochemistry, 32nd ed. McGraw Hill; 2023. Ch. 15 (McGuinness OP) Glycogen: is the storage polysaccharide in animals and called animal starch 20 G G G G G G Branching More highly branched than amylopectin. Chains 12 to 15 \u03b1-D-glucopyranose residues (in \u03b11 \u2192 4 glucosidic linkage) with branching by means of \u03b11 \u2192 6 glucosidic bonds Function Muscle glycogen granules are spherical and contain up to 60,000 glucose residues ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 109,
+        "excerpt": "V. Dextrins are intermediates in the hydrolysis of starch. VI. Dextrans are intermediates in the hydrolysis of starch"
+      }
+    ]
   },
   {
     "id": "must101_c9a2c5fdd880141e6015",
@@ -993,7 +1169,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 7,
+        "excerpt": "1 Relatively insoluble in water 2 Soluble in nonpolar solvents (ether, chloroform) Energy & micronutrients High energy value; dietary fat carries essential fatty acids, fatsoluble vitamins and other lipophilic micronutrients Storage & insulation Stored in adipose tissue; thermal insulator in subcutaneous tissue and around certain organs Electrical insulation Nonpolar lipids allow rapid propagation of depolarization ..."
+      }
+    ]
   },
   {
     "id": "must101_01dfe3adc254fddcae93",
@@ -1039,7 +1223,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 108,
+        "excerpt": "It is a polysaccharide of fructose (fructosan). It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate (GFR) of kidney."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 91,
+        "excerpt": "It is a polysaccharide of fructose (fructosan) It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate of kidney."
+      }
+    ]
   },
   {
     "id": "must101_5c2c5dbd57e96c78fc64",
@@ -1085,7 +1283,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 106,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. Composed of chains of \u03b2 \u2013 D \u2013 glucose units joined by \u03b2 \u2013 1 , 4 glycosidic linkages. It is unbranched. It forms a part of the human diet (e.g. in vegetables and fruits), but it is not hydrolyzed by human enzyme systems. It stimulates intestinal contraction for defecation & it forms bulk of intestinal contents."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 88,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. It is composed of chains of \u1e9e-D-glucose units joined together by \u1e9e-1,4 glycosidic linkages. It is unbranched."
+      }
+    ]
   },
   {
     "id": "must101_9e461d7818e8673682b9",
@@ -1131,7 +1343,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 43,
+        "excerpt": "Biochemistry, 32nd ed. McGraw Hill; 2023. Ch. 15 (McGuinness OP) Glycogen: is the storage polysaccharide in animals and called animal starch 20 G G G G G G Branching More highly branched than amylopectin. Chains 12 to 15 \u03b1-D-glucopyranose residues (in \u03b11 \u2192 4 glucosidic linkage) with branching by means of \u03b11 \u2192 6 glucosidic bonds Function Muscle glycogen granules are spherical and contain up to 60,000 glucose residues ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 103,
+        "excerpt": "It is the major storage form of glucose in animals. It found mainly in liver and muscle. It is a homopolymer of \u03b1 \u2013 D \u2013 glucose. It is a highly branched form of Amylopectin:"
+      }
+    ]
   },
   {
     "id": "must101_509e8a383108a3707815",
@@ -1174,7 +1400,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 137,
+        "excerpt": "Component of phospholipids Glycerol Glycerophospholipids Sphingophospholipids Sphingosine Fatty acid saturated Fatty acid unsaturated Phosphate Alcohol or N. base Fatty acid Phosphate Choline Phosphatidylcholines (Lecithins) Phosphatidyl ethanolamine (Cephalins) Phosphatidyl serine Phosphatidyl inositol Diphosphatidylglycerol (Cardiolipin) Plasmalogens Sphingomyelin10"
+      }
+    ]
   },
   {
     "id": "must101_2bd44bfe3683293c1e6f",
@@ -1260,7 +1494,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 1,
+        "excerpt": "Classification & importance \u2014 Simple, complex and derived lipids; why lipid biochemistry matters clinically. Fatty acids \u2014 Nomenclature, saturation, cis/trans isomerism, \u03c93 and trans fats. Eicosanoids \u2014 Prostanoids, leukotrienes and lipoxins from C20 polyunsaturated acids. Acylglycerols & complex lipids \u2014 Triacylglycerols, phospholipids and glycosphingolipids. Steroids & polyprenoids \u2014 Steroid nucleus, cholesterol, ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 143,
+        "excerpt": "C. Derived lipids"
+      }
+    ]
   },
   {
     "id": "must101_cb072414c0294dbbbf63",
@@ -1306,7 +1554,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 43,
+        "excerpt": "Biochemistry, 32nd ed. McGraw Hill; 2023. Ch. 15 (McGuinness OP) Glycogen: is the storage polysaccharide in animals and called animal starch 20 G G G G G G Branching More highly branched than amylopectin. Chains 12 to 15 \u03b1-D-glucopyranose residues (in \u03b11 \u2192 4 glucosidic linkage) with branching by means of \u03b11 \u2192 6 glucosidic bonds Function Muscle glycogen granules are spherical and contain up to 60,000 glucose residues ..."
+      }
+    ]
   },
   {
     "id": "must101_65e4802b6218651fc82a",
@@ -1349,7 +1605,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 155,
+        "excerpt": "It occurs in plants and yeast It is a precursor of vitamin D211"
+      }
+    ]
   },
   {
     "id": "must101_1eb22ca6472a311d4cd6",
@@ -1392,7 +1656,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 12,
+        "excerpt": "Fatty-acid classes: saturated and unsaturated; unsaturated fatty acids include monounsaturated, polyunsaturated, and eicosanoid precursors."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 11,
+        "excerpt": "Waxes: fatty acids + highermolecular-weight monohydric alcohols (higher than glycerol) Complex lipids Fatty acid + alcohol + other groups"
+      }
+    ]
   },
   {
     "id": "must101_62d9854c2326e4ca4581",
@@ -1435,7 +1713,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 98,
+        "excerpt": "Triacylglycerols are esters of glycerol and 3 fatty acids The linkage between glycerol and fatty acid is known as primary ester linkage in position 1 and 3; and secondary ester linkage in position 2"
+      }
+    ]
   },
   {
     "id": "must101_aff830f22343e441db17",
@@ -1527,7 +1813,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 97,
+        "excerpt": "It is the storage form of glucose in plants. It is a homopolymer of \u03b1 \u2013 D \u2013 glucose. It forms an \u03b1-glucosidic chain called a glucosan. It is a mixture of amylose and amylopectin:"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 83,
+        "excerpt": "It is the storage form of glucose in plants. It is a homopolymer of a-D-glucose. It forms an \u03b1-glucosidic chain called a glucosan. It is a mixture of amylose and amylopectin:"
+      }
+    ]
   },
   {
     "id": "must101_b015465b03246a527b54",
@@ -1573,7 +1873,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 42,
+        "excerpt": "GAGs / Proteoglycans Highly charged carbohydrate chains bind water, occupy space and help cushion or lubricate connective tissues.Source: Starch: is a homopolymer of glucose forming an \u03b1-glucosidic chain, called a glucosan or glucan, different architecture 19 Amylose \u2022 ~13\u201320% of starch Linear, unbranched \u03b1-glucose chain G G G G G G G \u03b1(1\u21924) linkages Tends to coil into a helix No branch points Amylopectin \u2022 ~80\u201387% ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 97,
+        "excerpt": "It is the storage form of glucose in plants. It is a homopolymer of \u03b1 \u2013 D \u2013 glucose. It forms an \u03b1-glucosidic chain called a glucosan. It is a mixture of amylose and amylopectin:"
+      }
+    ]
   },
   {
     "id": "must101_43457a4a0cb9539ddc6b",
@@ -1619,7 +1933,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 84,
+        "excerpt": "Malt sugar. Condensation of 2 units of \u03b1-glucose by 1,4 glycosidic linkage."
+      }
+    ]
   },
   {
     "id": "must101_6b72f12790b472ab2a64",
@@ -1665,7 +1993,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 78,
+        "excerpt": "On hydrolysis by sucrase it gives: \u03b1-glucose and \u1e9e-fructose. Non-reducing sugar have no free aldehyde group or ketone group. Invert sugar: Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u201cinvert sugar' because the strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5)\u2192 D-glucose (+52.5) + D-fructose (-92.3)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_5d93a57cfce0739ae958",
@@ -1711,7 +2053,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 106,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. Composed of chains of \u03b2 \u2013 D \u2013 glucose units joined by \u03b2 \u2013 1 , 4 glycosidic linkages. It is unbranched. It forms a part of the human diet (e.g. in vegetables and fruits), but it is not hydrolyzed by human enzyme systems. It stimulates intestinal contraction for defecation & it forms bulk of intestinal contents."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 88,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. It is composed of chains of \u1e9e-D-glucose units joined together by \u1e9e-1,4 glycosidic linkages. It is unbranched."
+      }
+    ]
   },
   {
     "id": "must101_3510fe11190b71d0b91c",
@@ -1757,7 +2113,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 99,
+        "excerpt": "It is a linear unbranched polymer of \u03b1-D-glucose in a repeating sequence of \u03b1-1, 4-glycosidic linkages."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 86,
+        "excerpt": "\u03b1-D-glucose with a-1,4 glycosidic linkages but at points of branching liked together with a-1,6 glycosidic linkages; occur every 8-10 \u03b1-D-glucose."
+      }
+    ]
   },
   {
     "id": "must101_74553af58b7bf0cedf43",
@@ -1803,7 +2173,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 85,
+        "excerpt": "It is the major storage form of glucose in animals. It found mainly in liver and muscle. It is a homopolymer of \u03b1-D-glucose. It is a highly branched form of Amylopectin: is a branched polymer of"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 42,
+        "excerpt": "GAGs / Proteoglycans Highly charged carbohydrate chains bind water, occupy space and help cushion or lubricate connective tissues.Source: Starch: is a homopolymer of glucose forming an \u03b1-glucosidic chain, called a glucosan or glucan, different architecture 19 Amylose \u2022 ~13\u201320% of starch Linear, unbranched \u03b1-glucose chain G G G G G G G \u03b1(1\u21924) linkages Tends to coil into a helix No branch points Amylopectin \u2022 ~80\u201387% ..."
+      }
+    ]
   },
   {
     "id": "must101_406d1c64bd444074709d",
@@ -1849,7 +2233,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 116,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage."
+      }
+    ]
   },
   {
     "id": "must101_6d82ee97f3747408597a",
@@ -1895,7 +2293,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 101,
+        "excerpt": "It is a branched polymer of \u03b1-D-glucose with \u03b1-1,4 glycosidic linkages but at points of branching liked together with \u03b1-1,6 glycosidic linkages; which occur every 25-30 \u03b1-D-glucose units."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 86,
+        "excerpt": "\u03b1-D-glucose with a-1,4 glycosidic linkages but at points of branching liked together with a-1,6 glycosidic linkages; occur every 8-10 \u03b1-D-glucose."
+      }
+    ]
   },
   {
     "id": "must101_386d0abf4cb7d30fa243",
@@ -1941,7 +2353,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 120,
+        "excerpt": "It is an important anticoagulant. 2. Secreted by mast cells. 3. It activates lipoprotein lipase enzyme."
+      }
+    ]
   },
   {
     "id": "must101_c12e54f17a2756508060",
@@ -1987,7 +2413,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 19,
+        "excerpt": "Optical activity: Rotation of plane-polarized light; dextrorotatory (+) or levorotatory (\u2212), unrelated to D/L isomers. Natural fructose is D(\u2212); glucose solutions are dextrorotatory (\u201cdextrose\u201d)."
+      }
+    ]
   },
   {
     "id": "must101_ad7a2811e41553a77b64",
@@ -2033,7 +2467,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 84,
+        "excerpt": "Malt sugar. Condensation of 2 units of \u03b1-glucose by 1,4 glycosidic linkage."
+      }
+    ]
   },
   {
     "id": "must101_27bfe960ec8ff78950f9",
@@ -2079,7 +2527,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 77,
+        "excerpt": "1,2 glycosidic linkage. (between the two carbonyl carbons; C1 of a-glucose unit with C2 of \u1e9e-fructose unit)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_db85d1d20cf3ed82bbd4",
@@ -2125,7 +2587,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 108,
+        "excerpt": "It is a polysaccharide of fructose (fructosan). It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate (GFR) of kidney."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 91,
+        "excerpt": "It is a polysaccharide of fructose (fructosan) It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate of kidney."
+      }
+    ]
   },
   {
     "id": "must101_b952f647273d0f39c091",
@@ -2171,7 +2647,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 120,
+        "excerpt": "It is an important anticoagulant. 2. Secreted by mast cells. 3. It activates lipoprotein lipase enzyme."
+      }
+    ]
   },
   {
     "id": "must101_5b5e1845fad1335a2429",
@@ -2217,7 +2707,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 86,
+        "excerpt": "On hydrolysis by maltase it gives: 2 units of \u03b1-glucose. Reducing sugar have free aldehyde group."
+      }
+    ]
   },
   {
     "id": "must101_0a8bb87d1a0a45924776",
@@ -2263,7 +2767,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 90,
+        "excerpt": "On hydrolysis by lactase it gives: \u03b1-glucose and \u03b2-galactose. Reducing sugar have free aldehyde group. It is suitable for babies because it is less sweet, non-fermentable & so doesn\u2019t cause gases or colic."
+      }
+    ]
   },
   {
     "id": "must101_8f3f2cfc9108b290152c",
@@ -2309,7 +2827,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 92,
+        "excerpt": "Cane sugar Formed by condensation of 2 units of \u03b1-glucose and \u03b2-fructose by 1,2 glycosidic linkage."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 77,
+        "excerpt": "1,2 glycosidic linkage. (between the two carbonyl carbons; C1 of a-glucose unit with C2 of \u1e9e-fructose unit)"
+      }
+    ]
   },
   {
     "id": "must101_45e2fde3ae6d2eb33d33",
@@ -2355,7 +2887,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosides",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 43,
+        "excerpt": "The arrangement of - H and- OH groups around the carbon atom adjacent to terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 28,
+        "excerpt": "The arrangement of the-H and-OH groups around the carbon atom adjacent to the terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      }
+    ]
   },
   {
     "id": "must101_58f78053b97ac7eb2649",
@@ -2401,7 +2947,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 110,
+        "excerpt": "Glycosaminoglycans(GAGs) (mucopolysaccharides): \u2022 These are (complex) heteropolysaccharides. Characterized by their content of amino sugars & uronic acids. When attached to a protein molecule, the result is a proteoglycan. Proteoglycans provide ground or packing substance of connective tissues. Examples:"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 94,
+        "excerpt": "These are (complex) heteropolysaccharides. Characterized by their content of amino sugars and uronic acids. When attached to a protein molecule, the result is a proteoglycan. Proteoglycans provide the ground or packing substance of connective tissues."
+      }
+    ]
   },
   {
     "id": "must101_064f43d87392cde96761",
@@ -2447,7 +3007,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 118,
+        "excerpt": "Formed of: sulfated glucosamine and sulfated iduronic acid."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 102,
+        "excerpt": "Formed of: sulfated glucosamine and sulfated iduronic acid."
+      }
+    ]
   },
   {
     "id": "must101_140c88e3f06e85ff3217",
@@ -2493,7 +3067,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_21e31747be7129902134",
@@ -2539,7 +3121,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 90,
+        "excerpt": "On hydrolysis by lactase it gives: \u03b1-glucose and \u03b2-galactose. Reducing sugar have free aldehyde group. It is suitable for babies because it is less sweet, non-fermentable & so doesn\u2019t cause gases or colic."
+      }
+    ]
   },
   {
     "id": "must101_b0b179b0aba9a4f23594",
@@ -2585,7 +3181,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 73,
+        "excerpt": "Milk sugar Formed by condensation of 2 units of \u03b1 -glucose and \u1e9e-galactose by 1,4 glycosidic linkage. (C1 of \u1e9e-galactose unit with C4 of \u03b1- glucose unit)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 88,
+        "excerpt": "Milk sugar Condensation of 2 units of \u03b1-glucose & \u03b2-galactose by 1,4 glycosidic linkage."
+      }
+    ]
   },
   {
     "id": "must101_fc6699af62b937551fb9",
@@ -2631,7 +3241,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 113,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl glucosamine. Important: Present in synovial fluid, vitreous body of the eye, cartilage & loose connective tissue."
+      }
+    ]
   },
   {
     "id": "must101_9cb353deafd6f999aefa",
@@ -2677,7 +3301,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 120,
+        "excerpt": "It is an important anticoagulant. 2. Secreted by mast cells. 3. It activates lipoprotein lipase enzyme."
+      }
+    ]
   },
   {
     "id": "must101_02a15462cdabc75a320b",
@@ -2723,7 +3361,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 42,
+        "excerpt": "GAGs / Proteoglycans Highly charged carbohydrate chains bind water, occupy space and help cushion or lubricate connective tissues.Source: Starch: is a homopolymer of glucose forming an \u03b1-glucosidic chain, called a glucosan or glucan, different architecture 19 Amylose \u2022 ~13\u201320% of starch Linear, unbranched \u03b1-glucose chain G G G G G G G \u03b1(1\u21924) linkages Tends to coil into a helix No branch points Amylopectin \u2022 ~80\u201387% ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 99,
+        "excerpt": "It is a linear unbranched polymer of \u03b1-D-glucose in a repeating sequence of \u03b1-1, 4-glycosidic linkages."
+      }
+    ]
   },
   {
     "id": "must101_749a1d9503b8a9ac14c4",
@@ -2769,7 +3421,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 116,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 100,
+        "excerpt": "Formed of: B-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage."
+      }
+    ]
   },
   {
     "id": "must101_85115efa8221b7a9f6c0",
@@ -2815,7 +3481,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 103,
+        "excerpt": "It is the major storage form of glucose in animals. It found mainly in liver and muscle. It is a homopolymer of \u03b1 \u2013 D \u2013 glucose. It is a highly branched form of Amylopectin:"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 85,
+        "excerpt": "It is the major storage form of glucose in animals. It found mainly in liver and muscle. It is a homopolymer of \u03b1-D-glucose. It is a highly branched form of Amylopectin: is a branched polymer of"
+      }
+    ]
   },
   {
     "id": "must101_81eedd72aac03e9fce3a",
@@ -2861,7 +3541,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 106,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. Composed of chains of \u03b2 \u2013 D \u2013 glucose units joined by \u03b2 \u2013 1 , 4 glycosidic linkages. It is unbranched. It forms a part of the human diet (e.g. in vegetables and fruits), but it is not hydrolyzed by human enzyme systems. It stimulates intestinal contraction for defecation & it forms bulk of intestinal contents."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 89,
+        "excerpt": "It forms a part of the human diet (e.g. in vegetables and fruits), but it is not hydrolyzed by human enzyme systems.it stimulate intestinal contraction for defecation and it forms the bulk of intestinal contents."
+      }
+    ]
   },
   {
     "id": "must101_e61cb788df098997b460",
@@ -2907,7 +3601,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 108,
+        "excerpt": "They are proteins containing oligosaccharides. Examples: sialic acids."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      }
+    ]
   },
   {
     "id": "must101_f183376e9fa5fcb85bc8",
@@ -2953,7 +3661,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 109,
+        "excerpt": "V. Dextrins are intermediates in the hydrolysis of starch. VI. Dextrans are intermediates in the hydrolysis of starch"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 92,
+        "excerpt": "V. Dextrins are intermediates in the hydrolysis of starch. VI. Dextrans are intermediates in the hydrolysis of starch"
+      }
+    ]
   },
   {
     "id": "must101_38d8a95257494ffecd02",
@@ -2999,7 +3721,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 108,
+        "excerpt": "It is a polysaccharide of fructose (fructosan). It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate (GFR) of kidney."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 91,
+        "excerpt": "It is a polysaccharide of fructose (fructosan) It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate of kidney."
+      }
+    ]
   },
   {
     "id": "must101_26a6a885d99b25263851",
@@ -3045,7 +3781,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 84,
+        "excerpt": "Malt sugar. Condensation of 2 units of \u03b1-glucose by 1,4 glycosidic linkage."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 69,
+        "excerpt": "Formed by condensation of 2 units of \u03b1-glucose by 1,4 glycosidic linkage."
+      }
+    ]
   },
   {
     "id": "must101_7503f186d6e5d95357f3",
@@ -3091,7 +3841,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 97,
+        "excerpt": "It is the storage form of glucose in plants. It is a homopolymer of \u03b1 \u2013 D \u2013 glucose. It forms an \u03b1-glucosidic chain called a glucosan. It is a mixture of amylose and amylopectin:"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 83,
+        "excerpt": "It is the storage form of glucose in plants. It is a homopolymer of a-D-glucose. It forms an \u03b1-glucosidic chain called a glucosan. It is a mixture of amylose and amylopectin:"
+      }
+    ]
   },
   {
     "id": "must101_75acca58ca5658f0fe78",
@@ -3137,7 +3901,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 113,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl glucosamine. Important: Present in synovial fluid, vitreous body of the eye, cartilage & loose connective tissue."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 98,
+        "excerpt": "Formed of: B-glucuronic acid and N-acetyl glucosamine. Important: Present in synovial fluid, vitreous body of the eye, cartilage and loose connective tissue. \uf0d8 Sulfate containing"
+      }
+    ]
   },
   {
     "id": "must101_93c8a3ed21be5759ccb3",
@@ -3183,7 +3961,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 104,
+        "excerpt": "It is a branched polymer of \u03b1 - D-glucose with \u03b1-1,4 glycosidic linkages but at points of branching liked together with \u03b1-1,6 glycosidic linkages; occur every 8-10 \u03b1-D-glucose."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 86,
+        "excerpt": "\u03b1-D-glucose with a-1,4 glycosidic linkages but at points of branching liked together with a-1,6 glycosidic linkages; occur every 8-10 \u03b1-D-glucose."
+      }
+    ]
   },
   {
     "id": "must101_e2dea9acb68bffdcf92c",
@@ -3229,7 +4021,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 108,
+        "excerpt": "It is a polysaccharide of fructose (fructosan). It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate (GFR) of kidney."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 91,
+        "excerpt": "It is a polysaccharide of fructose (fructosan) It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate of kidney."
+      }
+    ]
   },
   {
     "id": "must101_f300096d4c398077ee95",
@@ -3275,7 +4081,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 84,
+        "excerpt": "Malt sugar. Condensation of 2 units of \u03b1-glucose by 1,4 glycosidic linkage."
+      }
+    ]
   },
   {
     "id": "must101_1f98e469ba2b3a4dbee4",
@@ -3321,7 +4141,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosides",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 107,
+        "excerpt": "Present in many fluids and tissues including the cell membranes."
+      }
+    ]
   },
   {
     "id": "must101_b2ebf8bbcceeb9ed0a47",
@@ -3367,7 +4195,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 103,
+        "excerpt": "It is the major storage form of glucose in animals. It found mainly in liver and muscle. It is a homopolymer of \u03b1 \u2013 D \u2013 glucose. It is a highly branched form of Amylopectin:"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 85,
+        "excerpt": "It is the major storage form of glucose in animals. It found mainly in liver and muscle. It is a homopolymer of \u03b1-D-glucose. It is a highly branched form of Amylopectin: is a branched polymer of"
+      }
+    ]
   },
   {
     "id": "must101_0666e45dd2cbf5954eda",
@@ -3413,7 +4255,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 68,
+        "excerpt": "Is a constituent of hyaluronic acids."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 50,
+        "excerpt": "Is a constituent of hyaluronic acids."
+      }
+    ]
   },
   {
     "id": "must101_ab66934801e81eba9353",
@@ -3459,7 +4315,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 47,
+        "excerpt": "Anomeric Carbon is a new asymmetric carbon that is created in solution by cyclization in hemiacetal formation e.g. C l in glucose."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 31,
+        "excerpt": "\uf076 Anomeric Carbon:- mutarotation (Anomers) Is a new asymmetric carbon that is created in solution by cyclization in hemiacetal formation e.g. Cl in glucose If the OH group in the anomeric carbon is to the right, it is the \u03b1 position If the-OH group in the anomeric carbon is to the left, it is the \u03b2 position"
+      }
+    ]
   },
   {
     "id": "must101_a00ad3b1aced943daa7c",
@@ -3505,7 +4375,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Carbohydrate classification",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 7,
+        "excerpt": "Carbohydrates (saccharides) are classified as follows"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 0,
+        "excerpt": "Carbohydrates"
+      }
+    ]
   },
   {
     "id": "must101_c7278f716ce376829361",
@@ -3551,7 +4435,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 73,
+        "excerpt": "Milk sugar Formed by condensation of 2 units of \u03b1 -glucose and \u1e9e-galactose by 1,4 glycosidic linkage. (C1 of \u1e9e-galactose unit with C4 of \u03b1- glucose unit)"
+      }
+    ]
   },
   {
     "id": "must101_415d54cfc2d4c6f56889",
@@ -3597,7 +4495,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 42,
+        "excerpt": "Examples: Glucose is dextrorotatory sugar, but Fructose is levorotatory sugar b) D and L isomerism (stereoisomers)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 26,
+        "excerpt": "\u25ba Glucose is dextrorotatory sugar --------- Fructose is levorotatory sugar"
+      }
+    ]
   },
   {
     "id": "must101_e7ef0e0670b1e6ba307e",
@@ -3643,7 +4555,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 17,
+        "excerpt": "Glucose has 4 asymmetric carbons \u2192 16 possible isomers. An asymmetric carbon atom is attached (or bonded) to four different atoms or groups."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 35,
+        "excerpt": "\u2713 Asymmetric carbon atom:- is carbon atom which is attached to 4 different atoms or groups \u2713 PPL \u201cplane polarized light\u201d:- light which vibrate in one direction \u2713 Glucose has 4 asymmetric carbons (2,3,4,5) while fructose has 3 asymmetric carbons (3,4,5)"
+      }
+    ]
   },
   {
     "id": "must101_aa9c716c2fc8c1890b7f",
@@ -3735,7 +4661,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 50,
+        "excerpt": "Fructose of same molecular formula as glucose (same number of C,H&O), differs in its structural formula. There is a ketone group in position 2; which is the anomeric carbon of fructose; while in glucose there is an aldehyde group in position 1, which is the anomeric carbon of glucose."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 33,
+        "excerpt": "Fructose has the same molecular formula as glucose (the same number of C, H and O), but differs in its structural formula. There is a ketone group in position 2; which is the anomeric carbon of fructose; while in glucose there is an aldehyde group in position 1, which is the anomeric carbon of glucose."
+      }
+    ]
   },
   {
     "id": "must101_5715f588ca988f2faf52",
@@ -3781,7 +4721,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 95,
+        "excerpt": "Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u2018invert sugar\u2019 because strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5) \u2192 D-glucose (+52.5) + D-fructose (-92.3)\u00d8 Polysaccharides: Homogeneous polysaccharides: On hydrolysis they give the same type of sugar."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 78,
+        "excerpt": "On hydrolysis by sucrase it gives: \u03b1-glucose and \u1e9e-fructose. Non-reducing sugar have no free aldehyde group or ketone group. Invert sugar: Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u201cinvert sugar' because the strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5)\u2192 D-glucose (+52.5) + D-fructose (-92.3)"
+      }
+    ]
   },
   {
     "id": "must101_5ee7633360c6ba45cf99",
@@ -3827,7 +4781,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 20,
+        "excerpt": "are Monosaccharides containing ketone group. II) According to the number of carbon atoms to: (Examples of monosaccharides) a) Trioses: They contain 3 carbon atoms. e.g."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 5,
+        "excerpt": "\uf0d8 Monosaccharides \uf076 Classification of monosaccharides:- \uf0d8 Accordingto structure in to: (Accordingto the reactive group) a) Aldoses: are Monosaccharides containing aldehyde group b) Ketoses: are Monosaccharides containing ketone group \uf0d8 According to the number of carbon atoms to: (Examples of monosaccharides) a) Trioses: They contain 3 carbon atoms. e.g. Glyceraldehyde (aldo-triose) Dihydroxy acetone (keto-triose)"
+      }
+    ]
   },
   {
     "id": "must101_b23347929497941934f1",
@@ -3873,7 +4841,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 82,
+        "excerpt": "Important of pentose : - Pentoses are present in nucleic acids (DNA& RNA) and many coenzymes: \u2713 Ribose found in RNA. \u2713 Deoxyribose found in DNA.\u00d8 Disaccharides: The physiologically important disaccharides are maltose, sucrose and lactose."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 67,
+        "excerpt": "NB Important of pentose:- Pentoses are present in nucleic acids (DNA& RNA) and many coenzymes \uf0d8 Ribose found in RNA \uf0d8 Deoxyribose found in DNA \uf0d8 D-ribitol is a constituent of riboflavin (vitamin B2) and in hydrogen carriers FAD and FMN."
+      }
+    ]
   },
   {
     "id": "must101_57e9d751d6390416792f",
@@ -3965,7 +4947,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 24,
+        "excerpt": "Mannose = C-2 epimer of glucose Galactose = C-4 epimer of glucose"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 27,
+        "excerpt": "Glucose (Aldohexose) \u27a2 Fructose (Ketohexose) Mannose (Aldohexose) Galactose (Aldohexose)"
+      }
+    ]
   },
   {
     "id": "must101_9a190bede1d08517d7a6",
@@ -4011,7 +5007,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 67,
+        "excerpt": "NB Important of pentose:- Pentoses are present in nucleic acids (DNA& RNA) and many coenzymes \uf0d8 Ribose found in RNA \uf0d8 Deoxyribose found in DNA \uf0d8 D-ribitol is a constituent of riboflavin (vitamin B2) and in hydrogen carriers FAD and FMN."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_7107da5ba4a3c8b31f45",
@@ -4057,7 +5067,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 35,
+        "excerpt": "\u2713 Asymmetric carbon atom:- is carbon atom which is attached to 4 different atoms or groups \u2713 PPL \u201cplane polarized light\u201d:- light which vibrate in one direction \u2713 Glucose has 4 asymmetric carbons (2,3,4,5) while fructose has 3 asymmetric carbons (3,4,5)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 8,
+        "excerpt": "d) Hexoses: they contain 6 carbon atoms. e.g. Glucose (Aldohexose) Mannose (Aldohexose) Galactose (Aldohexose) Fructose (Ketohexose)"
+      }
+    ]
   },
   {
     "id": "must101_98891ef9020a4f9e72f8",
@@ -4103,7 +5127,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 78,
+        "excerpt": "On hydrolysis by sucrase it gives: \u03b1-glucose and \u1e9e-fructose. Non-reducing sugar have no free aldehyde group or ketone group. Invert sugar: Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u201cinvert sugar' because the strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5)\u2192 D-glucose (+52.5) + D-fructose (-92.3)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_b7f19998dedfb1a23218",
@@ -4149,7 +5187,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 80,
+        "excerpt": "D-ribitol is a constituent of riboflavin (vitamin B2) and in hydrogen carriers FAD and FMN."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 66,
+        "excerpt": "\uf0d8 D-ribitol is a constituent of riboflavin (vitamin B2) and in hydrogen carriers FAD and FMN."
+      }
+    ]
   },
   {
     "id": "must101_1c93357ee78aa8455962",
@@ -4195,7 +5247,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 41,
+        "excerpt": "Sugar acids of glucose are formed by oxidation of: 1.Aldehyde carbon (C1)::(Example of Aldonic acid) glucose \u2192 gluconic acid."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 28,
+        "excerpt": "Formed by oxidation of: Aldehyde carbon (C1) gluconic acid (example of aldonic acid)."
+      }
+    ]
   },
   {
     "id": "must101_329c51bc8e8f439b467c",
@@ -4241,7 +5307,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 95,
+        "excerpt": "Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u2018invert sugar\u2019 because strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5) \u2192 D-glucose (+52.5) + D-fructose (-92.3)\u00d8 Polysaccharides: Homogeneous polysaccharides: On hydrolysis they give the same type of sugar."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 78,
+        "excerpt": "On hydrolysis by sucrase it gives: \u03b1-glucose and \u1e9e-fructose. Non-reducing sugar have no free aldehyde group or ketone group. Invert sugar: Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u201cinvert sugar' because the strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5)\u2192 D-glucose (+52.5) + D-fructose (-92.3)"
+      }
+    ]
   },
   {
     "id": "must101_1164bb6db5dd4d07f656",
@@ -4287,7 +5367,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 41,
+        "excerpt": "Sugar acids of glucose are formed by oxidation of: 1.Aldehyde carbon (C1)::(Example of Aldonic acid) glucose \u2192 gluconic acid."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 58,
+        "excerpt": "(Example of Aldonic acid) glucose \u2192 gluconic acid."
+      }
+    ]
   },
   {
     "id": "must101_75d4ac68a79e15a98ba3",
@@ -4333,7 +5427,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_7e0767272d467e281e3b",
@@ -4379,7 +5481,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 68,
+        "excerpt": "\uf0d8 Disaccharides The physiologically important disaccharides are maltose, sucrose and lactose. Maltose I. Malt sugar."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_59dbf05d3e9878546875",
@@ -4425,7 +5541,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_5c26f60bc30e4678e4ce",
@@ -4471,7 +5595,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 92,
+        "excerpt": "Cane sugar Formed by condensation of 2 units of \u03b1-glucose and \u03b2-fructose by 1,2 glycosidic linkage."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 76,
+        "excerpt": "Cane sugar Formed by condensation of 2 units of \u03b1-glucose and \u1e9e-fructose by"
+      }
+    ]
   },
   {
     "id": "must101_e76d04db8452bf595df2",
@@ -4517,7 +5655,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 50,
+        "excerpt": "Fructose of same molecular formula as glucose (same number of C,H&O), differs in its structural formula. There is a ketone group in position 2; which is the anomeric carbon of fructose; while in glucose there is an aldehyde group in position 1, which is the anomeric carbon of glucose."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 33,
+        "excerpt": "Fructose has the same molecular formula as glucose (the same number of C, H and O), but differs in its structural formula. There is a ketone group in position 2; which is the anomeric carbon of fructose; while in glucose there is an aldehyde group in position 1, which is the anomeric carbon of glucose."
+      }
+    ]
   },
   {
     "id": "must101_ddc70ee7c79071a5a62e",
@@ -4563,7 +5715,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 48,
+        "excerpt": "If the - OH group in the anomeric carbon is to the right, it is the \u03b1 position If the - OH group in the anomeric carbon is to the left, it is the \u03b2 position Example:"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 31,
+        "excerpt": "\uf076 Anomeric Carbon:- mutarotation (Anomers) Is a new asymmetric carbon that is created in solution by cyclization in hemiacetal formation e.g. Cl in glucose If the OH group in the anomeric carbon is to the right, it is the \u03b1 position If the-OH group in the anomeric carbon is to the left, it is the \u03b2 position"
+      }
+    ]
   },
   {
     "id": "must101_32adba4d76c916dbd67c",
@@ -4609,7 +5775,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 1,
+        "excerpt": "Explain what is meant by the terms monosaccharide, disaccharide, oligosaccharide, and polysaccharide. Explain the different ways in which the structures of glucose and other monosaccharides can be represented and describe the various types of isomerism of sugars and the pyranose and furanose ring structures. Describe the formation of glycosides and the structures of the important disaccharides and polysaccharides. ..."
+      }
+    ]
   },
   {
     "id": "must101_6f16bddbe1cd2a5ec9f6",
@@ -4655,7 +5829,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 30,
+        "excerpt": "Glucose forms a six-numbered ring; called pyranoses; the- OH on carbon no.5 can react with the aldehyde group on carbon no.1 to form a stable, cyclic hemiacetal."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 14,
+        "excerpt": "Fructose forms a five-numbered ring called furanose;"
+      }
+    ]
   },
   {
     "id": "must101_dfc07c7258b3f7758f55",
@@ -4701,7 +5889,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 73,
+        "excerpt": "Ribose \u2192 2 \u2013 deoxyribose. It is found in DNA. d) Sugar alcohols Formed by reduction or addition of hydrogen to monosaccharides at the carbonyl carbon (C1):"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 56,
+        "excerpt": "Ribose-2-deoxyribose \uf0d8 Found in DNA."
+      }
+    ]
   },
   {
     "id": "must101_34c08bed05cbd4d6a06c",
@@ -4747,7 +5949,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 21,
+        "excerpt": "Glyceraldehyde (aldo- triose) \u27a2 Dihydroxy acetone (keto-triose)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 5,
+        "excerpt": "\uf0d8 Monosaccharides \uf076 Classification of monosaccharides:- \uf0d8 Accordingto structure in to: (Accordingto the reactive group) a) Aldoses: are Monosaccharides containing aldehyde group b) Ketoses: are Monosaccharides containing ketone group \uf0d8 According to the number of carbon atoms to: (Examples of monosaccharides) a) Trioses: They contain 3 carbon atoms. e.g. Glyceraldehyde (aldo-triose) Dihydroxy acetone (keto-triose)"
+      }
+    ]
   },
   {
     "id": "must101_7ecc01b06eb65ebb7115",
@@ -4793,7 +6009,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 43,
+        "excerpt": "The arrangement of - H and- OH groups around the carbon atom adjacent to terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      }
+    ]
   },
   {
     "id": "must101_ddb00e33f0a0eaaa9e04",
@@ -4839,7 +6069,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 50,
+        "excerpt": "Fructose of same molecular formula as glucose (same number of C,H&O), differs in its structural formula. There is a ketone group in position 2; which is the anomeric carbon of fructose; while in glucose there is an aldehyde group in position 1, which is the anomeric carbon of glucose."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 33,
+        "excerpt": "Fructose has the same molecular formula as glucose (the same number of C, H and O), but differs in its structural formula. There is a ketone group in position 2; which is the anomeric carbon of fructose; while in glucose there is an aldehyde group in position 1, which is the anomeric carbon of glucose."
+      }
+    ]
   },
   {
     "id": "must101_51eaecdc69a4eb1e3f17",
@@ -4885,7 +6129,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 25,
+        "excerpt": "Ribose (aldo-pentose) \u27a2 Ribulose (keto-pentose) Xylulose (Keto-pentose)"
+      }
+    ]
   },
   {
     "id": "must101_19436e6dd023d5cc45de",
@@ -4931,7 +6183,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 43,
+        "excerpt": "The arrangement of - H and- OH groups around the carbon atom adjacent to terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 28,
+        "excerpt": "The arrangement of the-H and-OH groups around the carbon atom adjacent to the terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      }
+    ]
   },
   {
     "id": "must101_11eb0c0585993e974dc1",
@@ -4977,7 +6243,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 116,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 100,
+        "excerpt": "Formed of: B-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage."
+      }
+    ]
   },
   {
     "id": "must101_2c37b41b2d2fa5e829af",
@@ -5023,7 +6303,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 41,
+        "excerpt": "Sugar acids of glucose are formed by oxidation of: 1.Aldehyde carbon (C1)::(Example of Aldonic acid) glucose \u2192 gluconic acid."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 29,
+        "excerpt": "Hydroxyl carbon (C6) glucuronic acid (example of uronic acid) (in glycosaminoglycans)"
+      }
+    ]
   },
   {
     "id": "must101_9455360f0f4675824a44",
@@ -5069,7 +6363,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 30,
+        "excerpt": "Glucose forms a six-numbered ring; called pyranoses; the- OH on carbon no.5 can react with the aldehyde group on carbon no.1 to form a stable, cyclic hemiacetal."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 14,
+        "excerpt": "Straight-chain aldohexose formula; explains some properties of glucose. Haworth projection: cyclic hemiacetal viewed from the side and above the ring; \u2013OH groups are above or below the plane. Chair form: the true conformation of the ring, the thermodynamically favored cyclic structure."
+      }
+    ]
   },
   {
     "id": "must101_a7268854ee88b5edb97e",
@@ -5115,7 +6423,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 82,
+        "excerpt": "Important of pentose : - Pentoses are present in nucleic acids (DNA& RNA) and many coenzymes: \u2713 Ribose found in RNA. \u2713 Deoxyribose found in DNA.\u00d8 Disaccharides: The physiologically important disaccharides are maltose, sucrose and lactose."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 67,
+        "excerpt": "NB Important of pentose:- Pentoses are present in nucleic acids (DNA& RNA) and many coenzymes \uf0d8 Ribose found in RNA \uf0d8 Deoxyribose found in DNA \uf0d8 D-ribitol is a constituent of riboflavin (vitamin B2) and in hydrogen carriers FAD and FMN."
+      }
+    ]
   },
   {
     "id": "must101_3adbb4c3df8a885faaf9",
@@ -5161,7 +6483,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 41,
+        "excerpt": "Sugar acids of glucose are formed by oxidation of: 1.Aldehyde carbon (C1)::(Example of Aldonic acid) glucose \u2192 gluconic acid."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 56,
+        "excerpt": "Sugar acids of glucose are formed by oxidation of:"
+      }
+    ]
   },
   {
     "id": "must101_5d7d18bcd16154d4337f",
@@ -5212,7 +6548,21 @@ window.practiceQuestions = [
     ],
     "importance": 3,
     "pastExam": false,
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 46,
+        "excerpt": "Important of essential fatty acids:- Examples of essential fatty acids:- linoleic and linolenic In most mammals, arachidonic acid can be formed from linoleic acid"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      }
+    ]
   },
   {
     "id": "must101_ca381f3ad817c42bb16d",
@@ -5255,7 +6605,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 12,
+        "excerpt": "Fatty-acid classes: saturated and unsaturated; unsaturated fatty acids include monounsaturated, polyunsaturated, and eicosanoid precursors."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 11,
+        "excerpt": "Waxes: fatty acids + highermolecular-weight monohydric alcohols (higher than glycerol) Complex lipids Fatty acid + alcohol + other groups"
+      }
+    ]
   },
   {
     "id": "must101_493c3e0d8ec18fbb8584",
@@ -5300,7 +6664,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 219,
+        "excerpt": "\uf0d8 Collagen is first synthesized as a large single poly peptide ; procollagen \uf0d8 Mature collagen has a triple helix structure \uf0d8 Every third amino acid residue; a glycine residue is present \uf0d8 It is also rich in proline and hydroxyl proline and also lysine and hydroxyl lysine"
+      }
+    ]
   },
   {
     "id": "must101_b064074bc6304c3c69ab",
@@ -5338,7 +6716,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Carbohydrate classification",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 7,
+        "excerpt": "Carbohydrate containing one unit; they are the simplest units of carbohydrates. They cannot be broken down (or hydrolyzed) into smaller molecules."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 4,
+        "excerpt": "\uf0d8 Classification of carbohydrates Classification according to number of units in it I. Monosaccharide: (simple sugar): carbohydrates containing one unit; they are the simplest unit of carbohydrates, they cannot be broken down ( or hydrolyzed) into smaller molecules II. Disaccharides: can behydrolyzed to give two monosacchardes. III. Oligosaccharides: (oligo = few) Carbohydrate containing up of 2-10 units of ..."
+      }
+    ]
   },
   {
     "id": "must101_36ba09d27a0d01dc9234",
@@ -5376,7 +6768,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Carbohydrate classification",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 9,
+        "excerpt": "They can be hydrolyzed to give two monosaccharides."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 4,
+        "excerpt": "\uf0d8 Classification of carbohydrates Classification according to number of units in it I. Monosaccharide: (simple sugar): carbohydrates containing one unit; they are the simplest unit of carbohydrates, they cannot be broken down ( or hydrolyzed) into smaller molecules II. Disaccharides: can behydrolyzed to give two monosacchardes. III. Oligosaccharides: (oligo = few) Carbohydrate containing up of 2-10 units of ..."
+      }
+    ]
   },
   {
     "id": "must101_07a92118da1818f9d446",
@@ -5414,7 +6820,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Carbohydrate classification",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 4,
+        "excerpt": "\uf0d8 Classification of carbohydrates Classification according to number of units in it I. Monosaccharide: (simple sugar): carbohydrates containing one unit; they are the simplest unit of carbohydrates, they cannot be broken down ( or hydrolyzed) into smaller molecules II. Disaccharides: can behydrolyzed to give two monosacchardes. III. Oligosaccharides: (oligo = few) Carbohydrate containing up of 2-10 units of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 11,
+        "excerpt": "Carbohydrate containing up of 2-10 units of monosaccharide."
+      }
+    ]
   },
   {
     "id": "must101_91c6db63476782f5bb06",
@@ -5452,7 +6872,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Carbohydrate classification",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 1,
+        "excerpt": "Explain what is meant by the terms monosaccharide, disaccharide, oligosaccharide, and polysaccharide. Explain the different ways in which the structures of glucose and other monosaccharides can be represented and describe the various types of isomerism of sugars and the pyranose and furanose ring structures. Describe the formation of glycosides and the structures of the important disaccharides and polysaccharides. ..."
+      }
+    ]
   },
   {
     "id": "must101_278969820689683a0e76",
@@ -5490,7 +6918,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 5,
+        "excerpt": "\uf0d8 Monosaccharides \uf076 Classification of monosaccharides:- \uf0d8 Accordingto structure in to: (Accordingto the reactive group) a) Aldoses: are Monosaccharides containing aldehyde group b) Ketoses: are Monosaccharides containing ketone group \uf0d8 According to the number of carbon atoms to: (Examples of monosaccharides) a) Trioses: They contain 3 carbon atoms. e.g. Glyceraldehyde (aldo-triose) Dihydroxy acetone (keto-triose)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 18,
+        "excerpt": "are Monosaccharides containing aldehyde group."
+      }
+    ]
   },
   {
     "id": "must101_0c6e08dc232de4186463",
@@ -5528,7 +6970,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 31,
+        "excerpt": "Fructose forms a five-numbered ring called furanose; the- OH on carbon no. 5 can react with the ketone group on carbon no. 2."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 14,
+        "excerpt": "Fructose forms a five-numbered ring called furanose;"
+      }
+    ]
   },
   {
     "id": "must101_dfbbc14a5c64246b6db4",
@@ -5566,7 +7022,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 32,
+        "excerpt": "Intermolecular hemiacetals occur, an alcohol reacts with an aldehyde. These are unstable compounds.Isomerism a) Optical activity:-"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 16,
+        "excerpt": "\uf0b7 The intermolecular hemiacetals occur when an alcohol reacts with an aldehyde. These are unstable compounds."
+      }
+    ]
   },
   {
     "id": "must101_27b2807d12b512b8d183",
@@ -5642,7 +7112,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 33,
+        "excerpt": "It is the ability of sugars to rotate the plane of polarized light (PPL) to right or left. This is due to the presence of asymmetric carbon atoms in carbohydrates."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 18,
+        "excerpt": "It is the ability of sugars to rotate the Plane of polarized light (PPL) to right or left. This is due to the presence of asymmetric carbon atoms in carbohydrates"
+      }
+    ]
   },
   {
     "id": "must101_88363bd0252bbc504016",
@@ -5680,7 +7164,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 33,
+        "excerpt": "It is the ability of sugars to rotate the plane of polarized light (PPL) to right or left. This is due to the presence of asymmetric carbon atoms in carbohydrates."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 18,
+        "excerpt": "It is the ability of sugars to rotate the Plane of polarized light (PPL) to right or left. This is due to the presence of asymmetric carbon atoms in carbohydrates"
+      }
+    ]
   },
   {
     "id": "must101_e515db78f99e7378fd70",
@@ -5718,7 +7216,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 42,
+        "excerpt": "Examples: Glucose is dextrorotatory sugar, but Fructose is levorotatory sugar b) D and L isomerism (stereoisomers)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 26,
+        "excerpt": "\u25ba Glucose is dextrorotatory sugar --------- Fructose is levorotatory sugar"
+      }
+    ]
   },
   {
     "id": "must101_341248161cfbdda0d4d0",
@@ -5756,7 +7268,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 43,
+        "excerpt": "The arrangement of - H and- OH groups around the carbon atom adjacent to terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 28,
+        "excerpt": "The arrangement of the-H and-OH groups around the carbon atom adjacent to the terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      }
+    ]
   },
   {
     "id": "must101_c9b475abe29dc158ca4d",
@@ -5794,7 +7320,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 46,
+        "excerpt": "\u2713 Glyceraldehyde is the smallest monosaccharide, which is known as a parent carbohydrate. \u2713 Most of the Monosaccharides occurring in mammals are D-sugars. \u2713 A sugar may be dextrorotatory or levorotatory.c) Anomeric Carbon:- mutarotation (Anomers)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 30,
+        "excerpt": "\uf0b7 Glyceraldehyde is the smallest monosaccharide, which is known as a parent carbohydrate. \uf0b7 Most of the Monosaccharides occurring in mammals are D-sugars. \uf0b7 A sugar may be dextrorotatory or levorotatory."
+      }
+    ]
   },
   {
     "id": "must101_6d38c272f96b9012de33",
@@ -5832,7 +7372,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 46,
+        "excerpt": "\u2713 Glyceraldehyde is the smallest monosaccharide, which is known as a parent carbohydrate. \u2713 Most of the Monosaccharides occurring in mammals are D-sugars. \u2713 A sugar may be dextrorotatory or levorotatory.c) Anomeric Carbon:- mutarotation (Anomers)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 30,
+        "excerpt": "\uf0b7 Glyceraldehyde is the smallest monosaccharide, which is known as a parent carbohydrate. \uf0b7 Most of the Monosaccharides occurring in mammals are D-sugars. \uf0b7 A sugar may be dextrorotatory or levorotatory."
+      }
+    ]
   },
   {
     "id": "must101_449e7cd9492da7672ca5",
@@ -5870,7 +7424,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 35,
+        "excerpt": "\u2713 Asymmetric carbon atom:- is carbon atom which is attached to 4 different atoms or groups \u2713 PPL \u201cplane polarized light\u201d:- light which vibrate in one direction \u2713 Glucose has 4 asymmetric carbons (2,3,4,5) while fructose has 3 asymmetric carbons (3,4,5)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 19,
+        "excerpt": "NB \u2022 \uf0b7 Asymmetric carbon atom:- 1s carbon atom which attached to 4 different atoms or groups \uf0b7 PPL \"plane polarized light\":- light which vibrate in one direction . \uf0b7 Glucose has 4 asymmetric carbons(2,3,4,5)while fructose has 3 asymmetric carbons (3, 4,5) \uf0b7 Example: all Monosaccharides are optically active except dihydroxyacetone"
+      }
+    ]
   },
   {
     "id": "must101_774cc63cfcb773cc908b",
@@ -5908,7 +7476,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Carbohydrate classification",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 8,
+        "excerpt": "Monosaccharides 1 unit Simple sugar; cannot be hydrolyzed further; trioses\u2013heptoses (3\u20137 C); aldose or ketose. Disaccharides 2 units Two monosaccharides joined by a glycosidic bond. Lactose, maltose, isomaltose, sucrose, trehalose. Oligosaccharides 3\u201310 units Most are not digested by human enzymes. Polysaccharides >10 units Starches, dextrans; linear or branched; hexosans or pentosans."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 7,
+        "excerpt": "Carbohydrate containing one unit; they are the simplest units of carbohydrates. They cannot be broken down (or hydrolyzed) into smaller molecules."
+      }
+    ]
   },
   {
     "id": "must101_3a81f61d90623d04ea7a",
@@ -5946,7 +7528,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Carbohydrate classification",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 46,
+        "excerpt": "\u2713 Glyceraldehyde is the smallest monosaccharide, which is known as a parent carbohydrate. \u2713 Most of the Monosaccharides occurring in mammals are D-sugars. \u2713 A sugar may be dextrorotatory or levorotatory.c) Anomeric Carbon:- mutarotation (Anomers)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 30,
+        "excerpt": "\uf0b7 Glyceraldehyde is the smallest monosaccharide, which is known as a parent carbohydrate. \uf0b7 Most of the Monosaccharides occurring in mammals are D-sugars. \uf0b7 A sugar may be dextrorotatory or levorotatory."
+      }
+    ]
   },
   {
     "id": "must101_4c16c4237279ed1e2050",
@@ -6022,7 +7618,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 33,
+        "excerpt": "It is the ability of sugars to rotate the plane of polarized light (PPL) to right or left. This is due to the presence of asymmetric carbon atoms in carbohydrates."
+      }
+    ]
   },
   {
     "id": "must101_9040508ae83ab2dd81a5",
@@ -6060,7 +7664,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Carbohydrate classification",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 4,
+        "excerpt": "\uf0d8 Classification of carbohydrates Classification according to number of units in it I. Monosaccharide: (simple sugar): carbohydrates containing one unit; they are the simplest unit of carbohydrates, they cannot be broken down ( or hydrolyzed) into smaller molecules II. Disaccharides: can behydrolyzed to give two monosacchardes. III. Oligosaccharides: (oligo = few) Carbohydrate containing up of 2-10 units of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 8,
+        "excerpt": "Monosaccharides 1 unit Simple sugar; cannot be hydrolyzed further; trioses\u2013heptoses (3\u20137 C); aldose or ketose. Disaccharides 2 units Two monosaccharides joined by a glycosidic bond. Lactose, maltose, isomaltose, sucrose, trehalose. Oligosaccharides 3\u201310 units Most are not digested by human enzymes. Polysaccharides >10 units Starches, dextrans; linear or branched; hexosans or pentosans."
+      }
+    ]
   },
   {
     "id": "must101_bc4dd420afafc8f28c7b",
@@ -6106,7 +7724,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 82,
+        "excerpt": "Important of pentose : - Pentoses are present in nucleic acids (DNA& RNA) and many coenzymes: \u2713 Ribose found in RNA. \u2713 Deoxyribose found in DNA.\u00d8 Disaccharides: The physiologically important disaccharides are maltose, sucrose and lactose."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 67,
+        "excerpt": "NB Important of pentose:- Pentoses are present in nucleic acids (DNA& RNA) and many coenzymes \uf0d8 Ribose found in RNA \uf0d8 Deoxyribose found in DNA \uf0d8 D-ribitol is a constituent of riboflavin (vitamin B2) and in hydrogen carriers FAD and FMN."
+      }
+    ]
   },
   {
     "id": "must101_c2d8980f5db9b2f004ad",
@@ -6152,7 +7784,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Sugar derivatives",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 73,
+        "excerpt": "Ribose \u2192 2 \u2013 deoxyribose. It is found in DNA. d) Sugar alcohols Formed by reduction or addition of hydrogen to monosaccharides at the carbonyl carbon (C1):"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_2d2ea5cb700f832fe601",
@@ -6198,7 +7844,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Monosaccharides and isomerism",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 27,
+        "excerpt": "Glucose (Aldohexose) \u27a2 Fructose (Ketohexose) Mannose (Aldohexose) Galactose (Aldohexose)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 8,
+        "excerpt": "d) Hexoses: they contain 6 carbon atoms. e.g. Glucose (Aldohexose) Mannose (Aldohexose) Galactose (Aldohexose) Fructose (Ketohexose)"
+      }
+    ]
   },
   {
     "id": "must101_b3310f4f959f23bf05c8",
@@ -6244,7 +7904,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 86,
+        "excerpt": "On hydrolysis by maltase it gives: 2 units of \u03b1-glucose. Reducing sugar have free aldehyde group."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 71,
+        "excerpt": "On hydrolysis by maltase it gives: 2 units of \u03b1-glucose. Reducing sugar have free aldehyde group."
+      }
+    ]
   },
   {
     "id": "must101_cf6a9c8feed61439f9ca",
@@ -6290,7 +7964,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 88,
+        "excerpt": "Milk sugar Condensation of 2 units of \u03b1-glucose & \u03b2-galactose by 1,4 glycosidic linkage."
+      }
+    ]
   },
   {
     "id": "must101_53e9f3eba46b0e10aaeb",
@@ -6336,7 +8024,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 95,
+        "excerpt": "Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u2018invert sugar\u2019 because strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5) \u2192 D-glucose (+52.5) + D-fructose (-92.3)\u00d8 Polysaccharides: Homogeneous polysaccharides: On hydrolysis they give the same type of sugar."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 78,
+        "excerpt": "On hydrolysis by sucrase it gives: \u03b1-glucose and \u1e9e-fructose. Non-reducing sugar have no free aldehyde group or ketone group. Invert sugar: Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u201cinvert sugar' because the strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5)\u2192 D-glucose (+52.5) + D-fructose (-92.3)"
+      }
+    ]
   },
   {
     "id": "must101_9ff54ee1869c2f5cb0a9",
@@ -6382,7 +8084,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Disaccharides",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 95,
+        "excerpt": "Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u2018invert sugar\u2019 because strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5) \u2192 D-glucose (+52.5) + D-fructose (-92.3)\u00d8 Polysaccharides: Homogeneous polysaccharides: On hydrolysis they give the same type of sugar."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 78,
+        "excerpt": "On hydrolysis by sucrase it gives: \u03b1-glucose and \u1e9e-fructose. Non-reducing sugar have no free aldehyde group or ketone group. Invert sugar: Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u201cinvert sugar' because the strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5)\u2192 D-glucose (+52.5) + D-fructose (-92.3)"
+      }
+    ]
   },
   {
     "id": "must101_528f73a31e6fd6fa170c",
@@ -6428,7 +8144,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 85,
+        "excerpt": "It is the major storage form of glucose in animals. It found mainly in liver and muscle. It is a homopolymer of \u03b1-D-glucose. It is a highly branched form of Amylopectin: is a branched polymer of"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 42,
+        "excerpt": "GAGs / Proteoglycans Highly charged carbohydrate chains bind water, occupy space and help cushion or lubricate connective tissues.Source: Starch: is a homopolymer of glucose forming an \u03b1-glucosidic chain, called a glucosan or glucan, different architecture 19 Amylose \u2022 ~13\u201320% of starch Linear, unbranched \u03b1-glucose chain G G G G G G G \u03b1(1\u21924) linkages Tends to coil into a helix No branch points Amylopectin \u2022 ~80\u201387% ..."
+      }
+    ]
   },
   {
     "id": "must101_946f0d0e4ff205c4adfe",
@@ -6474,7 +8204,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 110,
+        "excerpt": "Glycosaminoglycans(GAGs) (mucopolysaccharides): \u2022 These are (complex) heteropolysaccharides. Characterized by their content of amino sugars & uronic acids. When attached to a protein molecule, the result is a proteoglycan. Proteoglycans provide ground or packing substance of connective tissues. Examples:"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 94,
+        "excerpt": "These are (complex) heteropolysaccharides. Characterized by their content of amino sugars and uronic acids. When attached to a protein molecule, the result is a proteoglycan. Proteoglycans provide the ground or packing substance of connective tissues."
+      }
+    ]
   },
   {
     "id": "must101_843d2e8cc3a70ce842b2",
@@ -6520,7 +8264,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 110,
+        "excerpt": "Glycosaminoglycans(GAGs) (mucopolysaccharides): \u2022 These are (complex) heteropolysaccharides. Characterized by their content of amino sugars & uronic acids. When attached to a protein molecule, the result is a proteoglycan. Proteoglycans provide ground or packing substance of connective tissues. Examples:"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 94,
+        "excerpt": "These are (complex) heteropolysaccharides. Characterized by their content of amino sugars and uronic acids. When attached to a protein molecule, the result is a proteoglycan. Proteoglycans provide the ground or packing substance of connective tissues."
+      }
+    ]
   },
   {
     "id": "must101_da3b44e6b65d4d510b04",
@@ -6566,7 +8324,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 116,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 100,
+        "excerpt": "Formed of: B-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage."
+      }
+    ]
   },
   {
     "id": "must101_860803a189462bd71152",
@@ -6612,7 +8384,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 106,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. Composed of chains of \u03b2 \u2013 D \u2013 glucose units joined by \u03b2 \u2013 1 , 4 glycosidic linkages. It is unbranched. It forms a part of the human diet (e.g. in vegetables and fruits), but it is not hydrolyzed by human enzyme systems. It stimulates intestinal contraction for defecation & it forms bulk of intestinal contents."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 88,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. It is composed of chains of \u1e9e-D-glucose units joined together by \u1e9e-1,4 glycosidic linkages. It is unbranched."
+      }
+    ]
   },
   {
     "id": "must101_a7e8824d9fc3e7446cef",
@@ -6658,7 +8444,15 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      }
+    ]
   },
   {
     "id": "must101_2e668c8db39c24326323",
@@ -6704,7 +8498,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Polysaccharides",
-    "subtopicOrder": 6
+    "subtopicOrder": 6,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 106,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. Composed of chains of \u03b2 \u2013 D \u2013 glucose units joined by \u03b2 \u2013 1 , 4 glycosidic linkages. It is unbranched. It forms a part of the human diet (e.g. in vegetables and fruits), but it is not hydrolyzed by human enzyme systems. It stimulates intestinal contraction for defecation & it forms bulk of intestinal contents."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 89,
+        "excerpt": "It forms a part of the human diet (e.g. in vegetables and fruits), but it is not hydrolyzed by human enzyme systems.it stimulate intestinal contraction for defecation and it forms the bulk of intestinal contents."
+      }
+    ]
   },
   {
     "id": "must101_5161f46838431bce1349",
@@ -6750,7 +8558,21 @@ window.practiceQuestions = [
     "importance": 1,
     "pastExam": true,
     "subtopic": "Glycosaminoglycans and glycoproteins",
-    "subtopicOrder": 7
+    "subtopicOrder": 7,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 116,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 100,
+        "excerpt": "Formed of: B-glucuronic acid and N-acetyl galactosamine sulfate. Important: It is a prominent component of cartilage."
+      }
+    ]
   },
   {
     "id": "must101_85c79d73bd458fa3ac75",
@@ -6793,7 +8615,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 147,
+        "excerpt": "Cholesterol is the most important steroid (27 carbons) It occurs in animals It is a major constituent of plasma membrane and plasma lipoprotein It is more present in an esterified form (OH in position 3 is esterified with long chain fatty acid)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 1,
+        "excerpt": "Classification & importance \u2014 Simple, complex and derived lipids; why lipid biochemistry matters clinically. Fatty acids \u2014 Nomenclature, saturation, cis/trans isomerism, \u03c93 and trans fats. Eicosanoids \u2014 Prostanoids, leukotrienes and lipoxins from C20 polyunsaturated acids. Acylglycerols & complex lipids \u2014 Triacylglycerols, phospholipids and glycosphingolipids. Steroids & polyprenoids \u2014 Steroid nucleus, cholesterol, ..."
+      }
+    ]
   },
   {
     "id": "must101_30f853a1199844f611dd",
@@ -6836,7 +8672,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 46,
+        "excerpt": "Important of essential fatty acids:- Examples of essential fatty acids:- linoleic and linolenic In most mammals, arachidonic acid can be formed from linoleic acid"
+      }
+    ]
   },
   {
     "id": "must101_c83e3cc517f8dd5a002f",
@@ -6879,7 +8729,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 44,
+        "excerpt": "\u201cImportant component of phospholipids in animals\u201d N.B \u2713 Non essential fatty acids"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 1,
+        "excerpt": "Classification & importance \u2014 Simple, complex and derived lipids; why lipid biochemistry matters clinically. Fatty acids \u2014 Nomenclature, saturation, cis/trans isomerism, \u03c93 and trans fats. Eicosanoids \u2014 Prostanoids, leukotrienes and lipoxins from C20 polyunsaturated acids. Acylglycerols & complex lipids \u2014 Triacylglycerols, phospholipids and glycosphingolipids. Steroids & polyprenoids \u2014 Steroid nucleus, cholesterol, ..."
+      }
+    ]
   },
   {
     "id": "must101_f135e47b301fe9cbfcd8",
@@ -6922,7 +8786,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 4,
+        "excerpt": "Functions of biological lipids:-"
+      }
+    ]
   },
   {
     "id": "must101_548aaf284637d8d6517c",
@@ -6965,7 +8837,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 7,
+        "excerpt": "1 Relatively insoluble in water 2 Soluble in nonpolar solvents (ether, chloroform) Energy & micronutrients High energy value; dietary fat carries essential fatty acids, fatsoluble vitamins and other lipophilic micronutrients Storage & insulation Stored in adipose tissue; thermal insulator in subcutaneous tissue and around certain organs Electrical insulation Nonpolar lipids allow rapid propagation of depolarization ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 2,
+        "excerpt": "Lipids are intracellular compounds that are insoluble or only poorly soluble in water"
+      }
+    ]
   },
   {
     "id": "must101_3e1743c446d8d704b776",
@@ -7008,7 +8894,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 33,
+        "excerpt": "Most abundant: palmitic (C16), then stearic (C18) Common name C atoms Occurrence Acetic 2 Major end product of carbohydrate fermentation by rumen organisms Propionic 3 \u2014 Butyric 4 Small amounts in certain fats (especially butter); rumen fermentation product Valeric 5 \u2014 Caproic 6 \u2014 Lauric 12 Spermaceti, cinnamon, palm kernel, coconut oils, laurels, butter Myristic 14 Nutmeg, palm kernel, coconut oils, myrtles, butter ..."
+      }
+    ]
   },
   {
     "id": "must101_5341987ab6bc2c8b3952",
@@ -7051,7 +8945,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 155,
+        "excerpt": "It occurs in plants and yeast It is a precursor of vitamin D211"
+      }
+    ]
   },
   {
     "id": "must101_7a08320361acdee70d17",
@@ -7096,7 +8998,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 123,
+        "excerpt": "\uf0b7 It is synthesized at rates inadequate to support growth for children \uf0b7 Example: \u201cArginine\u201d N.B\u2713 The amino acid Arginine:- is an essential amino acid and semi-essential \u2713 Proteins of high biological value:- which contain all essential amino acids e.g. animal proteins"
+      }
+    ]
   },
   {
     "id": "must101_a6310e0a2a717c5e0a29",
@@ -7141,7 +9057,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_71bf136a89424bdf3dd8",
@@ -7186,7 +9116,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 180,
+        "excerpt": "In aqueous solution(physiological); the amino acid act as dipolar molecules (Zwitterions) The carboxyl group is dissociated and negatively charged. The amino group is protonated and positively charged. So, the overall molecule is electrically neutral has no net charge. N.B"
+      }
+    ]
   },
   {
     "id": "must101_5f45b71684d1380f23a5",
@@ -7231,7 +9169,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 181,
+        "excerpt": "The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 141,
+        "excerpt": "N.B \u2713 The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges \u2713 The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field \u2713 Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      }
+    ]
   },
   {
     "id": "must101_d03c05a6680b32b32dcf",
@@ -7276,7 +9228,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_7fe0eb26fda3eeab4e82",
@@ -7321,7 +9287,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_b13a3366f16e7956131f",
@@ -7366,7 +9346,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_fb3f1c39d5bff4fc1b4d",
@@ -7411,7 +9405,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_30d7861ef1ec7f29db6a",
@@ -7456,7 +9464,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_d92fcd323723015dc311",
@@ -7501,7 +9523,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 123,
+        "excerpt": "\uf0b7 It is synthesized at rates inadequate to support growth for children \uf0b7 Example: \u201cArginine\u201d N.B\u2713 The amino acid Arginine:- is an essential amino acid and semi-essential \u2713 Proteins of high biological value:- which contain all essential amino acids e.g. animal proteins"
+      }
+    ]
   },
   {
     "id": "must101_5478d558eaedebd9a1d7",
@@ -7546,7 +9582,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_da8bac11f9dbd5597b59",
@@ -7591,7 +9641,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_f60d4082cfe3cbfb2454",
@@ -7636,7 +9700,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_a192e78b145a434dc025",
@@ -7681,7 +9759,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_b7c3e6918de29082a5ca",
@@ -7726,7 +9818,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 225,
+        "excerpt": "Many amino acids united together by peptide bonds to produce poly peptide chains Amino acids in a poly peptide chains are called; residues A polypeptide chain in a protein contains more than 100 amino acid residues Smaller peptides are common and have biological importance e.g. Hormones \u201cvasopressin 9 amino acids and glucagon 29 amino acids\u201d Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine)."
+      }
+    ]
   },
   {
     "id": "must101_8ab94be41f9a79e176fc",
@@ -7771,7 +9871,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      }
+    ]
   },
   {
     "id": "must101_270cffea3c26e45c9257",
@@ -7816,7 +9924,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      }
+    ]
   },
   {
     "id": "must101_2acd1a75b87c52cc02aa",
@@ -7861,7 +9977,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 208,
+        "excerpt": "Proteins associated with metal ions Proteins associated with phosphates, Examples: Myoglobin, Hemoglobin (protein e.g. casein of milk contains iron) Ceruloplasmin (protein contains copper)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 279,
+        "excerpt": "Proteins associated with phosphates, e.g. casein of milk III."
+      }
+    ]
   },
   {
     "id": "must101_4df5cba05697cff81a03",
@@ -7906,7 +10036,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 209,
+        "excerpt": "\uf0d8 III. Derived proteins Proteins derived by hydrolysis or denaturation of any other protein e.g. coagulation of egg albumin"
+      }
+    ]
   },
   {
     "id": "must101_de8d001b2d0a0819b026",
@@ -7951,7 +10095,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 411,
+        "excerpt": "H3N+ R Zero The net charge on a protein is determined by the nature of the ionizing groups on the protein & affected by the PH of the medium6 Derived amino acids:- I. Hydroxy proline and hydroxy lysine: found excess collagen and gelatin. II. \u03b3-carboxy glutamate: found in prothrombin."
+      }
+    ]
   },
   {
     "id": "must101_190b082559f9d9b3ae7b",
@@ -7996,7 +10148,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 346,
+        "excerpt": "mRNA carries the genetic message from DNA for protein synthesis The genetic information are stored as triplet of nucleotide known as codons along the mRNA strand Each codon represents the code of a specific amino acid"
+      }
+    ]
   },
   {
     "id": "must101_6f864c65dc95c79d569d",
@@ -8041,7 +10207,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 156,
+        "excerpt": "Protein \uf0d8 Conformation of proteins:- Every protein in its native state has three dimensional structures; so it is referred as conformation \uf0d8 Protein classes:- \uf0d8 I. Globular proteins:- \uf0b7 In which one or more polypeptide chains are folded into tight globular forms \uf0b7 Globular proteins are usually soluble and motile \uf0b7 They have axial ratio (length:width) less than 10. e.g. insulin \uf0d8 II. Fibrous proteins:- \uf0b7 In which ..."
+      }
+    ]
   },
   {
     "id": "must101_58a252bb1f6813091b72",
@@ -8086,7 +10266,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 300,
+        "excerpt": "A tetrameric protein of R.B.C\u2019s transports O2 to the tissues and returns CO2 to the lungs The O2-binding curve for hemoglobin it is sigmoidal Oxygen affinity is low Types of Hemoglobin:-"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 230,
+        "excerpt": "A tetrameric protein of R.B.C\u2019s transports O2 to the tissues and returns CO2 to the lungs The O2-binding curve for hemoglobin it is sigmoidal Oxygen affinity is low"
+      }
+    ]
   },
   {
     "id": "must101_8dcc12014b6d250ed1a9",
@@ -8131,7 +10325,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 156,
+        "excerpt": "Protein \uf0d8 Conformation of proteins:- Every protein in its native state has three dimensional structures; so it is referred as conformation \uf0d8 Protein classes:- \uf0d8 I. Globular proteins:- \uf0b7 In which one or more polypeptide chains are folded into tight globular forms \uf0b7 Globular proteins are usually soluble and motile \uf0b7 They have axial ratio (length:width) less than 10. e.g. insulin \uf0d8 II. Fibrous proteins:- \uf0b7 In which ..."
+      }
+    ]
   },
   {
     "id": "must101_5989e97688937260f7b9",
@@ -8176,7 +10384,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 156,
+        "excerpt": "Protein \uf0d8 Conformation of proteins:- Every protein in its native state has three dimensional structures; so it is referred as conformation \uf0d8 Protein classes:- \uf0d8 I. Globular proteins:- \uf0b7 In which one or more polypeptide chains are folded into tight globular forms \uf0b7 Globular proteins are usually soluble and motile \uf0b7 They have axial ratio (length:width) less than 10. e.g. insulin \uf0d8 II. Fibrous proteins:- \uf0b7 In which ..."
+      }
+    ]
   },
   {
     "id": "must101_34bfb30dd5805b6b96dd",
@@ -8221,7 +10443,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 289,
+        "excerpt": "Collagen is first synthesized as a large single poly peptide; procollagen Mature collagen has a triple helix structure Every third amino acid residue; a glycine residue is present It is also rich in proline and hydroxyl proline and also lysine and hydroxyl lysine Collagen triple helices are stabilized by hydrogen bonds between residues in different polypeptide chains Boiling of collagen form gelatin which on cooling ..."
+      }
+    ]
   },
   {
     "id": "must101_920124e608833136279c",
@@ -8266,7 +10496,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 166,
+        "excerpt": "\uf0b7 If a protein is made up of more than one polypeptide chain it has quaternary structure \uf0b7 This refers to the spatial arrangement of the polypeptide subunits and the nature of the relationships between individual polypeptide chains in a multi-chain protein N.B \uf0b7 Monomeric proteins:- consists of a single polypeptide chain \uf0b7 Dimeric proteins:- contain two polypeptide chains \uf0b7 Homodimers:- contain two copies of the ..."
+      }
+    ]
   },
   {
     "id": "must101_b773d476e642425ca5a3",
@@ -8311,7 +10555,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 166,
+        "excerpt": "\uf0b7 If a protein is made up of more than one polypeptide chain it has quaternary structure \uf0b7 This refers to the spatial arrangement of the polypeptide subunits and the nature of the relationships between individual polypeptide chains in a multi-chain protein N.B \uf0b7 Monomeric proteins:- consists of a single polypeptide chain \uf0b7 Dimeric proteins:- contain two polypeptide chains \uf0b7 Homodimers:- contain two copies of the ..."
+      }
+    ]
   },
   {
     "id": "must101_13c6831ff0fd74f24ebb",
@@ -8356,7 +10614,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 183,
+        "excerpt": "\uf0b7 Denaturation means unfolding \uf0b7 The change in the secondary, tertiary and quaternary structure of protein; but primary structure of protein is preserved \uf0b7 There is destruction of all protein bonds; but peptide bond is preserved"
+      }
+    ]
   },
   {
     "id": "must101_2960495dbeeefc72d2bb",
@@ -8401,7 +10673,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_9ff2c2bd08dcac0454c9",
@@ -8446,7 +10732,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 181,
+        "excerpt": "The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 141,
+        "excerpt": "N.B \u2713 The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges \u2713 The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field \u2713 Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      }
+    ]
   },
   {
     "id": "must101_2bd810e6992f45999531",
@@ -8491,7 +10791,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 166,
+        "excerpt": "\uf0b7 If a protein is made up of more than one polypeptide chain it has quaternary structure \uf0b7 This refers to the spatial arrangement of the polypeptide subunits and the nature of the relationships between individual polypeptide chains in a multi-chain protein N.B \uf0b7 Monomeric proteins:- consists of a single polypeptide chain \uf0b7 Dimeric proteins:- contain two polypeptide chains \uf0b7 Homodimers:- contain two copies of the ..."
+      }
+    ]
   },
   {
     "id": "must101_51f715b06427267502a3",
@@ -8536,7 +10850,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 181,
+        "excerpt": "The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 141,
+        "excerpt": "N.B \u2713 The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges \u2713 The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field \u2713 Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      }
+    ]
   },
   {
     "id": "must101_f5b22279214cf453a487",
@@ -8581,7 +10909,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_371962c45010a12dc81f",
@@ -8626,7 +10968,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 203,
+        "excerpt": "Supportive and protective protein Rich in histidine and lysine e.g. collagen, keratin, elastin In red cells, together with heme it forms hemoglobin"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      }
+    ]
   },
   {
     "id": "must101_0468a897cbee92187752",
@@ -8671,7 +11027,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 4,
+        "excerpt": "The structure of skin & bone from collagen, the most abundant protein in the body Systemic movements: both striated and smooth muscles are composed of proteins All known enzymes are protein in nature Some hormones are proteins (e.g. growth hormone & insulin) The immune defense system \u201cantibodies are specialized proteins\u201d Transport and storage of small molecules & ions"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 110,
+        "excerpt": "The structure of skin & bone from collagen, the most abundant protein in the body Systemic movements: both striated and smooth muscles are composed of proteins All known enzymes are protein in nature Some hormones are proteins (e.g. growth hormone & insulin) The immune defense system \u201cantibodies are specialized proteins\u201d Transport and storage of small molecules & ions"
+      }
+    ]
   },
   {
     "id": "must101_c3b7762964bb60922755",
@@ -8716,7 +11086,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 166,
+        "excerpt": "\uf0b7 If a protein is made up of more than one polypeptide chain it has quaternary structure \uf0b7 This refers to the spatial arrangement of the polypeptide subunits and the nature of the relationships between individual polypeptide chains in a multi-chain protein N.B \uf0b7 Monomeric proteins:- consists of a single polypeptide chain \uf0b7 Dimeric proteins:- contain two polypeptide chains \uf0b7 Homodimers:- contain two copies of the ..."
+      }
+    ]
   },
   {
     "id": "must101_7eda83dea8d3314c0a94",
@@ -8761,7 +11145,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 166,
+        "excerpt": "\uf0b7 If a protein is made up of more than one polypeptide chain it has quaternary structure \uf0b7 This refers to the spatial arrangement of the polypeptide subunits and the nature of the relationships between individual polypeptide chains in a multi-chain protein N.B \uf0b7 Monomeric proteins:- consists of a single polypeptide chain \uf0b7 Dimeric proteins:- contain two polypeptide chains \uf0b7 Homodimers:- contain two copies of the ..."
+      }
+    ]
   },
   {
     "id": "must101_ab218f30ecee317c8495",
@@ -8806,7 +11204,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 450,
+        "excerpt": "\u03b1-helix to a state rich in \u03b2-sheet Denaturation of proteins:- primary structure of protein is preserved"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 183,
+        "excerpt": "\uf0b7 Denaturation means unfolding \uf0b7 The change in the secondary, tertiary and quaternary structure of protein; but primary structure of protein is preserved \uf0b7 There is destruction of all protein bonds; but peptide bond is preserved"
+      }
+    ]
   },
   {
     "id": "must101_58770595049c5e4fceec",
@@ -8851,7 +11263,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 109,
+        "excerpt": "Proteins \uf0d8 Nature of proteins:- \uf0b7 Proteins are large molecules with large molecular weight \uf0b7 They are linear & un-branched poly-peptide \uf0b7 Formed from 20 different amino acids encoded in the DNA of the genome \uf0b7 All living organisms use the same 20 amino acids. \uf0d8 Function of proteins:-"
+      }
+    ]
   },
   {
     "id": "must101_0169d5a24ac870fd0e6e",
@@ -8896,7 +11322,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 7,
+        "excerpt": "The basic units of protein are \u03b1-amino acids They are composed of an amino group, a carboxyl group, a hydrogen atom, and a different side chain, all bonded to a carbon atom (the \u03b1-carbon)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 111,
+        "excerpt": "\uf0d8 Amino acids \uf0d8 Composition:- \uf0b7 The basic units of protein are \u03b1-amino acids \uf0b7 They are composed of an amino group, a carboxyl group, a hydrogen atom, and a different side chain, all bonded to a carbon atom (the \u03b1-carbon) \uf0d8 Different classification of amino acids:-"
+      }
+    ]
   },
   {
     "id": "must101_27c390f5be4b87544d1c",
@@ -8941,7 +11381,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 203,
+        "excerpt": "Supportive and protective protein Rich in histidine and lysine e.g. collagen, keratin, elastin In red cells, together with heme it forms hemoglobin"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 4,
+        "excerpt": "The structure of skin & bone from collagen, the most abundant protein in the body Systemic movements: both striated and smooth muscles are composed of proteins All known enzymes are protein in nature Some hormones are proteins (e.g. growth hormone & insulin) The immune defense system \u201cantibodies are specialized proteins\u201d Transport and storage of small molecules & ions"
+      }
+    ]
   },
   {
     "id": "must101_f989eb50450a818bd3cb",
@@ -9031,7 +11485,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 279,
+        "excerpt": "Proteins associated with phosphates, e.g. casein of milk III."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 208,
+        "excerpt": "Proteins associated with metal ions Proteins associated with phosphates, Examples: Myoglobin, Hemoglobin (protein e.g. casein of milk contains iron) Ceruloplasmin (protein contains copper)"
+      }
+    ]
   },
   {
     "id": "must101_39a3a770ecf149342715",
@@ -9076,7 +11544,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_e35cad7d207ab51cbf5c",
@@ -9121,7 +11603,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 123,
+        "excerpt": "\uf0b7 It is synthesized at rates inadequate to support growth for children \uf0b7 Example: \u201cArginine\u201d N.B\u2713 The amino acid Arginine:- is an essential amino acid and semi-essential \u2713 Proteins of high biological value:- which contain all essential amino acids e.g. animal proteins"
+      }
+    ]
   },
   {
     "id": "must101_46525760dbb8e24b222a",
@@ -9166,7 +11662,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_df35885df4f4db422be9",
@@ -9211,7 +11721,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 132,
+        "excerpt": "\u2713 Histidine amino acid contain imidazole ring"
+      }
+    ]
   },
   {
     "id": "must101_9b974d9380a961b2d78c",
@@ -9256,7 +11780,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 131,
+        "excerpt": "\u2713 Tryptophan amino acid contain indole ring"
+      }
+    ]
   },
   {
     "id": "must101_1859d043a4ca110c231c",
@@ -9301,7 +11839,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 128,
+        "excerpt": "Glycine H\u2013CH\u2013COO\u2212; NH3+ Non polar Aliphatic Non-Essential Glucogenic Alanine CH3\u2013CH\u2013COO\u2212; NH3+ Non polar Aliphatic Non-Essential Glucogenic Valine (CH3)2CH\u2013CH\u2013COO\u2212; NH3+ Non polar Aliphatic Essential Glucogenic Leucine (CH3)2CH\u2013CH2\u2013CH\u2013COO\u2212; NH3+ Non polar Aliphatic Essential Purely Ketogenic Isoleucine CH3\u2013CH2\u2013CH(CH3)\u2013CH\u2013COO\u2212; NH3+ Non polar Aliphatic Essential Both Phenyl alanine C6H5\u2013CH2\u2013CH\u2013COO\u2212; NH3+ Aromatic ..."
+      }
+    ]
   },
   {
     "id": "must101_acb54c0bea0c0765c1a0",
@@ -9346,7 +11898,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 274,
+        "excerpt": "They may be eluted from the exchanger by washing with a solution containing positive ions (e.g. Na+ salts), which will exchange places with the positively charged protein bound to the carboxylate groups. C. This technique is used in the automated analysis of amino acid mixtures (e.g. in body fluids as urine or plasma)."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 180,
+        "excerpt": "In aqueous solution(physiological); the amino acid act as dipolar molecules (Zwitterions) The carboxyl group is dissociated and negatively charged. The amino group is protonated and positively charged. So, the overall molecule is electrically neutral has no net charge. N.B"
+      }
+    ]
   },
   {
     "id": "must101_c5763e177992b07100e0",
@@ -9391,7 +11957,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Purification and analysis of proteins",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 0,
+        "excerpt": "Proteins"
+      }
+    ]
   },
   {
     "id": "must101_2b66ed04fffb1f8c3c40",
@@ -9436,7 +12010,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 357,
+        "excerpt": "Amount 5% of total RNA 15% of total RNA 80% of total RNA Site It is synthesized in the Cytoplasm Ribosome in cytoplasm nucleus by transcription and translocated to cytoplasm Structure It contains at least 300 It contains about 75 to 80 Human ribosome nucleotides nucleotides contains 2 major nucleoprotein subunit The genetic information are It has a clover-leaf structure \u201clarger one 60s and stored as triplet of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_1ecd9254ba5c6fedf803",
@@ -9481,7 +12069,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 375,
+        "excerpt": "Branched amino acids: valine, leucine, isoleucine. Aromatic amino acids contain a benzene or phenolic ring: phenylalanine and tyrosine. Tryptophan contains an indole ring. Histidine contains an imidazole ring."
+      }
+    ]
   },
   {
     "id": "must101_4c2bae19843bdf01b6cb",
@@ -9526,7 +12122,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 129,
+        "excerpt": "\u2713 Branched amino acids: valine, leucine, isoleucine."
+      }
+    ]
   },
   {
     "id": "must101_d0aaf9b4fd8d41b3e5d1",
@@ -9571,7 +12181,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 180,
+        "excerpt": "In aqueous solution(physiological); the amino acid act as dipolar molecules (Zwitterions) The carboxyl group is dissociated and negatively charged. The amino group is protonated and positively charged. So, the overall molecule is electrically neutral has no net charge. N.B"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 141,
+        "excerpt": "N.B \u2713 The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges \u2713 The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field \u2713 Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      }
+    ]
   },
   {
     "id": "must101_6e08250ea625fdcc5971",
@@ -9616,7 +12240,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 289,
+        "excerpt": "Collagen is first synthesized as a large single poly peptide; procollagen Mature collagen has a triple helix structure Every third amino acid residue; a glycine residue is present It is also rich in proline and hydroxyl proline and also lysine and hydroxyl lysine Collagen triple helices are stabilized by hydrogen bonds between residues in different polypeptide chains Boiling of collagen form gelatin which on cooling ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 220,
+        "excerpt": "\uf0d8 Collagen triple helices are stabilized by hydrogen bonds between residues in different polypeptide chains \uf0d8 Boiling of collagen form gelatin which on cooling forms gel N.B Defects in collagen Biosynthesis: leads to \uf0d8 Scurvy: is a disease; occurs as a result of dietary deficiency of vitamin C Vitamin C required for hydroxylation of proline and lysine to hydroxyl proline and hydroxyl lysine, so Vit. C deficiency ..."
+      }
+    ]
   },
   {
     "id": "must101_2485cc481fdb04d97e3a",
@@ -9661,7 +12299,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 289,
+        "excerpt": "Collagen is first synthesized as a large single poly peptide; procollagen Mature collagen has a triple helix structure Every third amino acid residue; a glycine residue is present It is also rich in proline and hydroxyl proline and also lysine and hydroxyl lysine Collagen triple helices are stabilized by hydrogen bonds between residues in different polypeptide chains Boiling of collagen form gelatin which on cooling ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 219,
+        "excerpt": "\uf0d8 Collagen is first synthesized as a large single poly peptide ; procollagen \uf0d8 Mature collagen has a triple helix structure \uf0d8 Every third amino acid residue; a glycine residue is present \uf0d8 It is also rich in proline and hydroxyl proline and also lysine and hydroxyl lysine"
+      }
+    ]
   },
   {
     "id": "must101_81dcdb7b120407956a9c",
@@ -9706,7 +12358,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 135,
+        "excerpt": "\uf0b7 With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom \uf0b7 Optically active is the ability of substances to rotate PPL ether to left \u201clevorotatory-l\u201d or to right \u201cdextrorotatory-d\u201d"
+      }
+    ]
   },
   {
     "id": "must101_3f9691de90a187365bd1",
@@ -9751,7 +12417,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 411,
+        "excerpt": "H3N+ R Zero The net charge on a protein is determined by the nature of the ionizing groups on the protein & affected by the PH of the medium6 Derived amino acids:- I. Hydroxy proline and hydroxy lysine: found excess collagen and gelatin. II. \u03b3-carboxy glutamate: found in prothrombin."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 109,
+        "excerpt": "Proteins \uf0d8 Nature of proteins:- \uf0b7 Proteins are large molecules with large molecular weight \uf0b7 They are linear & un-branched poly-peptide \uf0b7 Formed from 20 different amino acids encoded in the DNA of the genome \uf0b7 All living organisms use the same 20 amino acids. \uf0d8 Function of proteins:-"
+      }
+    ]
   },
   {
     "id": "must101_eea90758f58daff7a73a",
@@ -9796,7 +12476,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_b09f05c89e519ebee372",
@@ -9841,7 +12535,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_eec46d84eb9433627bc1",
@@ -9886,7 +12594,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_ab77cdf87638ec5893aa",
@@ -9976,7 +12698,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 135,
+        "excerpt": "\uf0b7 With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom \uf0b7 Optically active is the ability of substances to rotate PPL ether to left \u201clevorotatory-l\u201d or to right \u201cdextrorotatory-d\u201d"
+      }
+    ]
   },
   {
     "id": "must101_20bac61407247a6d8a10",
@@ -10021,7 +12757,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 19,
+        "excerpt": "NB \u2022 \uf0b7 Asymmetric carbon atom:- 1s carbon atom which attached to 4 different atoms or groups \uf0b7 PPL \"plane polarized light\":- light which vibrate in one direction . \uf0b7 Glucose has 4 asymmetric carbons(2,3,4,5)while fructose has 3 asymmetric carbons (3, 4,5) \uf0b7 Example: all Monosaccharides are optically active except dihydroxyacetone"
+      }
+    ]
   },
   {
     "id": "must101_e82901a654784b4e0ce5",
@@ -10066,7 +12816,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 181,
+        "excerpt": "The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 141,
+        "excerpt": "N.B \u2713 The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges \u2713 The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field \u2713 Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      }
+    ]
   },
   {
     "id": "must101_9a656c93fd520e0115ff",
@@ -10111,7 +12875,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 7,
+        "excerpt": "The basic units of protein are \u03b1-amino acids They are composed of an amino group, a carboxyl group, a hydrogen atom, and a different side chain, all bonded to a carbon atom (the \u03b1-carbon)"
+      }
+    ]
   },
   {
     "id": "must101_d35b48e0c753e885d7ea",
@@ -10156,7 +12928,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_2e814f2d8a1e4efe65cc",
@@ -10201,7 +12987,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 225,
+        "excerpt": "Many amino acids united together by peptide bonds to produce poly peptide chains Amino acids in a poly peptide chains are called; residues A polypeptide chain in a protein contains more than 100 amino acid residues Smaller peptides are common and have biological importance e.g. Hormones \u201cvasopressin 9 amino acids and glucagon 29 amino acids\u201d Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine)."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 153,
+        "excerpt": "\uf0b7 Many amino acids united together by peptide bonds to produce poly peptide chains \uf0b7 Amino acids in a poly peptide chains are called; residues \uf0b7 A polypeptide chain in a protein contains more than 100 amino acid residues \uf0b7 Smaller peptides are common and have biological importance \uf0b7 e.g. Hormones \u201cvasopressin 9 amino acids and glucagon 29 amino acids\u201d \uf0b7 Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, ..."
+      }
+    ]
   },
   {
     "id": "must101_0ef8b352e88e79f00ff3",
@@ -10291,7 +13091,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_4e307e2cebb05d91456d",
@@ -10336,7 +13150,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 215,
+        "excerpt": "Mono-amino Mono-; carboxylic amino; acid H N+-CH-COOH; 3; R; +1 H N+-CH-COO-; 3; R; Zero H N-CH-COO-; 2; R; -1 Acidic amino acid; \u201cside chain contain; dissociating group\u201d H N+-CH-COOH; 3; R COO-; Zero H N+-CH-COO-; 3; R COO-; -1 H N-CH-COO-; 2; R COO-; -2 Basic amino acid; \u201cside chain contain; protonating group\u201d H N+-CH-COOH; 3; H N+ R; 3; +2 H N+-CH-COO-; 3; H N+ R; 3; +1 H N-CH-COO-; 2; H N+ R; 3; Zero"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 111,
+        "excerpt": "\uf0d8 Amino acids \uf0d8 Composition:- \uf0b7 The basic units of protein are \u03b1-amino acids \uf0b7 They are composed of an amino group, a carboxyl group, a hydrogen atom, and a different side chain, all bonded to a carbon atom (the \u03b1-carbon) \uf0d8 Different classification of amino acids:-"
+      }
+    ]
   },
   {
     "id": "must101_c246703a76736db90570",
@@ -10381,7 +13209,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 225,
+        "excerpt": "Many amino acids united together by peptide bonds to produce poly peptide chains Amino acids in a poly peptide chains are called; residues A polypeptide chain in a protein contains more than 100 amino acid residues Smaller peptides are common and have biological importance e.g. Hormones \u201cvasopressin 9 amino acids and glucagon 29 amino acids\u201d Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine)."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 153,
+        "excerpt": "\uf0b7 Many amino acids united together by peptide bonds to produce poly peptide chains \uf0b7 Amino acids in a poly peptide chains are called; residues \uf0b7 A polypeptide chain in a protein contains more than 100 amino acid residues \uf0b7 Smaller peptides are common and have biological importance \uf0b7 e.g. Hormones \u201cvasopressin 9 amino acids and glucagon 29 amino acids\u201d \uf0b7 Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, ..."
+      }
+    ]
   },
   {
     "id": "must101_11a501078d5600f62556",
@@ -10426,7 +13268,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 135,
+        "excerpt": "\uf0b7 With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom \uf0b7 Optically active is the ability of substances to rotate PPL ether to left \u201clevorotatory-l\u201d or to right \u201cdextrorotatory-d\u201d"
+      }
+    ]
   },
   {
     "id": "must101_570ed7034c4a25ef0707",
@@ -10471,7 +13327,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 2,
+        "excerpt": "Proteins are large molecules with large molecular weight They are linear & un-branched poly-peptide Formed from 20 different amino acids encoded in the DNA of the genome All living organisms use the same 20 amino acids."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 109,
+        "excerpt": "Proteins \uf0d8 Nature of proteins:- \uf0b7 Proteins are large molecules with large molecular weight \uf0b7 They are linear & un-branched poly-peptide \uf0b7 Formed from 20 different amino acids encoded in the DNA of the genome \uf0b7 All living organisms use the same 20 amino acids. \uf0d8 Function of proteins:-"
+      }
+    ]
   },
   {
     "id": "must101_8e135ca98ea5e64d50e9",
@@ -10516,7 +13386,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 2,
+        "excerpt": "Proteins are large molecules with large molecular weight They are linear & un-branched poly-peptide Formed from 20 different amino acids encoded in the DNA of the genome All living organisms use the same 20 amino acids."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 109,
+        "excerpt": "Proteins \uf0d8 Nature of proteins:- \uf0b7 Proteins are large molecules with large molecular weight \uf0b7 They are linear & un-branched poly-peptide \uf0b7 Formed from 20 different amino acids encoded in the DNA of the genome \uf0b7 All living organisms use the same 20 amino acids. \uf0d8 Function of proteins:-"
+      }
+    ]
   },
   {
     "id": "must101_b0cb4846e06ce0fe0c3e",
@@ -10561,7 +13445,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 17,
+        "excerpt": "Glucogenic amino acids:- those when catabolized they give glucose e.g. \u201cglycine, alanine, valine, serine, threonine, methionine, cysteine, aspartate, glutamate, asparagine, glutamine, arginine, histidine, proline\u201d Both ketogenic and glucogenic amino acids:- e.g. \u201cisoleucine, phenylalanine, tyrosine, tryptophan\u201d"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 126,
+        "excerpt": "Ketogenic amino acids:- those when catabolized they give ketone bodies e.g. \u201cleucine, lysine\u201d Glucogenic amino acids:- those when catabolized they give glucose e.g. \u201cglycine, alanine, valine, serine, threonine, methionine, cysteine, aspartate, glutamate, asparagine, glutamine, arginine, histidine, proline\u201d"
+      }
+    ]
   },
   {
     "id": "must101_e8d06d59c96b99feaacd",
@@ -10606,7 +13504,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 131,
+        "excerpt": "\u2713 Tryptophan amino acid contain indole ring"
+      }
+    ]
   },
   {
     "id": "must101_9e0396eb2134e12adc2d",
@@ -10651,7 +13563,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 135,
+        "excerpt": "\uf0b7 With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom \uf0b7 Optically active is the ability of substances to rotate PPL ether to left \u201clevorotatory-l\u201d or to right \u201cdextrorotatory-d\u201d"
+      }
+    ]
   },
   {
     "id": "must101_1df48f45289b2733731c",
@@ -10696,7 +13622,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_ac2505fa07779607c9f3",
@@ -10741,7 +13681,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 156,
+        "excerpt": "Protein \uf0d8 Conformation of proteins:- Every protein in its native state has three dimensional structures; so it is referred as conformation \uf0d8 Protein classes:- \uf0d8 I. Globular proteins:- \uf0b7 In which one or more polypeptide chains are folded into tight globular forms \uf0b7 Globular proteins are usually soluble and motile \uf0b7 They have axial ratio (length:width) less than 10. e.g. insulin \uf0d8 II. Fibrous proteins:- \uf0b7 In which ..."
+      }
+    ]
   },
   {
     "id": "must101_4428310b138d2c1bbb4a",
@@ -10786,7 +13740,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 382,
+        "excerpt": "They have one or more double bond Double bonds in naturally occurring fatty acids are always in a cis configuration not in trans configuration, so they are liquid at room temperature"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      }
+    ]
   },
   {
     "id": "must101_2f41c2f43803543aae4a",
@@ -10831,7 +13799,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_e914db4a4f9b392c75c8",
@@ -10876,7 +13858,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 7,
+        "excerpt": "The basic units of protein are \u03b1-amino acids They are composed of an amino group, a carboxyl group, a hydrogen atom, and a different side chain, all bonded to a carbon atom (the \u03b1-carbon)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 111,
+        "excerpt": "\uf0d8 Amino acids \uf0d8 Composition:- \uf0b7 The basic units of protein are \u03b1-amino acids \uf0b7 They are composed of an amino group, a carboxyl group, a hydrogen atom, and a different side chain, all bonded to a carbon atom (the \u03b1-carbon) \uf0d8 Different classification of amino acids:-"
+      }
+    ]
   },
   {
     "id": "must101_a7d7ff5cd36cf0444e04",
@@ -10921,7 +13917,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 181,
+        "excerpt": "The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 141,
+        "excerpt": "N.B \u2713 The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges \u2713 The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field \u2713 Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      }
+    ]
   },
   {
     "id": "must101_8c731b982ecded74b6cf",
@@ -10966,7 +13976,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 203,
+        "excerpt": "Supportive and protective protein Rich in histidine and lysine e.g. collagen, keratin, elastin In red cells, together with heme it forms hemoglobin"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      }
+    ]
   },
   {
     "id": "must101_9ba101c028a8ed323f93",
@@ -11011,7 +14035,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 221,
+        "excerpt": "Is the bond formed between the \u03b1-carboxyl group of one amino acid and the \u03b1-amino group of another amino acid, with removal of one molecule of H2O The process needs energy O H"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 151,
+        "excerpt": "\uf0b7 Is the bond formed between the \u03b1-carboxyl group of one amino acid and the \u03b1-amino group of another amino acid, with removal of one molecule of H2O \uf0b7 The process needs energy"
+      }
+    ]
   },
   {
     "id": "must101_e586022e81029d3a2056",
@@ -11056,7 +14094,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      }
+    ]
   },
   {
     "id": "must101_631757d8dc10a6312d21",
@@ -11101,7 +14147,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 225,
+        "excerpt": "Many amino acids united together by peptide bonds to produce poly peptide chains Amino acids in a poly peptide chains are called; residues A polypeptide chain in a protein contains more than 100 amino acid residues Smaller peptides are common and have biological importance e.g. Hormones \u201cvasopressin 9 amino acids and glucagon 29 amino acids\u201d Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine)."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 153,
+        "excerpt": "\uf0b7 Many amino acids united together by peptide bonds to produce poly peptide chains \uf0b7 Amino acids in a poly peptide chains are called; residues \uf0b7 A polypeptide chain in a protein contains more than 100 amino acid residues \uf0b7 Smaller peptides are common and have biological importance \uf0b7 e.g. Hormones \u201cvasopressin 9 amino acids and glucagon 29 amino acids\u201d \uf0b7 Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, ..."
+      }
+    ]
   },
   {
     "id": "must101_11b6523569370a304137",
@@ -11146,7 +14206,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 289,
+        "excerpt": "Collagen is first synthesized as a large single poly peptide; procollagen Mature collagen has a triple helix structure Every third amino acid residue; a glycine residue is present It is also rich in proline and hydroxyl proline and also lysine and hydroxyl lysine Collagen triple helices are stabilized by hydrogen bonds between residues in different polypeptide chains Boiling of collagen form gelatin which on cooling ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 161,
+        "excerpt": "\uf0b7 It results from regular folding of near regions of the polypeptide chain \uf0b7 The two most common types of secondary structure are the \u03b1-helix and the \u03b2-pleated sheet \uf0b7 The amino acids joined together by hydrogen bonds"
+      }
+    ]
   },
   {
     "id": "must101_c307f8b9af87003cf205",
@@ -11191,7 +14265,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 225,
+        "excerpt": "Many amino acids united together by peptide bonds to produce poly peptide chains Amino acids in a poly peptide chains are called; residues A polypeptide chain in a protein contains more than 100 amino acid residues Smaller peptides are common and have biological importance e.g. Hormones \u201cvasopressin 9 amino acids and glucagon 29 amino acids\u201d Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, glycine)."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 153,
+        "excerpt": "\uf0b7 Many amino acids united together by peptide bonds to produce poly peptide chains \uf0b7 Amino acids in a poly peptide chains are called; residues \uf0b7 A polypeptide chain in a protein contains more than 100 amino acid residues \uf0b7 Smaller peptides are common and have biological importance \uf0b7 e.g. Hormones \u201cvasopressin 9 amino acids and glucagon 29 amino acids\u201d \uf0b7 Glutathione is a tri-peptide 3 amino acids(glutamate, cysteine, ..."
+      }
+    ]
   },
   {
     "id": "must101_bf7ee813e1609a117f41",
@@ -11236,7 +14324,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 135,
+        "excerpt": "\uf0b7 With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom \uf0b7 Optically active is the ability of substances to rotate PPL ether to left \u201clevorotatory-l\u201d or to right \u201cdextrorotatory-d\u201d"
+      }
+    ]
   },
   {
     "id": "must101_1e70d5d220e882c45e48",
@@ -11281,7 +14383,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 4,
+        "excerpt": "The structure of skin & bone from collagen, the most abundant protein in the body Systemic movements: both striated and smooth muscles are composed of proteins All known enzymes are protein in nature Some hormones are proteins (e.g. growth hormone & insulin) The immune defense system \u201cantibodies are specialized proteins\u201d Transport and storage of small molecules & ions"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 110,
+        "excerpt": "The structure of skin & bone from collagen, the most abundant protein in the body Systemic movements: both striated and smooth muscles are composed of proteins All known enzymes are protein in nature Some hormones are proteins (e.g. growth hormone & insulin) The immune defense system \u201cantibodies are specialized proteins\u201d Transport and storage of small molecules & ions"
+      }
+    ]
   },
   {
     "id": "must101_f39c3280643f3aed7114",
@@ -11326,7 +14442,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 181,
+        "excerpt": "The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 141,
+        "excerpt": "N.B \u2713 The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges \u2713 The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field \u2713 Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      }
+    ]
   },
   {
     "id": "must101_9ffdf190dce8dac2dda8",
@@ -11371,7 +14501,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid properties",
-    "subtopicOrder": 2
+    "subtopicOrder": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 177,
+        "excerpt": "Branched amino acids:- valine, leucine, isoleucine Aromatic amino acids contain benzene or phenolic ring phenyl alanine & tyrosin Tryptophan amino acid contain indole ring Histidine amino acid contain imidazole ring Properties of amino acids:- Optical activity:- With exception of glycine; all amino acids are optically active due to present at least one asymmetric carbon atom Optically active is the ability of ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_b7dfdce359378549fa62",
@@ -11416,7 +14560,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 4,
+        "excerpt": "The structure of skin & bone from collagen, the most abundant protein in the body Systemic movements: both striated and smooth muscles are composed of proteins All known enzymes are protein in nature Some hormones are proteins (e.g. growth hormone & insulin) The immune defense system \u201cantibodies are specialized proteins\u201d Transport and storage of small molecules & ions"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 110,
+        "excerpt": "The structure of skin & bone from collagen, the most abundant protein in the body Systemic movements: both striated and smooth muscles are composed of proteins All known enzymes are protein in nature Some hormones are proteins (e.g. growth hormone & insulin) The immune defense system \u201cantibodies are specialized proteins\u201d Transport and storage of small molecules & ions"
+      }
+    ]
   },
   {
     "id": "must101_c4be119ba180c942032d",
@@ -11461,7 +14619,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 10,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_03715e45e8dc90af84e4",
@@ -11506,7 +14678,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 251,
+        "excerpt": "Alzheimer's disease: The characteristic senile protein; \u03b2-amyloid in the brain is increase \u201cdecrease \u03b1- amyloid\u201d This protein undergoes a conformational transformation from a state rich in \u03b1-helix to a state rich in \u03b2-sheet Denaturation of proteins:-"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 181,
+        "excerpt": "\uf0d8 Denaturation of proteins:-"
+      }
+    ]
   },
   {
     "id": "must101_4794e19803ac8c67ff8a",
@@ -11551,7 +14737,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 166,
+        "excerpt": "\uf0b7 If a protein is made up of more than one polypeptide chain it has quaternary structure \uf0b7 This refers to the spatial arrangement of the polypeptide subunits and the nature of the relationships between individual polypeptide chains in a multi-chain protein N.B \uf0b7 Monomeric proteins:- consists of a single polypeptide chain \uf0b7 Dimeric proteins:- contain two polypeptide chains \uf0b7 Homodimers:- contain two copies of the ..."
+      }
+    ]
   },
   {
     "id": "must101_ab14e41d81c466491ad1",
@@ -11596,7 +14796,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 7,
+        "excerpt": "The basic units of protein are \u03b1-amino acids They are composed of an amino group, a carboxyl group, a hydrogen atom, and a different side chain, all bonded to a carbon atom (the \u03b1-carbon)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 94,
+        "excerpt": "These are (complex) heteropolysaccharides. Characterized by their content of amino sugars and uronic acids. When attached to a protein molecule, the result is a proteoglycan. Proteoglycans provide the ground or packing substance of connective tissues."
+      }
+    ]
   },
   {
     "id": "must101_d29523933a9da72b654c",
@@ -11641,7 +14855,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Purification and analysis of proteins",
-    "subtopicOrder": 5
+    "subtopicOrder": 5,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 181,
+        "excerpt": "The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 141,
+        "excerpt": "N.B \u2713 The isoelectric molecule:- Is the molecule that has an equal number of positive and negative charges \u2713 The isoelectric point (pI):- is the PH at which the mono-amino mono-carboxylic amino acid carries no net charge and so does not move in an electrical field \u2713 Every protein has its own specific PI at this PI the protein is best precipitated & separated"
+      }
+    ]
   },
   {
     "id": "must101_19a627fe68e28f912935",
@@ -11686,7 +14914,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Peptides, protein structure, and denaturation",
-    "subtopicOrder": 3
+    "subtopicOrder": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 166,
+        "excerpt": "\uf0b7 If a protein is made up of more than one polypeptide chain it has quaternary structure \uf0b7 This refers to the spatial arrangement of the polypeptide subunits and the nature of the relationships between individual polypeptide chains in a multi-chain protein N.B \uf0b7 Monomeric proteins:- consists of a single polypeptide chain \uf0b7 Dimeric proteins:- contain two polypeptide chains \uf0b7 Homodimers:- contain two copies of the ..."
+      }
+    ]
   },
   {
     "id": "must101_6c342f568b9504cf45ef",
@@ -11731,7 +14973,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_377a27067ed62d831cbe",
@@ -11776,7 +15032,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 13,
+        "excerpt": "Essential amino acids:- Contains 10 amino acids \u201cIsoleucine, Leucine, Tryptophan, Valine, Methionine, Arginine, Phenyl alanine, Threonine, Lysine, Histidine\u201d (I Love Toto Very Much And Perhaps Toto Loves Him) Important:- They are essential for normal health and growth Can\u2019t be synthesized in the body So must be supplied in diet Protein containing all of them are called protein of high biological value Non essential ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 113,
+        "excerpt": "Aliphatic non polar side chains:- glycine, alanine, valine, leucine, isoleucine Aromatic side chains:- phenylalanine, tyrosine, tryptophan Hydroxyl \u201cOH\u201d containing side chains:- serine, threonine Sulfur \u201cS\u201d containing side chains:- methionine, cysteine, cystine Amidic amino acids:- asparagine, glutamine Acidic side chains:- aspartate, glutamate Basic side chains:- lysine, arginine, histidine Imino acid:- proline"
+      }
+    ]
   },
   {
     "id": "must101_5632a3ade646e43df5c6",
@@ -11821,7 +15091,15 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Amino acid types and side chains",
-    "subtopicOrder": 1
+    "subtopicOrder": 1,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 335,
+        "excerpt": "Deoxyribo Nucleic Acid Ribo Nucleic Acid Site In the nucleus In the cytoplasm Nitrogenous Purine bases: adenine(A) & guanine(G) Purine bases: adenine(A) & guanine(G) bases Pyrimidine bases: cytosine(C) & Thymine(T) Pyrimidine bases: cytosine(C) & uracil(U) Pentose Sugar Deoxy ribose Ribose Phosphate group Present Present Structure \uf0a7 It has deoxy ribose-phosphate backbone; to which purine Single polynucleotide ..."
+      }
+    ]
   },
   {
     "id": "must101_2153bf7f9dc812c6e26b",
@@ -11866,7 +15144,21 @@ window.practiceQuestions = [
     "importance": 3,
     "pastExam": false,
     "subtopic": "Protein types and examples",
-    "subtopicOrder": 4
+    "subtopicOrder": 4,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-protein-88df010e",
+        "lectureTitle": "Proteins",
+        "blockIndex": 234,
+        "excerpt": "In which one or more polypeptide chains are folded into tight globular forms Globular proteins are usually soluble and motile They have axial ratio (length:width) less than 10. e.g. insulin II. Fibrous proteins:- In which straight polypeptide chains lie in a parallel arrangement, forming fibers or sheets It is the structural elements of connective and supporting tissues. Fibrous proteins are usually insoluble and ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 156,
+        "excerpt": "Protein \uf0d8 Conformation of proteins:- Every protein in its native state has three dimensional structures; so it is referred as conformation \uf0d8 Protein classes:- \uf0d8 I. Globular proteins:- \uf0b7 In which one or more polypeptide chains are folded into tight globular forms \uf0b7 Globular proteins are usually soluble and motile \uf0b7 They have axial ratio (length:width) less than 10. e.g. insulin \uf0d8 II. Fibrous proteins:- \uf0b7 In which ..."
+      }
+    ]
   },
   {
     "id": "must101_f7e83ab044e21ffe574b",
@@ -11952,7 +15244,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      }
+    ]
   },
   {
     "id": "must101_9e6815e92646bcd69826",
@@ -11995,7 +15295,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 46,
+        "excerpt": "Eicosanoids: signals from C20 polyunsaturated acids Source: C20 polyunsaturated fatty acids e.g., arachidonic acid (20:4 \u03c96) Prostanoids formed via the (cyclooxygenase pathway) Lipoxygenase pathway formed via the (lipoxygenase pathway) Prostaglandins PGs Local hormones with important physiologic and pharmacologic activities in almost every tissue Prostacyclins PGIs Produced by blood vessel walls. Potent inhibitors ..."
+      }
+    ]
   },
   {
     "id": "must101_35011ed8d20e2888ccfd",
@@ -12081,7 +15389,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 12,
+        "excerpt": "Fatty-acid classes: saturated and unsaturated; unsaturated fatty acids include monounsaturated, polyunsaturated, and eicosanoid precursors."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      }
+    ]
   },
   {
     "id": "must101_36119c26f594375c966c",
@@ -12124,7 +15446,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 12,
+        "excerpt": "Fatty-acid classes: saturated and unsaturated; unsaturated fatty acids include monounsaturated, polyunsaturated, and eicosanoid precursors."
+      }
+    ]
   },
   {
     "id": "must101_552efbf0774204174f95",
@@ -12167,7 +15503,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 3,
+        "excerpt": "They are soluble in non-polar solvents such as ether, or benzene They formed from fatty acid and alcohol united together by ester bond"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 60,
+        "excerpt": "Amphipathic lipids self-assemble Source: Amphipathic = part hydrophobic, part hydrophilic (fatty acids, phospholipids, sphingolipids, bile salts and, to a lesser extent, cholesterol). They orient at oil\u2013water interfaces: polar head in water, nonpolar tail in oil. Physiologic significance: bile-salt micelles help facilitate intestinal lipid absorption; liposomes can serve as drug-delivery carriers. Lipid bilayer ..."
+      }
+    ]
   },
   {
     "id": "must101_de60ad24bc6c7e312df7",
@@ -12210,7 +15560,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 5,
+        "excerpt": "They act as a transport and storage form of metabolic fuel (energy) They form structural components of cell membrane Stored fat act as a thermal insulator in the subcutaneous tissues and fixation of certain organs."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 7,
+        "excerpt": "1 Relatively insoluble in water 2 Soluble in nonpolar solvents (ether, chloroform) Energy & micronutrients High energy value; dietary fat carries essential fatty acids, fatsoluble vitamins and other lipophilic micronutrients Storage & insulation Stored in adipose tissue; thermal insulator in subcutaneous tissue and around certain organs Electrical insulation Nonpolar lipids allow rapid propagation of depolarization ..."
+      }
+    ]
   },
   {
     "id": "must101_f4d6fc30e17b72c8e485",
@@ -12253,7 +15617,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 46,
+        "excerpt": "Important of essential fatty acids:- Examples of essential fatty acids:- linoleic and linolenic In most mammals, arachidonic acid can be formed from linoleic acid"
+      }
+    ]
   },
   {
     "id": "must101_e46cc44243c0acbb1126",
@@ -12296,7 +15674,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 49,
+        "excerpt": "They act as local hormones and have important physiologic and pharmacologic activities They are synthesized from 20-carbon (eicosanoic) arachidonic acid Examples:-"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      }
+    ]
   },
   {
     "id": "must101_c3561d67f701dd444feb",
@@ -12339,7 +15731,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 55,
+        "excerpt": "Synthesized in platelets Cause vasoconstriction and platelet aggregation Specifically inhibited by low-dose aspirin Thromboxanes and prostacyclins are antagonistic5"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 46,
+        "excerpt": "Eicosanoids: signals from C20 polyunsaturated acids Source: C20 polyunsaturated fatty acids e.g., arachidonic acid (20:4 \u03c96) Prostanoids formed via the (cyclooxygenase pathway) Lipoxygenase pathway formed via the (lipoxygenase pathway) Prostaglandins PGs Local hormones with important physiologic and pharmacologic activities in almost every tissue Prostacyclins PGIs Produced by blood vessel walls. Potent inhibitors ..."
+      }
+    ]
   },
   {
     "id": "must101_57582c1e7f69ab534a41",
@@ -12468,7 +15874,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 47,
+        "excerpt": "There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants"
+      }
+    ]
   },
   {
     "id": "must101_fdeaea7b785f9ca5f316",
@@ -12511,7 +15931,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 42,
+        "excerpt": "With 4 double bonds"
+      }
+    ]
   },
   {
     "id": "must101_189eb17db5c02cd99104",
@@ -12554,7 +15988,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 46,
+        "excerpt": "Eicosanoids: signals from C20 polyunsaturated acids Source: C20 polyunsaturated fatty acids e.g., arachidonic acid (20:4 \u03c96) Prostanoids formed via the (cyclooxygenase pathway) Lipoxygenase pathway formed via the (lipoxygenase pathway) Prostaglandins PGs Local hormones with important physiologic and pharmacologic activities in almost every tissue Prostacyclins PGIs Produced by blood vessel walls. Potent inhibitors ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 49,
+        "excerpt": "They act as local hormones and have important physiologic and pharmacologic activities They are synthesized from 20-carbon (eicosanoic) arachidonic acid Examples:-"
+      }
+    ]
   },
   {
     "id": "must101_345d44b746cffe2d1792",
@@ -12597,7 +16045,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 49,
+        "excerpt": "They act as local hormones and have important physiologic and pharmacologic activities They are synthesized from 20-carbon (eicosanoic) arachidonic acid Examples:-"
+      }
+    ]
   },
   {
     "id": "must101_773a6068aa92f1719d71",
@@ -12640,7 +16096,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 0,
+        "excerpt": "Lipids"
+      }
+    ]
   },
   {
     "id": "must101_eccf9350a141c770bf90",
@@ -12683,7 +16147,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 114,
+        "excerpt": "Hydrolysis of fat by alkali e.g. NaoH or KoH will lead to formation of salts of fatty acids (Soap) and glycerol, This process is known as saponification"
+      }
+    ]
   },
   {
     "id": "must101_828166097d04dd58db6f",
@@ -12769,7 +16241,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      }
+    ]
   },
   {
     "id": "must101_a33e5e667e050b35143e",
@@ -12855,7 +16335,21 @@ window.practiceQuestions = [
       }
     ],
     "importance": 3,
-    "pastExam": false
+    "pastExam": false,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 47,
+        "excerpt": "There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants"
+      }
+    ]
   },
   {
     "id": "must101_82f271dfe202a38785b6",
@@ -12898,7 +16392,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 21,
+        "excerpt": "Glyceraldehyde (aldo- triose) \u27a2 Dihydroxy acetone (keto-triose)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 5,
+        "excerpt": "\uf0d8 Monosaccharides \uf076 Classification of monosaccharides:- \uf0d8 Accordingto structure in to: (Accordingto the reactive group) a) Aldoses: are Monosaccharides containing aldehyde group b) Ketoses: are Monosaccharides containing ketone group \uf0d8 According to the number of carbon atoms to: (Examples of monosaccharides) a) Trioses: They contain 3 carbon atoms. e.g. Glyceraldehyde (aldo-triose) Dihydroxy acetone (keto-triose)"
+      }
+    ]
   },
   {
     "id": "must101_64e10d52154b415beefc",
@@ -12941,7 +16449,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 24,
+        "excerpt": "Mannose = C-2 epimer of glucose Galactose = C-4 epimer of glucose"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 27,
+        "excerpt": "Glucose (Aldohexose) \u27a2 Fructose (Ketohexose) Mannose (Aldohexose) Galactose (Aldohexose)"
+      }
+    ]
   },
   {
     "id": "must101_7a3e9551b39540989034",
@@ -12984,7 +16506,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 31,
+        "excerpt": "\uf076 Anomeric Carbon:- mutarotation (Anomers) Is a new asymmetric carbon that is created in solution by cyclization in hemiacetal formation e.g. Cl in glucose If the OH group in the anomeric carbon is to the right, it is the \u03b1 position If the-OH group in the anomeric carbon is to the left, it is the \u03b2 position"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 52,
+        "excerpt": "Used to diagnose diabetes Monitors long-term glucose control during treatment Summary 1 Glucose is central: nearly all dietary carbohydrate is converted to it 2 Multiple asymmetric carbons \u2192 many stereoisomers (D/L, anomers, epimers) 3 Key disaccharides: maltose, sucrose, lactose 4 Starch (plants) and glycogen (animals) store glucose 5 GAGs, proteoglycans and glycoproteins carry amino sugars, uronic & sialic acids 6 ..."
+      }
+    ]
   },
   {
     "id": "must101_37e285553097896fe291",
@@ -13027,7 +16563,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 22,
+        "excerpt": "Aldose\u2013ketose isomerism: Fructose (keto at C-2) and glucose (aldehyde at C-1) share C6H12O6."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 21,
+        "excerpt": "Glyceraldehyde (aldo- triose) \u27a2 Dihydroxy acetone (keto-triose)"
+      }
+    ]
   },
   {
     "id": "must101_af43d52bb8332d6a73f5",
@@ -13070,7 +16620,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 113,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl glucosamine. Important: Present in synovial fluid, vitreous body of the eye, cartilage & loose connective tissue."
+      }
+    ]
   },
   {
     "id": "must101_fd3ad21db98e4854faf2",
@@ -13113,7 +16677,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 43,
+        "excerpt": "The arrangement of - H and- OH groups around the carbon atom adjacent to terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 28,
+        "excerpt": "The arrangement of the-H and-OH groups around the carbon atom adjacent to the terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      }
+    ]
   },
   {
     "id": "must101_ac9d0a17e133f9c1c9ef",
@@ -13156,7 +16734,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 73,
+        "excerpt": "Ribose \u2192 2 \u2013 deoxyribose. It is found in DNA. d) Sugar alcohols Formed by reduction or addition of hydrogen to monosaccharides at the carbonyl carbon (C1):"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 56,
+        "excerpt": "Ribose-2-deoxyribose \uf0d8 Found in DNA."
+      }
+    ]
   },
   {
     "id": "must101_0d227cc9dc25d47ac7ee",
@@ -13199,7 +16791,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 41,
+        "excerpt": "Sugar acids of glucose are formed by oxidation of: 1.Aldehyde carbon (C1)::(Example of Aldonic acid) glucose \u2192 gluconic acid."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 58,
+        "excerpt": "(Example of Aldonic acid) glucose \u2192 gluconic acid."
+      }
+    ]
   },
   {
     "id": "must101_6a2f70c28ef8c2e4287c",
@@ -13242,7 +16848,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 88,
+        "excerpt": "Milk sugar Condensation of 2 units of \u03b1-glucose & \u03b2-galactose by 1,4 glycosidic linkage."
+      }
+    ]
   },
   {
     "id": "must101_575fa2ce8b3cb977192e",
@@ -13285,7 +16905,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 95,
+        "excerpt": "Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u2018invert sugar\u2019 because strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5) \u2192 D-glucose (+52.5) + D-fructose (-92.3)\u00d8 Polysaccharides: Homogeneous polysaccharides: On hydrolysis they give the same type of sugar."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 78,
+        "excerpt": "On hydrolysis by sucrase it gives: \u03b1-glucose and \u1e9e-fructose. Non-reducing sugar have no free aldehyde group or ketone group. Invert sugar: Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u201cinvert sugar' because the strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5)\u2192 D-glucose (+52.5) + D-fructose (-92.3)"
+      }
+    ]
   },
   {
     "id": "must101_b1d608b4c3eac15b2fd0",
@@ -13328,7 +16962,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 6,
+        "excerpt": "Saccharides are aldehyde or ketone derivatives of polyhydric alcohols. Precursor for all other body carbohydrates Glycogen \u2014 storage Ribose / deoxyribose \u2014 nucleic acids Galactose \u2014 lactose, glycolipids Glycoproteins & proteoglycans \u2014 with protein Related diseases: diabetes mellitus, galactosemia, glycogen storage diseases, fructose intolerance, lactose intolerance 3 Glucose \u2014 major metabolic fuel of mammalsSource:"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 27,
+        "excerpt": "Glucose (Aldohexose) \u27a2 Fructose (Ketohexose) Mannose (Aldohexose) Galactose (Aldohexose)"
+      }
+    ]
   },
   {
     "id": "must101_c541669c858b1558c9de",
@@ -13371,7 +17019,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 78,
+        "excerpt": "On hydrolysis by sucrase it gives: \u03b1-glucose and \u1e9e-fructose. Non-reducing sugar have no free aldehyde group or ketone group. Invert sugar: Hydrolysis of sucrose yields a mixture of glucose and fructose which is called \u201cinvert sugar' because the strongly levorotatory fructose changes (inverts) the previous dextrorotatory action of sucrose. Sucrose (+66.5)\u2192 D-glucose (+52.5) + D-fructose (-92.3)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      }
+    ]
   },
   {
     "id": "must101_317b1673286139e880b4",
@@ -13414,7 +17076,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 86,
+        "excerpt": "On hydrolysis by maltase it gives: 2 units of \u03b1-glucose. Reducing sugar have free aldehyde group."
+      }
+    ]
   },
   {
     "id": "must101_94ebfc6ed74312a7ffe1",
@@ -13457,7 +17133,15 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 43,
+        "excerpt": "Biochemistry, 32nd ed. McGraw Hill; 2023. Ch. 15 (McGuinness OP) Glycogen: is the storage polysaccharide in animals and called animal starch 20 G G G G G G Branching More highly branched than amylopectin. Chains 12 to 15 \u03b1-D-glucopyranose residues (in \u03b11 \u2192 4 glucosidic linkage) with branching by means of \u03b11 \u2192 6 glucosidic bonds Function Muscle glycogen granules are spherical and contain up to 60,000 glucose residues ..."
+      }
+    ]
   },
   {
     "id": "must101_67496bbee0d127527bdd",
@@ -13500,7 +17184,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 108,
+        "excerpt": "It is a polysaccharide of fructose (fructosan). It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate (GFR) of kidney."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 91,
+        "excerpt": "It is a polysaccharide of fructose (fructosan) It found in artichokes, tubers and roots of dahlias. Used to determine the glomerular filtration rate of kidney."
+      }
+    ]
   },
   {
     "id": "must101_ea4da357bcd1b4da7cdb",
@@ -13543,7 +17241,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 44,
+        "excerpt": "Glucose polymer with \u03b2(1\u21924) linkages. Major constituent of plant cell walls. Humans lack an enzyme to hydrolyze \u03b2(1\u21924) bonds; cellulose is a major dietary-fiber component. Inulin"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 99,
+        "excerpt": "It is a linear unbranched polymer of \u03b1-D-glucose in a repeating sequence of \u03b1-1, 4-glycosidic linkages."
+      }
+    ]
   },
   {
     "id": "must101_71c07240116b898898ba",
@@ -13586,7 +17298,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 107,
+        "excerpt": "IV. Inulin"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 90,
+        "excerpt": "IV. Inulin"
+      }
+    ]
   },
   {
     "id": "must101_a479f0abe23bf2f6b27b",
@@ -13629,7 +17355,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 113,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl glucosamine. Important: Present in synovial fluid, vitreous body of the eye, cartilage & loose connective tissue."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 98,
+        "excerpt": "Formed of: B-glucuronic acid and N-acetyl glucosamine. Important: Present in synovial fluid, vitreous body of the eye, cartilage and loose connective tissue. \uf0d8 Sulfate containing"
+      }
+    ]
   },
   {
     "id": "must101_923b22bf848843dc741d",
@@ -13672,7 +17412,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 29,
+        "excerpt": "Heptulose (Ketoheptose)Structure of monosaccharides:- The carbons are numbered sequentially with aldehyde group in C1 or ketone group in C2 being on carbon with the lowest possible number Glucose. Fructose Cyclic forms of sugars:-"
+      }
+    ]
   },
   {
     "id": "must101_a839baf0d627aca68808",
@@ -13715,7 +17469,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 36,
+        "excerpt": "D-Mannosamine Present in antibiotics, e.g., erythromycin 14 Polyols (sugar alcohols): carbonyl reduced to \u2013OH; used in weight-reduction & diabetic foods; poorly absorbed, They are poorly absorbed, and have about half the energy yield of sugars.; The biggest site effect is flatulence from colonic fermentation. D-glucose D- sorbitol D-mannose D-mannitol D-galactose D-dulcitol D-fructose D-mannitol and D-sorbitol. ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 78,
+        "excerpt": "4. D-fructose \u2192 D-mannitol and D-sorbitol"
+      }
+    ]
   },
   {
     "id": "must101_adfba81765b3b3ce45d4",
@@ -13758,7 +17526,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 26,
+        "excerpt": "D-Glucose Fruit juices; starch, sucrose, maltose, lactose Main metabolic fuel; \u201cblood sugar\u201d Glucosuria in poorly controlled diabetes because of hyperglycemia D-Fructose Fruit juices, honey, sucrose, inulin Rapidly metabolized by liver Hereditary fructose intolerance \u2192 hypoglycemia D-Galactose Hydrolysis of lactose Readily metabolized to glucose; lactose. Constituent of glycolipids & glycoproteins Galactosemia \u2192 ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 109,
+        "excerpt": "V. Dextrins are intermediates in the hydrolysis of starch. VI. Dextrans are intermediates in the hydrolysis of starch"
+      }
+    ]
   },
   {
     "id": "must101_a558b771fcb84395cce8",
@@ -13801,7 +17583,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 113,
+        "excerpt": "Formed of: \u03b2-glucuronic acid and N-acetyl glucosamine. Important: Present in synovial fluid, vitreous body of the eye, cartilage & loose connective tissue."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 98,
+        "excerpt": "Formed of: B-glucuronic acid and N-acetyl glucosamine. Important: Present in synovial fluid, vitreous body of the eye, cartilage and loose connective tissue. \uf0d8 Sulfate containing"
+      }
+    ]
   },
   {
     "id": "must101_2e0ffeb659fc1f278d29",
@@ -13844,7 +17640,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 25,
+        "excerpt": "Ribose (aldo-pentose) \u27a2 Ribulose (keto-pentose) Xylulose (Keto-pentose)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 7,
+        "excerpt": "c) Pentoses: they contain 5 carbon atoms. e.g. Ribose (aldo-pentose) Ribulose (keto-pentose) Xylulose (Keto-pentose)"
+      }
+    ]
   },
   {
     "id": "must101_521bebbb9f50e96e5b68",
@@ -13887,7 +17697,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 42,
+        "excerpt": "Examples: Glucose is dextrorotatory sugar, but Fructose is levorotatory sugar b) D and L isomerism (stereoisomers)"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 26,
+        "excerpt": "\u25ba Glucose is dextrorotatory sugar --------- Fructose is levorotatory sugar"
+      }
+    ]
   },
   {
     "id": "must101_5dccc70e1fb2fe2e6567",
@@ -13930,7 +17754,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 106,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. Composed of chains of \u03b2 \u2013 D \u2013 glucose units joined by \u03b2 \u2013 1 , 4 glycosidic linkages. It is unbranched. It forms a part of the human diet (e.g. in vegetables and fruits), but it is not hydrolyzed by human enzyme systems. It stimulates intestinal contraction for defecation & it forms bulk of intestinal contents."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 88,
+        "excerpt": "Cellulose is a structural polysaccharide in plant cells wall. It is composed of chains of \u1e9e-D-glucose units joined together by \u1e9e-1,4 glycosidic linkages. It is unbranched."
+      }
+    ]
   },
   {
     "id": "must101_c23105a1f9a5637447e0",
@@ -13972,7 +17810,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 44,
+        "excerpt": "\u201cImportant component of phospholipids in animals\u201d N.B \u2713 Non essential fatty acids"
+      }
+    ]
   },
   {
     "id": "must101_8a7a55f84622f06ea397",
@@ -14014,7 +17866,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 49,
+        "excerpt": "They act as local hormones and have important physiologic and pharmacologic activities They are synthesized from 20-carbon (eicosanoic) arachidonic acid Examples:-"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      }
+    ]
   },
   {
     "id": "must101_6584daa4796dd4d49bd0",
@@ -14056,7 +17922,15 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 7,
+        "excerpt": "1 Relatively insoluble in water 2 Soluble in nonpolar solvents (ether, chloroform) Energy & micronutrients High energy value; dietary fat carries essential fatty acids, fatsoluble vitamins and other lipophilic micronutrients Storage & insulation Stored in adipose tissue; thermal insulator in subcutaneous tissue and around certain organs Electrical insulation Nonpolar lipids allow rapid propagation of depolarization ..."
+      }
+    ]
   },
   {
     "id": "must101_b6955c69f07461ee71c8",
@@ -14098,7 +17972,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 98,
+        "excerpt": "Triacylglycerols are esters of glycerol and 3 fatty acids The linkage between glycerol and fatty acid is known as primary ester linkage in position 1 and 3; and secondary ester linkage in position 2"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 11,
+        "excerpt": "Waxes: fatty acids + highermolecular-weight monohydric alcohols (higher than glycerol) Complex lipids Fatty acid + alcohol + other groups"
+      }
+    ]
   },
   {
     "id": "must101_6349b2adb41ceff40267",
@@ -14140,7 +18028,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 121,
+        "excerpt": "Formed from:- Glycerol, 2 fatty acids, phosphate and choline Important: Lecithines are present in cell membrane Choline is important nervous transmission, as acetylcholine Removal of the unsaturated fatty acid from lecithine result in the formation of lysolecithines"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 11,
+        "excerpt": "Waxes: fatty acids + highermolecular-weight monohydric alcohols (higher than glycerol) Complex lipids Fatty acid + alcohol + other groups"
+      }
+    ]
   },
   {
     "id": "must101_be599a3f381dfa3b02b3",
@@ -14182,7 +18084,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 12,
+        "excerpt": "Fatty-acid classes: saturated and unsaturated; unsaturated fatty acids include monounsaturated, polyunsaturated, and eicosanoid precursors."
+      }
+    ]
   },
   {
     "id": "must101_81e926a1cda225a645db",
@@ -14224,7 +18140,15 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 33,
+        "excerpt": "Linoleic acid 18 : 2 (\u03949,12) \u03c9 6"
+      }
+    ]
   },
   {
     "id": "must101_6e1c2f3bbdbe1c02f314",
@@ -14308,7 +18232,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 63,
+        "excerpt": "The more number of double bonds; lower the melting point \u201cliquid at room temperature\u201d e.g. poly unsaturated fatty acids are oils"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 58,
+        "excerpt": "melting point increases with chain length More double bonds Melting point falls Melting point decreases with the degree of unsaturation"
+      }
+    ]
   },
   {
     "id": "must101_3f21e2f0f96450f8abd7",
@@ -14350,7 +18288,15 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 129,
+        "excerpt": "Formed from:- 3 Glycerol, 4 fatty acids and 2 phosphate Important: A major constituent of mitochondrial membranes"
+      }
+    ]
   },
   {
     "id": "must101_d3306dd61318ed5ed7d5",
@@ -14392,7 +18338,15 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 105,
+        "excerpt": "It is the conversion of oils industrially into solid fats \u201cmargarine\u201d This will lead to reduction of some of their unsaturated bonds to single bonds"
+      }
+    ]
   },
   {
     "id": "must101_9f3ff62bc1f570b31eb8",
@@ -14434,7 +18388,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 12,
+        "excerpt": "Fatty-acid classes: saturated and unsaturated; unsaturated fatty acids include monounsaturated, polyunsaturated, and eicosanoid precursors."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 32,
+        "excerpt": "Short chain fatty acids: formed from 2 to 6 C atoms"
+      }
+    ]
   },
   {
     "id": "must101_bedc35873f4386232f21",
@@ -14476,7 +18444,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 8,
+        "excerpt": "Have no double bonds in the chain. Saturated fatty acids are solid at room temperature. Their general formula is CH3\u2013(CH2)n\u2013COOH."
+      }
+    ]
   },
   {
     "id": "must101_82f370b4aabbfc75eee5",
@@ -14518,7 +18500,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 60,
+        "excerpt": "Amphipathic lipids self-assemble Source: Amphipathic = part hydrophobic, part hydrophilic (fatty acids, phospholipids, sphingolipids, bile salts and, to a lesser extent, cholesterol). They orient at oil\u2013water interfaces: polar head in water, nonpolar tail in oil. Physiologic significance: bile-salt micelles help facilitate intestinal lipid absorption; liposomes can serve as drug-delivery carriers. Lipid bilayer ..."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 21,
+        "excerpt": "They have one or more double bond Double bonds in naturally occurring fatty acids are always in a cis configuration not in trans configuration, so they are liquid at room temperature Cis Trans"
+      }
+    ]
   },
   {
     "id": "must101_a967a47192120d9ae7ed",
@@ -14602,7 +18598,15 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 155,
+        "excerpt": "It occurs in plants and yeast It is a precursor of vitamin D211"
+      }
+    ]
   },
   {
     "id": "must101_2911e75c585dbf7e876a",
@@ -14644,7 +18648,21 @@ window.practiceQuestions = [
         "label": "\u0631\u064a\u062a\u0646"
       }
     ],
-    "showAsWritten": true
+    "showAsWritten": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 55,
+        "excerpt": "Synthesized in platelets Cause vasoconstriction and platelet aggregation Specifically inhibited by low-dose aspirin Thromboxanes and prostacyclins are antagonistic5"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 46,
+        "excerpt": "Eicosanoids: signals from C20 polyunsaturated acids Source: C20 polyunsaturated fatty acids e.g., arachidonic acid (20:4 \u03c96) Prostanoids formed via the (cyclooxygenase pathway) Lipoxygenase pathway formed via the (lipoxygenase pathway) Prostaglandins PGs Local hormones with important physiologic and pharmacologic activities in almost every tissue Prostacyclins PGIs Produced by blood vessel walls. Potent inhibitors ..."
+      }
+    ]
   },
   {
     "id": "must101_166b73473d64f6588006",
@@ -14687,7 +18705,21 @@ window.practiceQuestions = [
       }
     ],
     "showAsWritten": true,
-    "writtenAnswer": "Glycerol and Soap"
+    "writtenAnswer": "Glycerol and Soap",
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 114,
+        "excerpt": "Hydrolysis of fat by alkali e.g. NaoH or KoH will lead to formation of salts of fatty acids (Soap) and glycerol, This process is known as saponification"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 33,
+        "excerpt": "Most abundant: palmitic (C16), then stearic (C18) Common name C atoms Occurrence Acetic 2 Major end product of carbohydrate fermentation by rumen organisms Propionic 3 \u2014 Butyric 4 Small amounts in certain fats (especially butter); rumen fermentation product Valeric 5 \u2014 Caproic 6 \u2014 Lauric 12 Spermaceti, cinnamon, palm kernel, coconut oils, laurels, butter Myristic 14 Nutmeg, palm kernel, coconut oils, myrtles, butter ..."
+      }
+    ]
   },
   {
     "id": "must101_b39b6c4a0cb24db23544",
@@ -14736,7 +18768,21 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 3
+    "importance": 3,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 46,
+        "excerpt": "Important of essential fatty acids:- Examples of essential fatty acids:- linoleic and linolenic In most mammals, arachidonic acid can be formed from linoleic acid"
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-of-physiologic-significance-part1-66368d8e",
+        "lectureTitle": "Lipids of Physiologic Significance (Part1)",
+        "blockIndex": 41,
+        "excerpt": "More cis bonds: more possible shapes \u2014 arachidonic acid (4 cis bonds) 9FATTY ACIDS \u00b7 \u03c93 & \u03c96 Essential fatty acids Source: They must be obtained from the diet. There are no human enzyme systems that can introduce a double bond beyond the ninth carbon atom (9-10 position) of a fatty acid chain; although these enzyme systems are present in plants. Essential fatty acids \u03c96 (Linoleic acid) 18:2; \u03949,12 \u03c93 (\u03b1-Linolenic ..."
+      }
+    ]
   },
   {
     "id": "must101_9444896223b769f03ae1",
@@ -14779,7 +18825,21 @@ window.practiceQuestions = [
         "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
-    "pastExam": true
+    "pastExam": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 41,
+        "excerpt": "Sugar acids of glucose are formed by oxidation of: 1.Aldehyde carbon (C1)::(Example of Aldonic acid) glucose \u2192 gluconic acid."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d",
+        "lectureTitle": "Carbohydrates of Physiological Significance",
+        "blockIndex": 49,
+        "excerpt": "Polymer of galacturonic acid with \u03b1(1\u21924) linkages. Occurs in fruits; may contain galactose/arabinose branches and partial methylation.Source: Glycosaminoglycans (mucopolysaccharides) 22 Core idea GAGs Complex carbohydrates containing amino sugars and uronic acids When attached to protein \u2192 proteoglycan 1 Hyaluronic acid Holds water and contributes to tissue cushioning and lubrication. Present in synovial fluid, ..."
+      }
+    ]
   },
   {
     "id": "must101_387fa3b9e1fcb756af0d",
@@ -14821,7 +18881,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-lipids-79bf318c",
+        "lectureTitle": "Lipids",
+        "blockIndex": 61,
+        "excerpt": "The melting point of fatty acids is related to chain length and degree of unsaturation"
+      }
+    ]
   },
   {
     "id": "must101_3bd26bad0fbc16f2a145",
@@ -14864,7 +18932,21 @@ window.practiceQuestions = [
         "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
-    "pastExam": true
+    "pastExam": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 30,
+        "excerpt": "Glucose forms a six-numbered ring; called pyranoses; the- OH on carbon no.5 can react with the aldehyde group on carbon no.1 to form a stable, cyclic hemiacetal."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 28,
+        "excerpt": "The arrangement of the-H and-OH groups around the carbon atom adjacent to the terminal primary alcohol carbon (carbon 5 in glucose); determines wither the sugar belongs to the D or L series."
+      }
+    ]
   },
   {
     "id": "must101_fa1bacd92f729a3ec809",
@@ -14907,7 +18989,21 @@ window.practiceQuestions = [
         "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
-    "pastExam": true
+    "pastExam": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 70,
+        "excerpt": "Is found in polysaccharide of cartilage \u201cchondroitin sulfate\u201d It may occur in glycoprotein."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 52,
+        "excerpt": "Is found in polysaccharide of cartilage \"chondroitin sulfate\". It may occur in glycoprotein."
+      }
+    ]
   },
   {
     "id": "must101_8ba579886bd9c93a6173",
@@ -14950,7 +19046,21 @@ window.practiceQuestions = [
         "label": "\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0633\u0646\u064a\u0646 \u0641\u0627\u062a\u062a \u0645\u0647\u0645\u0647"
       }
     ],
-    "pastExam": true
+    "pastExam": true,
+    "citations": [
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-20f9f367",
+        "lectureTitle": "Carbohydrates",
+        "blockIndex": 30,
+        "excerpt": "Glucose forms a six-numbered ring; called pyranoses; the- OH on carbon no.5 can react with the aldehyde group on carbon no.1 to form a stable, cyclic hemiacetal."
+      },
+      {
+        "lectureId": "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c",
+        "lectureTitle": "Carbohydrates and Protein Chemistry",
+        "blockIndex": 13,
+        "excerpt": "the- OHon carbon no.5 can react with the aldehyde group on carbon no.1 to form a stable, cyclic hemiacetal."
+      }
+    ]
   },
   {
     "id": "must101_7b9804f1a4f235f2801f",
@@ -14994,7 +19104,15 @@ window.practiceQuestions = [
       }
     ],
     "importance": 2,
-    "priority": "high"
+    "priority": "high",
+    "citations": [
+      {
+        "lectureId": "101-fhb101-blood-2a4e8b28a9",
+        "lectureTitle": "Blood Physiology \u2014 Red Blood Corpuscles and Hemoglobin",
+        "blockIndex": 21,
+        "excerpt": "Adult Hemoglobin (HbA): Contains 2\u03b1 and 2\u03b2 polypeptide chains. Fetal Hemoglobin (HbF): Contains 2\u03b1 and 2\u03b3 polypeptide chains. The \u03b3 chains are formed of the same number of amino acids but have37 different amino acids from \u03b2 chains. HbF, which is normally present in the fetus, is replaced by HbA after birth. This replacement is almost complete by the age of 4 months. HbF has more affinity to oxygen than HbA. This ..."
+      }
+    ]
   },
   {
     "id": "must101_cdab24fd0c604eccd2b8",
@@ -15158,6 +19276,14 @@ window.practiceQuestions = [
         "driveId": "1LhsXey2GysMOdEyxAISJDN1YEy8SmWeV",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-physiology-5-iron-191c52e3",
+        "lectureTitle": "5. Iron",
+        "blockIndex": 5,
+        "excerpt": "Iron supply is continuously needed mainly for the synthesis of heme part of hemoglobin in the newly formed RBCs. - About 30 mg of iron are needed daily for this purpose. Most of this amount of iron is obtained from iron released from the breakdown of hemoglobin of senescent RBCs. This occurs inside the macrophages in liver and spleen.a normal adult male loses about 0.5 \u2013 1.0 mg of iron daily (in sloughed epithelial ..."
+      }
     ]
   },
   {
@@ -15234,6 +19360,14 @@ window.practiceQuestions = [
         "question": "43",
         "driveId": "1j5LswmzS5DTWcZOw8ssvUczRXKpcnGf3"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-histology-2-cell-membrane-mitochondria-er-45f2236f",
+        "lectureTitle": "Cell Membrane, Mitochondria and Endoplasmic Reticulum",
+        "blockIndex": 128,
+        "excerpt": "Membranous sheets of flattened parallel tubules & vesicles. Have ribosomes on the surface (ribophorins). Responsible for cytoplasmic basophilia. Well-developed in protein forming cells."
+      }
     ]
   },
   {
@@ -15272,6 +19406,14 @@ window.practiceQuestions = [
         "page": "8",
         "question": "38",
         "driveId": "1j5LswmzS5DTWcZOw8ssvUczRXKpcnGf3"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-fhb101-histology-3-cytology-3-golgi-lysosome-26-27-f061fb13",
+        "lectureTitle": "Cytology (3): Golgi Apparatus and Lysosome",
+        "blockIndex": 63,
+        "excerpt": "The digestive apparatusof the cell. Contain hydrolytic enzymes. (stained histochemically ). Originate from mature surface of the Golgi apparatus, while their hydrolytic enzymes are formed in the rough endoplasmic reticulum. Function:intracellular digestion of ingested material or old organelles."
       }
     ]
   },
@@ -15484,7 +19626,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 12,
+        "excerpt": "Definition: The brachial plexus is a network of nerve fibers that supplies the skin and muscles of the upper limb.NB. Roots and trunk lie in the neck ,cords lie in the axilla1. Roots of the brachial plexus -Position: The roots are present in the posterior triangle of the neck between the scalenus anterior and scalenus posterior muscles. -Formation:"
+      }
+    ]
   },
   {
     "id": "must101_465dfc5ff0e5df402f73",
@@ -15526,7 +19676,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 36,
+        "excerpt": "The upper subscapular nerve (C5,6) to supply subscapularis muscle. The lower subscapular nerve (C5,6) to supply subscapularis and teres major muscles. The thoraco-dorsal nerve (C6,7,8 ; nerve to latissimus dorsi) to supply the latissimus dorsi muscle. The axillary nerve (C5,6; circumflex) (to supply deltoid and teres minor muscles). The radial nerve (C5,6,7,8&T1).Relations of the brachial plexus to the axillary ..."
+      }
+    ]
   },
   {
     "id": "must101_ce5e377c7e4f96774cbd",
@@ -15568,7 +19726,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
+        "lectureTitle": "6.Brachial plexus",
+        "blockIndex": 12,
+        "excerpt": "Definition: The brachial plexus is a network of nerve fibers that supplies the skin and muscles of the upper limb.NB. Roots and trunk lie in the neck ,cords lie in the axilla1. Roots of the brachial plexus -Position: The roots are present in the posterior triangle of the neck between the scalenus anterior and scalenus posterior muscles. -Formation:"
+      }
+    ]
   },
   {
     "id": "must101_7fc6ad9893db6c989cd4",
@@ -15662,6 +19828,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 4,
+        "excerpt": "The chemical transmitter is released from nerve terminal and binds to a specific receptor in the cell membrane of the next neuron or the cells of the effector organs to produce the required effects. vesicule"
+      }
     ]
   },
   {
@@ -15712,6 +19886,14 @@ window.practiceQuestions = [
         "question": "7",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1u3kntbps-6sxpic2wyqaklpa9cf3w3wm",
+        "lectureTitle": "1. ANS Lec 1 PowerPoint",
+        "blockIndex": 52,
+        "excerpt": "Sympathetic System: it arises from the lateral horn of all thoracic and upper 3 lumber segments of the spinal cord. That is why the sympathetic system is sometimes referred to as the \u201cThoraco-Lumbar\u201d system. Preganglionic sympathetic fibers synapse with postganglionic neurons in lateral ganglia (sympathetic or paravertebral chain) or in collateral ganglia."
       }
     ]
   },
@@ -15806,6 +19988,14 @@ window.practiceQuestions = [
         "question": "12",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 23,
+        "excerpt": "On the cell membrane of postganglionic neurons in all autonomic ganglia (sympathetic & parasympathetic). These receptors can also be stimulated by small dose of the drug nicotine. So, the action of acetylcholine in the autonomic ganglia is called nicotine-like action and the receptors in the ganglia are called nicotinic receptors. On cell membrane of cells of the effector organs. These receptors can also be ..."
       }
     ]
   },
@@ -15902,7 +20092,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 42,
+        "excerpt": "Catecholamines, after producing their effects, are removed from the tissues by: (a) Active reuptake by the sympathetic nerve endings. (b) Oxidation by monoamine oxidase enzyme present in the adrenergic nerve fibers and excreted as inactive products, (c) Methylation by O-methy! transferase enzyme and changed to inactive products whic are excreted in urine, fe} CamScanner"
+      }
+    ]
   },
   {
     "id": "must101_8e2ae773afbdc57af62b",
@@ -15943,7 +20141,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k",
+        "lectureTitle": "1. Physiology Autonomic",
+        "blockIndex": 48,
+        "excerpt": "Synapse: in collateral ganglia. Postganglionic fibres supply the parotid gland. Effect: Preganglionic fibres arise from vagal nuclei in medulla oblongata. Synapse in terminal ganglia. postganglionic fibres supply thoracic and abdominal viscera till the transverse colon."
+      }
+    ]
   },
   {
     "id": "must101_c8634b1f2c2738e7fe06",
@@ -16029,7 +20235,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 30,
+        "excerpt": "Noradrenaline is the chemical transmitter at the end of most of postganglionic sympathetic fibers. Noradrenaline is also secreted by cells of the suprarenal medulla."
+      }
+    ]
   },
   {
     "id": "must101_5f5f08ecb465e210f9d8",
@@ -16070,7 +20284,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1on2tdfgs8b2vzfupfk-swcghjrrki2yd",
+        "lectureTitle": "2. ANS Lec 2 PowerPoint",
+        "blockIndex": 27,
+        "excerpt": "Origin: lateral horn cells of the lower 8 thoracic and upper 4 lumber segments. Course: Reach the sympathetic chain where they pass without relay, and then they divided into two branches: (1) Greater splanchnic nerve (2) Lesser splanchnic nerve.Greater splanchnic nerve:Lesser Splanchnic nerve: Urinary bladder and Rectum:"
+      }
+    ]
   },
   {
     "id": "must101_7ba8bc2d9e5142cd689c",
@@ -16197,7 +20419,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 35,
+        "excerpt": "Alpha (a) adrenergic receptors, which include \u00ab1 & \u00ab2 receptors. Beta (B) adrenergic receptors, which include B1, B2 & B3 receptors."
+      }
+    ]
   },
   {
     "id": "must101_46662f2a4ef11b9a9b7e",
@@ -16238,7 +20468,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-d95d05c76e",
+        "lectureTitle": "ANS Physiology \u2014 Autonomic Ganglia and Organ Innervation",
+        "blockIndex": 31,
+        "excerpt": "Preganglionic fibers arise from the lateral horn cells of lower thoracic segments and form the greater splanchnic nerve. Synapse in collateral ganglia. Postganglionic fibers supply structures in the abdomen and produce:"
+      }
+    ]
   },
   {
     "id": "must101_3174fc30a19ade3d9122",
@@ -16279,7 +20517,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 23,
+        "excerpt": "On the cell membrane of postganglionic neurons in all autonomic ganglia (sympathetic & parasympathetic). These receptors can also be stimulated by small dose of the drug nicotine. So, the action of acetylcholine in the autonomic ganglia is called nicotine-like action and the receptors in the ganglia are called nicotinic receptors. On cell membrane of cells of the effector organs. These receptors can also be ..."
+      }
+    ]
   },
   {
     "id": "must101_f61a23480fb4d72e42c1",
@@ -16320,7 +20566,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 23,
+        "excerpt": "On the cell membrane of postganglionic neurons in all autonomic ganglia (sympathetic & parasympathetic). These receptors can also be stimulated by small dose of the drug nicotine. So, the action of acetylcholine in the autonomic ganglia is called nicotine-like action and the receptors in the ganglia are called nicotinic receptors. On cell membrane of cells of the effector organs. These receptors can also be ..."
+      }
+    ]
   },
   {
     "id": "must101_83460c173a7231894305",
@@ -16361,7 +20615,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 23,
+        "excerpt": "On the cell membrane of postganglionic neurons in all autonomic ganglia (sympathetic & parasympathetic). These receptors can also be stimulated by small dose of the drug nicotine. So, the action of acetylcholine in the autonomic ganglia is called nicotine-like action and the receptors in the ganglia are called nicotinic receptors. On cell membrane of cells of the effector organs. These receptors can also be ..."
+      }
+    ]
   },
   {
     "id": "must101_595a8e9b6555a70ecb25",
@@ -16402,7 +20664,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 23,
+        "excerpt": "On the cell membrane of postganglionic neurons in all autonomic ganglia (sympathetic & parasympathetic). These receptors can also be stimulated by small dose of the drug nicotine. So, the action of acetylcholine in the autonomic ganglia is called nicotine-like action and the receptors in the ganglia are called nicotinic receptors. On cell membrane of cells of the effector organs. These receptors can also be ..."
+      }
+    ]
   },
   {
     "id": "must101_1f9352be163b98febd4a",
@@ -16484,7 +20754,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 23,
+        "excerpt": "On the cell membrane of postganglionic neurons in all autonomic ganglia (sympathetic & parasympathetic). These receptors can also be stimulated by small dose of the drug nicotine. So, the action of acetylcholine in the autonomic ganglia is called nicotine-like action and the receptors in the ganglia are called nicotinic receptors. On cell membrane of cells of the effector organs. These receptors can also be ..."
+      }
+    ]
   },
   {
     "id": "must101_f9e7f04dad1d331b540d",
@@ -16525,7 +20803,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 13,
+        "excerpt": "End of all preganglionic fibers whether sympathetic or parasympathetic i.e., in all autonomic ganglia. Preganglionic fibers arising from CNS are called central cholinergic fibers. At end of all postganglionic parasympathetic nerves. At exceptional post-ganglionic sympathetic fibers e.g., those supplying sweat glands, & vasodilator fibers to skeletal blood vessels. All post-ganglionic parasympathetic and the ..."
+      }
+    ]
   },
   {
     "id": "must101_6352ba7c8da4ab41fb38",
@@ -16566,7 +20852,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k",
+        "lectureTitle": "1. Physiology Autonomic",
+        "blockIndex": 16,
+        "excerpt": "7. Trophic secretory fibres to salivary glands (Trophic secretion ="
+      }
+    ]
   },
   {
     "id": "must101_a51de4b2ea8e46818cd7",
@@ -16655,7 +20949,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 13,
+        "excerpt": "End of all preganglionic fibers whether sympathetic or parasympathetic i.e., in all autonomic ganglia. Preganglionic fibers arising from CNS are called central cholinergic fibers. At end of all postganglionic parasympathetic nerves. At exceptional post-ganglionic sympathetic fibers e.g., those supplying sweat glands, & vasodilator fibers to skeletal blood vessels. All post-ganglionic parasympathetic and the ..."
+      }
+    ]
   },
   {
     "id": "must101_2e762b13686f38cf5ef6",
@@ -16696,7 +20998,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 30,
+        "excerpt": "Noradrenaline is the chemical transmitter at the end of most of postganglionic sympathetic fibers. Noradrenaline is also secreted by cells of the suprarenal medulla."
+      }
+    ]
   },
   {
     "id": "must101_2c8e8ba87c2798285802",
@@ -16737,7 +21047,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-d95d05c76e",
+        "lectureTitle": "ANS Physiology \u2014 Autonomic Ganglia and Organ Innervation",
+        "blockIndex": 25,
+        "excerpt": "Stimulation of all the cardiac properties, i.e. contractility, rhythmicity, excitability, a1 conductivity. > Increase cardiac metabolism and O2 consumption. > Coronary vasodilation: Direct effect is mild vasoconstriction"
+      }
+    ]
   },
   {
     "id": "must101_f63bba1eb4349e182d72",
@@ -16778,7 +21096,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 25,
+        "excerpt": "Acetyl choline after performing its action is rapidly hydrolyzed by acetylcholine-esterase enzyme to acetic acid & choline which are inactive. Choline base formed, will be actively transported in the nerve endings to be used again in the formation of acetyl choline. There are 2 types of acetylcholine esterase enzyme:"
+      }
+    ]
   },
   {
     "id": "must101_2ddc979cf6b04f5fd738",
@@ -16819,7 +21145,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 19,
+        "excerpt": "\u27a2 Stimulates secretion from the stomach and pancreas. \u27a2 Stimulation of bile formation and secretion by the liver. \u27a2 Weak contraction of the gall bladder. \u27a2 Weak dilation of gastric blood vesselsFunctions:"
+      }
+    ]
   },
   {
     "id": "must101_5383be6c58ff1d86441e",
@@ -16860,7 +21194,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-d95d05c76e",
+        "lectureTitle": "ANS Physiology \u2014 Autonomic Ganglia and Organ Innervation",
+        "blockIndex": 8,
+        "excerpt": "Relay stations: Any autonomic nerve must relay in a ganglion before it supplies the target organ. Expansion centers: The average ratio between preganglionic and postganglionic fibers is 1:8. Distribution centers: One preganglionic fiber can \u2014 through its postganglionic fibers \u2014 supply several target organs."
+      }
+    ]
   },
   {
     "id": "must101_473315c3e2a6daed73f2",
@@ -16942,7 +21284,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
+        "lectureTitle": "Autonomic Summary",
+        "blockIndex": 10,
+        "excerpt": "To Limbs, Thoracic & Abdominal Walls: Abdominal Viscera: \u27a4Pulmonary vessels \u2192 Vasoconstrictions \u27a4 Vasoconstriction: cutaneous blood vessels. Preganglionic fibers arise from the lateral horn cells of lower thoracic segments and form the greater splanchnic nerve. \u27a4 Vasodilatation to skeletal blood vessels to increase Cranial XI \u201cGlossopharyngeal\u201d nerve Sympathetic blood supply to skeletal muscles. Synapse in ..."
+      }
+    ]
   },
   {
     "id": "must101_b8d26bd7139f735d36da",
@@ -16983,7 +21333,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 23,
+        "excerpt": "penis (in males) & clitoris (in females) leading to \u201cerection\u201d."
+      }
+    ]
   },
   {
     "id": "must101_b8d3269886e23edfe19a",
@@ -17024,7 +21382,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-54d8bb03c5",
+        "lectureTitle": "ANS Physiology \u2014 Sympathetic Division and Integration of Functions",
+        "blockIndex": 16,
+        "excerpt": "CRANIAL NERVE III (THE OCCULOMOTOR NERVE): It arises from the third nerve nucleus in the midbrain, relays in the ciliary ganglion. Postganglionic fibers enter the eye as the short ciliary nerves. They have the following functions: > Motor to the constrictor pupillz muscle \u2014 miosis (constriction of the pupil. > Motor to the ciliary muscle \u2014 increasing the power of the lens > Accommodation to near vision. CRANIAL ..."
+      }
+    ]
   },
   {
     "id": "must101_b58172d6b0e9cdaba9f2",
@@ -17065,7 +21431,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-54d8bb03c5",
+        "lectureTitle": "ANS Physiology \u2014 Sympathetic Division and Integration of Functions",
+        "blockIndex": 35,
+        "excerpt": "Parasympathetic actions are never generalized but are always localized. Parasympathetic acts during rest and sleep. Parasympathetic actions are anabolic in nature and save energy. It helps digestion and absorption, and defecation. Sympathetic & parasympathetic supply to the organs are usually antagonistic i.e., one is excitatory and the other is inhibitory. However, there are exceptions in which the actions of the ..."
+      }
+    ]
   },
   {
     "id": "must101_213091ec5eecc133bdbc",
@@ -17106,7 +21480,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-61aa382f8b",
+        "lectureTitle": "ANS Physiology \u2014 Components and Functional Anatomy of the Nervous System",
+        "blockIndex": 28,
+        "excerpt": "Efferent somatic nerves supply skeletal muscles only, whilst efferent autonomic nerves supply a variety of structures, i.e. heart, smooth muscles, glands, adipose tissue, and gastrointestinal tract. Nerve impulse in the somatic motor system is excitatory only, while that of autonomic motor system is either excitatory or inhibitory. Denervation of the somatic motor system causes flaccid paralysis and atrophy, while ..."
+      }
+    ]
   },
   {
     "id": "must101_4956c3b68ed9f0690f49",
@@ -17165,7 +21547,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-61aa382f8b",
+        "lectureTitle": "ANS Physiology \u2014 Components and Functional Anatomy of the Nervous System",
+        "blockIndex": 57,
+        "excerpt": "The ANS can be divided into two divisions Sympathetic System: it arises from the lateral horn of all thoracic and upper 3 lumt segments of the spinal cord. That is why the sympathetic system is sometimes referr to as the \u201cThoraco-Lumbar\u201d system. Preganglionic sympathetic fibers synapse wi postganglionic neurons in lateral ganglia (sympathetic or paravertebral chain) or collateral ganglia. Parasympathetic System: it ..."
+      }
+    ]
   },
   {
     "id": "must101_7062a56e43aa3e490c94",
@@ -17245,7 +21635,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 23,
+        "excerpt": "On the cell membrane of postganglionic neurons in all autonomic ganglia (sympathetic & parasympathetic). These receptors can also be stimulated by small dose of the drug nicotine. So, the action of acetylcholine in the autonomic ganglia is called nicotine-like action and the receptors in the ganglia are called nicotinic receptors. On cell membrane of cells of the effector organs. These receptors can also be ..."
+      }
+    ]
   },
   {
     "id": "must101_db6b8e04d645f28e237f",
@@ -17297,7 +21695,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 31,
+        "excerpt": "Adrenergic Receptors"
+      }
+    ]
   },
   {
     "id": "must101_4c903edff783f18a4d69",
@@ -17377,7 +21783,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 30,
+        "excerpt": "Noradrenaline is the chemical transmitter at the end of most of postganglionic sympathetic fibers. Noradrenaline is also secreted by cells of the suprarenal medulla."
+      }
+    ]
   },
   {
     "id": "must101_ff70b34ac03f1c7439f2",
@@ -17416,6 +21830,14 @@ window.practiceQuestions = [
         "question": "11",
         "driveId": "1YBTvMEwO5xD-oVTR9b7sYG-JeuoVBz4X",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 0,
+        "excerpt": "Topic lecture split from \"Autonomic Nervous System (ANS) Physiology \u2014 Department Book\"."
       }
     ]
   },
@@ -17476,7 +21898,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 0,
+        "excerpt": "Topic lecture split from \"Autonomic Nervous System (ANS) Physiology \u2014 Department Book\"."
+      }
+    ]
   },
   {
     "id": "must101_eb9c776850df993fa6cd",
@@ -17535,7 +21965,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 16,
+        "excerpt": "\u27a2 Bronchoconstriction and stimulation of bronchial mucus secretion. High vagal tone \u2192 bronchial asthma."
+      }
+    ]
   },
   {
     "id": "must101_6e19b10d3929d3cffaf0",
@@ -17576,7 +22014,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 10,
+        "excerpt": "copious secretion c) Glossopharyngeal nerve(9th cranial) nerve Origin: Glossopharyngeal nerve nucleus in the upper part of the medulla oblongata called inferior salivary nucleus Vasodilatation & copious secretion d) Vagus nerve(10th cranial) nerve Origin: Dorsal vagus nucleus in medulla oblongata Course: Postganglionic nerve fibers from the terminal ganglia\u2022 The heart:"
+      }
+    ]
   },
   {
     "id": "must101_b31dd3f13f66734ddc69",
@@ -17621,7 +22067,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-54d8bb03c5",
+        "lectureTitle": "ANS Physiology \u2014 Sympathetic Division and Integration of Functions",
+        "blockIndex": 15,
+        "excerpt": "Sympathetic system is more widely distributed all over the body. Its action may be generalized and intensified by adrenaline and noradrenaline secreted from suprarenal medulla. It prepares the body for emergency and works in conditions of stress as fight, flight, fright, fear and during muscular exercise (Alarm Response). It is catabolic in nature i.e., spends more energy. During muscular exercise & stress, blood ..."
+      }
+    ]
   },
   {
     "id": "must101_9938d20231a626aa5639",
@@ -17666,7 +22120,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 31,
+        "excerpt": "Adrenergic Receptors"
+      }
+    ]
   },
   {
     "id": "must101_9606417ae9028524ce00",
@@ -17707,7 +22169,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 35,
+        "excerpt": "Alpha (a) adrenergic receptors, which include \u00ab1 & \u00ab2 receptors. Beta (B) adrenergic receptors, which include B1, B2 & B3 receptors."
+      }
+    ]
   },
   {
     "id": "must101_639ccfa2bcef53105179",
@@ -17748,7 +22218,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
+        "lectureTitle": "Autonomic Summary",
+        "blockIndex": 16,
+        "excerpt": "The endocrine pancreas: \u27a4 Inhibition of insulin secretion. \u27a4 Secretory fibers to sweat glands to increase sweat secretion."
+      }
+    ]
   },
   {
     "id": "must101_388def976fc63091b09b",
@@ -17789,7 +22267,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 13,
+        "excerpt": "End of all preganglionic fibers whether sympathetic or parasympathetic i.e., in all autonomic ganglia. Preganglionic fibers arising from CNS are called central cholinergic fibers. At end of all postganglionic parasympathetic nerves. At exceptional post-ganglionic sympathetic fibers e.g., those supplying sweat glands, & vasodilator fibers to skeletal blood vessels. All post-ganglionic parasympathetic and the ..."
+      }
+    ]
   },
   {
     "id": "must101_30bc98eb66746fc658e7",
@@ -17830,7 +22316,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-d95d05c76e",
+        "lectureTitle": "ANS Physiology \u2014 Autonomic Ganglia and Organ Innervation",
+        "blockIndex": 19,
+        "excerpt": "HORNER\u2019S SYNDROME"
+      }
+    ]
   },
   {
     "id": "must101_334e106abf5aa76df197",
@@ -17951,7 +22445,15 @@ window.practiceQuestions = [
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 42,
+        "excerpt": "Receptor regulation transcription Nitric oxide receptors Receptors linked to tyrosine kinase Ion channels G-protein coupled receptor"
+      }
+    ]
   },
   {
     "id": "must101_320c8fb0b3eb83a95df7",
@@ -17997,6 +22499,14 @@ window.practiceQuestions = [
         "question": "10",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1",
+        "blockIndex": 77,
+        "excerpt": "Competitive Antagonism"
       }
     ]
   },
@@ -18045,6 +22555,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1",
+        "blockIndex": 90,
+        "excerpt": "\u2751 Alkalization of urine used in Acidic g \u2192 \u2191 ionization of acidic drugs (aspirin) \u2192\u2193tubular reabsorption \u2192 \u2191 renal excretion."
+      }
     ]
   },
   {
@@ -18091,6 +22609,14 @@ window.practiceQuestions = [
         "question": "18",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 39,
+        "excerpt": "One drug antagonizes the effect of another by acting on a different receptor to induce the opposite action"
       }
     ]
   },
@@ -18139,6 +22665,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 2",
+        "blockIndex": 69,
+        "excerpt": "Enzyme induction by enzyme inducers :increase metabolism od drugs given simultaneously so decrease its level and effect Enzyme inhibition by enzyme inhibitors: decrease metabolism od drugs given simultaneously so increase its level and side effects"
+      }
     ]
   },
   {
@@ -18186,6 +22720,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 100,
+        "excerpt": "Result in unmasking of polar group leading to conversion of the drug to an ionized metabolites Reactions include oxidation, reduction,hydrolysis Oxidation by cytochrome P450 enzymes system is the most important reaction."
+      }
     ]
   },
   {
@@ -18232,6 +22774,14 @@ window.practiceQuestions = [
         "question": "4",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 2",
+        "blockIndex": 67,
+        "excerpt": "A drug with high affinity will displace another drug with less affinity increasing its free concentration and effect. As occurs between aspirin and warfarin (a blood thinner) leading to bleeding"
       }
     ]
   },
@@ -18288,7 +22838,15 @@ window.practiceQuestions = [
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 69,
+        "excerpt": "Perfusion (blood flow) : direct relationship Diffusion: depends of drug lipophilicity Binding to plasma proteins. Binding to cell or tissue: due to high affinity to that tissue"
+      }
+    ]
   },
   {
     "id": "must101_30b1c3a8ce31ebb3bba3",
@@ -18334,6 +22892,14 @@ window.practiceQuestions = [
         "question": "28",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 66,
+        "excerpt": "The volume that would accommodate the entire amount of drug in body if its concentration throughout body was the same as that in plasma Vd=Amount of drug in the body/plasma concentration"
       }
     ]
   },
@@ -18564,7 +23130,15 @@ window.practiceQuestions = [
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 112,
+        "excerpt": "\u27a2 Full agonist \u27a2 Partial agonist \u27a2 AntagonistI-Full agonist: has affinity and efficacy"
+      }
+    ]
   },
   {
     "id": "must101_4842be83dc0ceadf7fcb",
@@ -18610,6 +23184,14 @@ window.practiceQuestions = [
         "question": "38",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4",
+        "lectureTitle": "2-MSK 101-2 Pharmacokinetics-2",
+        "blockIndex": 113,
+        "excerpt": "Active drug \u2192 Inactive metabolites (occur with most drugs)."
       }
     ]
   },
@@ -18657,6 +23239,14 @@ window.practiceQuestions = [
         "question": "42",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 39,
+        "excerpt": "One drug antagonizes the effect of another by acting on a different receptor to induce the opposite action"
       }
     ]
   },
@@ -18992,6 +23582,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx",
+        "lectureTitle": "1-Pharmacokinetics",
+        "blockIndex": 20,
+        "excerpt": "\u27a2 Facilitates absorption \u27a2 Increases Vd \u27a2 increase hepatic elimination and decreases renal excretion \u27a2 Increases passage of"
+      }
     ]
   },
   {
@@ -19039,6 +23637,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 2",
+        "blockIndex": 69,
+        "excerpt": "Enzyme induction by enzyme inducers :increase metabolism od drugs given simultaneously so decrease its level and effect Enzyme inhibition by enzyme inhibitors: decrease metabolism od drugs given simultaneously so increase its level and side effects"
+      }
     ]
   },
   {
@@ -19085,6 +23691,14 @@ window.practiceQuestions = [
         "question": "9",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 69,
+        "excerpt": "The degree of response is plotted against log the dose Parameters that can be obtained from the curve: Efficacy (Emax): is the maximal effect produced by the drug"
       }
     ]
   },
@@ -19162,7 +23776,15 @@ window.practiceQuestions = [
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1",
+        "blockIndex": 101,
+        "excerpt": "ED50: It is used for comparison between drugs."
+      }
+    ]
   },
   {
     "id": "must101_9bad873be613de43cad3",
@@ -19303,6 +23925,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3",
+        "blockIndex": 32,
+        "excerpt": "Elimination half life (T1/2) It is the time required to reduce the plasma concentration of half the initial concentration"
+      }
     ]
   },
   {
@@ -19383,7 +24013,15 @@ window.practiceQuestions = [
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 112,
+        "excerpt": "\u27a2 Full agonist \u27a2 Partial agonist \u27a2 AntagonistI-Full agonist: has affinity and efficacy"
+      }
+    ]
   },
   {
     "id": "must101_21fd0731309b13101924",
@@ -19429,6 +24067,14 @@ window.practiceQuestions = [
         "question": "41",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 134,
+        "excerpt": "A constant amount of drug is eliminated per unit time. Rate of elimination is constant regardless drug concentration On repeated dosing, a steady state concentration (Css) is not reached and drug accumulation occurs Modest change in dose leads to toxicity As alcohol"
       }
     ]
   },
@@ -19608,7 +24254,15 @@ window.practiceQuestions = [
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1",
+        "blockIndex": 107,
+        "excerpt": "Is a ratio of the toxic dose (TD50) to the effective dose (ED50) of a medication TD50 Therapeutic index = ED50"
+      }
+    ]
   },
   {
     "id": "must101_5079934b78c3361458c9",
@@ -19663,7 +24317,15 @@ window.practiceQuestions = [
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1",
+        "blockIndex": 91,
+        "excerpt": "\u2751 Acidification of urine used in Basic g \u2192 \u2191 ionization of basic drugs (amphetamines) \u2192\u2193tubular reabsorption \u2192 \u2191 renal excretion."
+      }
+    ]
   },
   {
     "id": "must101_99685c092ede09d10f44",
@@ -19709,6 +24371,14 @@ window.practiceQuestions = [
         "question": "2",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 50,
+        "excerpt": "An extracellular to which the agonist (eg insulin) binds. An intracellular domain, which is a tyrosine-kinase enzyme(effector) Binding of insulin causes 2 single tyrosine-kinase receptors to aggregate into a dimmer with subsequent autophospholylation. The activated phosphorylated dimmer binds to relay proteins, activating them. Theses proteins trigger the cellular response through either production of a 2nd ..."
       }
     ]
   },
@@ -19765,7 +24435,15 @@ window.practiceQuestions = [
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 2",
+        "blockIndex": 40,
+        "excerpt": "Mutagenicity: drug induce gene abnormality Carcinogenicity: drug induce tumors Teratogenicity: drug induce fetal abnormalities when given early in pregnancy (weeks 3-10)"
+      }
+    ]
   },
   {
     "id": "must101_bb5bcdb60252ce571cee",
@@ -19859,6 +24537,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1",
+        "blockIndex": 100,
+        "excerpt": "It is the percentage % of reaches the systemic circulation unchanged and becomes available for biological effect."
+      }
     ]
   },
   {
@@ -19910,6 +24596,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx",
+        "lectureTitle": "1-Pharmacokinetics",
+        "blockIndex": 39,
+        "excerpt": "\u27a2 Is in between the previous types \u27a2 Follow 1st order in small dose and zero order in large doses \u27a2 Have to adjust the dose carefully and be aware with e (t1/2) \u27a2 It is the time required to reduce the plasma concentration of drug to half the initial concentration t1/2=0.693 Vd/Cls"
+      }
     ]
   },
   {
@@ -19957,6 +24651,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 2",
+        "blockIndex": 8,
+        "excerpt": "Hypersensitivity (allergic reaction) Not dose related Idiosyncrasy: Genetically mediated adverse effects as favism (blood hemolysis with beans and certain drugs due to enzyme deficiency)"
+      }
     ]
   },
   {
@@ -20003,6 +24705,14 @@ window.practiceQuestions = [
         "question": "44",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 71,
+        "excerpt": "ED50: It is the dose that produces 50% of the maximal response The lower ED50\u2026\u2026.The more potent the drug. Slope: the middle portion of the curve (the effect of the drug by one unit of the drug The steeper the curve\u2026\u2026..the more potent the drug"
       }
     ]
   },
@@ -20127,6 +24837,14 @@ window.practiceQuestions = [
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-19hfk4oyrfeldfhqtqknb8fpinag8ziuo",
+        "lectureTitle": "5-MSK_101_2_Pharmacodynamics_2",
+        "blockIndex": 48,
+        "excerpt": "The placebo may be used for psychological therapy & in control studies to differentiate true t 2ry to psychological factors"
+      }
     ]
   },
   {
@@ -20245,7 +24963,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 131,
+        "excerpt": "A constant fraction of drug is eliminated per unit time. Rate of elimination is proportion to drug concentration On repeated dosing,a steady state concentration (Css) is reached As most of drugs"
+      }
+    ]
   },
   {
     "id": "must101_4b274fa6e783312381d8",
@@ -20293,7 +25019,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx",
+        "lectureTitle": "1-Pharmacokinetics",
+        "blockIndex": 38,
+        "excerpt": "I-First order kinetics: \u27a2A constant fraction of \u27a2Rate of elimination is proportion to \u27a2On repeated dosing,a steady state concentration (Css) is reached \u27a2As most of s: \u27a2A constant amount of \u27a2Rate of elimination is constant regardless \u27a2On repeated dosing, a steady state concentration (Css) is not reached and \u27a2Modest change in dose leads to toxicity \u27a2As alcoholIII-Saturation kinetics"
+      }
+    ]
   },
   {
     "id": "must101_cd5296c8a6b461150bf7",
@@ -20389,7 +25123,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 134,
+        "excerpt": "A constant amount of drug is eliminated per unit time. Rate of elimination is constant regardless drug concentration On repeated dosing, a steady state concentration (Css) is not reached and drug accumulation occurs Modest change in dose leads to toxicity As alcohol"
+      }
+    ]
   },
   {
     "id": "must101_1d018e2a8fc3f416b09b",
@@ -20437,7 +25179,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3",
+        "blockIndex": 92,
+        "excerpt": "Loading dose \u2013 Maintenance dose"
+      }
+    ]
   },
   {
     "id": "must101_8a94b79b413a2960979b",
@@ -20489,7 +25239,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 159,
+        "excerpt": "It is the volume of plasma cleared from the drug per unit time CLs=renal clearance +non-renal clearance It is important for calculation of maintenance dose (MD)"
+      }
+    ]
   },
   {
     "id": "must101_6dac54e195503ef63d4d",
@@ -20541,7 +25299,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4",
+        "lectureTitle": "2-MSK 101-2 Pharmacokinetics-2",
+        "blockIndex": 85,
+        "excerpt": "Penicillins pass slightly BBB, but they penetrate readily in acute meningitis."
+      }
+    ]
   },
   {
     "id": "must101_4dbed55d26d7e71c3e9a",
@@ -20669,7 +25435,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 103,
+        "excerpt": "An endogenous substrate (e.g. glucuronic acid, glycine, glutathione) is conjugated with the drug. This leads to formation of new non toxic polar compound easily eliminated"
+      }
+    ]
   },
   {
     "id": "must101_5fc277388d172448dd64",
@@ -20717,7 +25491,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 131,
+        "excerpt": "A constant fraction of drug is eliminated per unit time. Rate of elimination is proportion to drug concentration On repeated dosing,a steady state concentration (Css) is reached As most of drugs"
+      }
+    ]
   },
   {
     "id": "must101_8c6c053c87047bfc3475",
@@ -20861,7 +25643,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 103,
+        "excerpt": "An endogenous substrate (e.g. glucuronic acid, glycine, glutathione) is conjugated with the drug. This leads to formation of new non toxic polar compound easily eliminated"
+      }
+    ]
   },
   {
     "id": "must101_1218f3420004c694520b",
@@ -20913,7 +25703,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1fxi90diudow5eh3awf2gbn5zk018xhos",
+        "lectureTitle": "2-Pharmacodynamics part 2",
+        "blockIndex": 37,
+        "excerpt": "\u27a2 Steeper dose response curve \u27a2 Low therapeutic index \u27a2 Enzyme inducing or inhibiting effects \u27a2 zero order or saturation kinetics"
+      }
+    ]
   },
   {
     "id": "must101_d4e10e1eaffef25ad080",
@@ -20961,7 +25759,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 156,
+        "excerpt": "Liver and kidney function Plasma protein binding Vd: drugs with high Vd may escape from elimination"
+      }
+    ]
   },
   {
     "id": "must101_9d36cb1aa01eaef603e5",
@@ -21009,7 +25815,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 159,
+        "excerpt": "It is the volume of plasma cleared from the drug per unit time CLs=renal clearance +non-renal clearance It is important for calculation of maintenance dose (MD)"
+      }
+    ]
   },
   {
     "id": "must101_69648d2a5d3d6043c002",
@@ -21061,7 +25875,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 131,
+        "excerpt": "A constant fraction of drug is eliminated per unit time. Rate of elimination is proportion to drug concentration On repeated dosing,a steady state concentration (Css) is reached As most of drugs"
+      }
+    ]
   },
   {
     "id": "must101_952975e9e7933eeaacd1",
@@ -21109,7 +25931,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam",
+        "lectureTitle": "Autonomic Pharmacology",
+        "blockIndex": 121,
+        "excerpt": "\u03b2-blockers decrease aqueous humor formation and thereby intraocular pressure. \u03b2-blockers decrease hepatic blood flow, inhibiting drug metabolism. They also decrease work capacity in skeletal muscle by decreasing blood flow during exercise."
+      }
+    ]
   },
   {
     "id": "must101_71e755193cbbc1c3ce03",
@@ -21205,7 +26035,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 159,
+        "excerpt": "It is the volume of plasma cleared from the drug per unit time CLs=renal clearance +non-renal clearance It is important for calculation of maintenance dose (MD)"
+      }
+    ]
   },
   {
     "id": "must101_4ec5eaa9f58d336a4ed8",
@@ -21253,7 +26091,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 69,
+        "excerpt": "Perfusion (blood flow) : direct relationship Diffusion: depends of drug lipophilicity Binding to plasma proteins. Binding to cell or tissue: due to high affinity to that tissue"
+      }
+    ]
   },
   {
     "id": "must101_66bfe379bf5760581ecb",
@@ -21342,7 +26188,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4",
+        "lectureTitle": "2-MSK 101-2 Pharmacokinetics-2",
+        "blockIndex": 38,
+        "excerpt": "Factors affecting distribution of drugs or Vd:"
+      }
+    ]
   },
   {
     "id": "must101_67dd221aef561c7b3a2a",
@@ -21445,7 +26299,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 66,
+        "excerpt": "The volume that would accommodate the entire amount of drug in body if its concentration throughout body was the same as that in plasma Vd=Amount of drug in the body/plasma concentration"
+      }
+    ]
   },
   {
     "id": "must101_bbbf7026bc8e9c372ff0",
@@ -21486,7 +26348,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1",
+        "blockIndex": 15,
+        "excerpt": "Receptor Mediated"
+      }
+    ]
   },
   {
     "id": "must101_6b353e69c10dc2329b18",
@@ -21534,7 +26404,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 156,
+        "excerpt": "Liver and kidney function Plasma protein binding Vd: drugs with high Vd may escape from elimination"
+      }
+    ]
   },
   {
     "id": "must101_745cfad2b974857f4dd3",
@@ -21582,7 +26460,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx",
+        "lectureTitle": "1-Pharmacokinetics",
+        "blockIndex": 26,
+        "excerpt": "\u27a2 Reactions include oxidation, reduction,hydrolysis \u27a2 Oxidation by cytochrome P450 enzymes system is the most important reaction.Phase II (Synthetic) \u27a2An endogenous substrate (e.g. glucuronic acid, glycine, glutathione) is conjugated with the drug."
+      }
+    ]
   },
   {
     "id": "must101_555b9b5a03a860fa7d7c",
@@ -21678,7 +26564,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1",
+        "blockIndex": 96,
+        "excerpt": "After oral administration, circulation to the liver before reaching systemic circulation."
+      }
+    ]
   },
   {
     "id": "must101_0eb9469599d003bfed5a",
@@ -21726,7 +26620,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam",
+        "lectureTitle": "Autonomic Pharmacology",
+        "blockIndex": 100,
+        "excerpt": "Degradation of catecholamines: Catecholamines, along with serotonin, are degraded mainly by MAO and COMT, to a lesser extent. This degradation yields vanilylmandelic acid, which is excreted in urine and increased in pheochromocytoma. (ar)"
+      }
+    ]
   },
   {
     "id": "must101_bf667e3e074d54a17c43",
@@ -21778,7 +26680,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3",
+        "blockIndex": 96,
+        "excerpt": "If Kidney function is normal (Cr Cl=120 ml/min): 80 mg 3 times /day If the kidney function is impaired, you can reduce the dose or increase the dose interval according to the level of Cr Cl: If CrCl = 60 ml/min: give half the usual dose \uf0c4 40 mg three times/day or give the usual 80 mg dose every 16 hours. If CrCl = 30 ml/min: give one quarter the usual dose \uf0c4 20 mg three times/day or give the usual 80 mg dose every ..."
+      }
+    ]
   },
   {
     "id": "must101_40c24105bd4c7fe2b29f",
@@ -21826,7 +26736,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 88,
+        "excerpt": "It is an estimate of tissue uptake of drugs: small Vd =limited tissue uptake and vice versa Dialysis is not useful in case of toxicity with drugs with high Vd Calculate the loading dose (LD) LD =Vd X steady state plasma concentration (Css) Since Vd=Amount of drug in the body / plasma concentration"
+      }
+    ]
   },
   {
     "id": "must101_e11bdfd52381df403120",
@@ -21926,7 +26844,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx",
+        "lectureTitle": "1-Pharmacokinetics",
+        "blockIndex": 38,
+        "excerpt": "I-First order kinetics: \u27a2A constant fraction of \u27a2Rate of elimination is proportion to \u27a2On repeated dosing,a steady state concentration (Css) is reached \u27a2As most of s: \u27a2A constant amount of \u27a2Rate of elimination is constant regardless \u27a2On repeated dosing, a steady state concentration (Css) is not reached and \u27a2Modest change in dose leads to toxicity \u27a2As alcoholIII-Saturation kinetics"
+      }
+    ]
   },
   {
     "id": "must101_53de22eef6e18822210d",
@@ -22022,7 +26948,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4",
+        "lectureTitle": "2-MSK 101-2 Pharmacokinetics-2",
+        "blockIndex": 113,
+        "excerpt": "Active drug \u2192 Inactive metabolites (occur with most drugs)."
+      }
+    ]
   },
   {
     "id": "must101_2a100b10790ee2c5ddc2",
@@ -22077,7 +27011,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 66,
+        "excerpt": "The volume that would accommodate the entire amount of drug in body if its concentration throughout body was the same as that in plasma Vd=Amount of drug in the body/plasma concentration"
+      }
+    ]
   },
   {
     "id": "must101_8f94d4e4fa0ffb673157",
@@ -22159,7 +27101,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-11b1m3-c23lxtahbtz-4worz0yia8rmwg",
+        "lectureTitle": "\ud83d\udcccAutonomic Drugs (Not official)",
+        "blockIndex": 4,
+        "excerpt": "\u2022Isoprenaline \u2192 (non-selective \u03b2 Agonist) \u2022Dopamine = non-selective \u03b21 agonist has agonistic effect on D1 receptor and \u03b11 receptor, is used in acute heart failure with impaired renal function"
+      }
+    ]
   },
   {
     "id": "must101_48d4a4f8661129a90e86",
@@ -22248,7 +27198,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 75,
+        "excerpt": "ED50: it is the dose that cures 50% of cases. It is used for comparison between drugs 2-LD50: If we draw the relation between %mortality in animals treated by the drug and the log of the dose, we will obtain LD50.It gives an idea about the toxicity of the drug. The dose used should not exceed 10% of LD50. 3-Therapeutic index (TI): LD50/ED50 It gives an idea about the safety of the drug :the higher the ratio, the ..."
+      }
+    ]
   },
   {
     "id": "must101_56d6924df7e76f38c4e0",
@@ -22330,7 +27288,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1",
+        "blockIndex": 106,
+        "excerpt": "Therapeutic index (TI):"
+      }
+    ]
   },
   {
     "id": "must101_0e090922031e9d8f98a1",
@@ -22412,7 +27378,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 45,
+        "excerpt": "Very slow As receptors of hormones and Vit D. The hormone enters the cell and combines with intracellular receptor associated with"
+      }
+    ]
   },
   {
     "id": "must101_6feb18b16b8a0960ea57",
@@ -22453,7 +27427,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 17,
+        "excerpt": "Competitive: compete with the agonist and decrease its efficacy Non competitive: prevent binding of the agonist"
+      }
+    ]
   },
   {
     "id": "must101_61c7a1bb7408dc68c48c",
@@ -22494,7 +27476,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 34,
+        "excerpt": "Binding of agonist increases receptor internalization (decrease number of required receptors) known as dawn regulation and vice versa"
+      }
+    ]
   },
   {
     "id": "must101_6c94b889102b353e76d6",
@@ -22535,7 +27525,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 68,
+        "excerpt": "Graded dose response curve"
+      }
+    ]
   },
   {
     "id": "must101_b0281a6c94bd84fcad00",
@@ -22576,7 +27574,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-19hfk4oyrfeldfhqtqknb8fpinag8ziuo",
+        "lectureTitle": "5-MSK_101_2_Pharmacodynamics_2",
+        "blockIndex": 19,
+        "excerpt": "The child dose = Adult dose X Surface area (m2)/ 1.73 b. Age method:"
+      }
+    ]
   },
   {
     "id": "must101_ff500e079b8a3ca44ba1",
@@ -22621,7 +27627,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 89,
+        "excerpt": "5-Tolerance It is reduced responsiveness to the drug on repeated administration, so that higher doses are needed to produce the same effect. It is either :"
+      }
+    ]
   },
   {
     "id": "must101_70039fd254ff28cd991e",
@@ -22662,7 +27676,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 71,
+        "excerpt": "ED50: It is the dose that produces 50% of the maximal response The lower ED50\u2026\u2026.The more potent the drug. Slope: the middle portion of the curve (the effect of the drug by one unit of the drug The steeper the curve\u2026\u2026..the more potent the drug"
+      }
+    ]
   },
   {
     "id": "must101_1a0d959baad1724d012a",
@@ -22703,7 +27725,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 12,
+        "excerpt": "I-Full agonist: has affinity and efficacy"
+      }
+    ]
   },
   {
     "id": "must101_3649a803c64e81aa2fe2",
@@ -22744,7 +27774,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 90,
+        "excerpt": "Pharmacokinetic tolerance: it is due to decrease drug level at the site of action."
+      }
+    ]
   },
   {
     "id": "must101_81fb089d7d31da861b78",
@@ -22871,7 +27909,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 71,
+        "excerpt": "ED50: It is the dose that produces 50% of the maximal response The lower ED50\u2026\u2026.The more potent the drug. Slope: the middle portion of the curve (the effect of the drug by one unit of the drug The steeper the curve\u2026\u2026..the more potent the drug"
+      }
+    ]
   },
   {
     "id": "must101_5f2bd34a16724936c139",
@@ -22998,7 +28044,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 42,
+        "excerpt": "Receptor regulation transcription Nitric oxide receptors Receptors linked to tyrosine kinase Ion channels G-protein coupled receptor"
+      }
+    ]
   },
   {
     "id": "must101_c7558b299f4642bbe4a2",
@@ -23039,7 +28093,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1",
+        "blockIndex": 42,
+        "excerpt": "1. Competitive antagonists: compete with agonists for the"
+      }
+    ]
   },
   {
     "id": "must101_121b54dcff176db6543d",
@@ -23080,7 +28142,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1",
+        "blockIndex": 26,
+        "excerpt": "Interacts with the receptor (affinity) activating it (efficacy) \uf0e2 pharmacologic effect (has both affinity and efficacy)"
+      }
+    ]
   },
   {
     "id": "must101_f35224f1863ab8d2b4a8",
@@ -23166,7 +28236,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 71,
+        "excerpt": "ED50: It is the dose that produces 50% of the maximal response The lower ED50\u2026\u2026.The more potent the drug. Slope: the middle portion of the curve (the effect of the drug by one unit of the drug The steeper the curve\u2026\u2026..the more potent the drug"
+      }
+    ]
   },
   {
     "id": "must101_2ec6336c84310a6b5549",
@@ -23248,7 +28326,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 112,
+        "excerpt": "\u27a2 Full agonist \u27a2 Partial agonist \u27a2 AntagonistI-Full agonist: has affinity and efficacy"
+      }
+    ]
   },
   {
     "id": "must101_2fc078cbd49e3c809149",
@@ -23289,7 +28375,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 127,
+        "excerpt": "NO1-Receptor regulating transcription with intracellular receptor associated with DNA to activate or inhibit transcription of the nearby gene. This modify protein production and cause change in the structure and function of the target tissue2-Nitric oxide (NO) receptors"
+      }
+    ]
   },
   {
     "id": "must101_6312f11411984da8d8a1",
@@ -23330,7 +28424,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 113,
+        "excerpt": "II-Partial agonist: \u27a2In the absence of full agonist it acts as an agonist with low efficacy. \u27a2In the presence of full agonist it acts as an antagonist III-Antagonist:"
+      }
+    ]
   },
   {
     "id": "must101_af14e1f1351591c58449",
@@ -23371,7 +28473,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1",
+        "blockIndex": 184,
+        "excerpt": "Physiological antagonist: Epinephrine & Histamine in Anaphylactic Shock"
+      }
+    ]
   },
   {
     "id": "must101_4605c6c1abe6386945d7",
@@ -23472,6 +28582,14 @@ window.practiceQuestions = [
         "question": "66",
         "driveId": "1yh6OiRpWaTQzyGeJbBo9sGMVVMb11MaH",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 131,
+        "excerpt": "A constant fraction of drug is eliminated per unit time. Rate of elimination is proportion to drug concentration On repeated dosing,a steady state concentration (Css) is reached As most of drugs"
       }
     ]
   },
@@ -23577,7 +28695,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd",
+        "lectureTitle": "9-Cholinergic drugs",
+        "blockIndex": 6,
+        "excerpt": "Cholinergic nerves). Binds to cholinergic receptors (nicotinic or muscarinic)."
+      }
+    ]
   },
   {
     "id": "must101_c76df688146036d65daa",
@@ -23690,7 +28816,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 2",
+        "blockIndex": 59,
+        "excerpt": "Involving: 1.Absorption 2.distribution 3.metabolism 4.excretion"
+      }
+    ]
   },
   {
     "id": "must101_6b63c51ab1d21a5da705",
@@ -23738,7 +28872,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1qarbts3m3wv6az2fjhxddjwzvpgcc38g",
+        "lectureTitle": "3-MSK 101-2 Pharmacokinetics-3",
+        "blockIndex": 32,
+        "excerpt": "Elimination half life (T1/2) It is the time required to reduce the plasma concentration of half the initial concentration"
+      }
+    ]
   },
   {
     "id": "must101_b52d1643812652d14b73",
@@ -23786,7 +28928,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1",
+        "blockIndex": 9,
+        "excerpt": "4. Hepatic 1st pass metabolism and factors affecting it"
+      }
+    ]
   },
   {
     "id": "must101_5f5f322fed53ff2dd6ee",
@@ -23838,7 +28988,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 159,
+        "excerpt": "It is the volume of plasma cleared from the drug per unit time CLs=renal clearance +non-renal clearance It is important for calculation of maintenance dose (MD)"
+      }
+    ]
   },
   {
     "id": "must101_6f901dfb40b87e422374",
@@ -23879,7 +29037,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1on2tdfgs8b2vzfupfk-swcghjrrki2yd",
+        "lectureTitle": "2. ANS Lec 2 PowerPoint",
+        "blockIndex": 32,
+        "excerpt": "Contraction of the wall leads to ejaculation(4) Somatic division"
+      }
+    ]
   },
   {
     "id": "must101_0b86c8f1412dbb231fb4",
@@ -23924,7 +29090,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 35,
+        "excerpt": "Alpha (a) adrenergic receptors, which include \u00ab1 & \u00ab2 receptors. Beta (B) adrenergic receptors, which include B1, B2 & B3 receptors."
+      }
+    ]
   },
   {
     "id": "must101_41263c5e8a75eda7a456",
@@ -23969,7 +29143,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1iomg5kv0prfvbjamnkdyqvvehsccrekd",
+        "lectureTitle": "9-Cholinergic drugs",
+        "blockIndex": 6,
+        "excerpt": "Cholinergic nerves). Binds to cholinergic receptors (nicotinic or muscarinic)."
+      }
+    ]
   },
   {
     "id": "must101_197e111ed089bbdedc3d",
@@ -24014,7 +29196,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam",
+        "lectureTitle": "Autonomic Pharmacology",
+        "blockIndex": 186,
+        "excerpt": "There are two types of nicotinic receptors. \uf06c Muscle-type: Found at the motor endplate of the neuromuscular junction (NMJ) in skeletal muscle."
+      }
+    ]
   },
   {
     "id": "must101_90ec3f0c99257ace2e72",
@@ -24059,7 +29249,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1wtuzbnb8v1kwwzalbuois0dfr2zxzyam",
+        "lectureTitle": "Autonomic Pharmacology",
+        "blockIndex": 186,
+        "excerpt": "There are two types of nicotinic receptors. \uf06c Muscle-type: Found at the motor endplate of the neuromuscular junction (NMJ) in skeletal muscle."
+      }
+    ]
   },
   {
     "id": "must101_84dd1271d3295b7ec858",
@@ -24104,7 +29302,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1il4yz6xn-wxqks0bjz6zflvgy7ztqqph",
+        "lectureTitle": "8- Cholinergic 2",
+        "blockIndex": 28,
+        "excerpt": "ACh at muscarinic receptors (nonselective blocker for muscarinic receptors). Clinical Uses of Atropine & atropine Substitutes"
+      }
+    ]
   },
   {
     "id": "must101_fe3501e68d24b287b656",
@@ -24149,7 +29355,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 35,
+        "excerpt": "Alpha (a) adrenergic receptors, which include \u00ab1 & \u00ab2 receptors. Beta (B) adrenergic receptors, which include B1, B2 & B3 receptors."
+      }
+    ]
   },
   {
     "id": "must101_525e4a09144be38ba03b",
@@ -24313,7 +29527,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1jebvju2eya7okvkgdq6iwgx56fp8f0xg",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 2",
+        "blockIndex": 1,
+        "excerpt": "It is the harmful effects of a drug, which require reduction of the dose, drug withdrawal or immediate treatment"
+      }
+    ]
   },
   {
     "id": "must101_27622b3e6876d381a1e4",
@@ -24395,7 +29617,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1e7yb9wbf1vggbpml-zl5s9b1tyjfsvdr",
+        "lectureTitle": "Pharmacodynamics \u2014 Part 1",
+        "blockIndex": 55,
+        "excerpt": "Receptors are ion channels in the plasma membrane. Binding of the agonist to the receptor opens the channel and changes the intracellular ions resulting in changing in cell activity."
+      }
+    ]
   },
   {
     "id": "must101_937de3c9604745bf34eb",
@@ -24436,7 +29666,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1",
+        "blockIndex": 107,
+        "excerpt": "Sublingual route (completely)"
+      }
+    ]
   },
   {
     "id": "must101_f591e14ae8a74df3e37e",
@@ -24477,7 +29715,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 66,
+        "excerpt": "The volume that would accommodate the entire amount of drug in body if its concentration throughout body was the same as that in plasma Vd=Amount of drug in the body/plasma concentration"
+      }
+    ]
   },
   {
     "id": "must101_bd32f86d9d56ad4ca0b4",
@@ -24518,7 +29764,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1fpm-xioamgkapchbzmte5r0ehtq88wi4",
+        "lectureTitle": "2-MSK 101-2 Pharmacokinetics-2",
+        "blockIndex": 119,
+        "excerpt": "Oxidation - reduction - hydrolysis. \u2022 An endogenous substrate, (e.g."
+      }
+    ]
   },
   {
     "id": "must101_78620a0599966ad6a04e",
@@ -24600,7 +29854,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1xnbr-vcxbpbp-pzyyv-d3uq49uimu9bk",
+        "lectureTitle": "1-MSK101-2 Pharmacokinetics-1",
+        "blockIndex": 90,
+        "excerpt": "\u2751 Alkalization of urine used in Acidic g \u2192 \u2191 ionization of acidic drugs (aspirin) \u2192\u2193tubular reabsorption \u2192 \u2191 renal excretion."
+      }
+    ]
   },
   {
     "id": "must101_72775662128811dde8f2",
@@ -24641,7 +29903,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 69,
+        "excerpt": "Perfusion (blood flow) : direct relationship Diffusion: depends of drug lipophilicity Binding to plasma proteins. Binding to cell or tissue: due to high affinity to that tissue"
+      }
+    ]
   },
   {
     "id": "must101_ad696c2ce693fa0e897c",
@@ -24682,7 +29952,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-11h7bs1rts3dxliavxl1wbxww0c-i5dlx",
+        "lectureTitle": "1-Pharmacokinetics",
+        "blockIndex": 38,
+        "excerpt": "I-First order kinetics: \u27a2A constant fraction of \u27a2Rate of elimination is proportion to \u27a2On repeated dosing,a steady state concentration (Css) is reached \u27a2As most of s: \u27a2A constant amount of \u27a2Rate of elimination is constant regardless \u27a2On repeated dosing, a steady state concentration (Css) is not reached and \u27a2Modest change in dose leads to toxicity \u27a2As alcoholIII-Saturation kinetics"
+      }
+    ]
   },
   {
     "id": "must101_cabc28bcbd8674894cca",
@@ -24805,7 +30083,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-general-pharmacology-ed5ced1d5a",
+        "lectureTitle": "General Pharmacology",
+        "blockIndex": 66,
+        "excerpt": "The volume that would accommodate the entire amount of drug in body if its concentration throughout body was the same as that in plasma Vd=Amount of drug in the body/plasma concentration"
+      }
+    ]
   },
   {
     "id": "must101_acae8feb220d34f47717",
@@ -24846,7 +30132,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1vkh7ku2hj0bjsra5eyfvcm1uomcmjmll",
+        "lectureTitle": "2- Pharmacodynamics part 1",
+        "blockIndex": 2,
+        "excerpt": "OMNYAH ALY ELKHARASHIMode of The actions of the drugs:"
+      }
+    ]
   },
   {
     "id": "must101_744f12968582da41b6ba",
@@ -24887,7 +30181,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647 \u062c\u062f\u0627"
       }
     ],
-    "importance": 2
+    "importance": 2,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-1d5dswxj0zgkjxueispxnineok-tp5kid",
+        "lectureTitle": "4-MSK 101-2 Pharmacodynamics-1",
+        "blockIndex": 90,
+        "excerpt": "\u2751 Causes downward shift in log dose response curve with decrease in Emax (maximum response) but no change in"
+      }
+    ]
   },
   {
     "id": "must101_b9e457854a3961347e08",
@@ -24937,6 +30239,14 @@ window.practiceQuestions = [
         "question": "2",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-d95d05c76e",
+        "lectureTitle": "ANS Physiology \u2014 Autonomic Ganglia and Organ Innervation",
+        "blockIndex": 16,
+        "excerpt": "Vasoconstriction of blood vessels. > Motor to erector piliae muscles leading to erection of hair. > Secretory fibers to sweat glands to increase sweat secretion."
       }
     ]
   },
@@ -25040,6 +30350,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k",
+        "lectureTitle": "1. Physiology Autonomic",
+        "blockIndex": 4,
+        "excerpt": "To recognize sensory and motor nervous system. Define autonomic nervous system and its sympathetic and parasympathetic divisions."
+      }
     ]
   },
   {
@@ -25087,6 +30405,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-61aa382f8b",
+        "lectureTitle": "ANS Physiology \u2014 Components and Functional Anatomy of the Nervous System",
+        "blockIndex": 54,
+        "excerpt": "Autonomic nervous system (ANS). It involves nerves which supply smooth muscles, cardiac muscle, and glands. These structures are involuntary, i.e., they are not under the control of will. In the autonomic nervous system, each effector organ is connected to the CNS by two neurons in series. The first neuron has its cell body in the CNS. The synapse between the two neurons is outside the CNS in a cell cluster called ..."
+      }
     ]
   },
   {
@@ -25125,6 +30451,14 @@ window.practiceQuestions = [
         "question": "18",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 27,
+        "excerpt": "During coitus: Parasympathetic produces erection and increase seminal vesicle and prostatic secretion, and sympathetic produces ejaculationStructure Sympathetic Stimulation Parasympathetic Stimulation Iris (eye muscle) Pupil dilation (Mydriasis) Pupil constriction (miosis) Ciliary muscle Relaxation (for far vision) Contraction (for near vision) Salivary Glands Saliva production reduced (little secretion) Saliva ..."
       }
     ]
   },
@@ -25165,6 +30499,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 19,
+        "excerpt": "\u27a2 Stimulates secretion from the stomach and pancreas. \u27a2 Stimulation of bile formation and secretion by the liver. \u27a2 Weak contraction of the gall bladder. \u27a2 Weak dilation of gastric blood vesselsFunctions:"
+      }
     ]
   },
   {
@@ -25203,6 +30545,14 @@ window.practiceQuestions = [
         "question": "20",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k",
+        "lectureTitle": "1. Physiology Autonomic",
+        "blockIndex": 83,
+        "excerpt": "Stimulation of all cardiac properties and increase heart rate and force of contraction of the heart and cardiac output. (\u03b21 receptors)."
       }
     ]
   },
@@ -25243,6 +30593,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 27,
+        "excerpt": "During coitus: Parasympathetic produces erection and increase seminal vesicle and prostatic secretion, and sympathetic produces ejaculationStructure Sympathetic Stimulation Parasympathetic Stimulation Iris (eye muscle) Pupil dilation (Mydriasis) Pupil constriction (miosis) Ciliary muscle Relaxation (for far vision) Contraction (for near vision) Salivary Glands Saliva production reduced (little secretion) Saliva ..."
+      }
     ]
   },
   {
@@ -25281,6 +30639,14 @@ window.practiceQuestions = [
         "question": "22",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 27,
+        "excerpt": "During coitus: Parasympathetic produces erection and increase seminal vesicle and prostatic secretion, and sympathetic produces ejaculationStructure Sympathetic Stimulation Parasympathetic Stimulation Iris (eye muscle) Pupil dilation (Mydriasis) Pupil constriction (miosis) Ciliary muscle Relaxation (for far vision) Contraction (for near vision) Salivary Glands Saliva production reduced (little secretion) Saliva ..."
       }
     ]
   },
@@ -25321,6 +30687,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 27,
+        "excerpt": "During coitus: Parasympathetic produces erection and increase seminal vesicle and prostatic secretion, and sympathetic produces ejaculationStructure Sympathetic Stimulation Parasympathetic Stimulation Iris (eye muscle) Pupil dilation (Mydriasis) Pupil constriction (miosis) Ciliary muscle Relaxation (for far vision) Contraction (for near vision) Salivary Glands Saliva production reduced (little secretion) Saliva ..."
+      }
     ]
   },
   {
@@ -25359,6 +30733,14 @@ window.practiceQuestions = [
         "question": "24",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1joo9tkgfqzn3-jd1bj0uacgwfgssb2dk",
+        "lectureTitle": "3. ANS Lec 3 [PowerPoint]",
+        "blockIndex": 27,
+        "excerpt": "During coitus: Parasympathetic produces erection and increase seminal vesicle and prostatic secretion, and sympathetic produces ejaculationStructure Sympathetic Stimulation Parasympathetic Stimulation Iris (eye muscle) Pupil dilation (Mydriasis) Pupil constriction (miosis) Ciliary muscle Relaxation (for far vision) Contraction (for near vision) Salivary Glands Saliva production reduced (little secretion) Saliva ..."
       }
     ]
   },
@@ -25411,6 +30793,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 13,
+        "excerpt": "End of all preganglionic fibers whether sympathetic or parasympathetic i.e., in all autonomic ganglia. Preganglionic fibers arising from CNS are called central cholinergic fibers. At end of all postganglionic parasympathetic nerves. At exceptional post-ganglionic sympathetic fibers e.g., those supplying sweat glands, & vasodilator fibers to skeletal blood vessels. All post-ganglionic parasympathetic and the ..."
+      }
     ]
   },
   {
@@ -25461,6 +30851,14 @@ window.practiceQuestions = [
         "question": "37",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 38,
+        "excerpt": "Vasoconstriction due to contraction of plain muscles of arterioles leading to rise arteriz blood pressure. Contraction of sphincters of gastro-intestinal tract. Relax intestinal wall. Contraction of dilator pupillae muscle. Erection of hair and ejaculation of semen. Contraction of sphincter of urinary bladder."
       }
     ]
   },
@@ -25513,6 +30911,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 40,
+        "excerpt": "Stimulation of all cardiac properties and increase heart rate and force of contraction of the heart and cardiac output. (B1 receptors). Vasodilatation of skeletal blood vessels and coronary vessels. Inhibition of plain muscles of GIT and wall of urinary bladder (82). Relaxation of muscles of bronchi and bronchioles (2). Glycogenolytic fibers to the liver and metabolic effects as lipolysis (B3)."
+      }
     ]
   },
   {
@@ -25563,6 +30969,14 @@ window.practiceQuestions = [
         "question": "39",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 35,
+        "excerpt": "Alpha (a) adrenergic receptors, which include \u00ab1 & \u00ab2 receptors. Beta (B) adrenergic receptors, which include B1, B2 & B3 receptors."
       }
     ]
   },
@@ -25615,6 +31029,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 23,
+        "excerpt": "On the cell membrane of postganglionic neurons in all autonomic ganglia (sympathetic & parasympathetic). These receptors can also be stimulated by small dose of the drug nicotine. So, the action of acetylcholine in the autonomic ganglia is called nicotine-like action and the receptors in the ganglia are called nicotinic receptors. On cell membrane of cells of the effector organs. These receptors can also be ..."
+      }
     ]
   },
   {
@@ -25666,6 +31088,14 @@ window.practiceQuestions = [
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
       }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 38,
+        "excerpt": "Vasoconstriction due to contraction of plain muscles of arterioles leading to rise arteriz blood pressure. Contraction of sphincters of gastro-intestinal tract. Relax intestinal wall. Contraction of dilator pupillae muscle. Erection of hair and ejaculation of semen. Contraction of sphincter of urinary bladder."
+      }
     ]
   },
   {
@@ -25716,6 +31146,14 @@ window.practiceQuestions = [
         "question": "42",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 35,
+        "excerpt": "Alpha (a) adrenergic receptors, which include \u00ab1 & \u00ab2 receptors. Beta (B) adrenergic receptors, which include B1, B2 & B3 receptors."
       }
     ]
   },
@@ -25810,6 +31248,14 @@ window.practiceQuestions = [
         "question": "45",
         "driveId": "1sB3HW9PQXD1kSx_5HT5AWq0BmWZyxQdT",
         "label": "\u062a\u062f\u0631\u064a\u0628"
+      }
+    ],
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
+        "lectureTitle": "Autonomic Summary",
+        "blockIndex": 14,
+        "excerpt": "\u27a4 Glycogenolysis \u2192 rise in blood glucose level. On Skin:"
       }
     ]
   },
@@ -25940,7 +31386,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 42,
+        "excerpt": "Catecholamines, after producing their effects, are removed from the tissues by: (a) Active reuptake by the sympathetic nerve endings. (b) Oxidation by monoamine oxidase enzyme present in the adrenergic nerve fibers and excreted as inactive products, (c) Methylation by O-methy! transferase enzyme and changed to inactive products whic are excreted in urine, fe} CamScanner"
+      }
+    ]
   },
   {
     "id": "must101_9c958b593ac09c8f051b",
@@ -26082,7 +31536,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 33,
+        "excerpt": "A. Presynaptic receptors present in the membrane of post-ganglionic sympathetic nerve endings. These either decrease the release of noradrenaline (alpha \u00ab2 presynaptic receptors) or increase its release (beta B2 presynaptic receptors). B. Postsynaptic receptors present on the membrane of cells of the effector organs. Thes."
+      }
+    ]
   },
   {
     "id": "must101_ff58d54c0d99409ed501",
@@ -26119,7 +31581,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-54d8bb03c5",
+        "lectureTitle": "ANS Physiology \u2014 Sympathetic Division and Integration of Functions",
+        "blockIndex": 26,
+        "excerpt": "Inhibition of conductivity > slowing of conduction \u2014 various degrees of heart bloc > Inhibition of atrial contractility + weaker atrial contraction. The ventricles are no affected because they receive no efferent supply from the vagus. > Inhibition of atrial excitability \u2014 suppression of any hyperexcitable foci in the atr but not in the ventricles, because the ventricles receive no efferent supply from the vagus. > ..."
+      }
+    ]
   },
   {
     "id": "must101_cae1adb9d427b2e24e03",
@@ -26160,7 +31630,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qf4qqnweanzrvw4uku6vk-qqy8vng03k",
+        "lectureTitle": "1. Physiology Autonomic",
+        "blockIndex": 67,
+        "excerpt": "Secretory fibres to prostate & seminal vesicles.CHEMICAL TRANSMISSION"
+      }
+    ]
   },
   {
     "id": "must101_e1b4af1356ace2758af2",
@@ -26270,7 +31748,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1on2tdfgs8b2vzfupfk-swcghjrrki2yd",
+        "lectureTitle": "2. ANS Lec 2 PowerPoint",
+        "blockIndex": 24,
+        "excerpt": "The postganglionic arise from these ganglia supply the following structures: -Sympathetic supply of the Heart and lung:"
+      }
+    ]
   },
   {
     "id": "must101_c73b43d9a54d55c8dbf1",
@@ -26325,7 +31811,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 10,
+        "excerpt": "Is formed in the terminal endings of cholinergic nerve fibres by the following reaction: Choline + Active acetate (Acetyl-CO-A) > Acetylcholine"
+      }
+    ]
   },
   {
     "id": "must101_1fc1f9deced60a0b568a",
@@ -26380,7 +31874,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-48ff1a64d7",
+        "lectureTitle": "ANS Physiology \u2014 Chemical Transmission and Noradrenaline",
+        "blockIndex": 13,
+        "excerpt": "End of all preganglionic fibers whether sympathetic or parasympathetic i.e., in all autonomic ganglia. Preganglionic fibers arising from CNS are called central cholinergic fibers. At end of all postganglionic parasympathetic nerves. At exceptional post-ganglionic sympathetic fibers e.g., those supplying sweat glands, & vasodilator fibers to skeletal blood vessels. All post-ganglionic parasympathetic and the ..."
+      }
+    ]
   },
   {
     "id": "must101_8731e647e53e39734803",
@@ -26543,7 +32045,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
+        "lectureTitle": "Autonomic Summary",
+        "blockIndex": 14,
+        "excerpt": "\u27a4 Glycogenolysis \u2192 rise in blood glucose level. On Skin:"
+      }
+    ]
   },
   {
     "id": "must101_fbe8a8fbeaedc1a7ef34",
@@ -26759,7 +32269,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-physiology-drive-1qo-oxqshlja7iiluzpvibpfmb1b9vgcx",
+        "lectureTitle": "Autonomic Summary",
+        "blockIndex": 24,
+        "excerpt": "Vagus nucleus in medulla , Relay: terminal ganglia, contain 75% of all parasympathetic fibers. Parasympathetic sacral outflow:"
+      }
+    ]
   },
   {
     "id": "must101_bf43228886bfc2c3a475",
@@ -26814,7 +32332,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-d95d05c76e",
+        "lectureTitle": "ANS Physiology \u2014 Autonomic Ganglia and Organ Innervation",
+        "blockIndex": 31,
+        "excerpt": "Preganglionic fibers arise from the lateral horn cells of lower thoracic segments and form the greater splanchnic nerve. Synapse in collateral ganglia. Postganglionic fibers supply structures in the abdomen and produce:"
+      }
+    ]
   },
   {
     "id": "must101_f46c6033c03515997437",
@@ -26869,7 +32395,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-54d8bb03c5",
+        "lectureTitle": "ANS Physiology \u2014 Sympathetic Division and Integration of Functions",
+        "blockIndex": 35,
+        "excerpt": "Parasympathetic actions are never generalized but are always localized. Parasympathetic acts during rest and sleep. Parasympathetic actions are anabolic in nature and save energy. It helps digestion and absorption, and defecation. Sympathetic & parasympathetic supply to the organs are usually antagonistic i.e., one is excitatory and the other is inhibitory. However, there are exceptions in which the actions of the ..."
+      }
+    ]
   },
   {
     "id": "must101_73c69dfa3715146d95b0",
@@ -26924,7 +32458,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-ans-d95d05c76e",
+        "lectureTitle": "ANS Physiology \u2014 Autonomic Ganglia and Organ Innervation",
+        "blockIndex": 33,
+        "excerpt": "Inhibition of GIT motility by relaxation of the wall and contraction of the sphincters. > Inhibition of GIT secretions. In anger and hostility, gastric secretion may increase. > Vasoconstriction of splanchnic vessels. There are vasoconstrictor and vasodilator sympathetic nerve fibers. The effect depends on the type of receptors on the wall of the vessel."
+      }
+    ]
   },
   {
     "id": "must101_32c087addcf125f1e2c9",
@@ -26979,7 +32521,15 @@ window.practiceQuestions = [
         "label": "\u0645\u0647\u0645\u0647"
       }
     ],
-    "importance": 1
+    "importance": 1,
+    "citations": [
+      {
+        "lectureId": "101-msk101-2-pharmacology-drive-14-gawme55lgscrpm15uugp3j1ehwbzz8",
+        "lectureTitle": "6-Adrenergic - Sympathomimetic drugs-1",
+        "blockIndex": 17,
+        "excerpt": "Postganglionic sympathetic fibers & of some tracts in CNS"
+      }
+    ]
   },
   {
     "id": "must101_00e4d102dcc498a4855b",
