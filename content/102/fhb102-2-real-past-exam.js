@@ -464,7 +464,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q10",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2"
+      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -569,7 +569,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q12",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2"
+      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -673,7 +673,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q14",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2"
+      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -725,7 +725,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q15",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-7-sandfly-umjhzn"
+      "102-fhb102-2-parasitology-4-sandfly-pfubu"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -882,7 +882,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q18",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2"
+      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
     ],
     "topic": "Real past exam",
     "examStages": [

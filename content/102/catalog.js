@@ -1462,6 +1462,26 @@ window.libraryCatalog = {
       }
     },
     {
+      "id": "102-msk102-2-bacterial-skin-infection-gram-positive-bacilli-dd88ce6c",
+      "title": "Bacterial Skin Infection: Gram-Positive Bacilli",
+      "subjectId": "microbiology",
+      "subjectTitle": "Microbiology",
+      "branch": null,
+      "order": 3,
+      "file": "102-msk102-2-bacterial-skin-infection-gram-positive-bacilli-dd88ce6c.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk102-2",
+        "title": "Musculoskeletal System 102-2",
+        "order": 3
+      },
+      "subject": {
+        "id": "microbiology",
+        "title": "Microbiology",
+        "order": 3
+      }
+    },
+    {
       "id": "102-msk102-2-fungal-skin-infection-88bf67ea",
       "title": "Fungal Skin Infection",
       "subjectId": "microbiology",
@@ -1642,6 +1662,26 @@ window.libraryCatalog = {
       }
     },
     {
+      "id": "102-msk102-2-bone-and-joint-infections-130f4213",
+      "title": "Bone and Joint Infections",
+      "subjectId": "microbiology",
+      "subjectTitle": "Microbiology",
+      "branch": null,
+      "order": 9,
+      "file": "102-msk102-2-bone-and-joint-infections-130f4213.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "msk102-2",
+        "title": "Musculoskeletal System 102-2",
+        "order": 3
+      },
+      "subject": {
+        "id": "microbiology",
+        "title": "Microbiology",
+        "order": 3
+      }
+    },
+    {
       "id": "102-fhb102-2-microbiology-merged-without-epidemiology-ejhpt",
       "title": "Merged_Without_Epidemiology",
       "subjectId": "microbiology",
@@ -1799,6 +1839,26 @@ window.libraryCatalog = {
         "id": "microbiology",
         "title": "Microbiology",
         "order": 3
+      }
+    },
+    {
+      "id": "102-fhb102-2-microbiology-ch-9-antimicrobial-2025-qo83wh",
+      "title": "CH 9: Antimicrobial 2025",
+      "subjectId": "microbiology",
+      "subjectTitle": "Microbiology",
+      "branch": null,
+      "order": 14,
+      "file": "102-fhb102-2-microbiology-ch-9-antimicrobial-2025-qo83wh.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb102-2",
+        "title": "Fundamentals of Human Body II",
+        "order": 3
+      },
+      "subject": {
+        "id": "microbiology",
+        "title": "Microbiology",
+        "order": 4
       }
     },
     {
@@ -2042,6 +2102,26 @@ window.libraryCatalog = {
       }
     },
     {
+      "id": "102-fhb102-2-microbiology-ch-4-bacterial-growth-2024-rlbcmy",
+      "title": "CH 4: Bacterial Growth 2024",
+      "subjectId": "microbiology",
+      "subjectTitle": "Microbiology",
+      "branch": null,
+      "order": 23,
+      "file": "102-fhb102-2-microbiology-ch-4-bacterial-growth-2024-rlbcmy.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb102-2",
+        "title": "Fundamentals of Human Body II",
+        "order": 3
+      },
+      "subject": {
+        "id": "microbiology",
+        "title": "Microbiology",
+        "order": 4
+      }
+    },
+    {
       "id": "102-fhb102-2-microbiology-microbiology-mid-hll9ib",
       "title": "microbiology mid",
       "subjectId": "microbiology",
@@ -2222,6 +2302,26 @@ window.libraryCatalog = {
       }
     },
     {
+      "id": "102-fhb102-2-parasitology-7-lice-bugs-and-fleas-fhb-wgwpdt",
+      "title": "7 lice, bugs and fleas FHB",
+      "subjectId": "parasitology",
+      "subjectTitle": "Parasitology",
+      "branch": null,
+      "order": 1,
+      "file": "102-fhb102-2-parasitology-7-lice-bugs-and-fleas-fhb-wgwpdt.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb102-2",
+        "title": "Fundamentals of Human Body II",
+        "order": 3
+      },
+      "subject": {
+        "id": "parasitology",
+        "title": "Parasitology",
+        "order": 1
+      }
+    },
+    {
       "id": "102-msk102-2-loa-loa-and-onchocerca-25197798",
       "title": "Loa loa and Onchocerca",
       "subjectId": "parasitology",
@@ -2342,6 +2442,26 @@ window.libraryCatalog = {
       }
     },
     {
+      "id": "102-fhb102-2-parasitology-4-sandfly-pfubu",
+      "title": "4 - Sandfly",
+      "subjectId": "parasitology",
+      "subjectTitle": "Parasitology",
+      "branch": null,
+      "order": 4,
+      "file": "102-fhb102-2-parasitology-4-sandfly-pfubu.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb102-2",
+        "title": "Fundamentals of Human Body II",
+        "order": 3
+      },
+      "subject": {
+        "id": "parasitology",
+        "title": "Parasitology",
+        "order": 1
+      }
+    },
+    {
       "id": "102-msk102-2-cercarial-dermatitis-f7309d08",
       "title": "Cercarial Dermatitis",
       "subjectId": "parasitology",
@@ -2359,6 +2479,26 @@ window.libraryCatalog = {
         "id": "parasitology",
         "title": "Parasitology",
         "order": 4
+      }
+    },
+    {
+      "id": "102-fhb102-2-parasitology-1-introduction-to-medical-parasitology-fy5igt",
+      "title": "1 - Introduction to Medical Parasitology",
+      "subjectId": "parasitology",
+      "subjectTitle": "Parasitology",
+      "branch": null,
+      "order": 5,
+      "file": "102-fhb102-2-parasitology-1-introduction-to-medical-parasitology-fy5igt.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb102-2",
+        "title": "Fundamentals of Human Body II",
+        "order": 3
+      },
+      "subject": {
+        "id": "parasitology",
+        "title": "Parasitology",
+        "order": 1
       }
     },
     {
@@ -2419,6 +2559,26 @@ window.libraryCatalog = {
         "id": "parasitology",
         "title": "Parasitology",
         "order": 4
+      }
+    },
+    {
+      "id": "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq",
+      "title": "2 - Arthropoda + Myiasis",
+      "subjectId": "parasitology",
+      "subjectTitle": "Parasitology",
+      "branch": null,
+      "order": 7,
+      "file": "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb102-2",
+        "title": "Fundamentals of Human Body II",
+        "order": 3
+      },
+      "subject": {
+        "id": "parasitology",
+        "title": "Parasitology",
+        "order": 1
       }
     },
     {
@@ -3652,17 +3812,9 @@ window.libraryCatalog = {
     "102-fhb102-2-parasitology-3-mosquitoes-wxjlrj": "102-fhb102-2-parasitology-3-mosquitoes-lh0kux",
     "102-fhb102-2-parasitology-9-ticks-p5lu80": "102-fhb102-2-parasitology-6-ticks-qmelch",
     "102-msk102-1-gluteal-region-0d6214ef": "102-msk102-1-gluteal-region-4c394b6811",
-    "102-fhb102-2-parasitology-1-introduction-to-medical-parasitology-fy5igt": "102-fhb102-2-parasitology-1-introduction-to-medical-parasitology-zrbhz3",
     "102-fhb102-2-microbiology-ch-10-general-characteristics-of-gram-posi-uqjew6": "102-fhb102-2-microbiology-5-general-characteristics-of-medically-rel-ds0efu",
     "102-msk102-1-medial-side-of-the-thigh-0cc110b5": "102-msk102-1-medial-of-thigh-c17386f9d4",
-    "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq": "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2",
     "102-fhb102-2-parasitology-diagnostic-parasitology-lecture-5jmkox": "102-fhb102-2-parasitology-8-diagnostic-parasitology-asj782",
-    "102-fhb102-2-microbiology-ch-4-bacterial-growth-2024-rlbcmy": "102-fhb102-2-microbiology-6-bacterial-growth-and-nutritional-require-mvkcvg",
-    "102-fhb102-2-parasitology-4-sandfly-pfubu": "102-fhb102-2-parasitology-7-sandfly-umjhzn",
-    "102-fhb102-2-parasitology-7-lice-bugs-and-fleas-fhb-wgwpdt": "102-fhb102-2-parasitology-4-lice-fleas-bugs-wtazko",
-    "102-msk102-2-bone-and-joint-infections-130f4213": "102-msk102-2-bone-and-joint-infections-7cb683e6c6",
-    "102-fhb102-2-microbiology-ch-9-antimicrobial-2025-qo83wh": "102-fhb102-2-microbiology-8-antimicrobial-fungal-drugs-ch-9-g-rr6o",
-    "102-msk102-2-bacterial-skin-infection-gram-positive-bacilli-dd88ce6c": "102-msk102-2-bacterial-skin-infections-gram-positive-bacilli-7616305d95",
     "102-pcd102-introduction-to-medical-terminology-44b97ce3": "102-pcd102-medical-terminology-1603bc117e"
   }
 };
