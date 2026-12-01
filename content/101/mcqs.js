@@ -33296,13 +33296,13 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 13,
+        "blockIndex": 14,
         "excerpt": "3. C5,6,7 give branches to form the long thoracic nerve (nerve to serratus anterior)"
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 28,
+        "blockIndex": 29,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
     ],
@@ -33357,7 +33357,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 15,
+        "blockIndex": 16,
         "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
       },
       {
@@ -33369,7 +33369,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 19,
+        "blockIndex": 20,
         "excerpt": "2. The medial cord(C8 &T1): formed by the anterior divisions of the lower trunk. (gives 5 branches) 3. The posterior cord (C5,6,7,8 & T1): formed by the posterior divisions of the upper, middle and lower"
       }
     ],
@@ -33785,7 +33785,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 28,
+        "blockIndex": 29,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
     ],
@@ -34030,7 +34030,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 28,
+        "blockIndex": 29,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
     ],
@@ -34083,15 +34083,15 @@ window.practiceQuestions = [
         "excerpt": "scapula. It joins the anastomosis through its circumflex scapular branch.b. Anastomosis in the infraspinous fossa between:"
       },
       {
-        "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
+        "lectureId": "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc",
         "lectureTitle": "5.Anastomosis of axillary a",
-        "blockIndex": 19,
+        "blockIndex": 319,
         "excerpt": "1. Suprascapular artery: It is a branch from thyrocervical trunk from the 1st part of"
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
         "lectureTitle": "5.Anastomosis of axillary a",
-        "blockIndex": 21,
+        "blockIndex": 22,
         "excerpt": "2. Circumflex scapular artery:"
       }
     ],
@@ -34140,7 +34140,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 15,
+        "blockIndex": 16,
         "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
       },
       {
@@ -34257,13 +34257,13 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 41,
+        "blockIndex": 42,
         "excerpt": "1. The branches of the lateral cord are lateral to the axillary artery. 2. The branches of the medial cord are medial to the axillary artery. 3. The branches of the posterior cord are posterior to the axillary artery Injury of the brachial plexus"
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 37,
+        "blockIndex": 38,
         "excerpt": "1. The lateral and posterior cords are lateral to the axillary artery. 2. The medial cord is posterior to the axillary artery."
       },
       {
@@ -34324,7 +34324,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 61,
+        "blockIndex": 62,
         "excerpt": "1. Loss of abduction of the arm more than 90. 2. The medial border of the scapula project backwards, a condition known as winged scapula.i-046"
       }
     ],
@@ -34373,7 +34373,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 4,
+        "blockIndex": 5,
         "excerpt": "Know formation of the spinal nerve and its rami. Describe the Brachial plexus: 1. Roots. 2. Trunks. 3. Divisions. 4. Cords. 5. Branches. 6. Relations of the brachial plexus to the axillary artery."
       }
     ],
@@ -34422,7 +34422,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 48,
+        "blockIndex": 49,
         "excerpt": "1. In infant: difficult labor. 2. In adults: a blow or fall on the shoulder."
       },
       {
@@ -34434,7 +34434,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 52,
+        "blockIndex": 53,
         "excerpt": "1. The skin over the lower part of deltoid. 2. The lateral side of the arm."
       }
     ],
@@ -35477,13 +35477,13 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 20,
+        "blockIndex": 21,
         "excerpt": "1. The lateral pectoral nerve to supply pectoralis major muscle. 2. The musculo-cutaneous nerve to supply muscles of front of forearm"
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 13,
+        "blockIndex": 14,
         "excerpt": "3. C5,6,7 give branches to form the long thoracic nerve (nerve to serratus anterior)"
       },
       {
@@ -35599,7 +35599,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 61,
+        "blockIndex": 62,
         "excerpt": "1. Loss of abduction of the arm more than 90. 2. The medial border of the scapula project backwards, a condition known as winged scapula.i-046"
       }
     ],
@@ -36285,7 +36285,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 15,
+        "blockIndex": 16,
         "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
       }
     ],
@@ -36383,7 +36383,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 13,
+        "blockIndex": 14,
         "excerpt": "3. C5,6,7 give branches to form the long thoracic nerve (nerve to serratus anterior)"
       },
       {
@@ -36438,13 +36438,13 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 24,
+        "blockIndex": 25,
         "excerpt": "1. The medial pectoral nerve to supply pectoralis major and pectoralis minor muscles. 2. The medial cutaneous nerve of the arm. 3. The medial cutaneous nerve of the forearm."
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 28,
+        "blockIndex": 29,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
     ],
@@ -36905,7 +36905,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 54,
+        "blockIndex": 55,
         "excerpt": "due to paralysis of all muscles supplied by the median and ulnar nerves: 1. The flexors of the wrist and fingers. 2. All the intrinsic muscles of the hand.(remember writing position)"
       },
       {
@@ -36917,7 +36917,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 57,
+        "blockIndex": 58,
         "excerpt": "2. Flexion of the interphalangeal joints of all the fingers."
       },
       {
@@ -37082,7 +37082,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 15,
+        "blockIndex": 16,
         "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
       },
       {
@@ -37290,19 +37290,19 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 37,
+        "blockIndex": 38,
         "excerpt": "1. The lateral and posterior cords are lateral to the axillary artery. 2. The medial cord is posterior to the axillary artery."
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 39,
+        "blockIndex": 40,
         "excerpt": "1. The lateral cord is lateral to the axillary artery. 2. The medial cord is medial to the axillary artery. 3. The posterior cord is posterior to the axillary artery."
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 41,
+        "blockIndex": 42,
         "excerpt": "1. The branches of the lateral cord are lateral to the axillary artery. 2. The branches of the medial cord are medial to the axillary artery. 3. The branches of the posterior cord are posterior to the axillary artery Injury of the brachial plexus"
       }
     ],
@@ -37351,13 +37351,13 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 15,
+        "blockIndex": 16,
         "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 28,
+        "blockIndex": 29,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
     ],
@@ -37620,7 +37620,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 13,
+        "blockIndex": 14,
         "excerpt": "3. C5,6,7 give branches to form the long thoracic nerve (nerve to serratus anterior)"
       },
       {
@@ -38342,7 +38342,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 52,
+        "blockIndex": 53,
         "excerpt": "1. The skin over the lower part of deltoid. 2. The lateral side of the arm."
       }
     ],
@@ -38391,7 +38391,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 35,
+        "blockIndex": 36,
         "excerpt": "1. The upper subscapular nerve (C5,6) to supply subscapularis muscle. 2. The lower subscapular nerve (C5,6) to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (C6,7,8 ; nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The axillary nerve (C5,6; circumflex) (to supply deltoid and teres minor muscles). 5. The radial nerve (C5,6,7,8&T1).Relations of the brachial plexus to the axillary artery"
       }
     ],
@@ -38440,7 +38440,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 28,
+        "blockIndex": 29,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
     ],
@@ -38644,7 +38644,7 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 20,
+        "blockIndex": 21,
         "excerpt": "1. The lateral pectoral nerve to supply pectoralis major muscle. 2. The musculo-cutaneous nerve to supply muscles of front of forearm"
       }
     ],
