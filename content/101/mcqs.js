@@ -66194,5 +66194,8059 @@ window.practiceQuestions = [
     ],
     "pastExam": true,
     "subtopic": "Trial Exam MSK101-2 2026 (Midterm) · 2026"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q001",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Which of the following is the main action of biceps brachii?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extension of the elbow."
+      },
+      {
+        "id": "B",
+        "text": "Flexion of the wrist."
+      },
+      {
+        "id": "C",
+        "text": "Pronation of forearm."
+      },
+      {
+        "id": "D",
+        "text": "Supination of forearm."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q002",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "If the surgical neck of the humerus is fractured, the nerve most likely to be damaged would be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Median nerve."
+      },
+      {
+        "id": "C",
+        "text": "Musculocutaneous nerve."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "D",
+        "text": "Axillary nerve."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q003",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-7oir2rpwuyrwz7-ozmezw1-djcyfdt9"
+    ],
+    "topic": "9.Arm",
+    "question": "Which of the following pair of muscles are supplied by the musculocutaneous Nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biceps brachii and triceps brachii."
+      },
+      {
+        "id": "B",
+        "text": "Brachialis and brachioradialis."
+      },
+      {
+        "id": "C",
+        "text": "Biceps brachii and coracobrachialis."
+      },
+      {
+        "id": "D",
+        "text": "Pronator teres and pronator quadratus."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 9.Arm) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following muscles attaches to the humerus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The supinator."
+      },
+      {
+        "id": "B",
+        "text": "The abductor pollicis longus."
+      },
+      {
+        "id": "C",
+        "text": "The extensor pollicis brevis."
+      },
+      {
+        "id": "D",
+        "text": "The extensor pollicis longus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q005",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "Which structure passes between the two heads of origin of the pronator teres muscle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deep branch of radial nerve."
+      },
+      {
+        "id": "B",
+        "text": "Brachial artery."
+      },
+      {
+        "id": "C",
+        "text": "Median nerve."
+      },
+      {
+        "id": "D",
+        "text": "Ulnar nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q006",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-ul-anatomy-72a7fa28e8"
+    ],
+    "topic": "Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery",
+    "question": "The following muscles have double nerve supply:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brachialis only."
+      },
+      {
+        "id": "B",
+        "text": "Flexor digitorum profundus only."
+      },
+      {
+        "id": "C",
+        "text": "Teres major."
+      },
+      {
+        "id": "D",
+        "text": "Brachialis and Flexor digitorum profundus."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q007",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "The tendon that lies directly medial to dorsal tubercle of radius is...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extensor pollicis brevis."
+      },
+      {
+        "id": "B",
+        "text": "Extensor pollicis longus."
+      },
+      {
+        "id": "C",
+        "text": "Extensor indices."
+      },
+      {
+        "id": "D",
+        "text": "Extensor carpi radialis longus."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q008",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-ul-anatomy-20245fe0d5"
+    ],
+    "topic": "Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
+    "question": "Which of the following muscles is innervated by the anterior interosseous nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The flexor carpi-radialis."
+      },
+      {
+        "id": "B",
+        "text": "The pronator quadratus."
+      },
+      {
+        "id": "C",
+        "text": "The flexor digitorum superficialis."
+      },
+      {
+        "id": "D",
+        "text": "The pronator teres.c. Flexor digiti minimi."
+      },
+      {
+        "id": "D",
+        "text": "Adductor pollicis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "8",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q009",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Carpal tunnel syndrome is associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atrophy of the thenar muscles."
+      },
+      {
+        "id": "B",
+        "text": "Weakness of adduction of the thumb."
+      },
+      {
+        "id": "C",
+        "text": "Clawing of the hand."
+      },
+      {
+        "id": "D",
+        "text": "Sensory loss of skin of the fifth finger."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "9",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p001-q010",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The ulnar nerve in the forearm passes between the two heads of the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pronator teres."
+      },
+      {
+        "id": "B",
+        "text": "Flexor digitorum profundus."
+      },
+      {
+        "id": "C",
+        "text": "Flexor carpi ulnaris."
+      },
+      {
+        "id": "D",
+        "text": "Extensor carpi ulnaris."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "1",
+        "question": "10",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q011",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "Sensory loss or total anesthesia of the fifth finger and inability to flex the terminal phalanges of the fourth and fifth fingers; would indicate what nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The musculocutaneous nerve."
+      },
+      {
+        "id": "B",
+        "text": "The anterior interosseous nerve."
+      },
+      {
+        "id": "C",
+        "text": "The ulnar nerve."
+      },
+      {
+        "id": "D",
+        "text": "The radial nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q012",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Ulnar nerve in the hand supplies the following muscles, Except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Opponens pollicis."
+      },
+      {
+        "id": "B",
+        "text": "Interossei."
+      },
+      {
+        "id": "C",
+        "text": "Flexor digiti minimi."
+      },
+      {
+        "id": "D",
+        "text": "Adductor pollicis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q013",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The usual level of bifurcation of the brachial artery is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Middle of arm."
+      },
+      {
+        "id": "B",
+        "text": "Just above the elbow."
+      },
+      {
+        "id": "C",
+        "text": "Level of intercondylar line."
+      },
+      {
+        "id": "D",
+        "text": "Neck of radius."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q014",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-ans-518ff464d3"
+    ],
+    "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
+    "question": "Regarding the radial nerve, select the correct statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is the first branch of posterior cord of brachial plexus."
+      },
+      {
+        "id": "B",
+        "text": "Contains fibers from cervical 2,3 and 4 segments of spinal cord."
+      },
+      {
+        "id": "C",
+        "text": "Supplies the brachialis muscle."
+      },
+      {
+        "id": "D",
+        "text": "Enters the hand superficial to the flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology — Additional points from lecture slides) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "14",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q015",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "The distal portion of the profunda brachii artery forms an anastomosis with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anterior ulnar recurrent."
+      },
+      {
+        "id": "B",
+        "text": "Posterior ulnar recurrent."
+      },
+      {
+        "id": "C",
+        "text": "Anterior interosseous."
+      },
+      {
+        "id": "D",
+        "text": "Radial recurrent."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: UPPER LIMP SUMMARY) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "15",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q016",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "All of the following muscles are involved in complete extension of the index finger Except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extensor carpi radialis."
+      },
+      {
+        "id": "B",
+        "text": "First lumbrical muscle."
+      },
+      {
+        "id": "C",
+        "text": "Extensor digitorum."
+      },
+      {
+        "id": "D",
+        "text": "Extensor indices."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "16",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q017",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Regarding the flexor pollicis longus muscle, select the correct statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is frequently absent."
+      },
+      {
+        "id": "B",
+        "text": "It is innervated by the anterior interosseous nerve."
+      },
+      {
+        "id": "C",
+        "text": "It arises from the medial epicondyle of the humerus."
+      },
+      {
+        "id": "D",
+        "text": "It is innervated by the radial nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "17",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q018",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-ul-anatomy-72a7fa28e8"
+    ],
+    "topic": "Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery",
+    "question": "The cephalic vein pierces the clavipectoral fascia to drain into which of these vein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal jugular."
+      },
+      {
+        "id": "B",
+        "text": "External jugular."
+      },
+      {
+        "id": "C",
+        "text": "Suprascapular."
+      },
+      {
+        "id": "D",
+        "text": "Axillary."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "18",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q019",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-10rzlumgieruiteyjnh3qs7hasxximlpu"
+    ],
+    "topic": "7 FOREARM",
+    "question": "Regarding the basilic vein, all statements are true Except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begins at the lateral side of the dorsum of hand."
+      },
+      {
+        "id": "B",
+        "text": "Is superficial in position in the forearm."
+      },
+      {
+        "id": "C",
+        "text": "Pierces the deep fascia at the middle of upper arm."
+      },
+      {
+        "id": "D",
+        "text": "Contributes in formation of axillary vein."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 7 FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "19",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q020",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Injury of the radial nerve in the radial groove could totally paralysis one of the following muscles:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brachioradialis."
+      },
+      {
+        "id": "B",
+        "text": "Long head of biceps brachii."
+      },
+      {
+        "id": "C",
+        "text": "Pronator quadratus."
+      },
+      {
+        "id": "D",
+        "text": "Brachialis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "20",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p002-q021",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-ul-anatomy-98b63468f0"
+    ],
+    "topic": "Upper Limb Anatomy — Bones of the Upper Limb",
+    "question": "The lateral cutaneous nerve of the forearm is derived from the.................. nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Musculocutaneous. b. Unar."
+      },
+      {
+        "id": "C",
+        "text": "Radial. d. Axillary."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Bones of the Upper Limb) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "2",
+        "question": "21",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q022",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Which one of the following nerves is directly related to the brachial artery in the middle third of the arm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Axillary nerve."
+      },
+      {
+        "id": "B",
+        "text": "Musculocutaneous nerve."
+      },
+      {
+        "id": "C",
+        "text": "Median nerve."
+      },
+      {
+        "id": "D",
+        "text": "Radial nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "22",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q023",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "Regarding the profounda brachii artery, all are true Except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is accompanied by the axillary nerve in the spiral groove."
+      },
+      {
+        "id": "B",
+        "text": "It is a branch of brachial artery."
+      },
+      {
+        "id": "C",
+        "text": "It anastomoses with the interosseous recurrent artery."
+      },
+      {
+        "id": "D",
+        "text": "It anastomoses with radial recurrent artery."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "23",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q024",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Flexion of the terminal phalanx of the thumb is produced by the.........",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flexor pollicis longus."
+      },
+      {
+        "id": "B",
+        "text": "Flexor pollicis brevis."
+      },
+      {
+        "id": "C",
+        "text": "First dorsal interosseous."
+      },
+      {
+        "id": "D",
+        "text": "Palmar interosseous."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "24",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q025",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1idv9og-lmdqpav7gjm5osxrcb0rixdfp"
+    ],
+    "topic": "13 ARTERIES OF THE HAND",
+    "question": "Which of the following is not true about the palmaris longus muscle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is frequently absent."
+      },
+      {
+        "id": "B",
+        "text": "It is innervated by the ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "It arises from the medial epicondyle of the humerus."
+      },
+      {
+        "id": "D",
+        "text": "It is inserts into the palmar apponeurosis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "25",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q026",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "The innervation of the lumbrical muscles is related to the innervation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flexor digitorum superficialis."
+      },
+      {
+        "id": "B",
+        "text": "Flexor digitorum profundus."
+      },
+      {
+        "id": "C",
+        "text": "Extensor digitorum."
+      },
+      {
+        "id": "D",
+        "text": "The two flexor carpi muscles."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "26",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q027",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The flexor retinaculum passes from the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lower end of the radius to the ulnar styloid process."
+      },
+      {
+        "id": "B",
+        "text": "Tubercle of scaphoid bone and trapezium to pisiform bone and hook of hamate."
+      },
+      {
+        "id": "C",
+        "text": "Trapezoid and capitate bones to the pisiform bone and hook of hamate."
+      },
+      {
+        "id": "D",
+        "text": "First metacarpal to the fifth metacarpal bone."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "27",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "The movements of supination and pronation occur at the following joint:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shoulder joint."
+      },
+      {
+        "id": "B",
+        "text": "Elbow joint."
+      },
+      {
+        "id": "C",
+        "text": "Superior radio-ulnar joint."
+      },
+      {
+        "id": "D",
+        "text": "Wrist joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "28",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q029",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-7oir2rpwuyrwz7-ozmezw1-djcyfdt9"
+    ],
+    "topic": "9.Arm",
+    "question": "Which of the following muscles does not arise from the ulna?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The supinator."
+      },
+      {
+        "id": "B",
+        "text": "The flexor digitorum profundus."
+      },
+      {
+        "id": "C",
+        "text": "The extensor pollicis brevis."
+      },
+      {
+        "id": "D",
+        "text": "The abductor pollicis longus."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 9.Arm) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "29",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q030",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "Which of the following is true about the suprascapular nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises in the neck from the lower trunk of the brachial plexus (C.5.6)."
+      },
+      {
+        "id": "B",
+        "text": "It supplies the subscapularis muscle."
+      },
+      {
+        "id": "C",
+        "text": "It enters the supraspinous fossa through the supraspinous notch, under cover of subrascapular ligament."
+      },
+      {
+        "id": "D",
+        "text": "It gives an articular branch to the shoulder joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2 Pectoral region) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "30",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q031",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "Biceps brachii muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arises from the infra glenoid tubercle."
+      },
+      {
+        "id": "B",
+        "text": "Can pronate the forearm."
+      },
+      {
+        "id": "C",
+        "text": "Is supplied by the axillary nerve."
+      },
+      {
+        "id": "D",
+        "text": "Is inserted into the radial tuberosity."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "31",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p003-q032",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "The muscle acting as most powerful flexor across elbow joint would be the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long head of biceps. b. Coracobrachialis."
+      },
+      {
+        "id": "C",
+        "text": "Brachialis. d. Brachioradialis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "3",
+        "question": "32",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q033",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-ul-anatomy-98b63468f0"
+    ],
+    "topic": "Upper Limb Anatomy — Bones of the Upper Limb",
+    "question": "The lateral cutaneous nerve of the forearm is derived from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Musculocutaneous."
+      },
+      {
+        "id": "B",
+        "text": "Median."
+      },
+      {
+        "id": "C",
+        "text": "Axillary."
+      },
+      {
+        "id": "D",
+        "text": "Ulnar."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Bones of the Upper Limb) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "33",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q034",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1opowjp7bozbkyib6earhhdayr2lokfow"
+    ],
+    "topic": "12 RADIAL NERVE",
+    "question": "Brachialis muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arises from the upper 1⁄2 of the front of the humerus."
+      },
+      {
+        "id": "B",
+        "text": "Inserted into the radial tuberosity."
+      },
+      {
+        "id": "C",
+        "text": "Supplied by the radial & musculocutaneous nerves."
+      },
+      {
+        "id": "D",
+        "text": "It is the main flexor of the shoulder joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 12 RADIAL NERVE) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "34",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q035",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1opowjp7bozbkyib6earhhdayr2lokfow"
+    ],
+    "topic": "12 RADIAL NERVE",
+    "question": "Select the muscle that will compensate the paralysis of the supinator muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brachialis."
+      },
+      {
+        "id": "B",
+        "text": "Biceps."
+      },
+      {
+        "id": "C",
+        "text": "Extensor carpi radialis."
+      },
+      {
+        "id": "D",
+        "text": "Triceps."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 12 RADIAL NERVE) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "35",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q036",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "Which structure passes between the 2 heads of pronator teres:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deep branch of radial nerve."
+      },
+      {
+        "id": "B",
+        "text": "Brachial artery."
+      },
+      {
+        "id": "C",
+        "text": "Superficial branch of radial nerve."
+      },
+      {
+        "id": "D",
+        "text": "Median nerve."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "36",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q038",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-7oir2rpwuyrwz7-ozmezw1-djcyfdt9"
+    ],
+    "topic": "9.Arm",
+    "question": "Which of the following muscles inserted into the radius:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brachioradialis."
+      },
+      {
+        "id": "B",
+        "text": "Flexor digitorum profundus."
+      },
+      {
+        "id": "C",
+        "text": "Extensor carpi ulnaris."
+      },
+      {
+        "id": "D",
+        "text": "Flexor carpi radialis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 9.Arm) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "38",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q039",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Muscles flexing a metacarpophalangeal joint include the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flexor digitorum superficialis."
+      },
+      {
+        "id": "B",
+        "text": "Corresponding lumbrical muscle."
+      },
+      {
+        "id": "C",
+        "text": "Corresponding dorsal interosseous muscles."
+      },
+      {
+        "id": "D",
+        "text": "All of the above muscles."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "39",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q040",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Following structures pass superficial to flexor retinaculum of hand, except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Palmaris longus."
+      },
+      {
+        "id": "B",
+        "text": "Flexor carpi radialis."
+      },
+      {
+        "id": "C",
+        "text": "Palmar cutaneous branch of ulnar nerve."
+      },
+      {
+        "id": "D",
+        "text": "Ulnar artery."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "40",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q041",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-ul-anatomy-20245fe0d5"
+    ],
+    "topic": "Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
+    "question": "Which of the following muscles, is innervated by anterior interosseous nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flexor carpi ulnaris."
+      },
+      {
+        "id": "B",
+        "text": "Pronator quadratus."
+      },
+      {
+        "id": "C",
+        "text": "Flexor digitorum superficialis."
+      },
+      {
+        "id": "D",
+        "text": "Pronator teres."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "41",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q042",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The skin of the palm is supplied by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ulnar & median nerves."
+      },
+      {
+        "id": "B",
+        "text": "Radial & median nerves."
+      },
+      {
+        "id": "C",
+        "text": "Radial & ulnar nerves."
+      },
+      {
+        "id": "D",
+        "text": "Radial nerve alone."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "42",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p004-q043",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A direct blow to posterior aspect of medial condyle is likely to cause which of following symptoms:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paralysis of extensor carpi ulnaris."
+      },
+      {
+        "id": "B",
+        "text": "Loss of sensation of the little finger & medial 1⁄2 of the ring finger."
+      },
+      {
+        "id": "C",
+        "text": "Paralysis of the opponens pollicis."
+      },
+      {
+        "id": "D",
+        "text": "Paralysis of the 1st lumbrical."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "4",
+        "question": "43",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p005-q044",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Following a severe elbow injury, you suspect the ulnar nerve has been damaged because (amongst other findings) you find loss of function of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Opponens pollicis."
+      },
+      {
+        "id": "B",
+        "text": "Flexor pollicis brevis."
+      },
+      {
+        "id": "C",
+        "text": "Palmar & dorsal interossei."
+      },
+      {
+        "id": "D",
+        "text": "Flexor pollicis longus."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "5",
+        "question": "44",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p005-q045",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Branches of radial nerve in the radial groove are the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Branch to medial head of triceps."
+      },
+      {
+        "id": "B",
+        "text": "Branch to long head of triceps."
+      },
+      {
+        "id": "C",
+        "text": "Branch to lateral head of triceps."
+      },
+      {
+        "id": "D",
+        "text": "Posterior cutaneous nerve of forearm"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "5",
+        "question": "45",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p005-q047",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Regarding the deep branch of the ulnar nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It passes deep to the flexor retinaculum."
+      },
+      {
+        "id": "B",
+        "text": "It supplies all lumbrical muscles."
+      },
+      {
+        "id": "C",
+        "text": "It arises from the ulnar nerve in the proximal part of flexor retinaculum."
+      },
+      {
+        "id": "D",
+        "text": "It supplies adductor pollicis muscle."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "5",
+        "question": "47",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p005-q048",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "All the following are branches of the brachial artery except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Profunda brachii."
+      },
+      {
+        "id": "B",
+        "text": "Superior ulnar collateral."
+      },
+      {
+        "id": "C",
+        "text": "Inferior ulnar collateral."
+      },
+      {
+        "id": "D",
+        "text": "Subscapular."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "5",
+        "question": "48",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p005-q049",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Regarding the profunda brachii artery, all are true except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is accompanied by the axillary nerve in the spiral groove."
+      },
+      {
+        "id": "B",
+        "text": "It is a branch of the brachial artery."
+      },
+      {
+        "id": "C",
+        "text": "It anastomoses with the interosseous recurrent artery."
+      },
+      {
+        "id": "D",
+        "text": "It anastomoses with radial recurrent artery."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "5",
+        "question": "49",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p005-q050",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1opowjp7bozbkyib6earhhdayr2lokfow"
+    ],
+    "topic": "12 RADIAL NERVE",
+    "question": "Radial artery, all are true except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is the major contributor to the deep palmar arch."
+      },
+      {
+        "id": "B",
+        "text": "Ordinarily arises in the cubital fossa."
+      },
+      {
+        "id": "C",
+        "text": "Passes through the carpal tunnel."
+      },
+      {
+        "id": "D",
+        "text": "Contributes to the dorsal carpal arterial network."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 12 RADIAL NERVE) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "5",
+        "question": "50",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p005-q051",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Posterior relations of the radial artery include the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brachioradialis."
+      },
+      {
+        "id": "B",
+        "text": "Pronator teres."
+      },
+      {
+        "id": "C",
+        "text": "Radial head of flexor digitorum superficialis."
+      },
+      {
+        "id": "D",
+        "text": "Flexor pollicis longus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "5",
+        "question": "51",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p005-q052",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1i1yjlp0-an1zamjudsqbe6-rhdkop1fg"
+    ],
+    "topic": "Unresolved topic",
+    "question": "As radial nerve wraps around shaft of humerus, it is in relation to which of the following arteries:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brachial artery."
+      },
+      {
+        "id": "B",
+        "text": "Posterior circumflex humeral artery."
+      },
+      {
+        "id": "C",
+        "text": "Lateral thoracic artery."
+      },
+      {
+        "id": "D",
+        "text": "Profunda brachii artery."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ❗Handout Lectures Anatomy MSK101 Part One) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "5",
+        "question": "52",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p005-q053",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "Regarding ulnar artery all are true except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a branch of the brachial artery."
+      },
+      {
+        "id": "B",
+        "text": "It gives common interosseous artery."
+      },
+      {
+        "id": "C",
+        "text": "Lies medial to the Ulnar nerve in the forearm."
+      },
+      {
+        "id": "D",
+        "text": "It is superficial to flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "5",
+        "question": "53",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q055",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Flexion of the terminal phalanx of the thumb is produced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flexor pollicis longus."
+      },
+      {
+        "id": "B",
+        "text": "Flexor pollicis brevis."
+      },
+      {
+        "id": "C",
+        "text": "First dorsal interosseous."
+      },
+      {
+        "id": "D",
+        "text": "Palmar interossei."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "55",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q056",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Muscles acting on the shoulder joint include the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subclavius."
+      },
+      {
+        "id": "B",
+        "text": "Supraspinatus."
+      },
+      {
+        "id": "C",
+        "text": "Pectoralis major."
+      },
+      {
+        "id": "D",
+        "text": "Teres minor."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "56",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q057",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "The wrist joint, one of the following is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A synovial joint of the hinge variety."
+      },
+      {
+        "id": "B",
+        "text": "The site where supination & pronation take place."
+      },
+      {
+        "id": "C",
+        "text": "Adducted by flexor & extensor carpi ulnaris muscles."
+      },
+      {
+        "id": "D",
+        "text": "Abducted by abductor pollicis brevis muscle."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "57",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q058",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Injury of the median nerve leads to deformity named:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partial claw hand."
+      },
+      {
+        "id": "B",
+        "text": "Complete claw hand."
+      },
+      {
+        "id": "C",
+        "text": "Ape hand."
+      },
+      {
+        "id": "D",
+        "text": "Wrist drop."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "58",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q059",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Injury of the radial nerve leads to deformity named:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partial claw hand."
+      },
+      {
+        "id": "B",
+        "text": "Complete claw hand."
+      },
+      {
+        "id": "C",
+        "text": "Ape hand."
+      },
+      {
+        "id": "D",
+        "text": "Wrist drop."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "59",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q060",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Injury of the ulnar nerve leads to deformity named:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partial claw hand."
+      },
+      {
+        "id": "C",
+        "text": "Ape hand."
+      },
+      {
+        "id": "B",
+        "text": "Finger drop."
+      },
+      {
+        "id": "D",
+        "text": "Wrist drop."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "60",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q061",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1opowjp7bozbkyib6earhhdayr2lokfow"
+    ],
+    "topic": "12 RADIAL NERVE",
+    "question": "Fracture of the middle of the shaft of the humerus may lead to injury of the nerve that passes in the back of the humerus. This nerve will be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Median nerve."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve."
+      },
+      {
+        "id": "D",
+        "text": "Musculocutaneous nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 12 RADIAL NERVE) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "61",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q062",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Fracture of the medial epicondyle of the humerus may lead to injury of the nerve that runs behind it. This nerve will be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Median nerve."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve."
+      },
+      {
+        "id": "D",
+        "text": "Musculocutaneous nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "62",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q063",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "Fracture of the upper end of the radius may lead to injury of the nerve that turns around it.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Median nerve."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "Posterior interosseous nerve."
+      },
+      {
+        "id": "D",
+        "text": "Musculocutaneous nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "63",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p006-q064",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "Injury of the upper trunk of the brachial plexus leads to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partial claw hand."
+      },
+      {
+        "id": "B",
+        "text": "Erb's paralysis."
+      },
+      {
+        "id": "C",
+        "text": "Ape hand."
+      },
+      {
+        "id": "D",
+        "text": "Wrist drop."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 6.Brachial plexus) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "6",
+        "question": "64",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q065",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "Coracobrachialis muscle is pierced by the following nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Median"
+      },
+      {
+        "id": "B",
+        "text": "Ulnar."
+      },
+      {
+        "id": "C",
+        "text": "Musculocutaneous."
+      },
+      {
+        "id": "D",
+        "text": "Axillary."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2 Pectoral region) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "65",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q066",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1opowjp7bozbkyib6earhhdayr2lokfow"
+    ],
+    "topic": "12 RADIAL NERVE",
+    "question": "Long head of triceps muscle arises from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supraglenoid tubercle"
+      },
+      {
+        "id": "B",
+        "text": "Infraglenoid tubercle."
+      },
+      {
+        "id": "C",
+        "text": "lesser tubercle"
+      },
+      {
+        "id": "D",
+        "text": "greater tubercle."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 12 RADIAL NERVE) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "66",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q067",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "One of the following is not a branch from brachial artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Profunda brachii"
+      },
+      {
+        "id": "B",
+        "text": "Nutrient."
+      },
+      {
+        "id": "C",
+        "text": "Superior ulnar collateral"
+      },
+      {
+        "id": "D",
+        "text": "Subscapular."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "67",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q068",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Radial nerve supplies the following muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deltoid"
+      },
+      {
+        "id": "B",
+        "text": "Brachialis."
+      },
+      {
+        "id": "C",
+        "text": "Coracobrachialis"
+      },
+      {
+        "id": "D",
+        "text": "Biceps brachii."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "68",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q069",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "Pronator teres muscle has the following features except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inserted into radius"
+      },
+      {
+        "id": "B",
+        "text": "Supplied by median nerve."
+      },
+      {
+        "id": "C",
+        "text": "Has 2 heads of origin"
+      },
+      {
+        "id": "D",
+        "text": "Forms lateral boundary of cubital fossa."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "69",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q070",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Which of the following is not correct about flexor digitorum profundus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passes through carpal tunnel."
+      },
+      {
+        "id": "B",
+        "text": "Inserted into middle phalanges."
+      },
+      {
+        "id": "C",
+        "text": "Supplied by 2 different nerves."
+      },
+      {
+        "id": "D",
+        "text": "Lies deep to flexor digitorum superficialis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "70",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q071",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-ans-518ff464d3"
+    ],
+    "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
+    "question": "Regarding the brachioradialis muscle, which statement is not correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arises from lateral epicondyle."
+      },
+      {
+        "id": "B",
+        "text": "Lies over radial nerve."
+      },
+      {
+        "id": "C",
+        "text": "Forms lateral boundary of cubital fossa."
+      },
+      {
+        "id": "D",
+        "text": "Supplied by radial nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology — Additional points from lecture slides) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "71",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q072",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Carpal tunnel syndrome is produced by compression of following nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radial"
+      },
+      {
+        "id": "B",
+        "text": "Median."
+      },
+      {
+        "id": "C",
+        "text": "Ulnar"
+      },
+      {
+        "id": "D",
+        "text": "Anterior interosseous."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "72",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q073",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Claw-hand deformity is produced by injury to the following nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Posterior interosseous"
+      },
+      {
+        "id": "B",
+        "text": "Median."
+      },
+      {
+        "id": "C",
+        "text": "Ulnar"
+      },
+      {
+        "id": "D",
+        "text": "Radial."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "73",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q074",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Concering the radial nerve, one answer is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Accompanied by brachial artery."
+      },
+      {
+        "id": "B",
+        "text": "Its injury results in ape hand deformity."
+      },
+      {
+        "id": "C",
+        "text": "Supplies skin of palm of hand."
+      },
+      {
+        "id": "D",
+        "text": "Arises from posterior cord of brachial plexus."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "74",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p007-q075",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Which of the following branch arises from radial nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial cutaneous nerve of arm"
+      },
+      {
+        "id": "B",
+        "text": "Lateral cutaneous nerve of forearm."
+      },
+      {
+        "id": "C",
+        "text": "Articular branch of shoulder"
+      },
+      {
+        "id": "D",
+        "text": "Dorsal digital branches."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "7",
+        "question": "75",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q077",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Regarding median nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arises by 2 roots."
+      },
+      {
+        "id": "B",
+        "text": "Enters forearm deep to 2 heads of pronator teres"
+      },
+      {
+        "id": "C",
+        "text": "Passes under cover of extensor retinaculum"
+      },
+      {
+        "id": "D",
+        "text": "Lies deep to flexor digitorum profundus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "77",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q078",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "About features of the median nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supplies the medial 2 lumbercal muscles."
+      },
+      {
+        "id": "B",
+        "text": "Supplies the interosseous muscles."
+      },
+      {
+        "id": "C",
+        "text": "Gives most of its branches in cubital fossa."
+      },
+      {
+        "id": "D",
+        "text": "Passes superficial to flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "78",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q079",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Concerning features of the ulnar nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passes behind lateral epicondyle."
+      },
+      {
+        "id": "B",
+        "text": "Its injury results in ape hand deformity."
+      },
+      {
+        "id": "C",
+        "text": "Supplies extensor carpi ulnaris."
+      },
+      {
+        "id": "D",
+        "text": "Has terminal superficial & deep branches."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "79",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q080",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Muscles supplied by ulnar nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Palmaris longus"
+      },
+      {
+        "id": "B",
+        "text": "Supinator."
+      },
+      {
+        "id": "C",
+        "text": "Hypothenar muscles"
+      },
+      {
+        "id": "D",
+        "text": "Flexor carpi radialis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "80",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q081",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1suyipm1qwz9cjaek1g63hkdcxemuwbgd"
+    ],
+    "topic": "10.Anastomosis around elbow",
+    "question": "Concerning the radial artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lies deep to flexor carpi radialis muscles."
+      },
+      {
+        "id": "B",
+        "text": "Accompanied by anterior interosseous nerve."
+      },
+      {
+        "id": "C",
+        "text": "Continues as deep palmar arch."
+      },
+      {
+        "id": "D",
+        "text": "Passes superficial to flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10.Anastomosis around elbow) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "81",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q082",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "Features of the radial artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Runs in company of median nerve"
+      },
+      {
+        "id": "B",
+        "text": "Runs in anatomical snuff box."
+      },
+      {
+        "id": "C",
+        "text": "Gives off interosseous recurrent"
+      },
+      {
+        "id": "D",
+        "text": "Pierces abductor pollicis brevis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "82",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q083",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "Features of the ulnar artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gives off common interosseous branch."
+      },
+      {
+        "id": "B",
+        "text": "Lies deep to extensor carpi radialis."
+      },
+      {
+        "id": "C",
+        "text": "Continues as deep palmar arch."
+      },
+      {
+        "id": "D",
+        "text": "Passes deep to flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "83",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q084",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Concerning the hand:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adductor pollicis muscle is supplied by median nerve."
+      },
+      {
+        "id": "B",
+        "text": "All lumbercal muscles are supplied by ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "1st dorsal interosseous muscle is pierced by radial nerve."
+      },
+      {
+        "id": "D",
+        "text": "Its deep fascia is called palmar aponeurosis."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "84",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q085",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Adductor pollicis muscle is supplied by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "B",
+        "text": "Median nerve."
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "D",
+        "text": "anterior interosseous nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "85",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p008-q086",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Axis of adduction & abduction of the fingers passes through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Index finger"
+      },
+      {
+        "id": "B",
+        "text": "Middle finger."
+      },
+      {
+        "id": "C",
+        "text": "Ring finger"
+      },
+      {
+        "id": "D",
+        "text": "Little finger."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "8",
+        "question": "86",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q087",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1rcunxfw9qrfytr5e3qdmpett2b0pcet2"
+    ],
+    "topic": "11.Cubital fossa",
+    "question": "Radial artery in the forearm lies under cover of :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pronator teres"
+      },
+      {
+        "id": "B",
+        "text": "Brachioradialis."
+      },
+      {
+        "id": "C",
+        "text": "Extensor carpi radialis longus"
+      },
+      {
+        "id": "D",
+        "text": "Extensor carpi ulnaris."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11.Cubital fossa) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "87",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q088",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Median nerve enters the hand:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Through carpal tunnel"
+      },
+      {
+        "id": "B",
+        "text": "deep to extensor retinaculum."
+      },
+      {
+        "id": "C",
+        "text": "Superficial to flexor retinaculum"
+      },
+      {
+        "id": "D",
+        "text": "Through flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "88",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q089",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Ulnar nerve supplies:",
+    "options": [
+      {
+        "id": "A",
+        "text": "All lumbrical muscles."
+      },
+      {
+        "id": "B",
+        "text": "All interosseous muscles."
+      },
+      {
+        "id": "C",
+        "text": "Medial 1⁄2 of flexor digitorum superficialis muscle."
+      },
+      {
+        "id": "D",
+        "text": "Supinator."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "89",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q090",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Radio-ulnar joints are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ball & socket joint"
+      },
+      {
+        "id": "B",
+        "text": "Hinge joints."
+      },
+      {
+        "id": "C",
+        "text": "Pivot joints"
+      },
+      {
+        "id": "D",
+        "text": "Flat joints."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "90",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q091",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Shoulder joint cavity is traversed by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long tendon of biceps"
+      },
+      {
+        "id": "B",
+        "text": "Long tendon of triceps."
+      },
+      {
+        "id": "C",
+        "text": "Coracohumeral ligament"
+      },
+      {
+        "id": "D",
+        "text": "Glenohumeral ligament."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "91",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q092",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Common interosseous artery arises from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radial artery"
+      },
+      {
+        "id": "B",
+        "text": "Brachial artery."
+      },
+      {
+        "id": "C",
+        "text": "Ulnar artery"
+      },
+      {
+        "id": "D",
+        "text": "Profunda brachii."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "92",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q093",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "The lower part of the ulnar artery lies deep to which muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pronator teres."
+      },
+      {
+        "id": "B",
+        "text": "Flexor carpi ulnaris."
+      },
+      {
+        "id": "C",
+        "text": "Extensor carpi ulnaris."
+      },
+      {
+        "id": "D",
+        "text": "Flexor carpi radialis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "93",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q094",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "The arterial branch to the radial side of the 2nd finger is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Principis pollicis artery."
+      },
+      {
+        "id": "B",
+        "text": "Superficial palmar artery."
+      },
+      {
+        "id": "C",
+        "text": "Radialis indicis artery."
+      },
+      {
+        "id": "D",
+        "text": "Palmar metacarpal artery."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "94",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q095",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1idv9og-lmdqpav7gjm5osxrcb0rixdfp"
+    ],
+    "topic": "13 ARTERIES OF THE HAND",
+    "question": "The following muscle is an extensor of the thumb:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extensor indicis."
+      },
+      {
+        "id": "B",
+        "text": "Extensor digitorum."
+      },
+      {
+        "id": "C",
+        "text": "Extensor pollicis longus."
+      },
+      {
+        "id": "D",
+        "text": "Extensor digitiminimi."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "95",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q096",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The nerve that crosses superficial to the flexor retinaculum is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Median nerve."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve."
+      },
+      {
+        "id": "D",
+        "text": "Anterior interosseous nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "96",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p009-q097",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "Flexor carpi ulnaris muscle is inserted into the following bone:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trapezium."
+      },
+      {
+        "id": "B",
+        "text": "Scaphoid."
+      },
+      {
+        "id": "C",
+        "text": "Trapezoid."
+      },
+      {
+        "id": "D",
+        "text": "Pisiform."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "9",
+        "question": "97",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q098",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Paralysis of the median nerve gives the following deformity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Claw hand."
+      },
+      {
+        "id": "B",
+        "text": "Ape hand."
+      },
+      {
+        "id": "C",
+        "text": "Drop hand."
+      },
+      {
+        "id": "D",
+        "text": "Erb's paralysis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "98",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q099",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "The muscles that produce pronation are supplied by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Musculo-cutaneous nerve."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve."
+      },
+      {
+        "id": "D",
+        "text": "Median nerve."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "99",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q100",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "The deep palmar arch is accompanied by a branch from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Median nerve."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "Radial nerve."
+      },
+      {
+        "id": "D",
+        "text": "Posterior interosseous nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "100",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q101",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-ul-anatomy-72a7fa28e8"
+    ],
+    "topic": "Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery",
+    "question": "The radial artery where it can be felt pulsating lies lateral to which tendon:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flexor carpi ulnaris."
+      },
+      {
+        "id": "B",
+        "text": "Flexor carpi radialis."
+      },
+      {
+        "id": "C",
+        "text": "Palmaris longus."
+      },
+      {
+        "id": "D",
+        "text": "Brachioradialis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "101",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q102",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "The radial artery in the anatomical snuff-box is crossed superficially by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basilic vein."
+      },
+      {
+        "id": "B",
+        "text": "Cephalic vein."
+      },
+      {
+        "id": "C",
+        "text": "Median cubital vein."
+      },
+      {
+        "id": "D",
+        "text": "Posterior interosseous vein."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: UPPER LIMP SUMMARY) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "102",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q104",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The ulnar nerve gives off:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial cutaneous nerve of the arm."
+      },
+      {
+        "id": "B",
+        "text": "Medial cutaneous nerve of the forearm."
+      },
+      {
+        "id": "C",
+        "text": "Branch to flexor digitorum superficialis."
+      },
+      {
+        "id": "D",
+        "text": "Branch to the 1st dorsal interosseous muscle."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "104",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q105",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Posterior interosseous nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arises in front of the medial epicondyle."
+      },
+      {
+        "id": "B",
+        "text": "Arises in the spiral groove."
+      },
+      {
+        "id": "C",
+        "text": "Runs in front of forearm."
+      },
+      {
+        "id": "D",
+        "text": "Pierces the supinator muscle."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "105",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q106",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Posterior interosseous nerve supplies:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brachioradialis."
+      },
+      {
+        "id": "B",
+        "text": "Brachilais."
+      },
+      {
+        "id": "C",
+        "text": "Pronator teres."
+      },
+      {
+        "id": "D",
+        "text": "Extensor carpi ulnaris."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "106",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q107",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The cubital fossa:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biceps forms the medial boundary."
+      },
+      {
+        "id": "B",
+        "text": "Supinator forms the lateral boundary."
+      },
+      {
+        "id": "C",
+        "text": "Contains the ulnar nerve."
+      },
+      {
+        "id": "D",
+        "text": "Bicipital aponeurosis lies in its roof."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "107",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p010-q108",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "The median nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pierces the pronator teres muscle between its 2 heads."
+      },
+      {
+        "id": "B",
+        "text": "Lies deep to the flexor digitorum profundus muscle."
+      },
+      {
+        "id": "C",
+        "text": "Lies superficial to the flexor retinaculum."
+      },
+      {
+        "id": "D",
+        "text": "Supplies the hypothenar muscles."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "10",
+        "question": "108",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q109",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "The ulnar nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passes behind the lateral epicondyle."
+      },
+      {
+        "id": "B",
+        "text": "Lies under cover of the flexor carpi ulnaris."
+      },
+      {
+        "id": "C",
+        "text": "Descends under cover of the brachioradialis."
+      },
+      {
+        "id": "D",
+        "text": "Passes in the carpal tunnel."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "109",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q110",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The ulnar artery gives off:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interosseous recurrent."
+      },
+      {
+        "id": "B",
+        "text": "Radial recurrent."
+      },
+      {
+        "id": "C",
+        "text": "Common interosseous."
+      },
+      {
+        "id": "D",
+        "text": "Profunda brachii."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "110",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q111",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Regarding relations of the ulnar nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lies lateral to the ulnar artery."
+      },
+      {
+        "id": "B",
+        "text": "Lies lateral to the pisiform bone."
+      },
+      {
+        "id": "C",
+        "text": "Lies deep to the flexor retinaculum."
+      },
+      {
+        "id": "D",
+        "text": "Its deep branch accompanies the superficial palmar arch."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "111",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q112",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Branches of the ulnar nerve in hand supply:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abductor pollicis brevis."
+      },
+      {
+        "id": "B",
+        "text": "Lateral 2 lumbricals."
+      },
+      {
+        "id": "C",
+        "text": "Opponens pollicis."
+      },
+      {
+        "id": "D",
+        "text": "Medial 2 lumbricals."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "112",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q114",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1suyipm1qwz9cjaek1g63hkdcxemuwbgd"
+    ],
+    "topic": "10.Anastomosis around elbow",
+    "question": "The anterior interosseous artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Joins the deep palmar arch."
+      },
+      {
+        "id": "B",
+        "text": "Runs under cover of the brachioradialis."
+      },
+      {
+        "id": "C",
+        "text": "Pierces the interosseous membrane."
+      },
+      {
+        "id": "D",
+        "text": "Its accompanying nerve is a branch of the radial nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10.Anastomosis around elbow) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "114",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q115",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Regarding the posterior compartment of the arm, which statement is false:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The medial head of triceps lies dee p to the long and lateral heads."
+      },
+      {
+        "id": "B",
+        "text": "Triceps is inserted into the top of the olecranon process of the ulna."
+      },
+      {
+        "id": "C",
+        "text": "Damage of the radial nerve results in paralysis of biceps."
+      },
+      {
+        "id": "D",
+        "text": "The medial intermụscular septum separates it from the axilla to the elbow"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "115",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q116",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1v5sxoaofxavxnijrqoglaggjl1fl4ly1"
+    ],
+    "topic": "7 ARM",
+    "question": "The musculocutaneous nerve passes through which muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coracobrachialis."
+      },
+      {
+        "id": "B",
+        "text": "Short head of biceps."
+      },
+      {
+        "id": "C",
+        "text": "Brachialis."
+      },
+      {
+        "id": "D",
+        "text": "Medial head of triceps."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 7 ARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "116",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q117",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "What structure is not related to the anatomical snuff box:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cephalic vein."
+      },
+      {
+        "id": "B",
+        "text": "Radial artery."
+      },
+      {
+        "id": "C",
+        "text": "Digital branch of radial nerve"
+      },
+      {
+        "id": "D",
+        "text": "Flexor pollicis longus."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "117",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q118",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "One of the following is correct in the forearm:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The median nerve passes between the two heads of pronator teres."
+      },
+      {
+        "id": "B",
+        "text": "The ulnar nerve lies deep to flexor digitorum profundus."
+      },
+      {
+        "id": "C",
+        "text": "Flexor digitorum superficialis gives a tendon for the thumb."
+      },
+      {
+        "id": "D",
+        "text": "The radial artery gives common interosseous artery."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "118",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p011-q119",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1suyipm1qwz9cjaek1g63hkdcxemuwbgd"
+    ],
+    "topic": "10.Anastomosis around elbow",
+    "question": "Which artery is not a branch of the brachial artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suprascapular artery."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar artery."
+      },
+      {
+        "id": "C",
+        "text": "Profunda brachii artery."
+      },
+      {
+        "id": "D",
+        "text": "Radial artery."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10.Anastomosis around elbow) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "11",
+        "question": "119",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q120",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "One of the following is not a feature of flexor carpi radialis :",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has its own compartment in the flexor retinaculum."
+      },
+      {
+        "id": "B",
+        "text": "It adducts the wrist."
+      },
+      {
+        "id": "C",
+        "text": "It is supplied by the median nerve."
+      },
+      {
+        "id": "D",
+        "text": "It is inserted into the base of the 2nd and 3rd metacarpals."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "120",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q121",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "One of the following is true about the cubital fossa:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The median nerve is medial to the brachial artery."
+      },
+      {
+        "id": "B",
+        "text": "The biceps tendon separates the brachial artery from the median nerve."
+      },
+      {
+        "id": "C",
+        "text": "The radial artery gives the ulnar artery."
+      },
+      {
+        "id": "D",
+        "text": "Bicipital aponeurosis forms its floor."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "121",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q122",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "The following muscles act on the radio - ulnar joints except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biceps brachii."
+      },
+      {
+        "id": "B",
+        "text": "Pronator teres."
+      },
+      {
+        "id": "C",
+        "text": "Supinator."
+      },
+      {
+        "id": "D",
+        "text": "Brachialis."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "122",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q123",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Regarding the extensor pollicis longus, which is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Originated from ulna just distal to adductor pollicis longus."
+      },
+      {
+        "id": "B",
+        "text": "Inserted into the back of the base of distal phalanx of the thumb."
+      },
+      {
+        "id": "C",
+        "text": "Its d the dorsal tubercle of radius tendon winds medially roun."
+      },
+      {
+        "id": "D",
+        "text": "Its nerve supply is anterior interosseous nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "123",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q124",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "One of the following structures does not pass deep to the flexor retinaculum:",
+    "options": [
+      {
+        "id": "A",
+        "text": "flexor digitorum superficialis tendons."
+      },
+      {
+        "id": "B",
+        "text": "Flexor pollicis longus tendon."
+      },
+      {
+        "id": "C",
+        "text": "Median nerve."
+      },
+      {
+        "id": "D",
+        "text": "UInar artery."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "124",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q125",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Which muscle is supplied by anterior interosseous nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "flexor carpi radialis."
+      },
+      {
+        "id": "B",
+        "text": "first lumbrical of the hand."
+      },
+      {
+        "id": "C",
+        "text": "second lumbrical of the hand."
+      },
+      {
+        "id": "D",
+        "text": "flexor pollicis longus."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "125",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q126",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "One of the following is not a branch of the radial nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lower lateral cutaneous nerve of the arm."
+      },
+      {
+        "id": "B",
+        "text": "Posterior cutaneous nerve of the forearm."
+      },
+      {
+        "id": "C",
+        "text": "Posterior interosseous nerve."
+      },
+      {
+        "id": "D",
+        "text": "Lateral cutaneous nerve of the forearm."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "126",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q127",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "The anterior descending branch of the profunda brachii artery forms an anastomosis with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anterior ulnar recurrent."
+      },
+      {
+        "id": "B",
+        "text": "Posterior ulnar recurrent"
+      },
+      {
+        "id": "C",
+        "text": "Anterior interosseous."
+      },
+      {
+        "id": "D",
+        "text": "Radial recurrent."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "127",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q128",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "the common extensor origin does not give origin to one of the following muscles:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extensor digitorum."
+      },
+      {
+        "id": "B",
+        "text": "Extensor digiti minimi."
+      },
+      {
+        "id": "C",
+        "text": "Extensor carpi radialis longus."
+      },
+      {
+        "id": "D",
+        "text": "Extensor carpi ulnaris."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: UPPER LIMP SUMMARY) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "128",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p012-q129",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Regarding the extensor retinaculum, which statement is true:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The region of the extensor retinaculum is divided by septa into four compartments."
+      },
+      {
+        "id": "B",
+        "text": "It gives attachment to the styloid process of radius."
+      },
+      {
+        "id": "C",
+        "text": "The four tendons of extensor digitorum lie into the 4th compartment."
+      },
+      {
+        "id": "D",
+        "text": "The 3rd compart.ment transmits tendon of extensor digitiminimiParalysis of the flexor carpi radialis. Very important questions"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "12",
+        "question": "129",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p013-q130",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "Ulnar nerve injury may produce:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weakness of elbow flexion"
+      },
+      {
+        "id": "B",
+        "text": "Claw hand"
+      },
+      {
+        "id": "C",
+        "text": "Paralysis of flexor carpi radialis"
+      },
+      {
+        "id": "D",
+        "text": "Sensory loss over the lateral three and half fingers."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "13",
+        "question": "130",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p013-q131",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "one of the following is a feature of pronation :",
+    "options": [
+      {
+        "id": "A",
+        "text": "It requires an intact ulnar nerve."
+      },
+      {
+        "id": "B",
+        "text": "It occurs on wrist joint."
+      },
+      {
+        "id": "C",
+        "text": "It occurs without movement of the ulna."
+      },
+      {
+        "id": "D",
+        "text": "It occurs at the elbow joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "13",
+        "question": "131",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p013-q132",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "Which of the following is true regarding the cephalic vein:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It begins from the lateral end of the dorsal venous arch."
+      },
+      {
+        "id": "B",
+        "text": "It reaches the back of the elbow joint where it communicates with basilic vein"
+      },
+      {
+        "id": "C",
+        "text": "It terminates by joining the brachial vein."
+      },
+      {
+        "id": "D",
+        "text": "Passes deep to extensor retinaculum."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2 Pectoral region) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "13",
+        "question": "132",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p013-q133",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "One of the following is true about the flexor digitorum superficialis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is originated forms the oblique upper 1/3 of the anterior border of the radius."
+      },
+      {
+        "id": "B",
+        "text": "AlI four tendons lie on the same plane under flexor retinaculum."
+      },
+      {
+        "id": "C",
+        "text": "It is innervated by median and ulnar nerves."
+      },
+      {
+        "id": "D",
+        "text": "The tendon to index finger separates from other three tendons high in forearm."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "13",
+        "question": "133",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p013-q134",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following is true about biceps muscle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its long head arises from infra - glenoid tubercle"
+      },
+      {
+        "id": "B",
+        "text": "It is inserted into the tuberosity of the ulna."
+      },
+      {
+        "id": "C",
+        "text": "It is a pronator of the forearm."
+      },
+      {
+        "id": "D",
+        "text": "Its short head arises from the tip of coracoid process."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "13",
+        "question": "134",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p013-q135",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following statements is true regarding the wrist joint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a synovial joint of hinge variety."
+      },
+      {
+        "id": "B",
+        "text": "Its distal surface is formed by scaphoid, lunate and trapezium."
+      },
+      {
+        "id": "C",
+        "text": "The ulna does not participate in the wrist joint."
+      },
+      {
+        "id": "D",
+        "text": "It is called radio - metacarpal joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "13",
+        "question": "135",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p013-q137",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Which of the following is not true about pronator teres:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ulnar artery passes between two heads."
+      },
+      {
+        "id": "B",
+        "text": "It forms medial boundary of cubital fossa."
+      },
+      {
+        "id": "C",
+        "text": "It arises from common flexor origin."
+      },
+      {
+        "id": "D",
+        "text": "It is innervated by median nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "13",
+        "question": "137",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p013-q138",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "One the following pierces the medial intermuscular septum of arm:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial cutaneous nerve of arm."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "Median nerve."
+      },
+      {
+        "id": "D",
+        "text": "Basilic vein."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "13",
+        "question": "138",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p013-q139",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "Which nerve or nerves important in pronation of the forearm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ulnar nerve alone."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar and radial nerves."
+      },
+      {
+        "id": "C",
+        "text": "Median nerve and its anterior interosseous branch."
+      },
+      {
+        "id": "D",
+        "text": "Radial nerve alone."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "13",
+        "question": "139",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p014-q140",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Which statement is true at the elbow joint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The carrying angle is the angle between the flexed ulna and the vertical."
+      },
+      {
+        "id": "B",
+        "text": "The capsule is not attached to the radius."
+      },
+      {
+        "id": "C",
+        "text": "The annular ligament is attached to the head and neck of the radius."
+      },
+      {
+        "id": "D",
+        "text": "The middle band is the strongest of the three bands that make up the ulnar collateral ligament."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "14",
+        "question": "140",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p014-q143",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Which one of the following nerves pierces the medial intermuscular septum of the arm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial cutaneous nerve of the arm."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "Median nerve."
+      },
+      {
+        "id": "D",
+        "text": "Radial nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "14",
+        "question": "143",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p014-q145",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Which of the following is true about flexor digitorum superficialis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All four tendons lie on the same plane under flexor retinaculum."
+      },
+      {
+        "id": "B",
+        "text": "Originated forms the oblique upper 1/3 of the anterior border of the radius."
+      },
+      {
+        "id": "C",
+        "text": "Is innervated by median and ulnar nerves."
+      },
+      {
+        "id": "D",
+        "text": "Tendon to index finger separates from other three tendons high in forearm."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "14",
+        "question": "145",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p014-q146",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Which is true as regards the extensor pollicis brevis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Originated from radius and interosseous membrane."
+      },
+      {
+        "id": "B",
+        "text": "Lies on ulnar side of snuffbox."
+      },
+      {
+        "id": "C",
+        "text": "Inserts into the base of the distal phalanx."
+      },
+      {
+        "id": "D",
+        "text": "Takes nerve supply from ulnar nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "14",
+        "question": "146",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p014-q147",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ewvvw6whro3xujyjmmub5klbcl7z2iwk"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "Regarding the basilic vein, which statement is not true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begins at the lateral side of the dorsum of hand."
+      },
+      {
+        "id": "B",
+        "text": "Is superficial in position in the forearm."
+      },
+      {
+        "id": "C",
+        "text": "Pierces the deep fascia at the middle of upper arm."
+      },
+      {
+        "id": "D",
+        "text": "Contributes in formation of axillary vein."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 4.Axillary a.branches axillary & lymph nodes) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "14",
+        "question": "147",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p014-q148",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "Distal portion of the profunda brachii artery forms an anastomosis with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anterior ulnar recurrent artery."
+      },
+      {
+        "id": "B",
+        "text": "Posterior ulnar recurrent artery."
+      },
+      {
+        "id": "C",
+        "text": "Radial recurrent artery."
+      },
+      {
+        "id": "D",
+        "text": "Anterior interosseous artery."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: UPPER LIMP SUMMARY) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "14",
+        "question": "148",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p014-q149",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Regarding deep branch of the ulnar nerve, which of the following is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It passes deep to the flexor retinaculum."
+      },
+      {
+        "id": "B",
+        "text": "It supplies all lumbrical muscles."
+      },
+      {
+        "id": "C",
+        "text": "It arises from the ulnar nerve in the distal part of the forearm."
+      },
+      {
+        "id": "D",
+        "text": "It supplies adductor pollicis muscle."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "14",
+        "question": "149",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p014-q150",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "A direct blow to posterior aspect of medial epicondyle is likely to cause which of following symptoms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "paralysis of extensor carpi ulnaris."
+      },
+      {
+        "id": "B",
+        "text": "Loss or sensation of the little finger and the medial one-half of the ring finger."
+      },
+      {
+        "id": "C",
+        "text": "Paralysis of opponens pollicis."
+      },
+      {
+        "id": "D",
+        "text": "Paralysis of the first lumbrical."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "14",
+        "question": "150",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p015-q151",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "Which structure passes between the two heads of the pronator teres muscle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deep branch of radial nerve."
+      },
+      {
+        "id": "B",
+        "text": "Brachial artery."
+      },
+      {
+        "id": "C",
+        "text": "Median nerve."
+      },
+      {
+        "id": "D",
+        "text": "Superficial branch of radial nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "15",
+        "question": "151",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p015-q152",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Muscle acting as the most powerful flexor across the elbow joint would be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long head of the biceps."
+      },
+      {
+        "id": "B",
+        "text": "Coracobrachialis."
+      },
+      {
+        "id": "C",
+        "text": "Brachioradialis."
+      },
+      {
+        "id": "D",
+        "text": "Brachialis."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "15",
+        "question": "152",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p015-q153",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following muscles takes origin from the ulna?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supinator."
+      },
+      {
+        "id": "B",
+        "text": "Brachialis."
+      },
+      {
+        "id": "C",
+        "text": "Flexor carpi radialis."
+      },
+      {
+        "id": "D",
+        "text": "Extensor policis brevis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "15",
+        "question": "153",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p015-q155",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following is true about the wrist joint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A synovial joint of the hinge variety."
+      },
+      {
+        "id": "B",
+        "text": "The site where pronation and supination take place."
+      },
+      {
+        "id": "C",
+        "text": "Formed proximally by the radius and ulna."
+      },
+      {
+        "id": "D",
+        "text": "Adducted by the flexor and extensor carpi ulnaris muscles."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "15",
+        "question": "155",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p015-q157",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Median nerve Injury above the elbow leads to loss of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abduction and adduction of the fingers."
+      },
+      {
+        "id": "B",
+        "text": "Extension of the fingers."
+      },
+      {
+        "id": "C",
+        "text": "Supination of the forearm."
+      },
+      {
+        "id": "D",
+        "text": "Opposition of the thumb to other fingers."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "15",
+        "question": "157",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p015-q158",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Which one of the following structures lies superficial to radial artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brachioradialis."
+      },
+      {
+        "id": "B",
+        "text": "Pronator teres."
+      },
+      {
+        "id": "C",
+        "text": "Supinator."
+      },
+      {
+        "id": "D",
+        "text": "Radial head of flexor digitorum superficialis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "15",
+        "question": "158",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p015-q161",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Which of the following structures pass superficial to the flexor retinaculum:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flexor digitorum superficialis tendon."
+      },
+      {
+        "id": "B",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "Flexor digitorum profundus tendon."
+      },
+      {
+        "id": "D",
+        "text": "Radial nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "15",
+        "question": "161",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p016-q164",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "question": "UInar nerve injury might produce:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weakness of elbow flexion."
+      },
+      {
+        "id": "B",
+        "text": "Flexion of the index finger."
+      },
+      {
+        "id": "C",
+        "text": "Claw hand."
+      },
+      {
+        "id": "D",
+        "text": "Triceps paralysis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "16",
+        "question": "164",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p016-q166",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "As regard supination, which of the following statements is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Requires an intact ulnar nerve."
+      },
+      {
+        "id": "B",
+        "text": "Occurs without movement of the ulna."
+      },
+      {
+        "id": "C",
+        "text": "Occurs on wrist joint."
+      },
+      {
+        "id": "D",
+        "text": "Requires the action of anconeus."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "16",
+        "question": "166",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p016-q168",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-drive-1kaq9vbubjr5dnfzn87u708pkc5bvwtqd"
+    ],
+    "topic": "3-Cartilage",
+    "question": "Which of the following is not true concerning the elbow joint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a synovial joint of hinge variety."
+      },
+      {
+        "id": "B",
+        "text": "The capsule is attached to the radius distal to the annular ligament."
+      },
+      {
+        "id": "C",
+        "text": "The capsule extends along the base of the medial epicondyle."
+      },
+      {
+        "id": "D",
+        "text": "The joint is supplied by median, radial and ulnar nerves."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 3-Cartilage) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "16",
+        "question": "168",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p016-q169",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-7oir2rpwuyrwz7-ozmezw1-djcyfdt9"
+    ],
+    "topic": "9.Arm",
+    "question": "Which muscle arises from both the radius and ulna?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extensor pollicis longus."
+      },
+      {
+        "id": "B",
+        "text": "Flexor digitorum superficialis."
+      },
+      {
+        "id": "C",
+        "text": "Adductor pollicis."
+      },
+      {
+        "id": "D",
+        "text": "Extensor indicis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 9.Arm) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "16",
+        "question": "169",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p016-q170",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "In the forearm which one of the following statements is true:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The median nerve passes between the two heads of pronator teres."
+      },
+      {
+        "id": "B",
+        "text": "The ulnar nerve passes deep to flexor digitorum profundus."
+      },
+      {
+        "id": "C",
+        "text": "Superficial fibres of flexor digitorum superficialis gives rise to the tendons for index & middle fingers."
+      },
+      {
+        "id": "D",
+        "text": "The radial artery is on the lateral side of the radel nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "16",
+        "question": "170",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p016-q171",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Extensor pollicis brevis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Originated from radius and interosseous membrane."
+      },
+      {
+        "id": "B",
+        "text": "Lies on ulnar side of snuffbox."
+      },
+      {
+        "id": "C",
+        "text": "Inserts into the base of the distal phalanx."
+      },
+      {
+        "id": "D",
+        "text": "Takes nerve supply from ulnar nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "16",
+        "question": "171",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p016-q172",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-ul-anatomy-20245fe0d5"
+    ],
+    "topic": "Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths",
+    "question": "Which muscle is innervated by the radial nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "long head of biceps."
+      },
+      {
+        "id": "B",
+        "text": "Coracobrachialis."
+      },
+      {
+        "id": "C",
+        "text": "Short head of biceps."
+      },
+      {
+        "id": "D",
+        "text": "Brachialis."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper Limb Anatomy — The Hand: Synovial Sheaths, Muscles and Flexor Sheaths) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "16",
+        "question": "172",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p017-q173",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "One of the following nerves arises from the radial nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Posterior cutaneous nerve of the arm."
+      },
+      {
+        "id": "B",
+        "text": "Medial cutaneous nerve of the forearm."
+      },
+      {
+        "id": "C",
+        "text": "Anterior interosseous nerve."
+      },
+      {
+        "id": "D",
+        "text": "Medial cutaneous nerve of the arm."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "17",
+        "question": "173",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p017-q174",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "Pronation:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Requires an intact radial nerve."
+      },
+      {
+        "id": "B",
+        "text": "Occurs without movement of the ulna."
+      },
+      {
+        "id": "C",
+        "text": "Occurs about an axis which runs along the shaft of the radius."
+      },
+      {
+        "id": "D",
+        "text": "Requires the action of anconeus."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "17",
+        "question": "174",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p017-q175",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "The cephalic vein:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arises in the region of the anatomical snuff box."
+      },
+      {
+        "id": "B",
+        "text": "At the elbow, is deep to the lateral cutaneous nerve of the forearm."
+      },
+      {
+        "id": "C",
+        "text": "Terminates by joining the brachial vein."
+      },
+      {
+        "id": "D",
+        "text": "Is medial to biceps in the arm."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2 Pectoral region) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "17",
+        "question": "175",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p017-q176",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "Compression of the median nerve in the carpal tunnel produces?",
+    "options": [
+      {
+        "id": "A",
+        "text": "anesthesia over the hypothenar eminence."
+      },
+      {
+        "id": "B",
+        "text": "Wasting of the hypothenar eminence."
+      },
+      {
+        "id": "C",
+        "text": "Loss of power of opposition of the thumb."
+      },
+      {
+        "id": "D",
+        "text": "Anaesthesia of the little finger."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 11 Median and Ulner NERVES UPPER) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "17",
+        "question": "176",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p017-q177",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Which of the following dose not contribute to the innervation of elbow joint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "radial nerve."
+      },
+      {
+        "id": "B",
+        "text": "Medial cutaneous nerve of the arm."
+      },
+      {
+        "id": "C",
+        "text": "Ulnar nerve."
+      },
+      {
+        "id": "D",
+        "text": "Median nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "17",
+        "question": "177",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p017-q178",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Muscle acting as most powerful flexor across the elbow joint would be the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long head of the biceps."
+      },
+      {
+        "id": "B",
+        "text": "Coracobrachialis."
+      },
+      {
+        "id": "C",
+        "text": "Brachialis."
+      },
+      {
+        "id": "D",
+        "text": "Brachioradialis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "17",
+        "question": "178",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p017-q179",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-7oir2rpwuyrwz7-ozmezw1-djcyfdt9"
+    ],
+    "topic": "9.Arm",
+    "question": "Which of the following muscles arise from the ulna?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The adductor pollicis."
+      },
+      {
+        "id": "B",
+        "text": "The extensor indices."
+      },
+      {
+        "id": "C",
+        "text": "The extensor digitorum."
+      },
+      {
+        "id": "D",
+        "text": "The extensor pollicis brevis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 9.Arm) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "17",
+        "question": "179",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p017-q181",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Which of the following is an attachment for the superficial head of pronator teres?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The middle of the medial surface of the radius."
+      },
+      {
+        "id": "B",
+        "text": "The medial epicondyle of humerus."
+      },
+      {
+        "id": "C",
+        "text": "The medial border of the cubital fossa."
+      },
+      {
+        "id": "D",
+        "text": "The medial side of the coronoid process."
+      },
+      {
+        "id": "E",
+        "text": "The olecranon process."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "17",
+        "question": "181",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p017-q182",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Which of the following is correct concerning the flexor digitorum superficialis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lies deep to the extensor carpi radialis and palmaris longus."
+      },
+      {
+        "id": "B",
+        "text": "lts humero-ulnar head arises from medial epicondyle and coronoid process."
+      },
+      {
+        "id": "C",
+        "text": "Its radial head arises from the medial border of the radius."
+      },
+      {
+        "id": "D",
+        "text": "Its tendons of insertion pass superficial to the carpal tunnel."
+      },
+      {
+        "id": "E",
+        "text": "It is supplied by the ulnar nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "17",
+        "question": "182",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p018-q183",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Which one of the following is a feature of flexor carpi ulnaris?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ulnar artery is superficial to it."
+      },
+      {
+        "id": "B",
+        "text": "It is supplied by the median nerve."
+      },
+      {
+        "id": "C",
+        "text": "It abducts the wrist joint."
+      },
+      {
+        "id": "D",
+        "text": "It arises by 2 heads from the lateral and the medial epicondyles."
+      },
+      {
+        "id": "E",
+        "text": "It is inserted into the pisiform bone. 35-year-old female who exposed to direct trauma to the upper forearm in a car accident, likely has a forearm injury potentially involving one of the deep muscles of the front of forearm."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "18",
+        "question": "183",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p018-q184",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Regarding the flexor digitorum profundus which answer is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises from the upper 2/3 of the ulna."
+      },
+      {
+        "id": "B",
+        "text": "Its tendons are inserted into the terminal phalanges of the lateral 4 fingers."
+      },
+      {
+        "id": "C",
+        "text": "Its tendons give origin to the 2nd and 3rd interosseous muscles."
+      },
+      {
+        "id": "D",
+        "text": "It has double nerve supply from anterior and posterior interosseous nerves."
+      },
+      {
+        "id": "E",
+        "text": "It is a superficial muscle in the front of the forearm."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "18",
+        "question": "184",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p018-q185",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Regarding the flexor pollicis longus which one of the following is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is inserted into the proximal phalanx of the thumb."
+      },
+      {
+        "id": "B",
+        "text": "It is supplied by the anterior interosseous nerve."
+      },
+      {
+        "id": "C",
+        "text": "It is supplied by the posterior interosseous nerve."
+      },
+      {
+        "id": "D",
+        "text": "It arises from the lower 2/3 of the ulna."
+      },
+      {
+        "id": "E",
+        "text": "It helps in pronation of the forearm. A 55-year-old female experiencing finger pain & spasms was diagnosed with carpal tunnel syndrome by her doctor, the doctor decided to cut the flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "18",
+        "question": "185",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p018-q186",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Regarding the flexor retinaculum, which answer is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The space deep to it is called carpal tunnel."
+      },
+      {
+        "id": "B",
+        "text": "It is crossed superficially by the median nerve."
+      },
+      {
+        "id": "C",
+        "text": "The ulnar artery passes deep to it."
+      },
+      {
+        "id": "D",
+        "text": "Its medial attachment encloses the tendon of flexor carpi radialis."
+      },
+      {
+        "id": "E",
+        "text": "It is attached to the styloid process of radius."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "18",
+        "question": "186",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p018-q187",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-ans-518ff464d3"
+    ],
+    "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
+    "question": "Regarding the brachioradialis muscle, which answer is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is inserted into the lateral aspect of the lower end of the ulna."
+      },
+      {
+        "id": "B",
+        "text": "It is supplied by the posterior interosseous nerve."
+      },
+      {
+        "id": "C",
+        "text": "It is a deep muscle of the back of the forearm."
+      },
+      {
+        "id": "D",
+        "text": "It puts the forearm midway between pronation and supination."
+      },
+      {
+        "id": "E",
+        "text": "It arises from the upper 2/3 of the medial supracondylar ridge."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ANS Physiology — Additional points from lecture slides) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "18",
+        "question": "187",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p018-q188",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Which one of the following is correct about the extensor digitorum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is one of the deep group of muscles of the back of forearm."
+      },
+      {
+        "id": "B",
+        "text": "It arises from the common flexor origin."
+      },
+      {
+        "id": "C",
+        "text": "Each of its tendons is inserted into the proximal phalanges."
+      },
+      {
+        "id": "D",
+        "text": "It is supplied by the posterior interosseous nerve."
+      },
+      {
+        "id": "E",
+        "text": "It passes superficial to extensor retinaculum."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "18",
+        "question": "188",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p018-q189",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-7oir2rpwuyrwz7-ozmezw1-djcyfdt9"
+    ],
+    "topic": "9.Arm",
+    "question": "Which of the following gives attachment for supinator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The medial epicondyle."
+      },
+      {
+        "id": "B",
+        "text": "The upper 1/3 of the ulna."
+      },
+      {
+        "id": "C",
+        "text": "The floor of the cubital fossa."
+      },
+      {
+        "id": "D",
+        "text": "The supinator crest."
+      },
+      {
+        "id": "E",
+        "text": "The olecranon process."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 9.Arm) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "18",
+        "question": "189",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p018-q190",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1idv9og-lmdqpav7gjm5osxrcb0rixdfp"
+    ],
+    "topic": "13 ARTERIES OF THE HAND",
+    "question": "Which one of the following gives insertion to abductor pollicis longus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The back of the ulna."
+      },
+      {
+        "id": "B",
+        "text": "The base of the 1st metacarpal bone."
+      },
+      {
+        "id": "C",
+        "text": "The back of the radius."
+      },
+      {
+        "id": "D",
+        "text": "The base of the 1st and 2nd metacarpal bone."
+      },
+      {
+        "id": "E",
+        "text": "The proximal phalanx of the thumb."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "18",
+        "question": "190",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p019-q191",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Which one of the following is correct about the radial nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises in the axilla from the lateral cord of brachial plexus."
+      },
+      {
+        "id": "B",
+        "text": "In the arm it descends lateral to the brachial artery."
+      },
+      {
+        "id": "C",
+        "text": "In the lateral side of the arm it lies between brachialis and brachioradialis."
+      },
+      {
+        "id": "D",
+        "text": "It supplies the flexor carpi radialis."
+      },
+      {
+        "id": "E",
+        "text": "It enters the hand superficial to the flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "19",
+        "question": "191",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p019-q192",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Which is correct about the posterior interosseous nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It arises from the medial cord or brachial plexus."
+      },
+      {
+        "id": "B",
+        "text": "It pierces the supinator muscle to reach the back of forearm."
+      },
+      {
+        "id": "C",
+        "text": "It supplies the extensor carpi radialis longus."
+      },
+      {
+        "id": "D",
+        "text": "It is a deep branch of median nerve."
+      },
+      {
+        "id": "E",
+        "text": "It supplies all the muscles of the back of the forearm."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 1 bone of upper) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "19",
+        "question": "192",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p019-q193",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Which one of the following is correct about the median nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lies superficial to the flexor retinaculum."
+      },
+      {
+        "id": "B",
+        "text": "It enters the hand through the carpal tunnel."
+      },
+      {
+        "id": "C",
+        "text": "It arises from the medial and posterior cords of brachial plexus."
+      },
+      {
+        "id": "D",
+        "text": "It supplies 3rd and 2nd lumbricals."
+      },
+      {
+        "id": "E",
+        "text": "It supplies anconeus muscle."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "19",
+        "question": "193",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p019-q195",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Which one of the following is correct concerning the ulnar nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the forearm, it passes deep to the flexor carpi radialis."
+      },
+      {
+        "id": "B",
+        "text": "Its deep division lies in the concavity of the deep palmar arch."
+      },
+      {
+        "id": "C",
+        "text": "It arises from the posterior cord of the brachial plexus."
+      },
+      {
+        "id": "D",
+        "text": "It enters the forearm behind the lateral epicondyle."
+      },
+      {
+        "id": "E",
+        "text": "It gives the posterior interosseous nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 10 HAND) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "19",
+        "question": "195",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p019-q197",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Which one of the following is correct concerning the radial artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It winds at the wrist backwards to enter the anatomical snuffbox."
+      },
+      {
+        "id": "B",
+        "text": "It runs in company with the deep branch of radial nerve."
+      },
+      {
+        "id": "C",
+        "text": "Its pulsations can be felt in front the upper end of radius."
+      },
+      {
+        "id": "D",
+        "text": "In the arm it lies deep to the brachioradialis."
+      },
+      {
+        "id": "E",
+        "text": "It is the only artery in the forearm."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "19",
+        "question": "197",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p019-q198",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "Which of the following is a feature of the shoulder Joint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a synovial hinge joint."
+      },
+      {
+        "id": "B",
+        "text": "The lateral opening of the capsule transmits the long head of biceps."
+      },
+      {
+        "id": "C",
+        "text": "The joint is strong and very steady."
+      },
+      {
+        "id": "D",
+        "text": "The fibrous capsule is tight."
+      },
+      {
+        "id": "E",
+        "text": "The deltoid is a strong adductor of the joint."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: General Anatomy) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "19",
+        "question": "198",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p019-q199",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following is correct about the elbow Joint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is synovial ellipsoid."
+      },
+      {
+        "id": "B",
+        "text": "Brachialis is powerful extensor."
+      },
+      {
+        "id": "C",
+        "text": "Triceps is the powerful flexor."
+      },
+      {
+        "id": "D",
+        "text": "lts cavity is continuous with that of the superior radio-ulnar joint."
+      },
+      {
+        "id": "E",
+        "text": "Rotation is one of its movements."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "19",
+        "question": "199",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p020-q200",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Which one of the following is correct concerning the radio-ulnar joints?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are synovial joints of the pivot type."
+      },
+      {
+        "id": "B",
+        "text": "The inferior joint is supported by The annular ligament."
+      },
+      {
+        "id": "C",
+        "text": "The superior joint is supported by the articular disc."
+      },
+      {
+        "id": "D",
+        "text": "The biceps is a powerful pronator."
+      },
+      {
+        "id": "E",
+        "text": "The superior joint is formed by the head of the ulna and radial notch."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "20",
+        "question": "200",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "exam101-1WrC2g-p020-q201",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Which one of the following is a branch of ulnar artery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Princeps pollicis."
+      },
+      {
+        "id": "B",
+        "text": "Radialis indicis."
+      },
+      {
+        "id": "C",
+        "text": "Common interosseous."
+      },
+      {
+        "id": "D",
+        "text": "Radial recurrent."
+      },
+      {
+        "id": "E",
+        "text": "Interosseous recurrent Written Anatomy MSK 101 - 1 Q) A 60- years old woman fell down on her right side. She was admitted to the emergency department with severe right shoulder pain. On examination the patient supported her right arm and the elbow by the left hand. Inspection of the right shoulder showed loss of normal rounded curvature and a slight swelling below the right clavicle. Any attempt to move the shoulder was accompanied with severe pain in the right shoulder. The diagnosis was a dislocation of the right shoulder joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 13 ARTERIES OF THE FOREARM) and is marked unverified.",
+    "sources": [
+      {
+        "file": "Anatomy MSK 1 final questions 2025 (Past exams).pdf",
+        "page": "20",
+        "question": "201",
+        "driveId": "1WrC2gUkOYq3pVicGGeLfY5B7th9bocoF"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Anatomy MSK 1 final questions 2025 (Past exams) · 2025"
+  },
+  {
+    "id": "bank101-1P_umi-p002-q016",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "All of the following muscles are involved in complete extension of the index finger Except the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extensor carpi radialis."
+      },
+      {
+        "id": "B",
+        "text": "First lumbrical muscle."
+      },
+      {
+        "id": "C",
+        "text": "Extensor digitorum."
+      },
+      {
+        "id": "D",
+        "text": "Extensor indices."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Upper limb 101) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers ....pdf",
+        "page": "2",
+        "question": "16",
+        "driveId": "1P_umi0ZCo_RnREmMm8MqQtHf2Wtz-ZK0"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1P_umi-p006-q043",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "A direct blow to the posterior aspect of the medial condyle of the humerus is likely to cause which of the following symptoms:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paralysis of extensor carpi ulnaris."
+      },
+      {
+        "id": "B",
+        "text": "Loss of sensation of the little finger & medial 1⁄2 of the ring finger."
+      },
+      {
+        "id": "C",
+        "text": "Paralysis of the opponens pollicis."
+      },
+      {
+        "id": "D",
+        "text": "Paralysis of the 1st lumbrical."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers ....pdf",
+        "page": "6",
+        "question": "43",
+        "driveId": "1P_umi0ZCo_RnREmMm8MqQtHf2Wtz-ZK0"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1P_umi-p007-q052",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1i1yjlp0-an1zamjudsqbe6-rhdkop1fg"
+    ],
+    "topic": "Unresolved topic",
+    "question": "As radial nerve wraps around the shaft of the hummerus, it is in relation to which of the following arteries:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brachial artery."
+      },
+      {
+        "id": "B",
+        "text": "Posterior circumflex humeral artery."
+      },
+      {
+        "id": "C",
+        "text": "Lateral thoracic artery."
+      },
+      {
+        "id": "D",
+        "text": "Profunda brachii artery."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ❗Handout Lectures Anatomy MSK101 Part One) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers ....pdf",
+        "page": "7",
+        "question": "52",
+        "driveId": "1P_umi0ZCo_RnREmMm8MqQtHf2Wtz-ZK0"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1P_umi-p015-q120",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": " alis One of the following is not a feature of flexor carpi radi :",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has its own compartment in the flexor retinaculum."
+      },
+      {
+        "id": "B",
+        "text": "It adducts the wrist."
+      },
+      {
+        "id": "C",
+        "text": "It is supplied by the median nerve."
+      },
+      {
+        "id": "D",
+        "text": "It is inserted into the base of the 2nd and 3rd metacarpals."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers ....pdf",
+        "page": "15",
+        "question": "120",
+        "driveId": "1P_umi0ZCo_RnREmMm8MqQtHf2Wtz-ZK0"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1P_umi-p016-q122",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": " ulnar joints except - he following muscles act on the radio T :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biceps brachii."
+      },
+      {
+        "id": "B",
+        "text": "Pronator teres."
+      },
+      {
+        "id": "C",
+        "text": "Supinator."
+      },
+      {
+        "id": "D",
+        "text": "Brachialis."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers ....pdf",
+        "page": "16",
+        "question": "122",
+        "driveId": "1P_umi0ZCo_RnREmMm8MqQtHf2Wtz-ZK0"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1P_umi-p017-q130",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "question": " Inar nerve injury might produce U :",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weakness of elbow flexion."
+      },
+      {
+        "id": "B",
+        "text": "Claw hand."
+      },
+      {
+        "id": "C",
+        "text": "Paralysis of the flexor carpi radialis."
+      },
+      {
+        "id": "D",
+        "text": "Sensory loss over the lateral three and half fingers."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers ....pdf",
+        "page": "17",
+        "question": "130",
+        "driveId": "1P_umi0ZCo_RnREmMm8MqQtHf2Wtz-ZK0"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1P_umi-p017-q131",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": " tion one of the following is a feature of prona :",
+    "options": [
+      {
+        "id": "A",
+        "text": "It requires an intact ulnar nerve."
+      },
+      {
+        "id": "B",
+        "text": "It occurs on wrist joint."
+      },
+      {
+        "id": "C",
+        "text": "It occurs without movement of the ulna."
+      },
+      {
+        "id": "D",
+        "text": "It occurs at the elbow joint."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 16.Median, Ulnar & Radial nerves) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers ....pdf",
+        "page": "17",
+        "question": "131",
+        "driveId": "1P_umi0ZCo_RnREmMm8MqQtHf2Wtz-ZK0"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1P_umi-p017-q134",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": " of the following is true about biceps muscle Which :",
+    "options": [
+      {
+        "id": "A",
+        "text": " glenoid tubercle - Its long head arises from infra ."
+      },
+      {
+        "id": "B",
+        "text": "It is inserted into the tuberosity of the ulna."
+      },
+      {
+        "id": "C",
+        "text": "It is a pronator of the forearm."
+      },
+      {
+        "id": "D",
+        "text": "Its short head arises from the tip of coracoid process."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers ....pdf",
+        "page": "17",
+        "question": "134",
+        "driveId": "1P_umi0ZCo_RnREmMm8MqQtHf2Wtz-ZK0"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1P_umi-p017-q135",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": " statements is true regarding the Which of the following wrist joint:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a synovial joint of hinge variety."
+      },
+      {
+        "id": "B",
+        "text": "Its distal surface is formed by scaphoid, lunate and trapezium."
+      },
+      {
+        "id": "C",
+        "text": "The ulna does not participate in the wrist joint."
+      },
+      {
+        "id": "D",
+        "text": " metacarpal joint - It is called radio ."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: ️FHB 101 General anatomy new) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers ....pdf",
+        "page": "17",
+        "question": "135",
+        "driveId": "1P_umi0ZCo_RnREmMm8MqQtHf2Wtz-ZK0"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1A7u6h-p019-q150",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": " A direct blow to the posterior aspect of the medial epicondyle of the humerus is likely to cause which of the following symptoms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "paralysis of extensor carpi ulnaris."
+      },
+      {
+        "id": "B",
+        "text": "Loss or sensation of the little finger and the medial one-half of the ring finger."
+      },
+      {
+        "id": "C",
+        "text": "Paralysis of opponens pollicis."
+      },
+      {
+        "id": "D",
+        "text": "Paralysis of the first lumbrical."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Anatomy MSK -1 - 101 2026) and is marked unverified.",
+    "sources": [
+      {
+        "file": "MSK FINAL questions answers.pdf",
+        "page": "19",
+        "question": "150",
+        "driveId": "1A7u6ht-1CNCbqy4mrWJ38zukYBaD0ejb"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
   }
 ];
