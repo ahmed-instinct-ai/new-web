@@ -86849,5 +86849,1385 @@ window.practiceQuestions = [
     "importance": 2,
     "finalStageBank": true,
     "subtopic": "Final-question bank"
+  },
+  {
+    "id": "exam101-15xBv--p001-q001",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Concerning the hand, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The adductor pollicis muscle is supplied by the median nerve."
+      },
+      {
+        "id": "B",
+        "text": "All lumbrical muscles are supplied by the ulnar nerve."
+      },
+      {
+        "id": "C",
+        "text": "The 1st dorsal interosseous muscle is pierced by the radial nerve."
+      },
+      {
+        "id": "D",
+        "text": "Contains synovial sheaths."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p002-q002",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "One of the following features of the ulnar artery is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gives off the common interosseous branch."
+      },
+      {
+        "id": "B",
+        "text": "Lies deep to the extensor carpi radialis."
+      },
+      {
+        "id": "C",
+        "text": "Continues as the deep palmar arch."
+      },
+      {
+        "id": "D",
+        "text": "Passes deep to the flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "2",
+        "question": "2",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p003-q003",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1osrljm2m0fplinsr3-vt0h5knz-defi4"
+    ],
+    "topic": "Upper limb 101",
+    "question": "Which of the following features of the radial artery is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Runs in company of the posterior interosseous nerve."
+      },
+      {
+        "id": "B",
+        "text": "Runs in the anatomical snuff-box."
+      },
+      {
+        "id": "C",
+        "text": "Gives off the interosseous recurrent branch."
+      },
+      {
+        "id": "D",
+        "text": "Pierces the abductor pollicis brevis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "3",
+        "question": "3",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p004-q004",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Concerning the radial artery, which feature of the following is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lies deep to the flexor carpi radialis muscle."
+      },
+      {
+        "id": "B",
+        "text": "Accompanied by the anterior interosseous nerve."
+      },
+      {
+        "id": "C",
+        "text": "Continues as the deep palmar arch."
+      },
+      {
+        "id": "D",
+        "text": "Passes superficial to the flexor retinaculum."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "4",
+        "question": "4",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p005-q005",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "One of the following muscles is supplied by the ulnar nerve:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Palmaris longus."
+      },
+      {
+        "id": "B",
+        "text": "Supinator."
+      },
+      {
+        "id": "C",
+        "text": "Hypothenar muscles."
+      },
+      {
+        "id": "D",
+        "text": "Flexor carpi radialis muscle."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "5",
+        "question": "5",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p006-q006",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Concerning features of the ulnar nerve, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passes behind the lateral epicondyle."
+      },
+      {
+        "id": "B",
+        "text": "Its injury results in ape-hand deformity."
+      },
+      {
+        "id": "C",
+        "text": "Supplies the extensor carpi ulnaris muscle."
+      },
+      {
+        "id": "D",
+        "text": "Has terminal superficial and deep divisions."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "6",
+        "question": "6",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p007-q007",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "What do you think of the following is correct about the median nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passes superficial to the flexor retinaculum."
+      },
+      {
+        "id": "B",
+        "text": "Supplies all lumbrical muscles."
+      },
+      {
+        "id": "C",
+        "text": "Supplies the interosseous muscles."
+      },
+      {
+        "id": "D",
+        "text": "Gives no branches in the arm."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "7",
+        "question": "7",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p008-q008",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-ans-518ff464d3"
+    ],
+    "topic": "4\\. ANS Lec 4 \\[PowerPoint\\]",
+    "question": "Regarding the median nerve, which of the following is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arises by two roots."
+      },
+      {
+        "id": "B",
+        "text": "Enters the forearm deep to the two head of pronator teres."
+      },
+      {
+        "id": "C",
+        "text": "Passes under cover of the extensor retinaculum."
+      },
+      {
+        "id": "D",
+        "text": "Lies deep to flexor digitorum profundus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "8",
+        "question": "8",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p009-q009",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Concerning the posterior interosseous nerve, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its injury leads to wrist and finger drop."
+      },
+      {
+        "id": "B",
+        "text": "Pierces the anconeus muscle."
+      },
+      {
+        "id": "C",
+        "text": "Supplies the brachioradialis muscle."
+      },
+      {
+        "id": "D",
+        "text": "Runs in front of the interosseous membrane."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "9",
+        "question": "9",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p010-q010",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "Which of the following branches arises from the radial nerve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medial cutaneous nerve of arm."
+      },
+      {
+        "id": "B",
+        "text": "Lateral cutaneous nerve of forearm."
+      },
+      {
+        "id": "C",
+        "text": "Articular branch to the shoulder joint."
+      },
+      {
+        "id": "D",
+        "text": "Dorsal digital branches."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "10",
+        "question": "10",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p011-q011",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "Concerning features of the radial nerve, one answer is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Accompanied by brachial artery."
+      },
+      {
+        "id": "B",
+        "text": "Its injury results in ape hand deformity."
+      },
+      {
+        "id": "C",
+        "text": "Supplies the skin of the palm of the hand."
+      },
+      {
+        "id": "D",
+        "text": "Runs in the spiral groove."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "11",
+        "question": "11",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p012-q012",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Claw-hand deformity is produced by injury to one of the following nerves:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Posterior interosseous."
+      },
+      {
+        "id": "B",
+        "text": "Median."
+      },
+      {
+        "id": "C",
+        "text": "Ulnar."
+      },
+      {
+        "id": "D",
+        "text": "Radial."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "12",
+        "question": "12",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p013-q013",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "Carpal tunnel syndrome is produced by compression of one of the following nerves:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radial."
+      },
+      {
+        "id": "B",
+        "text": "Median."
+      },
+      {
+        "id": "C",
+        "text": "Ulnar."
+      },
+      {
+        "id": "D",
+        "text": "Anterior interosseous."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "13",
+        "question": "13",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p014-q015",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1ueve7tdcuj1fkniwsozq57rsjvfn6usz"
+    ],
+    "topic": "10 HAND",
+    "question": "Which of the following statements is NOT correct concerning the flexor digitorum profundus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Passes through the carpal tunnel."
+      },
+      {
+        "id": "B",
+        "text": "Inserted into the middle phalanges."
+      },
+      {
+        "id": "C",
+        "text": "Supplied by two different nerves."
+      },
+      {
+        "id": "D",
+        "text": "Has an origin from the ulna."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "14",
+        "question": "15",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p015-q016",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "Regarding the pronator teres muscle, which feature is NOT correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inserted into the radius."
+      },
+      {
+        "id": "B",
+        "text": "Supplied by the median nerve."
+      },
+      {
+        "id": "C",
+        "text": "Has 2 heads of origin."
+      },
+      {
+        "id": "D",
+        "text": "Forms the lateral boundary of the cubital fossa."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "15",
+        "question": "16",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p016-q017",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "The radial nerve supplies one of the following muscles:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deltoid."
+      },
+      {
+        "id": "B",
+        "text": "Brachioradialis."
+      },
+      {
+        "id": "C",
+        "text": "Coracobrachialis."
+      },
+      {
+        "id": "D",
+        "text": "Biceps brachii."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "16",
+        "question": "17",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p017-q018",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1rr-y-xzainlh9i7iillqch3jwtsntfk9"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "One of the following branches is NOT arising from the brachial artery:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Profunda brachii."
+      },
+      {
+        "id": "B",
+        "text": "Nutrient."
+      },
+      {
+        "id": "C",
+        "text": "Superior ulnar collateral."
+      },
+      {
+        "id": "D",
+        "text": "Acromio-thoracic."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "17",
+        "question": "18",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p018-q019",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "The long head of triceps muscle arises from one of the following structures:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supraglenoid tubercle."
+      },
+      {
+        "id": "B",
+        "text": "Infraglenoid tubercle."
+      },
+      {
+        "id": "C",
+        "text": "Lesser tubercle."
+      },
+      {
+        "id": "D",
+        "text": "Greater tubercle."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "18",
+        "question": "19",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p019-q020",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1cenlrq6nqwqvaroa4smp6gpojzqdyals"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "The coracobrachialis muscle is pierced by one of the following nerves:",
+    "options": [
+      {
+        "id": "A",
+        "text": "median"
+      },
+      {
+        "id": "B",
+        "text": "ulnar"
+      },
+      {
+        "id": "C",
+        "text": "musculocutaneous"
+      },
+      {
+        "id": "D",
+        "text": "axillary"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "19",
+        "question": "20",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p020-q021",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The radial artery is a branch from the axillary artery.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "20",
+        "question": "21",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p021-q022",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "The radial artery gives off the radialis indicis branch in the dorsum of the hand.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "21",
+        "question": "22",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p022-q023",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1-qmy9skfmyss4m7jibncg-mafurhkma"
+    ],
+    "topic": "11 Median and Ulner NERVES UPPER",
+    "question": "The radial artery enters the palm of the hand through the 1st palmar interosseous muscle.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "22",
+        "question": "23",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p023-q024",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1opowjp7bozbkyib6earhhdayr2lokfow"
+    ],
+    "topic": "12 RADIAL NERVE",
+    "question": "On the lateral side of the wrist, the radial artery passes in the anatomical snuff-box.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "23",
+        "question": "24",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p024-q025",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-19r1bldioaxk0-mtlz9kiz3jeemvslrbl"
+    ],
+    "topic": "13 ARTERIES OF THE FOREARM",
+    "question": "The radial artery in the forearm is accompanied by the superficial radial nerve.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "24",
+        "question": "25",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p025-q026",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
+    ],
+    "topic": "16.Median, Ulnar & Radial nerves",
+    "question": "The radial artery in front of the distal end of radius lies lateral to the tendon of the flexor carpi ulnaris muscle.",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "25",
+        "question": "26",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p026-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following statements is properly describing compact bone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contains multiple bone marrow cavities."
+      },
+      {
+        "id": "B",
+        "text": "Formed of irregular bone lamellae."
+      },
+      {
+        "id": "C",
+        "text": "Contains Volkman's canals that pass parallel to the long axis of the bone."
+      },
+      {
+        "id": "D",
+        "text": "Demonstrates Haversian canals containing fine blood vessels and nerves supported by C.T."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "26",
+        "question": "27",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p027-q028",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "Which organelles are present extensively between skeletal muscle fibrils?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mitochondria/sER."
+      },
+      {
+        "id": "B",
+        "text": "Mitochondria/rER."
+      },
+      {
+        "id": "C",
+        "text": "Mitochondria/Golgi complex."
+      },
+      {
+        "id": "D",
+        "text": "Mitochondria/microtubules."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "27",
+        "question": "28",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p028-q029",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-drive-1qjr1czvdf8ptnrdpne-ebwedzkf2lxfg"
+    ],
+    "topic": "5- Skeletal Muscles",
+    "question": "In which part of a sarcomere is myosin the only type of filaments detected in skeletal muscle fibres?",
+    "options": [
+      {
+        "id": "A",
+        "text": "M-line."
+      },
+      {
+        "id": "B",
+        "text": "Z-line."
+      },
+      {
+        "id": "C",
+        "text": "H-zone."
+      },
+      {
+        "id": "D",
+        "text": "A-band."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "28",
+        "question": "29",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p029-q030",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
+    ],
+    "topic": "Anatomy MSK -1 - 101 2026",
+    "question": "A 47-year-old man presented to the neurology clinic complaining of severe pain at the middle back of his right thigh and leg. He gave a recent history of lifting a heavy weight while extending his knees. Radiological examination of his spine demonstrated a small bulge at the disk level in lumber region (L4-L5) compressing the spinal roots. Which of the following tissue types is most probably injured?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spongy bone"
+      },
+      {
+        "id": "B",
+        "text": "Hyaline cartilage."
+      },
+      {
+        "id": "C",
+        "text": "Yellow elastic cartilage."
+      },
+      {
+        "id": "D",
+        "text": "White fibrocartilage"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "29",
+        "question": "30",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p030-q031",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-drive-1kaq9vbubjr5dnfzn87u708pkc5bvwtqd"
+    ],
+    "topic": "3-Cartilage",
+    "question": "Which cartilage of the following has no perichondrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epiglottis."
+      },
+      {
+        "id": "B",
+        "text": "Ear pinna."
+      },
+      {
+        "id": "C",
+        "text": "Articular cartilage."
+      },
+      {
+        "id": "D",
+        "text": "Tracheal cartilage."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "30",
+        "question": "31",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p031-q032",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-drive-1ho1hgvsn-uowxshlvhpyteypsbywcodv"
+    ],
+    "topic": "7-Integumentary system (part II)",
+    "question": "In which layer of skin epidermis are Merkel's cells found?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basal cell layer (stratum basale)."
+      },
+      {
+        "id": "B",
+        "text": "Spinous cell layer (stratum spinosum)."
+      },
+      {
+        "id": "C",
+        "text": "Granular cell layer (stratum granulosum)."
+      },
+      {
+        "id": "D",
+        "text": "Clear cell layer (stratum lucidum)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "31",
+        "question": "32",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p032-q033",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch8-osteogenesis-fd8491dc01"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 8 — Osteogenesis",
+    "question": "During which stage of ossification do chondrocytes enlarge in size?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stage of proliferation."
+      },
+      {
+        "id": "B",
+        "text": "Stage of hypertrophy."
+      },
+      {
+        "id": "C",
+        "text": "Stage of calcification."
+      },
+      {
+        "id": "D",
+        "text": "Stage of invasion."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "32",
+        "question": "33",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p033-q034",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "A 35-year-old man with dark skin had a severe burn that healed by disfiguring (bad-looking) painful scar tissue raised on skin surface. Which of the following stains will be of importance to specifically stain the main component of this scar tissue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PAS."
+      },
+      {
+        "id": "B",
+        "text": "Silver."
+      },
+      {
+        "id": "C",
+        "text": "Masson trichrome."
+      },
+      {
+        "id": "D",
+        "text": "Sudan III."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "33",
+        "question": "34",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
+  },
+  {
+    "id": "exam101-15xBv--p034-q035",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "Which of the following pairs of cells are considered as embryonic cells of the connective tissue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibroblast/fibrocyte."
+      },
+      {
+        "id": "B",
+        "text": "Plasma cell/mast cell."
+      },
+      {
+        "id": "C",
+        "text": "Reticular cell/macrophage."
+      },
+      {
+        "id": "D",
+        "text": "UMC/pericyte."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "MSK101-1 final ex 2020.pdf",
+        "page": "34",
+        "question": "35",
+        "driveId": "15xBv-pjMMGQRFwFJxfqfeCVzwVPHM6Q2"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "MSK101-1 final ex 2020 · 2020"
   }
 ];
