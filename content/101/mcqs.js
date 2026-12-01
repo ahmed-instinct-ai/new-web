@@ -37945,9 +37945,9 @@ window.practiceQuestions = [
     ],
     "citations": [
       {
-        "lectureId": "101-msk101-2-autonomic-nervous-system-ans-physiology-department-book-794f21207d",
-        "lectureTitle": "3. ANS 3 Lec 3 [PDF]",
-        "blockIndex": 27,
+        "lectureId": "101-msk101-2-ans-54d8bb03c5",
+        "lectureTitle": "ANS Physiology — Sympathetic Division and Integration of Functions",
+        "blockIndex": 35,
         "excerpt": "e. Sympathetic & parasympathetic supply to the organs are usually\nantagonistic i.e., one is excitatory and the other is inhibitory. However, there\nare exceptions in which the actions of the two systems are complementary"
       }
     ]
