@@ -74248,5 +74248,12606 @@ window.practiceQuestions = [
     "importance": 2,
     "finalStageBank": true,
     "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p001-q001",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the main storage form of fatty acids in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phospholipids"
+      },
+      {
+        "id": "B",
+        "text": "Triacylglycerols"
+      },
+      {
+        "id": "C",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "D",
+        "text": "Sphingomyelin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p001-q002",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is a major component of vegetable oils?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Saturated fatty acids"
+      },
+      {
+        "id": "B",
+        "text": "Unsaturated fatty acids"
+      },
+      {
+        "id": "C",
+        "text": "Steroids"
+      },
+      {
+        "id": "D",
+        "text": "Sphingolipids"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p002-q003",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What process converts oils into solid fats like margarine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Saponification"
+      },
+      {
+        "id": "B",
+        "text": "Hydrogenation"
+      },
+      {
+        "id": "C",
+        "text": "Oxidation"
+      },
+      {
+        "id": "D",
+        "text": "Rancidity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "2",
+        "question": "3",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p002-q004",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the main disadvantage of hydrogenation of oils?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loss of phospholipids"
+      },
+      {
+        "id": "B",
+        "text": "Decrease in fat-soluble vitamins"
+      },
+      {
+        "id": "C",
+        "text": "Formation of aldehydes"
+      },
+      {
+        "id": "D",
+        "text": "Increased unsaturated bonds"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "2",
+        "question": "4",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p002-q005",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is formed during the alkali hydrolysis of fats?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fatty acids and glycerol"
+      },
+      {
+        "id": "B",
+        "text": "Salts of fatty acids and glycerol"
+      },
+      {
+        "id": "C",
+        "text": "Ester linkages"
+      },
+      {
+        "id": "D",
+        "text": "Alcohol and water"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "2",
+        "question": "5",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p003-q006",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "What is the structural difference in plasmalogens compared to phosphatidylethanolamine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Presence of an ether link"
+      },
+      {
+        "id": "B",
+        "text": "Absence of phosphate"
+      },
+      {
+        "id": "C",
+        "text": "Additional fatty acid"
+      },
+      {
+        "id": "D",
+        "text": "Replacement of ethanolamine with serine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "3",
+        "question": "6",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p003-q007",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is a major glycolipid in brain tissue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gangliosides"
+      },
+      {
+        "id": "B",
+        "text": "Cardiolipin"
+      },
+      {
+        "id": "C",
+        "text": "Phosphatidylcholine"
+      },
+      {
+        "id": "D",
+        "text": "Galactosylceramide"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "3",
+        "question": "7",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p003-q008",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the main function of cholesterol in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Energy storage"
+      },
+      {
+        "id": "B",
+        "text": "Precursor for bile acids and hormones"
+      },
+      {
+        "id": "C",
+        "text": "Nerve impulse transmission"
+      },
+      {
+        "id": "D",
+        "text": "Formation of soap"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "3",
+        "question": "8",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p004-q009",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the principal sialic acid found in human tissues?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neuraminic acid"
+      },
+      {
+        "id": "B",
+        "text": "Linoleic acid"
+      },
+      {
+        "id": "C",
+        "text": "Oleic acid"
+      },
+      {
+        "id": "D",
+        "text": "Stearic acid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "4",
+        "question": "9",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p004-q010",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following lipids contains sphingosine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidylserine"
+      },
+      {
+        "id": "B",
+        "text": "Sphingomyelin"
+      },
+      {
+        "id": "C",
+        "text": "Triacylglycerols"
+      },
+      {
+        "id": "D",
+        "text": "Cardiolipin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "4",
+        "question": "10",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p004-q011",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
+    "question": "What is the main component of the cell membrane among phospholipids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidylserine"
+      },
+      {
+        "id": "B",
+        "text": "Phosphatidylcholine (Lecithins)"
+      },
+      {
+        "id": "C",
+        "text": "Phosphatidyl inositol"
+      },
+      {
+        "id": "D",
+        "text": "B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "4",
+        "question": "11",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p005-q012",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is formed when lecithin loses an unsaturated fatty acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lysolecithin"
+      },
+      {
+        "id": "B",
+        "text": "Cardiolipin"
+      },
+      {
+        "id": "C",
+        "text": "Sphingomyelin"
+      },
+      {
+        "id": "D",
+        "text": "Glycolipid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "5",
+        "question": "12",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p005-q013",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "Which phospholipid acts as a precursor for second messengers in cell signaling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidylinositol"
+      },
+      {
+        "id": "B",
+        "text": "Phosphatidylcholine"
+      },
+      {
+        "id": "C",
+        "text": "Phosphatidylserine"
+      },
+      {
+        "id": "D",
+        "text": "Sphingomyelin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "5",
+        "question": "13",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p005-q014",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which lipid is a major constituent of mitochondrial membranes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cardiolipin (Diphosphatidylglycerol)"
+      },
+      {
+        "id": "B",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Gangliosides"
+      },
+      {
+        "id": "D",
+        "text": "Triacylglycerols"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "5",
+        "question": "14",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p006-q015",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the role of sphingomyelin in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Storage of energy"
+      },
+      {
+        "id": "B",
+        "text": "Nervous tissue composition"
+      },
+      {
+        "id": "C",
+        "text": "Hormone precursor"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin synthesis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "6",
+        "question": "15",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p006-q016",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What are glycosphingolipids primarily composed of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ceramide and sugars"
+      },
+      {
+        "id": "B",
+        "text": "Cholesterol and phosphate"
+      },
+      {
+        "id": "C",
+        "text": "Glycerol and fatty acids"
+      },
+      {
+        "id": "D",
+        "text": "Fatty acids and vitamins"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "6",
+        "question": "16",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p006-q017",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which glycolipid contains one or more molecules of sialic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gangliosides"
+      },
+      {
+        "id": "B",
+        "text": "Galactosylceramide"
+      },
+      {
+        "id": "C",
+        "text": "Lecithin"
+      },
+      {
+        "id": "D",
+        "text": "Cephalins"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "6",
+        "question": "17",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p007-q018",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the precursor for Vitamin D2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ergosterol"
+      },
+      {
+        "id": "B",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Ubiquinone"
+      },
+      {
+        "id": "D",
+        "text": "Polyisoprene"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "7",
+        "question": "18",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p007-q019",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is not a steroid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "B",
+        "text": "Ergosterol"
+      },
+      {
+        "id": "C",
+        "text": "Ubiquinone"
+      },
+      {
+        "id": "D",
+        "text": "Adrenocortical hormone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "7",
+        "question": "19",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p007-q020",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the process of soap formation from fats called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrogenation"
+      },
+      {
+        "id": "B",
+        "text": "Saponification"
+      },
+      {
+        "id": "C",
+        "text": "Oxidation"
+      },
+      {
+        "id": "D",
+        "text": "Rancidity"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "7",
+        "question": "20",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p008-q021",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the structure of the phenanthrene nucleus in steroids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Three hexagonal rings and one pentagonal ring"
+      },
+      {
+        "id": "B",
+        "text": "Four hexagonal rings"
+      },
+      {
+        "id": "C",
+        "text": "Two hexagonal and two pentagonal rings"
+      },
+      {
+        "id": "D",
+        "text": "Linear chain of carbons"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "8",
+        "question": "21",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p008-q022",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What type of fatty acids are present in triacylglycerols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Saturated"
+      },
+      {
+        "id": "B",
+        "text": "Unsaturated"
+      },
+      {
+        "id": "C",
+        "text": "Both saturated and unsaturated"
+      },
+      {
+        "id": "D",
+        "text": "Polyunsaturated only"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "8",
+        "question": "22",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p008-q023",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which vitamin is synthesized from cholesterol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin D3"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin D2"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin E"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "8",
+        "question": "23",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p009-q024",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "What is the major sterol found in animals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ergosterol"
+      },
+      {
+        "id": "B",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Lanosterol"
+      },
+      {
+        "id": "D",
+        "text": "Sphingomyelin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "9",
+        "question": "24",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p009-q025",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which lipid is specifically present in brain and muscle tissues?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plasmalogens"
+      },
+      {
+        "id": "B",
+        "text": "Lecithins"
+      },
+      {
+        "id": "C",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "D",
+        "text": "Gangliosides"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "9",
+        "question": "25",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p009-q026",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which phospholipid is important for nervous transmission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidylserine"
+      },
+      {
+        "id": "B",
+        "text": "Phosphatidylcholine (Lecithin)"
+      },
+      {
+        "id": "C",
+        "text": "Sphingomyelin"
+      },
+      {
+        "id": "D",
+        "text": "Cardiolipin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "9",
+        "question": "26",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p010-q027",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "From which of the following is Glycerophospholipid derived?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphorous Acid"
+      },
+      {
+        "id": "B",
+        "text": "Pyrophosphoric Acid"
+      },
+      {
+        "id": "C",
+        "text": "Phosphatidic Acid"
+      },
+      {
+        "id": "D",
+        "text": "Triphosphoric Acid"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "10",
+        "question": "27",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p010-q028",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What happens during the rancidity of fats?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduction of double bonds"
+      },
+      {
+        "id": "B",
+        "text": "Oxidation of unsaturated bonds"
+      },
+      {
+        "id": "C",
+        "text": "Formation of ester linkages"
+      },
+      {
+        "id": "D",
+        "text": "Hydrolysis of glycerol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "10",
+        "question": "28",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p010-q029",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is a compound lipid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "B",
+        "text": "Phospholipids"
+      },
+      {
+        "id": "C",
+        "text": "Ergosterol"
+      },
+      {
+        "id": "D",
+        "text": "Triacylglycerols"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "10",
+        "question": "29",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p011-q030",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which glycolipid contains cerebronic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Galactosylceramide"
+      },
+      {
+        "id": "B",
+        "text": "Gangliosides"
+      },
+      {
+        "id": "C",
+        "text": "Sphingomyelin"
+      },
+      {
+        "id": "D",
+        "text": "Lecithin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "11",
+        "question": "30",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p011-q031",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the precursor for diacylglycerol (DAG) and inositol triphosphate (IP3)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidylinositol"
+      },
+      {
+        "id": "B",
+        "text": "Phosphatidylserine"
+      },
+      {
+        "id": "C",
+        "text": "Cardiolipin"
+      },
+      {
+        "id": "D",
+        "text": "Sphingomyelin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "11",
+        "question": "31",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p011-q032",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the alcohol component of sphingomyelin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sphingosine"
+      },
+      {
+        "id": "B",
+        "text": "Glycerol"
+      },
+      {
+        "id": "C",
+        "text": "Inositol"
+      },
+      {
+        "id": "D",
+        "text": "Ethanolamine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "11",
+        "question": "32",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p012-q033",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which steroid is synthesized from plants and yeast?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "B",
+        "text": "Ergosterol"
+      },
+      {
+        "id": "C",
+        "text": "Ubiquinone"
+      },
+      {
+        "id": "D",
+        "text": "Cardiolipin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "12",
+        "question": "33",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p012-q034",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which phospholipid contains serine as its base?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidylserine"
+      },
+      {
+        "id": "B",
+        "text": "Phosphatidylcholine"
+      },
+      {
+        "id": "C",
+        "text": "Phosphatidylethanolamine"
+      },
+      {
+        "id": "D",
+        "text": "Sphingomyelin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "12",
+        "question": "34",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p012-q035",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the characteristic structure of a sphingophospholipid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Presence of sphingosine"
+      },
+      {
+        "id": "B",
+        "text": "Presence of glycerol"
+      },
+      {
+        "id": "C",
+        "text": "Absence of phosphate"
+      },
+      {
+        "id": "D",
+        "text": "Unsaturated fatty acid chain"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "12",
+        "question": "35",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p013-q036",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "What is the role of phosphatidylcholine in nerve function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acts as a precursor for acetylcholine"
+      },
+      {
+        "id": "B",
+        "text": "Stores fatty acids"
+      },
+      {
+        "id": "C",
+        "text": "Hydrolyzes lipids"
+      },
+      {
+        "id": "D",
+        "text": "Synthesizes cholesterol"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "13",
+        "question": "36",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p013-q037",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What happens when fats are hydrolyzed with alkali?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of soap and glycerol"
+      },
+      {
+        "id": "B",
+        "text": "Hydrogenation of double bonds"
+      },
+      {
+        "id": "C",
+        "text": "Synthesis of fatty acids"
+      },
+      {
+        "id": "D",
+        "text": "Conversion to phospholipids"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "13",
+        "question": "37",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p013-q038",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What percentage of brain & muscle phospholipids do plasmalogens constitute?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5%"
+      },
+      {
+        "id": "B",
+        "text": "10%"
+      },
+      {
+        "id": "C",
+        "text": "20%"
+      },
+      {
+        "id": "D",
+        "text": "30%"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "13",
+        "question": "38",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p014-q039",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which lipid is involved in the respiratory chain in mitochondria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ubiquinone"
+      },
+      {
+        "id": "B",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Diphosphatidylglycerol"
+      },
+      {
+        "id": "D",
+        "text": "Gangliosides"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "14",
+        "question": "39",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p014-q040",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which compound is a precursor of cardiac glycosides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "B",
+        "text": "Ergosterol"
+      },
+      {
+        "id": "C",
+        "text": "Phosphatidylcholine"
+      },
+      {
+        "id": "D",
+        "text": "Lecithin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "14",
+        "question": "40",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p014-q041",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the primary alcohol present in glycerophospholipids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerol"
+      },
+      {
+        "id": "B",
+        "text": "Ethanolamine"
+      },
+      {
+        "id": "C",
+        "text": "Choline"
+      },
+      {
+        "id": "D",
+        "text": "Inositol"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "14",
+        "question": "41",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p015-q042",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which lipid forms the ester linkage in triacylglycerols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerol and fatty acids"
+      },
+      {
+        "id": "B",
+        "text": "Sphingosine and sugars"
+      },
+      {
+        "id": "C",
+        "text": "Fatty acids and phosphate"
+      },
+      {
+        "id": "D",
+        "text": "Choline and ethanolamine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "15",
+        "question": "42",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p015-q043",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which vitamin is an isoprene derivative?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "D",
+        "text": "A & B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "15",
+        "question": "43",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p015-q044",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which phospholipid is a precursor for acetylcholine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphatidylcholine"
+      },
+      {
+        "id": "B",
+        "text": "Phosphatidylethanolamine"
+      },
+      {
+        "id": "C",
+        "text": "Phosphatidylinositol"
+      },
+      {
+        "id": "D",
+        "text": "Cardiolipin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "15",
+        "question": "44",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p016-q045",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which lipid forms an ether linkage in its structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plasmalogens"
+      },
+      {
+        "id": "B",
+        "text": "Lecithins"
+      },
+      {
+        "id": "C",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "D",
+        "text": "Gangliosides"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "16",
+        "question": "45",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p016-q046",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which lipid is synthesized like cholesterol but is not a steroid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polyprenols"
+      },
+      {
+        "id": "B",
+        "text": "Sphingolipids"
+      },
+      {
+        "id": "C",
+        "text": "Gangliosides"
+      },
+      {
+        "id": "D",
+        "text": "Cardiolipin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "16",
+        "question": "46",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p016-q047",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "What is the simplest ganglioside found in tissues?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GM3"
+      },
+      {
+        "id": "B",
+        "text": "GM1"
+      },
+      {
+        "id": "C",
+        "text": "GM2"
+      },
+      {
+        "id": "D",
+        "text": "GM5"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "16",
+        "question": "47",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p017-q048",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What does the oxidation of unsaturated bonds in fats lead to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrogenation"
+      },
+      {
+        "id": "B",
+        "text": "Rancidity"
+      },
+      {
+        "id": "C",
+        "text": "Saponification"
+      },
+      {
+        "id": "D",
+        "text": "Esterification"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "17",
+        "question": "48",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p017-q049",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which lipid is a major component of plasma lipoproteins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholesterol"
+      },
+      {
+        "id": "B",
+        "text": "Phosphatidylcholine"
+      },
+      {
+        "id": "C",
+        "text": "Triacylglycerols"
+      },
+      {
+        "id": "D",
+        "text": "Gangliosides"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "17",
+        "question": "49",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p017-q050",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "What are the basic components of phosphatidylethanolamine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerol, 2 fatty acids, phosphate, ethanolamine"
+      },
+      {
+        "id": "B",
+        "text": "Glycerol, 2 fatty acids, phosphate, choline"
+      },
+      {
+        "id": "C",
+        "text": "Glycerol, 3 fatty acids, phosphate, ethanolamine"
+      },
+      {
+        "id": "D",
+        "text": "Glycerol, 3 fatty acids, ethanolamine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "17",
+        "question": "50",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p018-q001",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What are proteins made of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipids"
+      },
+      {
+        "id": "B",
+        "text": "Nucleotides"
+      },
+      {
+        "id": "C",
+        "text": "Amino acids"
+      },
+      {
+        "id": "D",
+        "text": "Carbohydrates"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "18",
+        "question": "1",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p018-q002",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which protein is the most abundant in the human body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keratin"
+      },
+      {
+        "id": "B",
+        "text": "Collagen"
+      },
+      {
+        "id": "C",
+        "text": "Hemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Insulin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "18",
+        "question": "2",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p018-q003",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the asymmetric carbon atom in amino acids called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "β-carbon"
+      },
+      {
+        "id": "B",
+        "text": "α-carbon"
+      },
+      {
+        "id": "C",
+        "text": "γ-carbon"
+      },
+      {
+        "id": "D",
+        "text": "δ-carbon"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "18",
+        "question": "3",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p019-q004",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What amino acid is semi-essential?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tyrosine"
+      },
+      {
+        "id": "B",
+        "text": "Proline"
+      },
+      {
+        "id": "C",
+        "text": "Arginine"
+      },
+      {
+        "id": "D",
+        "text": "Tryptophan"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "19",
+        "question": "4",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p019-q005",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which hormones are protein in nature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cortisol and adrenaline"
+      },
+      {
+        "id": "B",
+        "text": "Thyroxine and insulin"
+      },
+      {
+        "id": "C",
+        "text": "Growth hormone and insulin"
+      },
+      {
+        "id": "D",
+        "text": "Estrogen and testosterone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "19",
+        "question": "5",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p019-q006",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the basic structure of an amino acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amino group, carboxyl group, hydrogen atom, side chain"
+      },
+      {
+        "id": "B",
+        "text": "Amino group, hydroxyl group, methyl group"
+      },
+      {
+        "id": "C",
+        "text": "Carboxyl group, hydroxyl group, side chain"
+      },
+      {
+        "id": "D",
+        "text": "Carboxyl group, phosphate group, hydrogen atom"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "19",
+        "question": "6",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p020-q007",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "How many amino acids are encoded in the genome of living organisms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "18"
+      },
+      {
+        "id": "B",
+        "text": "20"
+      },
+      {
+        "id": "C",
+        "text": "22"
+      },
+      {
+        "id": "D",
+        "text": "24"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "20",
+        "question": "7",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p020-q008",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is an aromatic amino acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serine"
+      },
+      {
+        "id": "B",
+        "text": "Leucine"
+      },
+      {
+        "id": "C",
+        "text": "Phenylalanine"
+      },
+      {
+        "id": "D",
+        "text": "Alanine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "20",
+        "question": "8",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p020-q009",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What type of amino acid is proline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aromatic"
+      },
+      {
+        "id": "B",
+        "text": "Aliphatic"
+      },
+      {
+        "id": "C",
+        "text": "Imino acid"
+      },
+      {
+        "id": "D",
+        "text": "Acidic"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "20",
+        "question": "9",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p021-q010",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which amino acid contains a sulfur atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methionine"
+      },
+      {
+        "id": "B",
+        "text": "Lysine"
+      },
+      {
+        "id": "C",
+        "text": "Glutamine"
+      },
+      {
+        "id": "D",
+        "text": "Valine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "21",
+        "question": "10",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p021-q011",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which amino acids are essential?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycine and serine"
+      },
+      {
+        "id": "B",
+        "text": "Isoleucine and lysine"
+      },
+      {
+        "id": "C",
+        "text": "Alanine and proline"
+      },
+      {
+        "id": "D",
+        "text": "Tyrosine and cysteine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "21",
+        "question": "11",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p021-q012",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which amino acids are ketogenic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Leucine and lysine"
+      },
+      {
+        "id": "B",
+        "text": "Glycine and alanine"
+      },
+      {
+        "id": "C",
+        "text": "Valine and serine"
+      },
+      {
+        "id": "D",
+        "text": "Threonine and methionine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "21",
+        "question": "12",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p021-q013",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What are glucogenic amino acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Those that produce ketone bodies"
+      },
+      {
+        "id": "B",
+        "text": "Those that produce glucose"
+      },
+      {
+        "id": "C",
+        "text": "Those that contain a hydroxyl group"
+      },
+      {
+        "id": "D",
+        "text": "Those that are essential for growth"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "21",
+        "question": "13",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p022-q014",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which amino acid is both ketogenic and glucogenic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lysine"
+      },
+      {
+        "id": "B",
+        "text": "Phenylalanine"
+      },
+      {
+        "id": "C",
+        "text": "Methionine"
+      },
+      {
+        "id": "D",
+        "text": "Glycine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "22",
+        "question": "14",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p022-q015",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What determines the net charge of a protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The pH of the medium"
+      },
+      {
+        "id": "B",
+        "text": "The sequence of amino acids"
+      },
+      {
+        "id": "C",
+        "text": "The protein's isoelectric point"
+      },
+      {
+        "id": "D",
+        "text": "Both a and c"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "22",
+        "question": "15",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p022-q016",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch5-fibers-of-connective-tissue-d25cefe26e"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 5 — Fibers of Connective Tissue",
+    "question": "What property makes glycine unique among amino acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is an imino acid"
+      },
+      {
+        "id": "B",
+        "text": "It lacks optical activity"
+      },
+      {
+        "id": "C",
+        "text": "It is essential"
+      },
+      {
+        "id": "D",
+        "text": "It contains sulfur"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "22",
+        "question": "16",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p022-q017",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the isoelectric point (pI)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The pH at which an amino acid is completely ionized"
+      },
+      {
+        "id": "B",
+        "text": "The pH at which an amino acid has no net charge"
+      },
+      {
+        "id": "C",
+        "text": "The pH at which all amino acids are neutral"
+      },
+      {
+        "id": "D",
+        "text": "The pH at which a protein denatures"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "22",
+        "question": "17",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p023-q018",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "At high pH, amino acids behave as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zwitterions"
+      },
+      {
+        "id": "B",
+        "text": "Cations"
+      },
+      {
+        "id": "C",
+        "text": "Anions"
+      },
+      {
+        "id": "D",
+        "text": "Neutral molecules"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "23",
+        "question": "18",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p023-q019",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is a zwitterion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A molecule with only negative charges"
+      },
+      {
+        "id": "B",
+        "text": "A molecule with no charge"
+      },
+      {
+        "id": "C",
+        "text": "A molecule with both positive and negative charges"
+      },
+      {
+        "id": "D",
+        "text": "A molecule in its denatured state"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "23",
+        "question": "19",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p023-q020",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What are semi-essential amino acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only synthesized in bacteria"
+      },
+      {
+        "id": "B",
+        "text": "Needed for growth in children"
+      },
+      {
+        "id": "C",
+        "text": "Non-essential but toxic in large amounts"
+      },
+      {
+        "id": "D",
+        "text": "Exclusively found in plant proteins"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "23",
+        "question": "20",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p023-q021",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the charge of an acidic amino acid at a high pH?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Positive (+1)"
+      },
+      {
+        "id": "B",
+        "text": "Neutral (0)"
+      },
+      {
+        "id": "C",
+        "text": "Negative (-1 or -2)"
+      },
+      {
+        "id": "D",
+        "text": "Undefined"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "23",
+        "question": "21",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p024-q022",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which amino acids contain hydroxyl groups?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serine and threonine"
+      },
+      {
+        "id": "B",
+        "text": "Phenylalanine and tyrosine"
+      },
+      {
+        "id": "C",
+        "text": "Alanine and valine"
+      },
+      {
+        "id": "D",
+        "text": "Methionine and cysteine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "24",
+        "question": "22",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p024-q023",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is an amidic amino acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lysine"
+      },
+      {
+        "id": "B",
+        "text": "Glutamine"
+      },
+      {
+        "id": "C",
+        "text": "Cysteine"
+      },
+      {
+        "id": "D",
+        "text": "Valine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "24",
+        "question": "23",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p024-q024",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the role of enzymes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Act as chemical catalysts"
+      },
+      {
+        "id": "B",
+        "text": "Store genetic material"
+      },
+      {
+        "id": "C",
+        "text": "Provide energy"
+      },
+      {
+        "id": "D",
+        "text": "Transport molecules"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "24",
+        "question": "24",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p024-q025",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "What is the molecular behavior of amino acids in water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They dissociate completely"
+      },
+      {
+        "id": "B",
+        "text": "They form zwitterions"
+      },
+      {
+        "id": "C",
+        "text": "They remain neutral"
+      },
+      {
+        "id": "D",
+        "text": "They precipitate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "24",
+        "question": "25",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p025-q001",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Peptides are written from which terminal to which terminal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C-terminal to N-terminal"
+      },
+      {
+        "id": "B",
+        "text": "N-terminal to C-terminal"
+      },
+      {
+        "id": "C",
+        "text": "Randomly"
+      },
+      {
+        "id": "D",
+        "text": "Circular arrangement"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "25",
+        "question": "1",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p025-q002",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is a peptide bond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bond between two hydrogen atoms"
+      },
+      {
+        "id": "B",
+        "text": "Bond between the α-carboxyl group of one amino acid and the α-amino group of another"
+      },
+      {
+        "id": "C",
+        "text": "Bond between two sulfur atoms"
+      },
+      {
+        "id": "D",
+        "text": "Hydrogen bond"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "25",
+        "question": "2",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p025-q003",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which peptide hormone consists of 9 amino acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucagon"
+      },
+      {
+        "id": "B",
+        "text": "Vasopressin"
+      },
+      {
+        "id": "C",
+        "text": "Insulin"
+      },
+      {
+        "id": "D",
+        "text": "Collagen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "25",
+        "question": "3",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p026-q004",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which peptide hormone consists of 29 amino acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucagon"
+      },
+      {
+        "id": "B",
+        "text": "Vasopressin"
+      },
+      {
+        "id": "C",
+        "text": "Insulin"
+      },
+      {
+        "id": "D",
+        "text": "Collagen"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "26",
+        "question": "4",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p026-q005",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-20f9f367"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the primary structure of a protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sequence of amino acids in a polypeptide chain"
+      },
+      {
+        "id": "B",
+        "text": "Folding of the polypeptide chain into α-helix or β-sheet"
+      },
+      {
+        "id": "C",
+        "text": "Three-dimensional arrangement of domains"
+      },
+      {
+        "id": "D",
+        "text": "Spatial arrangement of polypeptide subunits"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "26",
+        "question": "5",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p026-q006",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which bond is crucial for secondary protein structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalent bond"
+      },
+      {
+        "id": "B",
+        "text": "Disulfide bond"
+      },
+      {
+        "id": "C",
+        "text": "Hydrogen bond"
+      },
+      {
+        "id": "D",
+        "text": "Salt bridge"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "26",
+        "question": "6",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p026-q007",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What characterizes the α-helix structure of proteins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Side chains pointing inward"
+      },
+      {
+        "id": "B",
+        "text": "Peptide bonds coiled tightly inside with side chains outward"
+      },
+      {
+        "id": "C",
+        "text": "Parallel arrangement of polypeptide chains"
+      },
+      {
+        "id": "D",
+        "text": "Random folding pattern"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "26",
+        "question": "7",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p027-q008",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which bond increases the stability of a protein's tertiary structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peptide bond"
+      },
+      {
+        "id": "B",
+        "text": "Disulfide bond"
+      },
+      {
+        "id": "C",
+        "text": "Hydrogen bond"
+      },
+      {
+        "id": "D",
+        "text": "Salt bridge"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "27",
+        "question": "8",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p027-q009",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is a salt bridge in proteins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bond between two sulfur atoms"
+      },
+      {
+        "id": "B",
+        "text": "Link between the -COOH of one chain and -NH2 of another"
+      },
+      {
+        "id": "C",
+        "text": "Hydrogen bond in a polypeptide chain"
+      },
+      {
+        "id": "D",
+        "text": "Peptide bond"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "27",
+        "question": "9",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p027-q010",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which protein class is usually soluble and motile?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fibrous proteins"
+      },
+      {
+        "id": "B",
+        "text": "Globular proteins"
+      },
+      {
+        "id": "C",
+        "text": "Simple proteins"
+      },
+      {
+        "id": "D",
+        "text": "Denatured proteins"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "27",
+        "question": "10",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p027-q011",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What type of protein is keratin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Globular protein"
+      },
+      {
+        "id": "B",
+        "text": "Fibrous protein"
+      },
+      {
+        "id": "C",
+        "text": "Simple protein"
+      },
+      {
+        "id": "D",
+        "text": "Complex protein"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "27",
+        "question": "11",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p028-q012",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch2-the-plasma-membrane-359e318a40"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 2 — The Plasma Membrane",
+    "question": "What defines a polypeptide chain in a protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Less than 10 amino acid residues"
+      },
+      {
+        "id": "B",
+        "text": "Exactly 50 amino acid residues"
+      },
+      {
+        "id": "C",
+        "text": "More than 100 amino acid residues"
+      },
+      {
+        "id": "D",
+        "text": "Only 3 amino acid residues"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "28",
+        "question": "12",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p028-q013",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is preserved during protein denaturation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Secondary structure"
+      },
+      {
+        "id": "B",
+        "text": "Tertiary structure"
+      },
+      {
+        "id": "C",
+        "text": "Quaternary structure"
+      },
+      {
+        "id": "D",
+        "text": "Primary structure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "28",
+        "question": "13",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p028-q014",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the spatial arrangement of polypeptide subunits in a multi-chain protein called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary structure"
+      },
+      {
+        "id": "B",
+        "text": "Secondary structure"
+      },
+      {
+        "id": "C",
+        "text": "Tertiary structure"
+      },
+      {
+        "id": "D",
+        "text": "Quaternary structure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "28",
+        "question": "14",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p029-q015",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which term describes a protein with two identical polypeptide chains?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Homodimer"
+      },
+      {
+        "id": "B",
+        "text": "Heterodimer"
+      },
+      {
+        "id": "C",
+        "text": "Monomeric protein"
+      },
+      {
+        "id": "D",
+        "text": "Oligomer"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "29",
+        "question": "15",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p029-q016",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which is a section of protein structure sufficient to perform a specific function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary"
+      },
+      {
+        "id": "B",
+        "text": "Secondary"
+      },
+      {
+        "id": "C",
+        "text": "Domain"
+      },
+      {
+        "id": "D",
+        "text": "Quaternary"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "29",
+        "question": "16",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p029-q017",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "What happens to the biological function of a denatured hormone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases"
+      },
+      {
+        "id": "B",
+        "text": "It is preserved"
+      },
+      {
+        "id": "C",
+        "text": "It is lost"
+      },
+      {
+        "id": "D",
+        "text": "It becomes reversible"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "29",
+        "question": "17",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p029-q018",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is a result of protein denaturation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased catalytic activity"
+      },
+      {
+        "id": "B",
+        "text": "Increased solubility"
+      },
+      {
+        "id": "C",
+        "text": "Increased viscosity"
+      },
+      {
+        "id": "D",
+        "text": "Enhanced structural integrity"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "29",
+        "question": "18",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p030-q019",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which process involving proteins makes meat easier to digest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Denaturation by boiling"
+      },
+      {
+        "id": "B",
+        "text": "Enzymatic degradation"
+      },
+      {
+        "id": "C",
+        "text": "Formation of β-pleated sheets"
+      },
+      {
+        "id": "D",
+        "text": "Hydrolysis of peptide bonds"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "30",
+        "question": "19",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p030-q020",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What type of protein bond involves the sulf-hydryl groups of two cysteine residues?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peptide bond"
+      },
+      {
+        "id": "B",
+        "text": "Hydrogen bond"
+      },
+      {
+        "id": "C",
+        "text": "Salt bridge"
+      },
+      {
+        "id": "D",
+        "text": "Disulfide bond"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "30",
+        "question": "20",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p031-q022",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which protein conformation change is associated with Alzheimer’s disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "β-sheet to α-helix"
+      },
+      {
+        "id": "B",
+        "text": "α-helix to β-sheet"
+      },
+      {
+        "id": "C",
+        "text": "Loss of primary structure"
+      },
+      {
+        "id": "D",
+        "text": "Formation of peptide bonds"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "31",
+        "question": "22",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p031-q023",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which characteristic senile protein increases in Alzheimer’s disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "γ-amyloid"
+      },
+      {
+        "id": "B",
+        "text": "β-amyloid"
+      },
+      {
+        "id": "C",
+        "text": "α-amyloid"
+      },
+      {
+        "id": "D",
+        "text": "Desmosine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "31",
+        "question": "23",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p031-q025",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which tri-peptide is composed of glutamate, cysteine, and glycine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collagen"
+      },
+      {
+        "id": "B",
+        "text": "Glutathione"
+      },
+      {
+        "id": "C",
+        "text": "Insulin"
+      },
+      {
+        "id": "D",
+        "text": "Keratin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "31",
+        "question": "25",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p032-q001",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is a characteristic of simple proteins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formed by amino acids only"
+      },
+      {
+        "id": "B",
+        "text": "Contain non-protein parts"
+      },
+      {
+        "id": "C",
+        "text": "Include metal ions"
+      },
+      {
+        "id": "D",
+        "text": "Found in lipoproteins"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "32",
+        "question": "1",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p032-q002",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of these proteins is insoluble in water and coagulated by heat?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Albumin"
+      },
+      {
+        "id": "B",
+        "text": "Globulin"
+      },
+      {
+        "id": "C",
+        "text": "Protamine"
+      },
+      {
+        "id": "D",
+        "text": "Histone"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "32",
+        "question": "2",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p032-q003",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the characteristic feature of histones?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rich in lysine and arginine"
+      },
+      {
+        "id": "B",
+        "text": "Soluble in lipids"
+      },
+      {
+        "id": "C",
+        "text": "Coagulated by heat"
+      },
+      {
+        "id": "D",
+        "text": "Found in serum"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "32",
+        "question": "3",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p033-q004",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which of the following is an example of a metalloprotein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mucin"
+      },
+      {
+        "id": "B",
+        "text": "Myoglobin"
+      },
+      {
+        "id": "C",
+        "text": "Casein"
+      },
+      {
+        "id": "D",
+        "text": "Chylomicrons"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "33",
+        "question": "4",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p033-q005",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Casein of milk is an example of which type of protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metalloprotein"
+      },
+      {
+        "id": "B",
+        "text": "Phosphoprotein"
+      },
+      {
+        "id": "C",
+        "text": "Glycoprotein"
+      },
+      {
+        "id": "D",
+        "text": "Sclero-protein"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "33",
+        "question": "5",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p033-q006",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the most abundant fibrous protein in the human body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keratin"
+      },
+      {
+        "id": "B",
+        "text": "Elastin"
+      },
+      {
+        "id": "C",
+        "text": "Collagen"
+      },
+      {
+        "id": "D",
+        "text": "Globulin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "33",
+        "question": "6",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p033-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
+    ],
+    "topic": "️FHB 101 General anatomy new",
+    "question": "Which cells are responsible for synthesizing collagen in teeth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chondroblasts"
+      },
+      {
+        "id": "B",
+        "text": "Fibroblasts"
+      },
+      {
+        "id": "C",
+        "text": "Osteoblasts"
+      },
+      {
+        "id": "D",
+        "text": "Odontoblasts"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "33",
+        "question": "7",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p034-q008",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Deficiency of which vitamin leads to scurvy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "34",
+        "question": "8",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p034-q009",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch5-summary-of-key-points-552c880d91"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 5 — Connective Tissue: Summary of Key Points",
+    "question": "Elastin is primarily found in which tissues?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nails and hair"
+      },
+      {
+        "id": "B",
+        "text": "Lung and arterial blood vessels"
+      },
+      {
+        "id": "C",
+        "text": "Bone and teeth"
+      },
+      {
+        "id": "D",
+        "text": "Red blood cells"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "34",
+        "question": "9",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p034-q010",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the major amino acid found in keratin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycine"
+      },
+      {
+        "id": "B",
+        "text": "Proline"
+      },
+      {
+        "id": "C",
+        "text": "Lysine"
+      },
+      {
+        "id": "D",
+        "text": "Cystine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "34",
+        "question": "10",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p035-q011",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the function of myoglobin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen transport"
+      },
+      {
+        "id": "B",
+        "text": "Oxygen storage"
+      },
+      {
+        "id": "C",
+        "text": "CO2 removal"
+      },
+      {
+        "id": "D",
+        "text": "Protein digestion"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "35",
+        "question": "11",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p035-q012",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which hemoglobin type is predominant in adults?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hb A1"
+      },
+      {
+        "id": "B",
+        "text": "Hb A2"
+      },
+      {
+        "id": "C",
+        "text": "Hb F"
+      },
+      {
+        "id": "D",
+        "text": "Hb S"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "35",
+        "question": "12",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p035-q013",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-physiology-physiology-notes-ad378067"
+    ],
+    "topic": "Physiology Notes",
+    "question": "What distinguishes Hb F from Hb A?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has γ chains instead of β chains"
+      },
+      {
+        "id": "B",
+        "text": "It contains no α chains"
+      },
+      {
+        "id": "C",
+        "text": "It is found only in sickle-cell anemia"
+      },
+      {
+        "id": "D",
+        "text": "It lacks heme groups"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "35",
+        "question": "13",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p035-q014",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the cause of sickle cell anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mutation in α-chain of hemoglobin"
+      },
+      {
+        "id": "B",
+        "text": "Replacement of glutamic acid with valine"
+      },
+      {
+        "id": "C",
+        "text": "Excess iron in the blood"
+      },
+      {
+        "id": "D",
+        "text": "Deficiency of oxygen in the atmosphere"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "35",
+        "question": "14",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p036-q015",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "In diabetes mellitus, what type of hemoglobin is measured for monitoring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hb A2"
+      },
+      {
+        "id": "B",
+        "text": "Hb F"
+      },
+      {
+        "id": "C",
+        "text": "Hb A1c"
+      },
+      {
+        "id": "D",
+        "text": "Hb S"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "36",
+        "question": "15",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p036-q016",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What happens to a protein at its isoelectric point (pI)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It migrates to the anode"
+      },
+      {
+        "id": "B",
+        "text": "It migrates to the cathode"
+      },
+      {
+        "id": "C",
+        "text": "It does not migrate in an electrical field"
+      },
+      {
+        "id": "D",
+        "text": "It dissolves in water"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "36",
+        "question": "16",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p036-q017",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Electrophoresis separates proteins based on which property?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Molecular weight"
+      },
+      {
+        "id": "B",
+        "text": "Solubility"
+      },
+      {
+        "id": "C",
+        "text": "Net charge"
+      },
+      {
+        "id": "D",
+        "text": "Color"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "36",
+        "question": "17",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p036-q019",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "At a pH below its pI, a protein moves towards the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anode"
+      },
+      {
+        "id": "B",
+        "text": "Cathode"
+      },
+      {
+        "id": "C",
+        "text": "Neutral zone"
+      },
+      {
+        "id": "D",
+        "text": "Precipitate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "36",
+        "question": "19",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p037-q020",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What type of oxygen-binding curve does myoglobin exhibit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperbolic"
+      },
+      {
+        "id": "B",
+        "text": "Sigmoidal"
+      },
+      {
+        "id": "C",
+        "text": "Linear"
+      },
+      {
+        "id": "D",
+        "text": "Exponential"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "37",
+        "question": "20",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p037-q021",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which type of protein is soluble in water and coagulates on heating?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Albumin"
+      },
+      {
+        "id": "B",
+        "text": "Globulin"
+      },
+      {
+        "id": "C",
+        "text": "Keratin"
+      },
+      {
+        "id": "D",
+        "text": "Collagen"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "37",
+        "question": "21",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p037-q022",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Boiling collagen produces which derived protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gelatin"
+      },
+      {
+        "id": "B",
+        "text": "Elastin"
+      },
+      {
+        "id": "C",
+        "text": "Procollagen"
+      },
+      {
+        "id": "D",
+        "text": "Keratin"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "37",
+        "question": "22",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p037-q023",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following proteins is classified as sclero-protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Albumin"
+      },
+      {
+        "id": "B",
+        "text": "Keratin"
+      },
+      {
+        "id": "C",
+        "text": "Casein"
+      },
+      {
+        "id": "D",
+        "text": "Myoglobin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "37",
+        "question": "23",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p038-q024",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What type of oxygen-binding curve does hemoglobin exhibit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperbolic"
+      },
+      {
+        "id": "B",
+        "text": "Sigmoidal"
+      },
+      {
+        "id": "C",
+        "text": "Linear"
+      },
+      {
+        "id": "D",
+        "text": "Exponential"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "38",
+        "question": "24",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p038-q025",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Thalassemia is characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Excess production of α and β subunits"
+      },
+      {
+        "id": "B",
+        "text": "Reduced production of α and β subunits"
+      },
+      {
+        "id": "C",
+        "text": "Increased oxygen affinity of hemoglobin"
+      },
+      {
+        "id": "D",
+        "text": "Hemoglobin with a single polypeptide chain"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "38",
+        "question": "25",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p038-q026",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "How is thalassemia diagnosed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum analysis"
+      },
+      {
+        "id": "B",
+        "text": "Electrophoresis"
+      },
+      {
+        "id": "C",
+        "text": "Oxygen saturation tests"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin assays"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "38",
+        "question": "26",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p038-q027",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which amino acid is present at every third residue in collagen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycine"
+      },
+      {
+        "id": "B",
+        "text": "Lysine"
+      },
+      {
+        "id": "C",
+        "text": "Cystine"
+      },
+      {
+        "id": "D",
+        "text": "Arginine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "38",
+        "question": "27",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p039-q028",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the role of vitamin C in collagen biosynthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cross-linking of fibers"
+      },
+      {
+        "id": "B",
+        "text": "Hydroxylation of proline and lysine"
+      },
+      {
+        "id": "C",
+        "text": "Cleavage of procollagen"
+      },
+      {
+        "id": "D",
+        "text": "Formation of triple helix"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "39",
+        "question": "28",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p039-q029",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Ceruloplasmin is an example of which type of protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycoprotein"
+      },
+      {
+        "id": "B",
+        "text": "Metalloprotein"
+      },
+      {
+        "id": "C",
+        "text": "Lipoprotein"
+      },
+      {
+        "id": "D",
+        "text": "Phosphoprotein"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "39",
+        "question": "29",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p040-q001",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What percentage of total RNA does mRNA constitute?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5%"
+      },
+      {
+        "id": "B",
+        "text": "15%"
+      },
+      {
+        "id": "C",
+        "text": "80%"
+      },
+      {
+        "id": "D",
+        "text": "50%"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "40",
+        "question": "1",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p040-q002",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Where is mRNA synthesized?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytoplasm"
+      },
+      {
+        "id": "B",
+        "text": "Ribosomes"
+      },
+      {
+        "id": "C",
+        "text": "Nucleus"
+      },
+      {
+        "id": "D",
+        "text": "Endoplasmic reticulum"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "40",
+        "question": "2",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p040-q003",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the main function of mRNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Catalyzing peptide bonds"
+      },
+      {
+        "id": "B",
+        "text": "Carrying genetic messages from DNA for protein synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Storing genetic information"
+      },
+      {
+        "id": "D",
+        "text": "Structuring ribosomes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "40",
+        "question": "3",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p041-q004",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the structure of tRNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linear"
+      },
+      {
+        "id": "B",
+        "text": "Clover-leaf"
+      },
+      {
+        "id": "C",
+        "text": "Helical"
+      },
+      {
+        "id": "D",
+        "text": "Sheet-like"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "41",
+        "question": "4",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p041-q005",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which enzyme is responsible for peptide bond formation in rRNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transcriptase"
+      },
+      {
+        "id": "B",
+        "text": "Peptidyl transferase"
+      },
+      {
+        "id": "C",
+        "text": "DNA polymerase"
+      },
+      {
+        "id": "D",
+        "text": "Ligase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "41",
+        "question": "5",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p041-q006",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What percentage of total RNA is represented by tRNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5%"
+      },
+      {
+        "id": "B",
+        "text": "15%"
+      },
+      {
+        "id": "C",
+        "text": "80%"
+      },
+      {
+        "id": "D",
+        "text": "50%"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "41",
+        "question": "6",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p042-q007",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "Which subunits make up the human ribosome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "40S and 30S"
+      },
+      {
+        "id": "B",
+        "text": "60S and 40S"
+      },
+      {
+        "id": "C",
+        "text": "70S and 50S"
+      },
+      {
+        "id": "D",
+        "text": "50S and 30S"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "42",
+        "question": "7",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p042-q008",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "How much nucleotides does tRNA contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "60 to 65"
+      },
+      {
+        "id": "B",
+        "text": "73 to 93"
+      },
+      {
+        "id": "C",
+        "text": "300"
+      },
+      {
+        "id": "D",
+        "text": "75 to 80"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "42",
+        "question": "8",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p042-q009",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which molecule acts as the adaptor in protein synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "mRNA"
+      },
+      {
+        "id": "B",
+        "text": "tRNA"
+      },
+      {
+        "id": "C",
+        "text": "rRNA"
+      },
+      {
+        "id": "D",
+        "text": "DNA"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "42",
+        "question": "9",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p043-q010",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the last nucleotide sequence at the 3’ terminus of tRNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GGA"
+      },
+      {
+        "id": "B",
+        "text": "CCA"
+      },
+      {
+        "id": "C",
+        "text": "UAA"
+      },
+      {
+        "id": "D",
+        "text": "GUA"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "43",
+        "question": "10",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p043-q011",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is a mutation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temporary change in protein structure"
+      },
+      {
+        "id": "B",
+        "text": "Permanent change in a DNA sequence"
+      },
+      {
+        "id": "C",
+        "text": "Irreversible change in RNA structure"
+      },
+      {
+        "id": "D",
+        "text": "Random alteration in codon usage"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "43",
+        "question": "11",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p043-q012",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What type of mutation involves replacing one purine with another purine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transversion"
+      },
+      {
+        "id": "B",
+        "text": "Transition"
+      },
+      {
+        "id": "C",
+        "text": "Deletion"
+      },
+      {
+        "id": "D",
+        "text": "Insertion"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "43",
+        "question": "12",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p044-q013",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "How much nucleotides does mRNA contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "60 to 65"
+      },
+      {
+        "id": "B",
+        "text": "73 to 93"
+      },
+      {
+        "id": "C",
+        "text": "300"
+      },
+      {
+        "id": "D",
+        "text": "75 to 80"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "44",
+        "question": "13",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p044-q014",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "What is the effect of a deletion mutation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creation of new genes"
+      },
+      {
+        "id": "B",
+        "text": "Removal of amino acids"
+      },
+      {
+        "id": "C",
+        "text": "Addition of extra amino acids"
+      },
+      {
+        "id": "D",
+        "text": "No effect on the protein"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "44",
+        "question": "14",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p044-q015",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which RNA is complementary to the sense strand of DNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "tRNA"
+      },
+      {
+        "id": "B",
+        "text": "mRNA"
+      },
+      {
+        "id": "C",
+        "text": "rRNA"
+      },
+      {
+        "id": "D",
+        "text": "snRNA"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "44",
+        "question": "15",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p045-q016",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which mutation causes the entire sequence following it to read incorrectly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Substitution"
+      },
+      {
+        "id": "B",
+        "text": "Insertion"
+      },
+      {
+        "id": "C",
+        "text": "Deletion"
+      },
+      {
+        "id": "D",
+        "text": "B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "45",
+        "question": "16",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p045-q017",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "How much ribonucleotides does tRNA contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "60 to 65"
+      },
+      {
+        "id": "B",
+        "text": "73 to 93"
+      },
+      {
+        "id": "C",
+        "text": "300"
+      },
+      {
+        "id": "D",
+        "text": "75 to 80"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "45",
+        "question": "17",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p045-q018",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following is a chemical mutagen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrous Acid"
+      },
+      {
+        "id": "B",
+        "text": "Formaldehyde"
+      },
+      {
+        "id": "C",
+        "text": "Ethylmethane sulfonate (EMS)"
+      },
+      {
+        "id": "D",
+        "text": "A & B & C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "45",
+        "question": "18",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p046-q019",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-of-physiological-significance-dc2b1c0d"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What effect does UV light have on DNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deletion of nucleotides"
+      },
+      {
+        "id": "B",
+        "text": "Formation of TT dimers"
+      },
+      {
+        "id": "C",
+        "text": "Creation of new codons"
+      },
+      {
+        "id": "D",
+        "text": "Replication enhancement"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "46",
+        "question": "19",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p046-q020",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What does the Ames test evaluate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA replication speed"
+      },
+      {
+        "id": "B",
+        "text": "Mutagenesis and carcinogenesis relationship"
+      },
+      {
+        "id": "C",
+        "text": "mRNA transcription fidelity"
+      },
+      {
+        "id": "D",
+        "text": "Ribosomal function"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "46",
+        "question": "20",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p046-q021",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-molecular-biology-1bb626e3"
+    ],
+    "topic": "Molecular Biology",
+    "question": "What are the two subtypes of substitution mutations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deletion and insertion"
+      },
+      {
+        "id": "B",
+        "text": "Transition and transversion"
+      },
+      {
+        "id": "C",
+        "text": "Frameshift and missense"
+      },
+      {
+        "id": "D",
+        "text": "Silent and nonsense"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "46",
+        "question": "21",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p047-q022",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the structure of bacterial ribosomes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "40S and 30S"
+      },
+      {
+        "id": "B",
+        "text": "60S and 40S"
+      },
+      {
+        "id": "C",
+        "text": "50S and 30S"
+      },
+      {
+        "id": "D",
+        "text": "70S and 50S"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "47",
+        "question": "22",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p047-q023",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which RNA contains triplets known as codons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "tRNA"
+      },
+      {
+        "id": "B",
+        "text": "rRNA"
+      },
+      {
+        "id": "C",
+        "text": "mRNA"
+      },
+      {
+        "id": "D",
+        "text": "snRNA"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "47",
+        "question": "23",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p047-q024",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the main component of ribosomes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "mRNA"
+      },
+      {
+        "id": "B",
+        "text": "Proteins"
+      },
+      {
+        "id": "C",
+        "text": "tRNA"
+      },
+      {
+        "id": "D",
+        "text": "rRNA"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "47",
+        "question": "24",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p048-q025",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which of the following RNA types constitutes 80% of total RNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "mRNA"
+      },
+      {
+        "id": "B",
+        "text": "tRNA"
+      },
+      {
+        "id": "C",
+        "text": "rRNA"
+      },
+      {
+        "id": "D",
+        "text": "snRNA"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "48",
+        "question": "25",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p048-q026",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the definition of DNA replication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synthesis of RNA using a DNA template"
+      },
+      {
+        "id": "B",
+        "text": "Process of DNA synthesis using parent DNA strands as templates"
+      },
+      {
+        "id": "C",
+        "text": "Production of proteins using RNA"
+      },
+      {
+        "id": "D",
+        "text": "Breaking down DNA into nucleotides"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "48",
+        "question": "26",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p048-q027",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "What enzyme unwinds the DNA helix?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA polymerase III"
+      },
+      {
+        "id": "B",
+        "text": "Helicase"
+      },
+      {
+        "id": "C",
+        "text": "Ligase"
+      },
+      {
+        "id": "D",
+        "text": "Primase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "48",
+        "question": "27",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p049-q028",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "Which protein prevents the reannealing of single-stranded DNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA polymerase I"
+      },
+      {
+        "id": "B",
+        "text": "Helicase"
+      },
+      {
+        "id": "C",
+        "text": "Single-strand binding protein (DNA β Protein)"
+      },
+      {
+        "id": "D",
+        "text": "Primase"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "49",
+        "question": "28",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p049-q029",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "What are Okazaki fragments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RNA primers synthesized on the leading strand"
+      },
+      {
+        "id": "B",
+        "text": "Newly synthesized DNA segments on the lagging strand"
+      },
+      {
+        "id": "C",
+        "text": "DNA fragments on the leading strand"
+      },
+      {
+        "id": "D",
+        "text": "Enzymes involved in replication"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "49",
+        "question": "29",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p049-q030",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "Which enzyme removes RNA primers during DNA replication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Helicase"
+      },
+      {
+        "id": "B",
+        "text": "DNA polymerase I"
+      },
+      {
+        "id": "C",
+        "text": "Ligase"
+      },
+      {
+        "id": "D",
+        "text": "Primase"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "49",
+        "question": "30",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p050-q031",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What enzyme repairs nicks in the DNA strand?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Helicase"
+      },
+      {
+        "id": "B",
+        "text": "Primase"
+      },
+      {
+        "id": "C",
+        "text": "DNA ligase"
+      },
+      {
+        "id": "D",
+        "text": "DNA polymerase III"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "50",
+        "question": "31",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p050-q032",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "What molecule serves as the primer for DNA synthesis in E. coli?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA"
+      },
+      {
+        "id": "B",
+        "text": "Protein"
+      },
+      {
+        "id": "C",
+        "text": "RNA"
+      },
+      {
+        "id": "D",
+        "text": "Lipid"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "50",
+        "question": "32",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p050-q033",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "What energy source drives helicase activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GTP"
+      },
+      {
+        "id": "B",
+        "text": "ATP"
+      },
+      {
+        "id": "C",
+        "text": "CTP"
+      },
+      {
+        "id": "D",
+        "text": "NADH"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "50",
+        "question": "33",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p051-q034",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "The synthesis of Okazaki fragments is terminated when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA polymerase I is activated"
+      },
+      {
+        "id": "B",
+        "text": "DNA ligase completes synthesis"
+      },
+      {
+        "id": "C",
+        "text": "DNA polymerase III encounters the previous RNA primer"
+      },
+      {
+        "id": "D",
+        "text": "Helicase reaches the replication fork"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "51",
+        "question": "34",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p051-q035",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-12c9ppfg1ts6rzod9ny54bgj2k-629kje"
+    ],
+    "topic": "1 bone of upper",
+    "question": "What process directly follows the removal of RNA primers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of the replication fork"
+      },
+      {
+        "id": "B",
+        "text": "Sealing of nicks by DNA ligase"
+      },
+      {
+        "id": "C",
+        "text": "Synthesis of new primers"
+      },
+      {
+        "id": "D",
+        "text": "Rewinding of the DNA helix"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "51",
+        "question": "35",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p051-q036",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is transcription?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA synthesis using RNA templates"
+      },
+      {
+        "id": "B",
+        "text": "RNA synthesis using DNA templates"
+      },
+      {
+        "id": "C",
+        "text": "Protein synthesis using DNA templates"
+      },
+      {
+        "id": "D",
+        "text": "DNA replication"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "51",
+        "question": "36",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p052-q037",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "Which enzyme synthesizes RNA in prokaryotes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RNA polymerase"
+      },
+      {
+        "id": "B",
+        "text": "DNA polymerase"
+      },
+      {
+        "id": "C",
+        "text": "Ligase"
+      },
+      {
+        "id": "D",
+        "text": "Helicase"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "52",
+        "question": "37",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p052-q038",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-anatomy-general-anatomy-80a3c7d1"
+    ],
+    "topic": "General Anatomy",
+    "question": "What is the direction of RNA synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3’ to 5’"
+      },
+      {
+        "id": "B",
+        "text": "5’ to 3’"
+      },
+      {
+        "id": "C",
+        "text": "Random"
+      },
+      {
+        "id": "D",
+        "text": "Both directions"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "52",
+        "question": "38",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p052-q039",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "What is the Pribnow box sequence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GATCGA"
+      },
+      {
+        "id": "B",
+        "text": "TATAATG"
+      },
+      {
+        "id": "C",
+        "text": "CTGACGA"
+      },
+      {
+        "id": "D",
+        "text": "AGGCTC"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "52",
+        "question": "39",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p053-q040",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "Which sequence is upstream from the Pribnow box?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shine-Dalgarno sequence"
+      },
+      {
+        "id": "B",
+        "text": "-35 sequence"
+      },
+      {
+        "id": "C",
+        "text": "Stop codon"
+      },
+      {
+        "id": "D",
+        "text": "Origin of replication"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "53",
+        "question": "40",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p053-q041",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the role of rho protein in transcription?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Synthesizes RNA primers"
+      },
+      {
+        "id": "B",
+        "text": "Facilitates DNA replication"
+      },
+      {
+        "id": "C",
+        "text": "Terminates transcription"
+      },
+      {
+        "id": "D",
+        "text": "Unwinds RNA strands"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "53",
+        "question": "41",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p053-q042",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "Which RNA polymerase is inhibited by α-amanitin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RNA Pol I"
+      },
+      {
+        "id": "B",
+        "text": "RNA Pol II"
+      },
+      {
+        "id": "C",
+        "text": "RNA Pol III"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "53",
+        "question": "42",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p054-q043",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "What type of RNA does RNA polymerase III synthesize?",
+    "options": [
+      {
+        "id": "A",
+        "text": "rRNA"
+      },
+      {
+        "id": "B",
+        "text": "mRNA"
+      },
+      {
+        "id": "C",
+        "text": "tRNA and 5S RNA genes"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "54",
+        "question": "43",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p054-q044",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Which ion is required for RNA synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sodium"
+      },
+      {
+        "id": "B",
+        "text": "Magnesium or Manganese"
+      },
+      {
+        "id": "C",
+        "text": "Calcium"
+      },
+      {
+        "id": "D",
+        "text": "Potassium"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "54",
+        "question": "44",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p054-q045",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "What is a key inhibitor of RNA chain elongation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rifamycin SV"
+      },
+      {
+        "id": "B",
+        "text": "Helicase inhibitors"
+      },
+      {
+        "id": "C",
+        "text": "DNA ligase"
+      },
+      {
+        "id": "D",
+        "text": "Rho factor"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "54",
+        "question": "45",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p055-q046",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "What is the main site of transcription in eukaryotic cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytoplasm"
+      },
+      {
+        "id": "B",
+        "text": "Nucleus"
+      },
+      {
+        "id": "C",
+        "text": "Nucleolus"
+      },
+      {
+        "id": "D",
+        "text": "Ribosome"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "55",
+        "question": "46",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p055-q047",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "Which stage of transcription involves the sigma subunit recognizing the promoter region?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binding of RNA polymerase"
+      },
+      {
+        "id": "B",
+        "text": "Chain elongation"
+      },
+      {
+        "id": "C",
+        "text": "Chain termination"
+      },
+      {
+        "id": "D",
+        "text": "Rho-dependent termination"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "55",
+        "question": "47",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p055-q048",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "Which RNA polymerase is responsible for mRNA synthesis in eukaryotes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RNA Pol I"
+      },
+      {
+        "id": "B",
+        "text": "RNA Pol II"
+      },
+      {
+        "id": "C",
+        "text": "RNA Pol III"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "55",
+        "question": "48",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p056-q049",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "Which enzyme transcribes rRNA genes in eukaryotes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "RNA Pol II"
+      },
+      {
+        "id": "B",
+        "text": "RNA Pol III"
+      },
+      {
+        "id": "C",
+        "text": "RNA Pol I"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "56",
+        "question": "49",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1K3F-h-p056-q050",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
+    ],
+    "topic": "Nucleic acid Chemistry & Molecular biology",
+    "question": "What happens to pyrophosphate (PPi) during RNA synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Incorporated into the RNA chain"
+      },
+      {
+        "id": "B",
+        "text": "Hydrolyzed by pyrophosphatases"
+      },
+      {
+        "id": "C",
+        "text": "Remains intact"
+      },
+      {
+        "id": "D",
+        "text": "Forms part of the DNA template"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Biochemistry MCQ (Final).pdf",
+        "page": "56",
+        "question": "50",
+        "driveId": "1K3F-hZORa20SJJfM6sFqDuu89rSNoSL-"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p001-q001",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Fields of psychology include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Developmental psychology."
+      },
+      {
+        "id": "B",
+        "text": "Experimental psychology."
+      },
+      {
+        "id": "C",
+        "text": "Social psychology."
+      },
+      {
+        "id": "D",
+        "text": "All of the above. Answer is D"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "1",
+        "question": "1",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p001-q002",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A child is largely nonverbal, is learning to coordinate purposeful movements with sense information, and is developing the concept of object permanence. The child is in Piaget's.......stage",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preoperational"
+      },
+      {
+        "id": "B",
+        "text": "Concrete operational."
+      },
+      {
+        "id": "C",
+        "text": "Sensorimotor."
+      },
+      {
+        "id": "D",
+        "text": "Formal operations."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "1",
+        "question": "2",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p001-q003",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Pavlov's initial interest in classical conditioning was stimulated when he observed his research dogs salivating at the sight of",
+    "options": [
+      {
+        "id": "A",
+        "text": "food"
+      },
+      {
+        "id": "B",
+        "text": "Saliva"
+      },
+      {
+        "id": "C",
+        "text": "The food dish"
+      },
+      {
+        "id": "D",
+        "text": "The attendants"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "1",
+        "question": "3",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p001-q004",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-ul-anatomy-72a7fa28e8"
+    ],
+    "topic": "Upper Limb Anatomy — Pectoral Region, Axilla and Axillary Artery",
+    "question": "One of Freud's major contributions was his",
+    "options": [
+      {
+        "id": "A",
+        "text": "Belief in the concept of libido, sexual desires, and biological instincts."
+      },
+      {
+        "id": "B",
+        "text": "Belief that the first years of life help to shape personality."
+      },
+      {
+        "id": "C",
+        "text": "Discovery of complexes during the genital stage."
+      },
+      {
+        "id": "D",
+        "text": "Elaboration of the humanistic approach to personality development"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "1",
+        "question": "4",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p001-q005",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A rigid mental set can be a barrier to problem solving. Which of the following refers to a? similar barrier to problem solving",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oversimplification."
+      },
+      {
+        "id": "B",
+        "text": "Functional fixedness."
+      },
+      {
+        "id": "C",
+        "text": "Invalid reasoning"
+      },
+      {
+        "id": "D",
+        "text": "Divergent problem solving."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "1",
+        "question": "5",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p001-q006",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A toddler learning to use the toilet who sometimes feels bad when he or she 'messes up is at Erikson's stage called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Identity versus role confusion."
+      },
+      {
+        "id": "B",
+        "text": "initiative versus guilt"
+      },
+      {
+        "id": "C",
+        "text": "Autonomy versus shame and doubt"
+      },
+      {
+        "id": "D",
+        "text": "Intimacy versus isolation"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "1",
+        "question": "6",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p001-q007",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-10-thinking-d7c5822b"
+    ],
+    "topic": "10. Thinking",
+    "question": "By the late nineteenth century, a new definition of psychology Iad gained favor. Psychology was said to be the science of...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mind."
+      },
+      {
+        "id": "B",
+        "text": "Consciousness."
+      },
+      {
+        "id": "C",
+        "text": "Computers. D r . A D E L 2 | 20"
+      },
+      {
+        "id": "D",
+        "text": "Behavior."
+      },
+      {
+        "id": "E",
+        "text": "Philosophy. Answer is D"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "1",
+        "question": "7",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p002-q008",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Behavioral approach in psychology deals with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The external stimuli of the environment."
+      },
+      {
+        "id": "B",
+        "text": "The unconscious motives."
+      },
+      {
+        "id": "C",
+        "text": "The biological changes."
+      },
+      {
+        "id": "D",
+        "text": "All of the above. Answer is A"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "2",
+        "question": "8",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p002-q009",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "A clinical psychologist works in all of the following EXCEPT",
+    "options": [
+      {
+        "id": "B",
+        "text": "Marital therapy."
+      },
+      {
+        "id": "C",
+        "text": "Pharmacotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Diagnostic interviews."
+      },
+      {
+        "id": "E",
+        "text": "Cognitive behavioral psychotherapy. Answer is B"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "2",
+        "question": "9",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p002-q010",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Essay questions tend to be more difficult than multiple choices because with an essay question",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is more proactive inhibition."
+      },
+      {
+        "id": "B",
+        "text": "There are more cues to stimulate memory."
+      },
+      {
+        "id": "C",
+        "text": "There is more interference possible."
+      },
+      {
+        "id": "D",
+        "text": "Recall is required rather than recognition"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "2",
+        "question": "10",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p002-q011",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A child is frightened by a loud noise while playing with a cat. If the child learns to fear the cat, it can be said that the cat was",
+    "options": [
+      {
+        "id": "A",
+        "text": "The unconditioned stimulus (US)."
+      },
+      {
+        "id": "B",
+        "text": "A generalization response."
+      },
+      {
+        "id": "C",
+        "text": "A conditioned Stimulus."
+      },
+      {
+        "id": "D",
+        "text": "The unconditioned response (UR)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "2",
+        "question": "11",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p002-q012",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The fact that objects that are near each other tend to be grouped together is known an",
+    "options": [
+      {
+        "id": "A",
+        "text": "Similarity."
+      },
+      {
+        "id": "B",
+        "text": "Closure."
+      },
+      {
+        "id": "C",
+        "text": "Nearness."
+      },
+      {
+        "id": "D",
+        "text": "Continuation."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "2",
+        "question": "12",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p002-q013",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The stimuli below are seen as one group of circles and one group of squares due to the organizational principle of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continuity D r . A D E L 3 | 20"
+      },
+      {
+        "id": "B",
+        "text": "Closure."
+      },
+      {
+        "id": "C",
+        "text": "Nearness"
+      },
+      {
+        "id": "D",
+        "text": "Similarity"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "2",
+        "question": "13",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p003-q014",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-4-learning-c9c004ae"
+    ],
+    "topic": "4. Learning",
+    "question": "In Thorndike's law of effect, events critical for conditioning",
+    "options": [
+      {
+        "id": "A",
+        "text": "Are unrelated to the response except during extinction."
+      },
+      {
+        "id": "B",
+        "text": "Occur after the response"
+      },
+      {
+        "id": "C",
+        "text": "Occur before the response."
+      },
+      {
+        "id": "D",
+        "text": "Occur simultaneously with the response."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "3",
+        "question": "14",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p003-q015",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "What is the term used to describe the idea that people get their aggression out of? system\" by playing violent sports",
+    "options": [
+      {
+        "id": "A",
+        "text": "The emotion-purge cycle."
+      },
+      {
+        "id": "B",
+        "text": "Cachexia."
+      },
+      {
+        "id": "C",
+        "text": "Vector viewing."
+      },
+      {
+        "id": "D",
+        "text": "Catharsis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "3",
+        "question": "15",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p003-q016",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-2-developmental-psychology-4df4e502"
+    ],
+    "topic": "2. Developmental psychology",
+    "question": "According to Jean Piaget cognitive development theory, the concrete operational stage is characterized by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Grasping concepts of conservation of mass and understanding relations."
+      },
+      {
+        "id": "B",
+        "text": "Forming hypothesis and systematically testing them"
+      },
+      {
+        "id": "C",
+        "text": "Symbolic thinking"
+      },
+      {
+        "id": "D",
+        "text": "Occurring in ages from 2 to 7 years old"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "3",
+        "question": "16",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p003-q017",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Television advertisements that are in black and white are just trying to take advantage of? which attention getting technique",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contrast"
+      },
+      {
+        "id": "B",
+        "text": "Motion"
+      },
+      {
+        "id": "C",
+        "text": "Loudness"
+      },
+      {
+        "id": "D",
+        "text": "Repetition"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "3",
+        "question": "17",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p003-q018",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-2-learning-memory-thinking-intelligence-8301a623"
+    ],
+    "topic": "2_Learning_memory_thinking_intelligence",
+    "question": "One of the key factors of emotional intelligence is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Self-management."
+      },
+      {
+        "id": "B",
+        "text": "Social awareness."
+      },
+      {
+        "id": "C",
+        "text": "Self-awareness."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "3",
+        "question": "18",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p003-q019",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-and-doctor-patient-relationship-5ff15324"
+    ],
+    "topic": "Introduction to Psychology and the Doctor–Patient Relationship",
+    "question": "Models of the doctor patient relationship include",
+    "options": [
+      {
+        "id": "A",
+        "text": "The active passive model."
+      },
+      {
+        "id": "B",
+        "text": "None of the above. D r . A D E L 4 | 20"
+      },
+      {
+        "id": "C",
+        "text": "Skill for specific situation model."
+      },
+      {
+        "id": "D",
+        "text": "Doctor satisfaction model."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "3",
+        "question": "19",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p004-q020",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-4-learning-c9c004ae"
+    ],
+    "topic": "4. Learning",
+    "question": "Presenting the conditioned stimulus without the unconditioned stimulus will result in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generalization."
+      },
+      {
+        "id": "B",
+        "text": "Reinforcement."
+      },
+      {
+        "id": "C",
+        "text": "Extinction."
+      },
+      {
+        "id": "D",
+        "text": "Spontaneous recovery"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "4",
+        "question": "20",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p004-q021",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A common element in most social psychological definitions of aggression is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actual harm or injury to persons."
+      },
+      {
+        "id": "B",
+        "text": "Hurting people and destruction of property"
+      },
+      {
+        "id": "C",
+        "text": "The intent to harm."
+      },
+      {
+        "id": "D",
+        "text": "None of the above."
+      },
+      {
+        "id": "E",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "4",
+        "question": "21",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p004-q022",
+    "moduleId": "sta101",
+    "lectureIds": [
+      "101-sta101-biostatistics-2-types-of-data-7762ad9f"
+    ],
+    "topic": "2-Types of data",
+    "question": "The distribution of IQ scores",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shows that most people score between 80 and 100."
+      },
+      {
+        "id": "B",
+        "text": "Falls off abruptly above 100."
+      },
+      {
+        "id": "C",
+        "text": "Is approximately normal or bell-shaped."
+      },
+      {
+        "id": "D",
+        "text": "Reveals a difference in the average for men and women."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 2-Types of data) and is marked unverified.",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "4",
+        "question": "22",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p004-q023",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The debate among psychologists regarding the relative contributions of environment und heredity to the developmental process is called",
+    "options": [
+      {
+        "id": "A",
+        "text": "The critical period."
+      },
+      {
+        "id": "B",
+        "text": "The nature-nurture controversy."
+      },
+      {
+        "id": "C",
+        "text": "The stage controversy."
+      },
+      {
+        "id": "D",
+        "text": "BehaviorIsm. Answer is B"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "4",
+        "question": "23",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p004-q024",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Developmental psychology is a branch of psychology concerned with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Factors that shape behavior from birth to old age."
+      },
+      {
+        "id": "B",
+        "text": "Social relation."
+      },
+      {
+        "id": "C",
+        "text": "Frustration."
+      },
+      {
+        "id": "D",
+        "text": "Aggression. Answer is A"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "4",
+        "question": "24",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p004-q025",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "Concept formation refers to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inductive as opposed to deductive thinking."
+      },
+      {
+        "id": "B",
+        "text": "Organizing experiences into meaningful categories. D r . A D E L 5 | 20"
+      },
+      {
+        "id": "C",
+        "text": "The application of transformation rules to basic sentences."
+      },
+      {
+        "id": "D",
+        "text": "The organization of phonemes and morphemes into meaningful thoughts."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "4",
+        "question": "25",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p005-q026",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Maslow called the higher needs",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deficit or deficiency needs."
+      },
+      {
+        "id": "B",
+        "text": "Biological needs."
+      },
+      {
+        "id": "C",
+        "text": "Satisfaction needs."
+      },
+      {
+        "id": "D",
+        "text": "Growth or being needs."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "5",
+        "question": "26",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p005-q027",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Which theory of aggression argues that the blocking of one's goals will lead to aggressive behavior because of anger and hostility",
+    "options": [
+      {
+        "id": "A",
+        "text": "The frustration-aggression theory."
+      },
+      {
+        "id": "B",
+        "text": "The instinct theory."
+      },
+      {
+        "id": "C",
+        "text": "The social learning theory."
+      },
+      {
+        "id": "D",
+        "text": "The excitation-transfer theory."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "5",
+        "question": "27",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p005-q028",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "What are the three stages of the general adaptation syndrome (GAS)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resistance, Alarm, Homeostasis."
+      },
+      {
+        "id": "B",
+        "text": "Resistance. Exhaustion, Relaxation"
+      },
+      {
+        "id": "C",
+        "text": "Alarm, Fight, Relaxation."
+      },
+      {
+        "id": "D",
+        "text": "Alarm. Control, Exhaustion"
+      },
+      {
+        "id": "E",
+        "text": "Alarm, Resistance, Exhaustion."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "5",
+        "question": "28",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p005-q029",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The process of primary appraisal involves the evaluation of one's",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perception of the event."
+      },
+      {
+        "id": "B",
+        "text": "Coping ability and resources."
+      },
+      {
+        "id": "C",
+        "text": "Current emotional state."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "5",
+        "question": "29",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p005-q030",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Howard Gardner has theorized all of the following types of intelligence EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Language."
+      },
+      {
+        "id": "B",
+        "text": "Interpersonal skills."
+      },
+      {
+        "id": "C",
+        "text": "Intrapersonal skills"
+      },
+      {
+        "id": "D",
+        "text": "Creativity."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "5",
+        "question": "30",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p005-q031",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "Distress can lead to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Improved emotional wellness"
+      },
+      {
+        "id": "B",
+        "text": "Mental dysfunction"
+      },
+      {
+        "id": "C",
+        "text": "Enhanced cardiovascular function."
+      },
+      {
+        "id": "D",
+        "text": "Enhanced immunity."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "5",
+        "question": "31",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p006-q032",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "According to the interference theory of forgetting",
+    "options": [
+      {
+        "id": "A",
+        "text": "Forgetting is directly related to the complexity and meaningfulness of the incoming information."
+      },
+      {
+        "id": "B",
+        "text": "Cues present at the time of learning interfere with memory retrieval."
+      },
+      {
+        "id": "C",
+        "text": "Memory capacity is limited so that when new information is brought in, older memories must be removed."
+      },
+      {
+        "id": "D",
+        "text": "New learning can inhibit the retrieval of stored memory, and vice-versa."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "6",
+        "question": "32",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p006-q033",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "IQ may be defined as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chronological age (CA)/Mental age (MA) x100."
+      },
+      {
+        "id": "B",
+        "text": "Mental age (MA/100 x Chronological age (CA)"
+      },
+      {
+        "id": "C",
+        "text": "Mental age (MA) /Chronological age (CA) x 100."
+      },
+      {
+        "id": "D",
+        "text": "Mental age (MA) x Chronological age (CA) x 100."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "6",
+        "question": "33",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p006-q034",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-psychology-2-c8b23541"
+    ],
+    "topic": "Psychology 2",
+    "question": "Bullying is a type of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hostile aggression."
+      },
+      {
+        "id": "B",
+        "text": "Direct aggression."
+      },
+      {
+        "id": "C",
+        "text": "instrumental aggression."
+      },
+      {
+        "id": "D",
+        "text": "Relational aggression."
+      },
+      {
+        "id": "E",
+        "text": "Indirect aggression."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "6",
+        "question": "34",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p006-q035",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-9-stress-20e5ff6b"
+    ],
+    "topic": "9. Stress",
+    "question": "Jimmy refuses to eat a hamburger because he remembers how bad the last burger he ate was Jimmy has a negative which is an example of processing",
+    "options": [
+      {
+        "id": "A",
+        "text": "Difference, top-down"
+      },
+      {
+        "id": "B",
+        "text": "Perception, bottom-up"
+      },
+      {
+        "id": "C",
+        "text": "Memory, bottom-up"
+      },
+      {
+        "id": "D",
+        "text": "Difference; bottom-up"
+      },
+      {
+        "id": "E",
+        "text": "perception, top-down"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "6",
+        "question": "35",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p006-q036",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-psychology-1-55a1dc23"
+    ],
+    "topic": "Psychology 1",
+    "question": "The humanistic viewpoint emphasizes which of the following",
+    "options": [
+      {
+        "id": "A",
+        "text": "The idea that \"the environment is the key causal matrix."
+      },
+      {
+        "id": "B",
+        "text": "Determinism, the unconscious and biological drives."
+      },
+      {
+        "id": "C",
+        "text": "Natural selection and practical skills."
+      },
+      {
+        "id": "D",
+        "text": "Free will, self-image, and self-actualization."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "6",
+        "question": "36",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p007-q038",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-2-developmental-psychology-4df4e502"
+    ],
+    "topic": "2. Developmental psychology",
+    "question": "In moral development, conventional conformity means",
+    "options": [
+      {
+        "id": "A",
+        "text": "The individual behaves appropriately to receive a reward."
+      },
+      {
+        "id": "B",
+        "text": "The individual behaves appropriately to respect rules and laws."
+      },
+      {
+        "id": "C",
+        "text": "The individual behaves appropriately to avoid punishment."
+      },
+      {
+        "id": "D",
+        "text": "The individual behaves appropriately to avoid disapproval by others."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "7",
+        "question": "38",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p007-q039",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Why are mnemonic devices effective?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memory depends on retrieval strategies"
+      },
+      {
+        "id": "B",
+        "text": "They stir up emotions."
+      },
+      {
+        "id": "C",
+        "text": "To remember material, you must first pay attention to it."
+      },
+      {
+        "id": "D",
+        "text": "Memory depends on the strategy of memory organization and how often it is rehearsed"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "7",
+        "question": "39",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p007-q040",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-4-learning-c9c004ae"
+    ],
+    "topic": "4. Learning",
+    "question": "In operant conditioning, the reinforcer occurs ------ the response, and in classical --------------conditioning. it occurs",
+    "options": [
+      {
+        "id": "A",
+        "text": "After; after"
+      },
+      {
+        "id": "B",
+        "text": "Before; after"
+      },
+      {
+        "id": "C",
+        "text": "After, before"
+      },
+      {
+        "id": "D",
+        "text": "Before; before"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "7",
+        "question": "40",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p007-q041",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Kohlberg identified the three levels of moral development as the",
+    "options": [
+      {
+        "id": "A",
+        "text": "Self-interested, social, and personal"
+      },
+      {
+        "id": "B",
+        "text": "Conditional, unconditional, and post conditional."
+      },
+      {
+        "id": "C",
+        "text": "Preconventional, conventional, and postconventional."
+      },
+      {
+        "id": "D",
+        "text": "Premoral, conventional. and postethical."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "7",
+        "question": "41",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p007-q042",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-pharmacology-drive-145omn5q7gjqpsnfub7r-n-capaafjcaq"
+    ],
+    "topic": "Autonomic Pharmacology (M.Haitham)",
+    "question": "All of the following are types of attention EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "autonomic attention"
+      },
+      {
+        "id": "B",
+        "text": "Voluntary attention"
+      },
+      {
+        "id": "C",
+        "text": "Involuntary attention"
+      },
+      {
+        "id": "D",
+        "text": "spontaneous attention"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "7",
+        "question": "42",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p007-q043",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-skm-068c657e99"
+    ],
+    "topic": "Skeletal Muscle Physiology — Neuromuscular Junction and Motor Unit",
+    "question": "In evolutional theory",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aggression is destructive."
+      },
+      {
+        "id": "B",
+        "text": "Aggression is some sort of negative energy."
+      },
+      {
+        "id": "C",
+        "text": "Aggression is beneficial for survival."
+      },
+      {
+        "id": "D",
+        "text": "Aggression is resolved by adulthood."
+      },
+      {
+        "id": "E",
+        "text": "Freud is the founder of this theory."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "7",
+        "question": "43",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p007-q044",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "An imaginary perception, such as seeing, hearing, or smelling something that does not exist in the external world is called a (n) D r . A D E L 8 | 20",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hallucination."
+      },
+      {
+        "id": "B",
+        "text": "Illusion."
+      },
+      {
+        "id": "C",
+        "text": "Müller-Lyer illusion."
+      },
+      {
+        "id": "D",
+        "text": "Stroboscopic movement."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "7",
+        "question": "44",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p008-q045",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "Which of the following is/are part of the definition of learning",
+    "options": [
+      {
+        "id": "A",
+        "text": "relatively permanent"
+      },
+      {
+        "id": "B",
+        "text": "brought about by experience"
+      },
+      {
+        "id": "C",
+        "text": "change in behavior"
+      },
+      {
+        "id": "D",
+        "text": "all of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "8",
+        "question": "45",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p008-q046",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-7-memory-8370c9ef"
+    ],
+    "topic": "7. Memory",
+    "question": "Procedural memory, unlike declarative memory is responsible for",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preserves images."
+      },
+      {
+        "id": "B",
+        "text": "Involves the hippocampus."
+      },
+      {
+        "id": "C",
+        "text": "Involves sequences or routines."
+      },
+      {
+        "id": "D",
+        "text": "Includes sounds and smells."
+      },
+      {
+        "id": "E",
+        "text": "Records facts."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "8",
+        "question": "46",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p008-q047",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The inability to realize that a problem can be solved by using a familiar object in an unusual way is likely due to a mental set known as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Divergent thinking"
+      },
+      {
+        "id": "B",
+        "text": "Creative thinking"
+      },
+      {
+        "id": "C",
+        "text": "Convergent thinking"
+      },
+      {
+        "id": "D",
+        "text": "Functional fixedness"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "8",
+        "question": "47",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p008-q048",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-7-memory-8370c9ef"
+    ],
+    "topic": "7. Memory",
+    "question": "The process of holding information in memory is referred to as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Organization."
+      },
+      {
+        "id": "B",
+        "text": "Encoding"
+      },
+      {
+        "id": "C",
+        "text": "Retrieval"
+      },
+      {
+        "id": "D",
+        "text": "Storage"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "8",
+        "question": "48",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p008-q049",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A worker high in emotional intelligence would engage in such behaviors as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dealing with the anger of a dissatisfied customer."
+      },
+      {
+        "id": "B",
+        "text": "Being able to tell whether a customer's \"maybe\" means \"yes\" or \"no.\""
+      },
+      {
+        "id": "C",
+        "text": "Recognizing when a coworker needs help but is too embarrassed to ask"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "8",
+        "question": "49",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p008-q050",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "is the capacity for learning certain and specific abilities",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scholastic"
+      },
+      {
+        "id": "B",
+        "text": "Aptitude"
+      },
+      {
+        "id": "C",
+        "text": "Achievement"
+      },
+      {
+        "id": "D",
+        "text": "Intelligence D r . A D E L 9 | 20"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "8",
+        "question": "50",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p009-q051",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "who was a pioneer in social psychology, demonstrating the effects of observational Learning and aggression in children",
+    "options": [
+      {
+        "id": "A",
+        "text": "Albert Bandura"
+      },
+      {
+        "id": "B",
+        "text": "Sigmund Freud"
+      },
+      {
+        "id": "C",
+        "text": "Ivan Pavlov"
+      },
+      {
+        "id": "D",
+        "text": "John B. Watson"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "9",
+        "question": "51",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p009-q052",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-9-stress-20e5ff6b"
+    ],
+    "topic": "9. Stress",
+    "question": "Emotion-focused efforts would be most effective in coping with the stress of which situation",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waiting to hear if your job application was accepted."
+      },
+      {
+        "id": "B",
+        "text": "Having two final exams scheduled for the same day."
+      },
+      {
+        "id": "C",
+        "text": "Receiving a notice that the exam results will be out next week."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "9",
+        "question": "52",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p009-q053",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-6-aggression-and-violence-96a72757"
+    ],
+    "topic": "6. Aggression and violence",
+    "question": "Frustration probably encourages aggression because it",
+    "options": [
+      {
+        "id": "A",
+        "text": "Triggers genetic mechanisms."
+      },
+      {
+        "id": "B",
+        "text": "Triggers biological cues for aggression."
+      },
+      {
+        "id": "C",
+        "text": "Relieves tension."
+      },
+      {
+        "id": "D",
+        "text": "Raises arousal levels and sensitivity to cues for aggression."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: 6. Aggression and violence) and is marked unverified.",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "9",
+        "question": "53",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p009-q054",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-8-intelligence-aa026c52"
+    ],
+    "topic": "8. Intelligence",
+    "question": "Aptitude is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Checking of the effect of therapy on Intellectual ability."
+      },
+      {
+        "id": "B",
+        "text": "Measuring of intellectual impairment in certain diseases."
+      },
+      {
+        "id": "C",
+        "text": "The prediction ability."
+      },
+      {
+        "id": "D",
+        "text": "Arithmetic prodigies."
+      },
+      {
+        "id": "E",
+        "text": "Measurement of individual ability."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "9",
+        "question": "54",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p009-q055",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The first step in placing information into memory storage is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sensory memory."
+      },
+      {
+        "id": "B",
+        "text": "Short-term memory."
+      },
+      {
+        "id": "C",
+        "text": "Mnemonic memory."
+      },
+      {
+        "id": "D",
+        "text": "Rehearsal"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "9",
+        "question": "55",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p009-q056",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The cognitive process known as thinking occurs when an individual freely considers a variety of potential solutions to artistic, Literary, scientific, or practical problems",
+    "options": [
+      {
+        "id": "A",
+        "text": "Convergent."
+      },
+      {
+        "id": "B",
+        "text": "Heuristic."
+      },
+      {
+        "id": "C",
+        "text": "Extravagant."
+      },
+      {
+        "id": "D",
+        "text": "Divergent"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "9",
+        "question": "56",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p010-q057",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "The unconscious contains",
+    "options": [
+      {
+        "id": "A",
+        "text": "Everything we are aware of at a given moment."
+      },
+      {
+        "id": "B",
+        "text": "Material that can easily be brought to awareness."
+      },
+      {
+        "id": "C",
+        "text": "Thoughts, perceptions, and memories."
+      },
+      {
+        "id": "D",
+        "text": "Repressed memories and emotions."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "10",
+        "question": "57",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p010-q058",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Charles Spearman believed that--a single determinant was responsible for a person's overall intelligence",
+    "options": [
+      {
+        "id": "A",
+        "text": "G factor."
+      },
+      {
+        "id": "B",
+        "text": "Triarchic."
+      },
+      {
+        "id": "C",
+        "text": "primary abilities."
+      },
+      {
+        "id": "D",
+        "text": "factor."
+      },
+      {
+        "id": "E",
+        "text": "Creativity."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "10",
+        "question": "58",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p010-q059",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Generating a large number of possible solutions is✓",
+    "options": [
+      {
+        "id": "A",
+        "text": "illumination."
+      },
+      {
+        "id": "B",
+        "text": "coriginality."
+      },
+      {
+        "id": "C",
+        "text": "Verification."
+      },
+      {
+        "id": "D",
+        "text": "Flexiblity."
+      },
+      {
+        "id": "E",
+        "text": "Fluency"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "10",
+        "question": "59",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p010-q060",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-and-doctor-patient-relationship-5ff15324"
+    ],
+    "topic": "Introduction to Psychology and the Doctor–Patient Relationship",
+    "question": "In the teacher student model of doctor patient relationship",
+    "options": [
+      {
+        "id": "A",
+        "text": "The role of the patient takes the form of dependence and acceptance."
+      },
+      {
+        "id": "B",
+        "text": "The role of the patient is equal to the doctor."
+      },
+      {
+        "id": "C",
+        "text": "The role of the patient is helpful to the doctor."
+      },
+      {
+        "id": "D",
+        "text": "The patient assumes no responsibility for his/her own"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology and the Doctor–Patient Relationship) and is marked unverified.",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "10",
+        "question": "60",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p010-q061",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
+    ],
+    "topic": "Carbohydrates",
+    "question": "The process of converting physical energy into neural code is called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sensation"
+      },
+      {
+        "id": "B",
+        "text": "Selective attention"
+      },
+      {
+        "id": "C",
+        "text": "Weber's law"
+      },
+      {
+        "id": "D",
+        "text": "Perception"
+      },
+      {
+        "id": "E",
+        "text": "Transduction"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "10",
+        "question": "61",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p010-q062",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "If a girl has an intelligence quotient is 100, we know that she has a",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perfect score on a set of age-related tests. O"
+      },
+      {
+        "id": "B",
+        "text": "Mental age below those of children with the same"
+      },
+      {
+        "id": "C",
+        "text": "same age who took the test."
+      },
+      {
+        "id": "D",
+        "text": "Test performance superior to 90% of other children the"
+      },
+      {
+        "id": "E",
+        "text": "Mental age typical of children who have the same chronological age."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "10",
+        "question": "62",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p010-q063",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Information gathering skills mean",
+    "options": [
+      {
+        "id": "A",
+        "text": "Communication skills. D r . A D E L 11 | 20"
+      },
+      {
+        "id": "B",
+        "text": "Eliciting information from the patient."
+      },
+      {
+        "id": "C",
+        "text": "None of the above."
+      },
+      {
+        "id": "D",
+        "text": "Skills for specific situations."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "10",
+        "question": "63",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p011-q064",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "Which of the following is an unconscious personality structure made up of the reality self. responsible for compromising and maintaining harmony",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subconscious."
+      },
+      {
+        "id": "B",
+        "text": "Superego."
+      },
+      {
+        "id": "C",
+        "text": "Id."
+      },
+      {
+        "id": "D",
+        "text": "Ego."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "11",
+        "question": "64",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p011-q065",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The five-dimension model of personality postulated by Esyenck includes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sense of humor,"
+      },
+      {
+        "id": "B",
+        "text": "Agreeableness."
+      },
+      {
+        "id": "C",
+        "text": "Social interactionism."
+      },
+      {
+        "id": "D",
+        "text": "Neuroticism."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "11",
+        "question": "65",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p011-q066",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "Which of the following is a disorder of perception",
+    "options": [
+      {
+        "id": "A",
+        "text": "None of the above"
+      },
+      {
+        "id": "B",
+        "text": "Perceptual loss"
+      },
+      {
+        "id": "C",
+        "text": "Perceptual deception"
+      },
+      {
+        "id": "D",
+        "text": "perceptual distortion"
+      },
+      {
+        "id": "E",
+        "text": "all of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "11",
+        "question": "66",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p011-q067",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-5-attention-and-perception-6548eab5"
+    ],
+    "topic": "5. Attention and perception",
+    "question": "Visual agnosia is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perceptual loss."
+      },
+      {
+        "id": "B",
+        "text": "Perceptual deception."
+      },
+      {
+        "id": "C",
+        "text": "Precognition."
+      },
+      {
+        "id": "D",
+        "text": "Perceptual distortion."
+      },
+      {
+        "id": "E",
+        "text": "Hallucination."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "11",
+        "question": "67",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p011-q068",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-7-memory-8370c9ef"
+    ],
+    "topic": "7. Memory",
+    "question": "Anatomical areas in memory includes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occipital lobe."
+      },
+      {
+        "id": "B",
+        "text": "Parietal lobe."
+      },
+      {
+        "id": "C",
+        "text": "Hypothalamus."
+      },
+      {
+        "id": "D",
+        "text": "Sensory motor area."
+      },
+      {
+        "id": "E",
+        "text": "Hippocampus."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "11",
+        "question": "68",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p011-q069",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-10-thinking-d7c5822b"
+    ],
+    "topic": "10. Thinking",
+    "question": "By the late nineteenth century, a new definition of psychology lad gained favor......Psychology was said to be the science of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Behavior."
+      },
+      {
+        "id": "B",
+        "text": "Mind."
+      },
+      {
+        "id": "C",
+        "text": "Consciousness."
+      },
+      {
+        "id": "D",
+        "text": "Computers. D r . A D E L 12 | 20"
+      },
+      {
+        "id": "E",
+        "text": "Philosophy."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "11",
+        "question": "69",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p012-q070",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Which represents the correct order of Piaget's stages of intellectual development",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preoperational, informal operational, formall operational, post operational O"
+      },
+      {
+        "id": "B",
+        "text": "Sensorimotor, preoperational, concrete operational, formal operational"
+      },
+      {
+        "id": "C",
+        "text": "post operational Preoperational, concrete operational, formal operational, sensorimotor"
+      },
+      {
+        "id": "D",
+        "text": "Sensorimotor, concrete operational, formal operational, C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "12",
+        "question": "70",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p012-q071",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The storage capacity of long-term memory is best described as",
+    "options": [
+      {
+        "id": "A",
+        "text": "About seven volumes."
+      },
+      {
+        "id": "B",
+        "text": "About seven items."
+      },
+      {
+        "id": "C",
+        "text": "Limitless."
+      },
+      {
+        "id": "D",
+        "text": "single item."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "12",
+        "question": "71",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p012-q073",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A (n) represents a general principle that guides problem solving, though it does not guarantee a correct solution",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mental set"
+      },
+      {
+        "id": "B",
+        "text": "Algorithm"
+      },
+      {
+        "id": "C",
+        "text": "Insight"
+      },
+      {
+        "id": "D",
+        "text": "Heuristic"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "12",
+        "question": "73",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p012-q074",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-4-learning-c9c004ae"
+    ],
+    "topic": "4. Learning",
+    "question": "Negative reinforcement--------------the response while punishment -------- the response",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreases, increases"
+      },
+      {
+        "id": "B",
+        "text": "Increases, increases."
+      },
+      {
+        "id": "C",
+        "text": "Decreases: decreases"
+      },
+      {
+        "id": "D",
+        "text": "Increases, decreases"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "12",
+        "question": "74",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p012-q075",
+    "moduleId": "msk101-2",
+    "lectureIds": [
+      "101-msk101-2-ans-48ff1a64d7"
+    ],
+    "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
+    "question": "When the adrenal medulla is activated by the sympathetic nervous system----- ---- -is secreted",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetylcholine"
+      },
+      {
+        "id": "B",
+        "text": "Dopamine."
+      },
+      {
+        "id": "C",
+        "text": "Epinephrine."
+      },
+      {
+        "id": "D",
+        "text": "Serotonin."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "12",
+        "question": "75",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p012-q076",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Patient Jones is told that an operation has a 10 percent chance of failure, whereas patient Smith is told that the same operation has a 90 percent D r . A D E L 13 | 20 chance of success. If Jones chooses not to have the surgery, while Smith chooses to have the surgery, to what psychological phenomenon could you attribute this outcome",
+    "options": [
+      {
+        "id": "A",
+        "text": "Representative heuristic"
+      },
+      {
+        "id": "B",
+        "text": "Functional fixedness"
+      },
+      {
+        "id": "C",
+        "text": "Availability heuristic"
+      },
+      {
+        "id": "D",
+        "text": "Framing effects"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "12",
+        "question": "76",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p013-q077",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Which of the following best describes how Lorenz understood what causes aggression",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aggression is a consequence of our social identity."
+      },
+      {
+        "id": "B",
+        "text": "Aggression is a consequence of de-individuation."
+      },
+      {
+        "id": "C",
+        "text": "Aggression is a consequence of situational cues"
+      },
+      {
+        "id": "D",
+        "text": "Aggression is a consequence of our fighting instinct"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "13",
+        "question": "77",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p013-q078",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "In what stage of the general adaptation syndrome is there a breakdown to internal organs and a weakening of the immune system",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resistance."
+      },
+      {
+        "id": "B",
+        "text": "Negative."
+      },
+      {
+        "id": "C",
+        "text": "Alarm."
+      },
+      {
+        "id": "D",
+        "text": "Exhaustion"
+      },
+      {
+        "id": "E",
+        "text": "Relaxation."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "13",
+        "question": "78",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p013-q079",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Words or ideas representing a class of objects are called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concepts."
+      },
+      {
+        "id": "B",
+        "text": "Thoughts."
+      },
+      {
+        "id": "C",
+        "text": "Abstractions."
+      },
+      {
+        "id": "D",
+        "text": "Attributes."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "13",
+        "question": "79",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p013-q080",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Parameters of development include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical development."
+      },
+      {
+        "id": "B",
+        "text": "Cognitive development."
+      },
+      {
+        "id": "C",
+        "text": "Psychosocial development."
+      },
+      {
+        "id": "D",
+        "text": "All of the above. Answer is D"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "13",
+        "question": "80",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p014-q082",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-biochemistry-protein-88df010e"
+    ],
+    "topic": "Proteins",
+    "question": "The presentation of examples of aversive stimulus or the removal of a positive stimulus are both",
+    "options": [
+      {
+        "id": "A",
+        "text": "Secondary reinforcement"
+      },
+      {
+        "id": "B",
+        "text": "Punishment."
+      },
+      {
+        "id": "C",
+        "text": "Negative reinforcement."
+      },
+      {
+        "id": "D",
+        "text": "Positive reinforcement"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "14",
+        "question": "82",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p014-q084",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc"
+    ],
+    "topic": "Upper limb anatomy",
+    "question": "Which of these events might account for some extra sensory perceptional ESP",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fever-induced polydipsia"
+      },
+      {
+        "id": "B",
+        "text": "Telepathy"
+      },
+      {
+        "id": "C",
+        "text": "Anniversary phenomena"
+      },
+      {
+        "id": "D",
+        "text": "Synchronicity"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "14",
+        "question": "84",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p014-q085",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-6-aggression-and-violence-96a72757"
+    ],
+    "topic": "6. Aggression and violence",
+    "question": "Low levels of which neurotransmitter has been implicated in studies of aggression✓",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dopamine."
+      },
+      {
+        "id": "B",
+        "text": "GABA"
+      },
+      {
+        "id": "C",
+        "text": "Serotonin."
+      },
+      {
+        "id": "D",
+        "text": "Norepinephrine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "14",
+        "question": "85",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p014-q086",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
+    ],
+    "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
+    "question": "Hereditary is responsible for",
+    "options": [
+      {
+        "id": "A",
+        "text": "95% of intelligence."
+      },
+      {
+        "id": "B",
+        "text": "50% of intelligence."
+      },
+      {
+        "id": "C",
+        "text": "80% of intelligence."
+      },
+      {
+        "id": "D",
+        "text": "30% of intelligence."
+      },
+      {
+        "id": "E",
+        "text": "70% of intelligence"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "14",
+        "question": "86",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p014-q087",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Which pair of theorists shares a major interest in introversion-extraversion as a fundamental aspect of personality",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jung and Eysenck"
+      },
+      {
+        "id": "B",
+        "text": "Cattell and Allport."
+      },
+      {
+        "id": "C",
+        "text": "Freud and Jung."
+      },
+      {
+        "id": "D",
+        "text": "Eysenck and All port."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "14",
+        "question": "87",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p015-q088",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-9-stress-20e5ff6b"
+    ],
+    "topic": "9. Stress",
+    "question": "Which of the following is an example of a physical and emotional reaction initiated by the body in response to a stressor",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreased heart rate"
+      },
+      {
+        "id": "B",
+        "text": "Increased digestive action."
+      },
+      {
+        "id": "C",
+        "text": "Decreased blood flow."
+      },
+      {
+        "id": "D",
+        "text": "Increased sweating"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "15",
+        "question": "88",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p015-q089",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-histology-course-notes-372278e5"
+    ],
+    "topic": "Histology Course Notes",
+    "question": "The definition of memory is that it is an active system that receives, organizes, and✓",
+    "options": [
+      {
+        "id": "A",
+        "text": "Filters all incoming information."
+      },
+      {
+        "id": "B",
+        "text": "Discards old information."
+      },
+      {
+        "id": "C",
+        "text": "Stores information."
+      },
+      {
+        "id": "D",
+        "text": "Decays information."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "15",
+        "question": "89",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p015-q090",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-7-memory-8370c9ef"
+    ],
+    "topic": "7. Memory",
+    "question": "Hysterical amnesia",
+    "options": [
+      {
+        "id": "A",
+        "text": "it occurs for recent events."
+      },
+      {
+        "id": "B",
+        "text": "Is due to cerebral ischemia."
+      },
+      {
+        "id": "C",
+        "text": "is usually circumscribed."
+      },
+      {
+        "id": "D",
+        "text": "It occurs for both recent and remote events."
+      },
+      {
+        "id": "E",
+        "text": "It occurs for remote events."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "15",
+        "question": "90",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p015-q091",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "theory maximized--------and theory minimized the role of the unconscious------ -",
+    "options": [
+      {
+        "id": "A",
+        "text": "Psychoanalytic; behaviorist."
+      },
+      {
+        "id": "B",
+        "text": "Trait: humanistic."
+      },
+      {
+        "id": "C",
+        "text": "Psychoanalytic; humanistic."
+      },
+      {
+        "id": "D",
+        "text": "Trait; behaviorist"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "15",
+        "question": "91",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p015-q092",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A problem-solving rule or procedure that, when followed step by step, assures that a correct solution will be found is known as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Insight."
+      },
+      {
+        "id": "B",
+        "text": "Algorithm."
+      },
+      {
+        "id": "C",
+        "text": "Mental set."
+      },
+      {
+        "id": "D",
+        "text": "Trial and error"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "15",
+        "question": "92",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p015-q094",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "The humanistic theory of personality proposed by Carl Rogers is called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fixed role approach."
+      },
+      {
+        "id": "B",
+        "text": "Client-centered approach."
+      },
+      {
+        "id": "C",
+        "text": "Construct revision approach. D r . A D E L 16 | 20"
+      },
+      {
+        "id": "D",
+        "text": "Rational-emotive approach."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "15",
+        "question": "94",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p016-q095",
+    "moduleId": "bio101",
+    "lectureIds": [
+      "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
+    ],
+    "topic": "Lipids of Physiological Significance",
+    "question": "The body's main stress hormone is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epinephrine."
+      },
+      {
+        "id": "B",
+        "text": "ACTH."
+      },
+      {
+        "id": "C",
+        "text": "Cortisol"
+      },
+      {
+        "id": "D",
+        "text": "Norepinephrine."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "16",
+        "question": "95",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p016-q096",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-6-aggression-and-violence-96a72757"
+    ],
+    "topic": "6. Aggression and violence",
+    "question": "The key idea in the behavioristic view is that",
+    "options": [
+      {
+        "id": "A",
+        "text": "Behavior is the result of clashing forces with the personality"
+      },
+      {
+        "id": "B",
+        "text": "Environment plays a very small role in controlling one's behavior."
+      },
+      {
+        "id": "C",
+        "text": "Behavior can be understood in terms of the mental processing of information."
+      },
+      {
+        "id": "D",
+        "text": "Behavior is shaped and controlled by one's environment."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "16",
+        "question": "96",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p016-q097",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A child who occasionally gets rewarded with candy after asking her grandmother for a✓ treat\" is being rewarded on a schedule",
+    "options": [
+      {
+        "id": "A",
+        "text": "Variable ratio"
+      },
+      {
+        "id": "B",
+        "text": "Fixed interval"
+      },
+      {
+        "id": "C",
+        "text": "Partial interval"
+      },
+      {
+        "id": "D",
+        "text": "Fixed ratio"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "16",
+        "question": "97",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p016-q098",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-6-aggression-and-violence-96a72757"
+    ],
+    "topic": "6. Aggression and violence",
+    "question": "Hitting, kicking, spitting, and verbal cuts are all signs of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assertion."
+      },
+      {
+        "id": "B",
+        "text": "Annoyance."
+      },
+      {
+        "id": "C",
+        "text": "aggression"
+      },
+      {
+        "id": "D",
+        "text": "Mild anger."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "16",
+        "question": "98",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p016-q099",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-6-aggression-and-violence-96a72757"
+    ],
+    "topic": "6. Aggression and violence",
+    "question": "An effective doctor - patient relationship is characterized by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inaccurate diagnosis and management for the patient's"
+      },
+      {
+        "id": "B",
+        "text": "Patient satisfaction"
+      },
+      {
+        "id": "C",
+        "text": "Writing unnecessary prescriptions of medications"
+      },
+      {
+        "id": "D",
+        "text": "Decreasing the patient's compliance to treatment plans"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "16",
+        "question": "99",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p016-q100",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "All of the following theories have been put forth as a theory to explain aggression EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "The biological theory."
+      },
+      {
+        "id": "B",
+        "text": "The containment theory of aggression."
+      },
+      {
+        "id": "C",
+        "text": "The psychoanalytical (innate) theory of aggression."
+      },
+      {
+        "id": "D",
+        "text": "The social learning theory of aggression."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "16",
+        "question": "100",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p016-q101",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A child is conditioned to fear a furry, black cat. Soon she becomes D r . A D E L 17 | 20 fearful of any black. furry object. her new response demonstrates",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spontaneous recovery."
+      },
+      {
+        "id": "B",
+        "text": "Negative transfer."
+      },
+      {
+        "id": "C",
+        "text": "Stimulus generalization,"
+      },
+      {
+        "id": "D",
+        "text": "Operant conditioning."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer: the source paper has no answer key for this question; this answer was derived from the 101 lecture material (matched lecture: Introduction to Psychology) and is marked unverified.",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "16",
+        "question": "101",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p017-q102",
+    "moduleId": "msk101-1",
+    "lectureIds": [
+      "101-msk101-1-histology-junqueira-ch6-white-adipose-tissue-d18448329d"
+    ],
+    "topic": "Junqueira Histology (MSK) Ch 6 — White Adipose Tissue",
+    "question": "Physical growth and development is called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maturation"
+      },
+      {
+        "id": "B",
+        "text": "Heredity."
+      },
+      {
+        "id": "C",
+        "text": "Mobility."
+      },
+      {
+        "id": "D",
+        "text": "Readiness."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "17",
+        "question": "102",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p017-q103",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "stress is best defined as",
+    "options": [
+      {
+        "id": "A",
+        "text": "A threatening feeling that comes when we interpret a situation as more than our psychological or physiological resources can handle."
+      },
+      {
+        "id": "B",
+        "text": "A subjective evaluation of a situation that we believe to be overwhelming"
+      },
+      {
+        "id": "C",
+        "text": "A measure of how much we can handle a potentially threatening situation."
+      },
+      {
+        "id": "D",
+        "text": "A situation that we see as a challenge to our psyche."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "17",
+        "question": "103",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p017-q106",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "A defining characteristic of traits is that they are",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biological and fixed"
+      },
+      {
+        "id": "B",
+        "text": "Observed."
+      },
+      {
+        "id": "C",
+        "text": "Evaluative."
+      },
+      {
+        "id": "D",
+        "text": "Enduring."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "17",
+        "question": "106",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p017-q107",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "In decision making, the ------------ represents the tendency to estimate the probability of an event by how easily relevant instances of it come to mind",
+    "options": [
+      {
+        "id": "A",
+        "text": "Representative heuristic"
+      },
+      {
+        "id": "B",
+        "text": "Framing effects"
+      },
+      {
+        "id": "C",
+        "text": "Functional fixedness"
+      },
+      {
+        "id": "D",
+        "text": "Availability heuristic"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "17",
+        "question": "107",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p018-q109",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-1-perception-attention-9b60f2d1"
+    ],
+    "topic": "1_perception_Attention",
+    "question": "The phenomenon of perception",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is an entirely psychological phenomenon."
+      },
+      {
+        "id": "B",
+        "text": "Improves the chances for survival."
+      },
+      {
+        "id": "C",
+        "text": "Results in a perfectly accurate representation of the world."
+      },
+      {
+        "id": "D",
+        "text": "Has evolved only recently."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "18",
+        "question": "109",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p018-q110",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Robert Sternberg developed the Tri-archic theory of intelligence, which he believed comprised of 3 types of intelligence",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creative, intrapersonal, practical"
+      },
+      {
+        "id": "B",
+        "text": "Practical, creative, interpersonal."
+      },
+      {
+        "id": "C",
+        "text": "Interpersonal, intrapersonal, creative."
+      },
+      {
+        "id": "D",
+        "text": "Interpersonal, analytical, practical"
+      },
+      {
+        "id": "E",
+        "text": "Analytical, creative, practical"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "18",
+        "question": "110",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p018-q111",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-2-developmental-psychology-4df4e502"
+    ],
+    "topic": "2. Developmental psychology",
+    "question": "Cognitive psychology deals with",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biological process and behavior."
+      },
+      {
+        "id": "B",
+        "text": "Social interest."
+      },
+      {
+        "id": "C",
+        "text": "Problem solving"
+      },
+      {
+        "id": "D",
+        "text": "Personal interest."
+      },
+      {
+        "id": "E",
+        "text": "Developmental factors and behavior."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "18",
+        "question": "111",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p018-q112",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Which of the following most clearly demonstrates the existence of emotional attachment",
+    "options": [
+      {
+        "id": "A",
+        "text": "Learning to walk."
+      },
+      {
+        "id": "B",
+        "text": "Imprinting."
+      },
+      {
+        "id": "C",
+        "text": "Language development."
+      },
+      {
+        "id": "D",
+        "text": "Separation anxiety."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "18",
+        "question": "112",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p018-q113",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "According to Kelly, which of the following experiences is the result of our constructs being unable to predict events well",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anxiety."
+      },
+      {
+        "id": "B",
+        "text": "Identity crises"
+      },
+      {
+        "id": "C",
+        "text": "Viscertonia."
+      },
+      {
+        "id": "D",
+        "text": "Role confusion."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "18",
+        "question": "113",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p018-q114",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "question": "Phases of concept formation include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generalization, differentiation and abstraction."
+      },
+      {
+        "id": "B",
+        "text": "Collection of data."
+      },
+      {
+        "id": "C",
+        "text": "Putting the different and alternative solution."
+      },
+      {
+        "id": "D",
+        "text": "Choosing the most appropriate solution. D r . A D E L 19 | 20"
+      },
+      {
+        "id": "E",
+        "text": "Criticism, feedback and assessment of results."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "18",
+        "question": "114",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p019-q115",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-6-aggression-and-violence-96a72757"
+    ],
+    "topic": "6. Aggression and violence",
+    "question": "Psychology is defined as",
+    "options": [
+      {
+        "id": "A",
+        "text": "The study of mind"
+      },
+      {
+        "id": "B",
+        "text": "The scientific study of behavior"
+      },
+      {
+        "id": "C",
+        "text": "The scientific study of mind and behavior."
+      },
+      {
+        "id": "D",
+        "text": "The study of mind and behavior"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "19",
+        "question": "115",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p019-q116",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-histology-junqueira-ch3-the-cell-cycle-and-mitosis-e935bc99ca"
+    ],
+    "topic": "Junqueira Histology (FHB) Ch 3 — The Cell Cycle and Mitosis",
+    "question": "Compliance of patients may be improved by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unfriendly doctor."
+      },
+      {
+        "id": "B",
+        "text": "Complex treatment."
+      },
+      {
+        "id": "C",
+        "text": "Tailoring the treatment to suit the patient's life style."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "19",
+        "question": "116",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p019-q117",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "To teach a child to cal spaghetti, you would reinforce initial responses, such as holding the fork, and then increasingly closer approximations to the final response a procedure known as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shaping"
+      },
+      {
+        "id": "B",
+        "text": "Chaining"
+      },
+      {
+        "id": "C",
+        "text": "Secondary conditioning"
+      },
+      {
+        "id": "D",
+        "text": "Desensitization,"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "19",
+        "question": "117",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p019-q118",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The inability to recall events preceding an accident involving injuries to the head is called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cognitive blockage."
+      },
+      {
+        "id": "B",
+        "text": "Retrograde amnesia."
+      },
+      {
+        "id": "C",
+        "text": "Motivated forgetting."
+      },
+      {
+        "id": "D",
+        "text": "Prograde amnesia."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "19",
+        "question": "118",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p019-q119",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "According to Freud, the id is governed by the",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creature comfort principle."
+      },
+      {
+        "id": "B",
+        "text": "Reality principle."
+      },
+      {
+        "id": "C",
+        "text": "Ego ideal."
+      },
+      {
+        "id": "D",
+        "text": "Pleasure principle."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "19",
+        "question": "119",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p019-q120",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "While interviewing a patient, information gathering skills are",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using open ended questions more than closed ended"
+      },
+      {
+        "id": "B",
+        "text": "Sequencing of the events and clarification of what the"
+      },
+      {
+        "id": "C",
+        "text": "Avoiding summarizing"
+      },
+      {
+        "id": "D",
+        "text": "Using closed ended questions more than open ended"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "19",
+        "question": "120",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p019-q121",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "Instrumental aggression often involves D r . A D E L 20 | 20",
+    "options": [
+      {
+        "id": "A",
+        "text": "Systematic thinking about the situation."
+      },
+      {
+        "id": "B",
+        "text": "Spontaneous anger due to insult."
+      },
+      {
+        "id": "C",
+        "text": "Immediate emotional reaction."
+      },
+      {
+        "id": "D",
+        "text": "Threats to self-esteem."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "19",
+        "question": "121",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p020-q122",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-3-personality-e028521b"
+    ],
+    "topic": "3. Personality",
+    "question": "The Weschler adult intelligence scale can be used to assess eligibility for",
+    "options": [
+      {
+        "id": "A",
+        "text": "Housing benefit."
+      },
+      {
+        "id": "B",
+        "text": "Special educational needs."
+      },
+      {
+        "id": "C",
+        "text": "Suicide risk."
+      },
+      {
+        "id": "D",
+        "text": "Disability allowance."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "20",
+        "question": "122",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
+  },
+  {
+    "id": "bank101-1mkiCF-p020-q127",
+    "moduleId": "psy101",
+    "lectureIds": [
+      "101-psy101-psychology-introduction-to-psychology-beb4cad1"
+    ],
+    "topic": "Introduction to Psychology",
+    "question": "The stage of creative thought during which problem-solving proceeds at a subconscious Level is the",
+    "options": [
+      {
+        "id": "A",
+        "text": "Illumination"
+      },
+      {
+        "id": "B",
+        "text": "Orientation"
+      },
+      {
+        "id": "C",
+        "text": "Preparation"
+      },
+      {
+        "id": "D",
+        "text": "Incubation stage."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "PSY MCQ final.pdf",
+        "page": "20",
+        "question": "127",
+        "driveId": "1mkiCFhivQAP-3eTpYvZF4Sa_eeQSzwNR"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "importance": 2,
+    "finalStageBank": true,
+    "subtopic": "Final-question bank"
   }
 ];
