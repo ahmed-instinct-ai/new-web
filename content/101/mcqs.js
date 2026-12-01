@@ -36,7 +36,8 @@ window.practiceQuestions = [
         "file": "2025 MCQs - FHB101 - Physio Midterm - L1 Body fluids - Answered.pdf",
         "page": "5",
         "question": "29",
-        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL"
+        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -46,7 +47,8 @@ window.practiceQuestions = [
         "blockIndex": 23,
         "excerpt": "􀂄 Neutral balance: input = output 􀂄 Positive balance: input > output 􀂄 Negative balance: input < output Disorders of Water Balance"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_5120fafdf3a3f785be05",
@@ -85,9 +87,11 @@ window.practiceQuestions = [
         "file": "2025 MCQs - FHB101 - Physio Midterm - L1 Body fluids - Answered.pdf",
         "page": "5",
         "question": "28",
-        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL"
+        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL",
+        "label": "مهمه جدا"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_2cacd2bd1eaf8007f3db",
@@ -126,7 +130,8 @@ window.practiceQuestions = [
         "file": "2025 MCQs - FHB101 - Physio Midterm - L1 Body fluids - Answered.pdf",
         "page": "3",
         "question": "17",
-        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL"
+        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -136,7 +141,8 @@ window.practiceQuestions = [
         "blockIndex": 32,
         "excerpt": "a.Extracellular cations: _______________ anions: _________________ a.b. Intracellular cations:_______________ anions: ________________Body Fluids الجسم سوائل Body water content الماء من الجسم محتوى The Interacellular fluid الخلية داخل السوئل Extra celluler fluid الخلية خارج السوائل Interstitial fluid الخلية بين السوائل Transcellular fluid أغشية أشبه ما طريق عن المغلقة السوائل Distribution body fluids water among ..."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_2ca50e868c5d8251213a",
@@ -175,7 +181,8 @@ window.practiceQuestions = [
         "file": "2025 MCQs - FHB101 - Physio Midterm - L1 Body fluids - Answered.pdf",
         "page": "4",
         "question": "25",
-        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL"
+        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -185,7 +192,8 @@ window.practiceQuestions = [
         "blockIndex": 10,
         "excerpt": "Cellular metabolism takes place in these fluids. Function of body fluids4.Regulation of body temperature (evaporation, thirst sensation, urine formation)"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_c11baccbe958b798c045",
@@ -224,7 +232,8 @@ window.practiceQuestions = [
         "file": "2025 MCQs - FHB101 - Physio Midterm - L1 Body fluids - Answered.pdf",
         "page": "4",
         "question": "26",
-        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL"
+        "driveId": "1FYZ_VcEFIIn8Y2vM5IqaQibKT-LD6sYL",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -234,7 +243,8 @@ window.practiceQuestions = [
         "blockIndex": 3,
         "excerpt": "Q1 .Enumerate 2 functions for body fluids? ✓ Outline the distribution of body fluids (BF). ✓ Outline the functions of fluids in the body. ✓ Compare/contrast intracellular and extracellular fluid. ✓ Recognize the concept of water balance. ✓ Define the concept of fluid balance. ✓ Define the concept of fluid imbalance. ✓ Define dehydration and its common causes. Learning ObjectivesReferences"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_fab11e7ffdb73e70fc9c",
@@ -271,7 +281,8 @@ window.practiceQuestions = [
         "file": "FHB questions.pdf",
         "page": "5",
         "question": "45",
-        "driveId": "15J_TXYWhOzefJ-6U-rQIp5RyvC4CIaZ1"
+        "driveId": "15J_TXYWhOzefJ-6U-rQIp5RyvC4CIaZ1",
+        "label": "تدريب"
       }
     ],
     "citations": [
@@ -19485,7 +19496,8 @@ window.practiceQuestions = [
         "excerpt": "Membrane bound organelles containing peroxide-forming enzymes and catalase in crystalline core.",
         "lectureTitle": "2-Membranous organelles"
       }
-    ]
+    ],
+    "labelConfidence": "unsure"
   },
   {
     "id": "must101_f299dee7eafa1d85df36",
@@ -19532,7 +19544,8 @@ window.practiceQuestions = [
         "blockIndex": 128,
         "excerpt": "Membranous sheets of flattened parallel tubules & vesicles. Have ribosomes on the surface (ribophorins). Responsible for cytoplasmic basophilia. Well-developed in protein forming cells."
       }
-    ]
+    ],
+    "labelConfidence": "unsure"
   },
   {
     "id": "must101_63e35b96cc7639142987",
@@ -19579,7 +19592,8 @@ window.practiceQuestions = [
         "blockIndex": 63,
         "excerpt": "The digestive apparatusof the cell. Contain hydrolytic enzymes. (stained histochemically ). Originate from mature surface of the Golgi apparatus, while their hydrolytic enzymes are formed in the rough endoplasmic reticulum. Function:intracellular digestion of ingested material or old organelles."
       }
-    ]
+    ],
+    "labelConfidence": "unsure"
   },
   {
     "id": "must101_0ab87adc07689e8522cc",
@@ -33256,7 +33270,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "9",
         "question": "55",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33290,7 +33305,8 @@ window.practiceQuestions = [
         "blockIndex": 28,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_04a5e1a4b7b46a9604d4",
@@ -33327,7 +33343,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "7",
         "question": "41",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33355,7 +33372,8 @@ window.practiceQuestions = [
         "blockIndex": 19,
         "excerpt": "2. The medial cord(C8 &T1): formed by the anterior divisions of the lower trunk. (gives 5 branches) 3. The posterior cord (C5,6,7,8 & T1): formed by the posterior divisions of the upper, middle and lower"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_ffce29e4dca212659e29",
@@ -33392,7 +33410,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "8",
         "question": "54",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33402,7 +33421,8 @@ window.practiceQuestions = [
         "blockIndex": 50,
         "excerpt": "PosteriorPosterior: -Axillary nerve: separating the artery from the subscapularis. -Radial nerve: separating the artery from the insertions of latissimus dorsi and teres major. Medial: -Axillary vein, -ulnar nerve -Medial cutaneous nerve of the arm (separating the artery from the axillary vein). -Medial cutaneous nerve of the forearm. Lateral: . Coracobrachialis muscle. . Lateral root of median nerve . Trunk of median nerve . Musculocutaneous nerve"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_76baaf683fc1b8337a90",
@@ -33439,7 +33459,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "8",
         "question": "48",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33455,7 +33476,8 @@ window.practiceQuestions = [
         "blockIndex": 59,
         "excerpt": "Loss of sensation of the skin on the medial side of the arm, forearm,hand and the medial 11/2 fingers."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_d2c9cb5152326678eb45",
@@ -33492,7 +33514,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "6",
         "question": "38",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33502,7 +33525,8 @@ window.practiceQuestions = [
         "blockIndex": 28,
         "excerpt": "From brachial arterya. Anastomosis at the inferior angle of the scapula the 1st part of subclavian artery. the 3 rd part of axillary artery Deep branch of transverse cervical artery from thyrocervical trunk Subscapular artery: b. Anastomosis in the infraspinous fossa between:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_e58c5846d16fad6165c5",
@@ -33539,7 +33563,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "6",
         "question": "35",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33549,7 +33574,8 @@ window.practiceQuestions = [
         "blockIndex": 52,
         "excerpt": "Posterior 3rd PART BRANCHES OF 3rd PART: (3 branches). -Subscapular artery -Posterior circumflex humeral artery -Anterior circumflex humeral artery3 rd 2 nd 1sti-046"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_431720b05f3a05c69092",
@@ -33586,7 +33612,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "6",
         "question": "36",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33596,7 +33623,8 @@ window.practiceQuestions = [
         "blockIndex": 16,
         "excerpt": "It is a short trunk arising behind the upper border of pectoralis minor. It pierces the clavipectoral fascia and ends by dividing into four branches:\na. Acromial branch: runs towards the acromion\nb. Pectoral branch (the largest branch): descends between the\ntwo pectoral muscles supplying them and the breast.\nc. Clavicular branch: supplies subclavius muscle and sternoclavicular joint.\nd. Deltoid branch: passes in the deltopectoral groove and\nsupplies the deltoid and pectoralis major muscle."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_57b98f07346fb27c4549",
@@ -33633,7 +33661,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "9",
         "question": "61",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33643,7 +33672,8 @@ window.practiceQuestions = [
         "blockIndex": 30,
         "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_14b721fddb29e7f2bb2f",
@@ -33680,7 +33710,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "9",
         "question": "56",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33702,7 +33733,8 @@ window.practiceQuestions = [
         "blockIndex": 45,
         "excerpt": "is supplied by lateral branches of supraclavicular nerves (C3,4)."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_f6cfd73b0e71e1389fc2",
@@ -33739,7 +33771,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "7",
         "question": "44",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33755,7 +33788,8 @@ window.practiceQuestions = [
         "blockIndex": 28,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_573a699c1404f3dbe789",
@@ -33792,7 +33826,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "8",
         "question": "53",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33802,7 +33837,8 @@ window.practiceQuestions = [
         "blockIndex": 21,
         "excerpt": "glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.• Muscles of the backTrapezius"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_600f82258d9839818435",
@@ -33839,7 +33875,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "6",
         "question": "39",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33849,7 +33886,8 @@ window.practiceQuestions = [
         "blockIndex": 30,
         "excerpt": "from thyrocervical trunk Circumflex scapular artery: from the subscapular artery Anastomosis around surgical neck of the humerus Anastomosis around the scapula 3 rd part of axillary artery brachial Anterior & posterior circumflex humeral artery Ascending branch of profunda brachii"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_07e8165e347d0906de6d",
@@ -33886,7 +33924,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "8",
         "question": "50",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33896,7 +33935,8 @@ window.practiceQuestions = [
         "blockIndex": 50,
         "excerpt": "PosteriorPosterior: -Axillary nerve: separating the artery from the subscapularis. -Radial nerve: separating the artery from the insertions of latissimus dorsi and teres major. Medial: -Axillary vein, -ulnar nerve -Medial cutaneous nerve of the arm (separating the artery from the axillary vein). -Medial cutaneous nerve of the forearm. Lateral: . Coracobrachialis muscle. . Lateral root of median nerve . Trunk of median nerve . Musculocutaneous nerve"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_be272be1b24050446ab3",
@@ -33933,7 +33973,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "8",
         "question": "51",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33943,7 +33984,8 @@ window.practiceQuestions = [
         "blockIndex": 8,
         "excerpt": "* Causes: 1. Fracture of surgical neck of the humerus. 2. Downward dislocation of the head of the humerus. 3. Compression by an axillary crutch. * Effects:: 1. Motor: Paralysis of the deltoid leads to failure of abduction of the arm from 15, to 90'"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_bfc33c1945f094233129",
@@ -33980,7 +34022,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "8",
         "question": "52",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -33990,7 +34033,8 @@ window.practiceQuestions = [
         "blockIndex": 28,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_1042e4c9cb59b57a5081",
@@ -34027,7 +34071,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "6",
         "question": "37",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34049,7 +34094,8 @@ window.practiceQuestions = [
         "blockIndex": 21,
         "excerpt": "2. Circumflex scapular artery:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_457e437534fbd62284fb",
@@ -34086,7 +34132,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "7",
         "question": "42",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34102,7 +34149,8 @@ window.practiceQuestions = [
         "blockIndex": 50,
         "excerpt": "nerve to subclavius, suprascapular (supraspinatus and infraspinatus) musculo-cutaneous (muscles of front of arm) axillary (teres minor and deltoid) nerves. The upper limb takes the position of policeman's tip hand. 1. The arm is adducted and medially rotated. 2. The forearm is pronated. 3. The elbow is extended. 4. The wrist is flexed."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_5a5411959243a631a270",
@@ -34139,7 +34187,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "7",
         "question": "43",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34161,7 +34210,8 @@ window.practiceQuestions = [
         "blockIndex": 50,
         "excerpt": "nerve to subclavius, suprascapular (supraspinatus and infraspinatus) musculo-cutaneous (muscles of front of arm) axillary (teres minor and deltoid) nerves. The upper limb takes the position of policeman's tip hand. 1. The arm is adducted and medially rotated. 2. The forearm is pronated. 3. The elbow is extended. 4. The wrist is flexed."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_4a9f9a410d9b0ec89522",
@@ -34199,7 +34249,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "10",
         "question": "65",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34221,7 +34272,8 @@ window.practiceQuestions = [
         "blockIndex": 43,
         "excerpt": "PosteriorPosterior:-posterior cord, separating the artery from the subscapularis muscle.. Medial: The medial cord, separating the artery from the axillary vein. Medial pectoral nerve. Lateral: The lateral cord, separating the artery from the coracobrachialis. The arrangement of the 3 cords around the 2nd part of the artery according to their names, i.e. the lateral cord is lateral, the medial cord is medial and the posterior cord is posterior to the artery. Branches: 1. Thoracoacromial artery."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_1e924222f0467c5a64b1",
@@ -34258,7 +34310,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "7",
         "question": "45",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34274,7 +34327,8 @@ window.practiceQuestions = [
         "blockIndex": 61,
         "excerpt": "1. Loss of abduction of the arm more than 90. 2. The medial border of the scapula project backwards, a condition known as winged scapula.i-046"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_34d02811f865733715a6",
@@ -34311,7 +34365,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "6",
         "question": "40",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34321,7 +34376,8 @@ window.practiceQuestions = [
         "blockIndex": 4,
         "excerpt": "Know formation of the spinal nerve and its rami. Describe the Brachial plexus: 1. Roots. 2. Trunks. 3. Divisions. 4. Cords. 5. Branches. 6. Relations of the brachial plexus to the axillary artery."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_47ab39823f425c60b786",
@@ -34358,7 +34414,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "7",
         "question": "46",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34380,7 +34437,8 @@ window.practiceQuestions = [
         "blockIndex": 52,
         "excerpt": "1. The skin over the lower part of deltoid. 2. The lateral side of the arm."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_52424bbe31df519480b5",
@@ -34417,7 +34475,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "4",
         "question": "23",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34427,7 +34486,8 @@ window.practiceQuestions = [
         "blockIndex": 12,
         "excerpt": "- It is formed by the teres major and latissimus dorsi."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_666825691ce554ca02fc",
@@ -34466,7 +34526,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "5",
         "question": "31",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34488,7 +34549,8 @@ window.practiceQuestions = [
         "blockIndex": 50,
         "excerpt": "PosteriorPosterior: -Axillary nerve: separating the artery from the subscapularis. -Radial nerve: separating the artery from the insertions of latissimus dorsi and teres major. Medial: -Axillary vein, -ulnar nerve -Medial cutaneous nerve of the arm (separating the artery from the axillary vein). -Medial cutaneous nerve of the forearm. Lateral: . Coracobrachialis muscle. . Lateral root of median nerve . Trunk of median nerve . Musculocutaneous nerve"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_2d9596424f27feebec61",
@@ -34526,7 +34588,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "3",
         "question": "10",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34554,7 +34617,8 @@ window.practiceQuestions = [
         "blockIndex": 33,
         "excerpt": "the chest wall so that the glenoid cavity becomes directed upwards, i.e., it is a movement of the shoulder girdle. This is done by upper and lower fibers of trapezius and lower5 digitations serratus anterior muscles."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_4b189033973feafc169f",
@@ -34587,7 +34651,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "5",
         "question": "32",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34597,7 +34662,8 @@ window.practiceQuestions = [
         "blockIndex": 46,
         "excerpt": "2nd part PosteriorRELATIONS OF 3rd PART: - It extends from the lower border of pectoralis minor to the lower border of teres major muscle. It is superficial and its lower 1/2 can be felt pulsating under the skin."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_334cf3a1e98bc87a5cd2",
@@ -34634,7 +34700,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "4",
         "question": "21",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34644,7 +34711,8 @@ window.practiceQuestions = [
         "blockIndex": 12,
         "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_a3fe736e633ec8a1dae5",
@@ -34681,7 +34749,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "3",
         "question": "15",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34697,7 +34766,8 @@ window.practiceQuestions = [
         "blockIndex": 53,
         "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_678187e273b0a82715a8",
@@ -34734,7 +34804,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "2",
         "question": "3",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34750,7 +34821,8 @@ window.practiceQuestions = [
         "blockIndex": 15,
         "excerpt": "pushing (It forwards, i.e. it protracts the scapula so it assist the serratus anterior. In addition, the muscle depresses the point of the shoulder)."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_119528efb4ce217fe41e",
@@ -34788,7 +34860,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "2",
         "question": "7",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34810,7 +34883,8 @@ window.practiceQuestions = [
         "blockIndex": 13,
         "excerpt": "The posterior fold extends downwards more than the anterior fold.Medial Wall: -Upper 5 ribs and related intercostal spaces -upper digitations of the serratus anterior which arise from the upper 5 ribs.Lateral Wall: Upper part of the shaft of the humerus (Bicipital groove of the humerus) Coracobrachialis muscle and short head of biceps (where it joins the coracobrachialis)"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_c489a63e333cc396eca0",
@@ -34847,7 +34921,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "2",
         "question": "6",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34863,7 +34938,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_6940791f2e6d55145ff3",
@@ -34900,7 +34976,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "4",
         "question": "19",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34910,7 +34987,8 @@ window.practiceQuestions = [
         "blockIndex": 30,
         "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_18db2c9d403f44e867d5",
@@ -34949,7 +35027,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "5",
         "question": "30",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -34977,7 +35056,8 @@ window.practiceQuestions = [
         "blockIndex": 28,
         "excerpt": "From brachial arterya. Anastomosis at the inferior angle of the scapula the 1st part of subclavian artery. the 3 rd part of axillary artery Deep branch of transverse cervical artery from thyrocervical trunk Subscapular artery: b. Anastomosis in the infraspinous fossa between:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_07edfb7d5feb5717bb94",
@@ -35015,7 +35095,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "3",
         "question": "9",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35043,7 +35124,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "Muscle of shoulderSerratus anterior Origin: from the upper 8 ribs by 8 digitations insertion: Into the inner surface of the medial border of the scapula. -1st digitation: arises from both the 1st and 2nd ribs and passes horizontally to be inserted into the superior angle of the scapula. -2nd and 3rd digitations: spread in a fan-like manner to be inserted into the whole length of the medial border of the scapula. -Lower 5 digitations: converge on the inferior angle. (Note that more than 1/2 of the digitations is inserted into the inferior angle, and this is the part which rotates the scapula upwards.)Nerve supply: long thoracic nerve"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_8d4cc400f906bb5975d9",
@@ -35081,7 +35163,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "3",
         "question": "13",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35109,7 +35192,8 @@ window.practiceQuestions = [
         "blockIndex": 45,
         "excerpt": "3- Middle fibers: Abduction of the arm from 15-90.* Relations of deltoid muscle:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_efe138c78b6eb1e39890",
@@ -35146,7 +35230,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "2",
         "question": "4",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35174,7 +35259,8 @@ window.practiceQuestions = [
         "blockIndex": 12,
         "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_4ab3ce1d08a357cd4e65",
@@ -35211,7 +35297,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "4",
         "question": "18",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35221,7 +35308,8 @@ window.practiceQuestions = [
         "blockIndex": 21,
         "excerpt": "The capsule and its ligaments are weak and lax. The capsule is not directly supported by any muscle from below B. The joint is supported by muscles as follow: Above: by tendons of the supraspinatus and long head of biceps In front: by tendon of the subscapularis Behind: by tendons of the infraspinatus and teres minor. The tendons of supraspinatus, subscapularis, infraspinatus and teres minor"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_c8a164157686d0d62bd9",
@@ -35259,7 +35347,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "2",
         "question": "8",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35293,7 +35382,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "Muscle of shoulderSerratus anterior Origin: from the upper 8 ribs by 8 digitations insertion: Into the inner surface of the medial border of the scapula. -1st digitation: arises from both the 1st and 2nd ribs and passes horizontally to be inserted into the superior angle of the scapula. -2nd and 3rd digitations: spread in a fan-like manner to be inserted into the whole length of the medial border of the scapula. -Lower 5 digitations: converge on the inferior angle. (Note that more than 1/2 of the digitations is inserted into the inferior angle, and this is the part which rotates the scapula upwards.)Nerve supply: long thoracic nerve"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_6621ad096fe9596662d2",
@@ -35330,7 +35420,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "4",
         "question": "24",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35340,7 +35431,8 @@ window.practiceQuestions = [
         "blockIndex": 15,
         "excerpt": "compared with the medial wall. Thus, the anterior and posterior walls converge on the lateral wall.Base: Is formed by thickened deep fascia, called axillary fascia and skin. This fascia forms the floor of the axilla and connect the anterior and posterior walls. It extends from the pectoralis major in front to the latissimus dorsi behind.Boundaries of Base :"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_718bbf545c24e74dd3e3",
@@ -35377,7 +35469,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "2",
         "question": "1",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35399,7 +35492,8 @@ window.practiceQuestions = [
         "blockIndex": 14,
         "excerpt": "to supply serratus anterior muscle.2.Trunks of the brachial plexus Position :present in the lower part of the posterior triangle of the neck. Formation : - There are 3 trunks:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_f09e836530097f9d51ac",
@@ -35436,7 +35530,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "2",
         "question": "5",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35452,7 +35547,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_004f0ef54ab0722acf29",
@@ -35489,7 +35585,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "3",
         "question": "14",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35505,7 +35602,8 @@ window.practiceQuestions = [
         "blockIndex": 61,
         "excerpt": "1. Loss of abduction of the arm more than 90. 2. The medial border of the scapula project backwards, a condition known as winged scapula.i-046"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_31bd1a96de43f4757fdb",
@@ -35542,7 +35640,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "4",
         "question": "17",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35552,7 +35651,8 @@ window.practiceQuestions = [
         "blockIndex": 12,
         "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_dae5fbb66642302658d9",
@@ -35589,7 +35689,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "4",
         "question": "22",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35605,7 +35706,8 @@ window.practiceQuestions = [
         "blockIndex": 13,
         "excerpt": "The posterior fold extends downwards more than the anterior fold.Medial Wall: -Upper 5 ribs and related intercostal spaces -upper digitations of the serratus anterior which arise from the upper 5 ribs.Lateral Wall: Upper part of the shaft of the humerus (Bicipital groove of the humerus) Coracobrachialis muscle and short head of biceps (where it joins the coracobrachialis)"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_1d1ba615dc9b45e5c695",
@@ -35643,7 +35745,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "4",
         "question": "20",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35677,7 +35780,8 @@ window.practiceQuestions = [
         "blockIndex": 21,
         "excerpt": "The capsule and its ligaments are weak and lax. The capsule is not directly supported by any muscle from below B. The joint is supported by muscles as follow: Above: by tendons of the supraspinatus and long head of biceps In front: by tendon of the subscapularis Behind: by tendons of the infraspinatus and teres minor. The tendons of supraspinatus, subscapularis, infraspinatus and teres minor"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_6a27e58eb8062287ed4d",
@@ -35714,7 +35818,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "11",
         "question": "30",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35724,7 +35829,8 @@ window.practiceQuestions = [
         "blockIndex": 12,
         "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_812ba0cbfa98d8955437",
@@ -35761,7 +35867,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "1",
         "question": "5",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35771,7 +35878,8 @@ window.practiceQuestions = [
         "blockIndex": 16,
         "excerpt": "N.B: No branches arise from the middle and lower trunks.3.Divisions of the brachial plexus: Position: The divisions pass behind the middle 1/3 of the clavicle. Formation: Each trunk divides into anterior and posterior divisions. N.B: No branches arise from the divisions.4. Cords of the brachial plexus Position: present in the axilla. Termination: end at the lower border of pectoralis minor muscle. Formation and number:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_5955c3fdad8ad04387ca",
@@ -35809,7 +35917,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "9",
         "question": "15",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35831,7 +35940,8 @@ window.practiceQuestions = [
         "blockIndex": 41,
         "excerpt": "insertion: by a narrow tendon which end in The floor of the intertubercular groove-This tendon has a triple relation to the teres major muscle : -Near the inferior angle of the scapula, the tendon lies behind the teres major. -Then, winds below the teres major. -Near the humerus, the tendon lies in front of the teres major. Nerve supply: Thoraco-dorsal nerve (C6,7,8) from posterior cord of brachial plexues Action: Adduction, extension and medial rotation of the arm.Triangular of auscultation"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_fe0fe97295b9088bdad6",
@@ -35868,7 +35978,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "3",
         "question": "17",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35878,7 +35989,8 @@ window.practiceQuestions = [
         "blockIndex": 16,
         "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_a85133c399b39fc97cc9",
@@ -35916,7 +36028,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "10",
         "question": "23",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -35950,7 +36063,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "Muscle of shoulderSerratus anterior Origin: from the upper 8 ribs by 8 digitations insertion: Into the inner surface of the medial border of the scapula. -1st digitation: arises from both the 1st and 2nd ribs and passes horizontally to be inserted into the superior angle of the scapula. -2nd and 3rd digitations: spread in a fan-like manner to be inserted into the whole length of the medial border of the scapula. -Lower 5 digitations: converge on the inferior angle. (Note that more than 1/2 of the digitations is inserted into the inferior angle, and this is the part which rotates the scapula upwards.)Nerve supply: long thoracic nerve"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_7f66a43847a2bd5c123c",
@@ -35991,7 +36105,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "8",
         "question": "9",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36001,7 +36116,8 @@ window.practiceQuestions = [
         "blockIndex": 12,
         "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_15bead50781b4ebdf1d6",
@@ -36038,7 +36154,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "9",
         "question": "14",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36048,7 +36165,8 @@ window.practiceQuestions = [
         "blockIndex": 30,
         "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_719daad7c1ca5a35d1fe",
@@ -36086,7 +36204,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "3",
         "question": "16",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36120,7 +36239,8 @@ window.practiceQuestions = [
         "blockIndex": 13,
         "excerpt": "3 -Anterior circumflex humeral arteryBRANCHES OF 3rd PART: (3 branches). 1-Subscapular artery: descends along the lateral border of the scapula in company with the thoracodorsal nerve (n. to latissimus dorsi). Shortly below its origin it gives off the circumflex scapular branch which winds round the lateral border of the scapula deep to the teres minor. It passes through the triangular space to reach the infraspinous fossa. The continuation of the artery is called the thoracodorsal artery.2-Posterior circumflex humeral artery:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_10ef65696bb6372a3b49",
@@ -36157,7 +36277,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "2",
         "question": "10",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36167,7 +36288,8 @@ window.practiceQuestions = [
         "blockIndex": 15,
         "excerpt": "1. The superior trunk formed by C5 and C6 nerves. 2. The middle trunk formed by C7 nerve. 3. The inferior trunk formed by C8 and T1 nerves.b. Branches from the trunks: (C5,6) gives (2 branches): 1. Nerve to subclavius to supply the subclavius muscle. 2. Suprascapular nerve to supply supraspinatus and infraspinatus muscles."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_54553ae43dd406cdbe2b",
@@ -36204,7 +36326,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "10",
         "question": "21",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36214,7 +36337,8 @@ window.practiceQuestions = [
         "blockIndex": 179,
         "excerpt": "Superficial 1- Trapezius 2- Latissimus Dorsi Origin - External occipital protuberance. 1- Lower six thoracic spines with their"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_243ea1421c4b89c3c907",
@@ -36251,7 +36375,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "9",
         "question": "16",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36267,7 +36392,8 @@ window.practiceQuestions = [
         "blockIndex": 14,
         "excerpt": "to supply serratus anterior muscle.2.Trunks of the brachial plexus Position :present in the lower part of the posterior triangle of the neck. Formation : - There are 3 trunks:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_5bc156074d30e6ab224e",
@@ -36304,7 +36430,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "5",
         "question": "29",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36320,7 +36447,8 @@ window.practiceQuestions = [
         "blockIndex": 28,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_5021658dc6a83a42254b",
@@ -36357,7 +36485,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "11",
         "question": "26",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36373,7 +36502,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_5d1f0e147d4152671096",
@@ -36410,7 +36540,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "5",
         "question": "26",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36420,7 +36551,8 @@ window.practiceQuestions = [
         "blockIndex": 11,
         "excerpt": "* Anteriorly: • Medial root of median nerve crossing from medial to lateral. • Pectoralis major muscle covers the upper half only * Posteriorly: • Radial and axillary nerves • The posterior wall of axilla: subscapularis, teres major and latissimus dorsi"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_f194d771132c53cbc152",
@@ -36461,7 +36593,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "4",
         "question": "23",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36471,7 +36604,8 @@ window.practiceQuestions = [
         "blockIndex": 16,
         "excerpt": "•BranchesAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor • PARTS OF AXILLARY ARTERYThe axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor. Lateral MedialBranches of axillary artery*1st part Branche:- 1-Superior thoracic artery. *3rd PARTBRANCHES OF : (3 branches). 1-Subscapular artery 2-Posterior circumflex humeral artery 3-Anterior circumflex humeral artery *2nd part Branches: 1. Thoracoacromial artery."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_ef1fc2254985cc7e27e2",
@@ -36512,7 +36646,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "12",
         "question": "33",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36522,7 +36657,8 @@ window.practiceQuestions = [
         "blockIndex": 30,
         "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_c7e08bc7ea11b29a7195",
@@ -36559,7 +36695,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "11",
         "question": "28",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36569,7 +36706,8 @@ window.practiceQuestions = [
         "blockIndex": 30,
         "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_ac2ee3896b06deffea06",
@@ -36606,7 +36744,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "9",
         "question": "17",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36622,7 +36761,8 @@ window.practiceQuestions = [
         "blockIndex": 45,
         "excerpt": "3- Middle fibers: Abduction of the arm from 15-90.* Relations of deltoid muscle:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_ccdc333acda386db3a71",
@@ -36659,7 +36799,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "11",
         "question": "27",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36669,7 +36810,8 @@ window.practiceQuestions = [
         "blockIndex": 30,
         "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_c6537cbee3ad967ab91b",
@@ -36706,7 +36848,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "1",
         "question": "4",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36716,7 +36859,8 @@ window.practiceQuestions = [
         "blockIndex": 16,
         "excerpt": "N.B: No branches arise from the middle and lower trunks.3.Divisions of the brachial plexus: Position: The divisions pass behind the middle 1/3 of the clavicle. Formation: Each trunk divides into anterior and posterior divisions. N.B: No branches arise from the divisions.4. Cords of the brachial plexus Position: present in the axilla. Termination: end at the lower border of pectoralis minor muscle. Formation and number:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_d9de68d491f1303a5197",
@@ -36753,7 +36897,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "2",
         "question": "8",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36781,7 +36926,8 @@ window.practiceQuestions = [
         "blockIndex": 59,
         "excerpt": "Loss of sensation of the skin on the medial side of the arm, forearm,hand and the medial 11/2 fingers."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_b6ecbfea275b3e720201",
@@ -36818,7 +36964,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "4",
         "question": "20",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36828,7 +36975,8 @@ window.practiceQuestions = [
         "blockIndex": 8,
         "excerpt": "* Medially: axillary vein * Laterally: the lateral and posterior cords of brachial plexus. * Anteriorly: • Clavicular part of pectoralis major muscle • Subclavius muscle • Clavipectoral fascia * Posteriorly: • First intercostal space • First digitations of serratus anterior • Nerve to serratus anterior (long thoracic nerve) • Medial cord of brachial plexus"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_6181f268e497c41155ef",
@@ -36865,7 +37013,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "10",
         "question": "22",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36881,7 +37030,8 @@ window.practiceQuestions = [
         "blockIndex": 53,
         "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_305b4815adc2ee9cc8a1",
@@ -36918,7 +37068,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "1",
         "question": "3",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36940,7 +37091,8 @@ window.practiceQuestions = [
         "blockIndex": 16,
         "excerpt": "N.B: No branches arise from the middle and lower trunks.3.Divisions of the brachial plexus: Position: The divisions pass behind the middle 1/3 of the clavicle. Formation: Each trunk divides into anterior and posterior divisions. N.B: No branches arise from the divisions.4. Cords of the brachial plexus Position: present in the axilla. Termination: end at the lower border of pectoralis minor muscle. Formation and number:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_2776ec3443d9a2b7f30e",
@@ -36977,7 +37129,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "7",
         "question": "4",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -36993,7 +37146,8 @@ window.practiceQuestions = [
         "blockIndex": 33,
         "excerpt": "the chest wall so that the glenoid cavity becomes directed upwards, i.e., it is a movement of the shoulder girdle. This is done by upper and lower fibers of trapezius and lower5 digitations serratus anterior muscles."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_763ecb46bebcf29a5009",
@@ -37030,7 +37184,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "5",
         "question": "27",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37040,7 +37195,8 @@ window.practiceQuestions = [
         "blockIndex": 52,
         "excerpt": "Posterior 3rd PART BRANCHES OF 3rd PART: (3 branches). -Subscapular artery -Posterior circumflex humeral artery -Anterior circumflex humeral artery3 rd 2 nd 1sti-046"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_17a3d9d16450028814a3",
@@ -37077,7 +37233,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "2",
         "question": "9",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37087,7 +37244,8 @@ window.practiceQuestions = [
         "blockIndex": 14,
         "excerpt": "to supply serratus anterior muscle.2.Trunks of the brachial plexus Position :present in the lower part of the posterior triangle of the neck. Formation : - There are 3 trunks:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_1980846918e2e1894ce7",
@@ -37124,7 +37282,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "3",
         "question": "14",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37146,7 +37305,8 @@ window.practiceQuestions = [
         "blockIndex": 41,
         "excerpt": "1. The branches of the lateral cord are lateral to the axillary artery. 2. The branches of the medial cord are medial to the axillary artery. 3. The branches of the posterior cord are posterior to the axillary artery Injury of the brachial plexus"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_45858a04e0469ad6dedc",
@@ -37183,7 +37343,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "7",
         "question": "2",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37199,7 +37360,8 @@ window.practiceQuestions = [
         "blockIndex": 28,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_4036e37938c7ce951c59",
@@ -37236,7 +37398,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "3",
         "question": "15",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37246,7 +37409,8 @@ window.practiceQuestions = [
         "blockIndex": 50,
         "excerpt": "nerve to subclavius, suprascapular (supraspinatus and infraspinatus) musculo-cutaneous (muscles of front of arm) axillary (teres minor and deltoid) nerves. The upper limb takes the position of policeman's tip hand. 1. The arm is adducted and medially rotated. 2. The forearm is pronated. 3. The elbow is extended. 4. The wrist is flexed."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_8ccca0ecb2e8db204b1b",
@@ -37283,7 +37447,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "8",
         "question": "11",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37299,7 +37464,8 @@ window.practiceQuestions = [
         "blockIndex": 53,
         "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_aaed8e571097bcfe0178",
@@ -37336,7 +37502,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "10",
         "question": "20",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37352,7 +37519,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_5aa98c9b94f918d12f0b",
@@ -37389,7 +37557,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "4",
         "question": "22",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37399,7 +37568,8 @@ window.practiceQuestions = [
         "blockIndex": 10,
         "excerpt": "* Anteriorly: Pectoralis major and minor muscles. * Posteriorly: • Posterior cord of brachial plexus • Subscapularis muscle * Medially: • Medial cord of brachial plexus • Axillary vein * Laterally: • Lateral cord • Coraco-brachialis muscle❖ Relations of the third part: its lower part is superficial and its pulsations can be felt at"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_4e85f41dfce9675f5d1b",
@@ -37436,7 +37606,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "1",
         "question": "2",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37458,7 +37629,8 @@ window.practiceQuestions = [
         "blockIndex": 14,
         "excerpt": "to supply serratus anterior muscle.2.Trunks of the brachial plexus Position :present in the lower part of the posterior triangle of the neck. Formation : - There are 3 trunks:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_daa3dd0e11b756c1ed3c",
@@ -37495,7 +37667,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "8",
         "question": "10",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37505,7 +37678,8 @@ window.practiceQuestions = [
         "blockIndex": 12,
         "excerpt": "Origin: from the 3 rd to the 5 th ribs close to their costal cartilages. Insertion: into the medial border and upper surface of coracoid process of the scapulaNerve supply: medial pectoral nerve."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_a39f180f08cd13ccd778",
@@ -37542,7 +37716,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "7",
         "question": "3",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37552,7 +37727,8 @@ window.practiceQuestions = [
         "blockIndex": 6,
         "excerpt": "Origin: 1. Clavicular head: from the medial 1/2 of the anterior surface of the clavicle"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_fcfa3558d61e18a6e904",
@@ -37589,7 +37765,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "8",
         "question": "8",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37605,7 +37782,8 @@ window.practiceQuestions = [
         "blockIndex": 18,
         "excerpt": "Superiorly: divides into 2 layers which surround the subclavius muscle and attaches to the lips of the groove for subclavius on the inferior surface of the clavicle. In the middle: divided into 2 layers to surround pectoralis minor muscle. In the lower part: attached to the fascial floor of the axilla and called suspensory ligament of the axilla. Medially: attached to the 1st and 2nd costal cartilages and the anterior intercostal membrane between them. Laterally: attached to coracoid process and coraco-clavicular ligament. NB: Just below the subclavius the fascia is especially thickened to form the costo-coracoid ligament which extends along the lower border of the subclavius, from the 1st rib medially to the coracoid process laterally.The clavipectoral fascia is pierced by (CaLL) 1-- Cephalic vein 2- Thoracoacromial artery."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_fb4f7ebed49543350c59",
@@ -37650,7 +37828,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "5",
         "question": "26",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37660,7 +37839,8 @@ window.practiceQuestions = [
         "blockIndex": 92,
         "excerpt": "Posterior wall: 3 muscles; subscapularis, teres major and latissimus dorsi."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_2d97b6fa5c548ef0185e",
@@ -37705,7 +37885,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "5",
         "question": "28",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37715,7 +37896,8 @@ window.practiceQuestions = [
         "blockIndex": 92,
         "excerpt": "Lateral wall: bone and 2 muscles; upper⅟4 of the humerus, coracobrachialis and\nbiceps muscles"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_58ae264105c7e6cbc955",
@@ -37752,7 +37934,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "9",
         "question": "57",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37762,7 +37945,8 @@ window.practiceQuestions = [
         "blockIndex": 47,
         "excerpt": "Injury of the upper trunk ( C5,6) (Erb-Duchenne's paralysis):"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_2d5e42268ace5a58fc2c",
@@ -37799,7 +37983,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "9",
         "question": "58",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37809,7 +37994,8 @@ window.practiceQuestions = [
         "blockIndex": 53,
         "excerpt": "Injury of the lower trunk (C8, T1) (Klumpke's paralysis):"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_d194d4aa8f200fd01122",
@@ -37846,7 +38032,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "9",
         "question": "59",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37856,7 +38043,8 @@ window.practiceQuestions = [
         "blockIndex": 28,
         "excerpt": "-The nerve is subcutaneous in the medial wall of the axilla and is exposed to injury leading to\n\"winged-scapula\".\n-In this deformity, the medial border of the scapula projects away from the chest."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_49a915b745e97ad01158",
@@ -37893,7 +38081,8 @@ window.practiceQuestions = [
         "file": "4_5953808116687577059.pdf",
         "page": "9",
         "question": "60",
-        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB"
+        "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -37903,7 +38092,8 @@ window.practiceQuestions = [
         "blockIndex": 9,
         "excerpt": "-Deformity: flattening shoulder = due to atrophy of deltoid\n -Paralysis of teres minor."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_a509aab09e948def6710",
@@ -37940,7 +38130,8 @@ window.practiceQuestions = [
         "file": "MSK Physiology midterm 1.pdf",
         "page": "7",
         "question": "46",
-        "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK"
+        "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
+        "label": "مهمه"
       }
     ],
     "citations": [
@@ -37950,7 +38141,8 @@ window.practiceQuestions = [
         "blockIndex": 35,
         "excerpt": "e. Sympathetic & parasympathetic supply to the organs are usually\nantagonistic i.e., one is excitatory and the other is inhibitory. However, there\nare exceptions in which the actions of the two systems are complementary"
       }
-    ]
+    ],
+    "importance": 1
   },
   {
     "id": "must101_7d8d182b32e193e2ae28",
@@ -37987,7 +38179,8 @@ window.practiceQuestions = [
         "file": "MSK Physiology midterm 1.pdf",
         "page": "8",
         "question": "53",
-        "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK"
+        "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
+        "label": "مهمه"
       }
     ],
     "citations": [
@@ -38009,7 +38202,8 @@ window.practiceQuestions = [
         "blockIndex": 18,
         "excerpt": "➤Salivary glands → Trophic secretion = small in volume, viscid, rich in enzymes)"
       }
-    ]
+    ],
+    "importance": 1
   },
   {
     "id": "must101_3cb9ca238e56c8b8d6f6",
@@ -38042,7 +38236,8 @@ window.practiceQuestions = [
         "file": "MSK Physiology midterm 1.pdf",
         "page": "9",
         "question": "57",
-        "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK"
+        "driveId": "1H7Vb4wGP3IGEui5sk5Oss96U0dTffcSK",
+        "label": "مهمه"
       }
     ],
     "citations": [
@@ -38052,7 +38247,8 @@ window.practiceQuestions = [
         "blockIndex": 52,
         "excerpt": "very little vagal supply to the ventricular muscles"
       }
-    ]
+    ],
+    "importance": 1
   },
   {
     "id": "must101_230978aa088ac7aec812",
@@ -38089,7 +38285,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "1",
         "question": "6",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38099,7 +38296,8 @@ window.practiceQuestions = [
         "blockIndex": 16,
         "excerpt": "N.B: No branches arise from the middle and lower trunks.3.Divisions of the brachial plexus: Position: The divisions pass behind the middle 1/3 of the clavicle. Formation: Each trunk divides into anterior and posterior divisions. N.B: No branches arise from the divisions.4. Cords of the brachial plexus Position: present in the axilla. Termination: end at the lower border of pectoralis minor muscle. Formation and number:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_c9f4b1d817c5ee6c8bfa",
@@ -38136,7 +38334,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "2",
         "question": "7",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38146,7 +38345,8 @@ window.practiceQuestions = [
         "blockIndex": 52,
         "excerpt": "1. The skin over the lower part of deltoid. 2. The lateral side of the arm."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_32a01fcdc869de5bc90b",
@@ -38183,7 +38383,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "3",
         "question": "13",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38193,7 +38394,8 @@ window.practiceQuestions = [
         "blockIndex": 35,
         "excerpt": "1. The upper subscapular nerve (C5,6) to supply subscapularis muscle. 2. The lower subscapular nerve (C5,6) to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (C6,7,8 ; nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The axillary nerve (C5,6; circumflex) (to supply deltoid and teres minor muscles). 5. The radial nerve (C5,6,7,8&T1).Relations of the brachial plexus to the axillary artery"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_d263f0f62636d07843f0",
@@ -38230,7 +38432,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "4",
         "question": "19",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38240,7 +38443,8 @@ window.practiceQuestions = [
         "blockIndex": 28,
         "excerpt": "1. The Upper subscapular nerve to supply subscapularis muscle. 2. The Lower subscapular nerve to supply subscapularis and teres major muscles. 3. The thoraco-dorsal nerve (Nerve to latissimus dorsi) to supply the latissimus dorsi muscle. 4. The Axillary nerve (circumflex) (to supply deltoid and teres minor muscles). 5. The Radial nerve.c. Branches from the cords:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_9eb23f24d1a746e02c83",
@@ -38277,7 +38481,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "4",
         "question": "24",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38287,7 +38492,8 @@ window.practiceQuestions = [
         "blockIndex": 21,
         "excerpt": "Anteriorly: the clavicle. Posteriorly: upper border of the scapula. Medially: outer border of the 1st rib.CONTENTS OF THE AXILLA -Axillary artery and its branches. -Axillary vein and its tributaries. ( the vein medial to the artery all through). -Cords of the brachial plexus and their branches. -Long thoracic nerve (nerve to serratus anterior) Intercostobrachial nerve. -Lateral cutaneous branches of the 3 rd to the 6th intercostal nerves. -Terminal part of cephalic vein. -Axillary lymph nodes: arranged in groups. -Fat: fills the whole space of the axilla and envelops its contents.Contents of the axillaAXILLARY ARTERY It begins at the outer border of the 1st rib as the continuation of the subclavian artery. It ends at the lower border of teres major where it becomes the brachial artery. Course: It descends downwards and laterally through the axilla from its apex (at the outer border of the 1st rib) to reach its base (at the lower border of the teres major muscle) to continue in the arm as brachial artery.The axillary artery is divided into 3 parts by the pectoralis minor The axillary artery is divided into 3 parts by the pectoralis minor which crosses over it: 1.1st part: above the level of the pectoralis minor. 2.2nd part: under cover of the pectoralis minor. 3.3rd part: below or distal to the pectoralis minor."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_adab7dee780ab057a0c9",
@@ -38324,7 +38530,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "5",
         "question": "25",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38334,7 +38541,8 @@ window.practiceQuestions = [
         "blockIndex": 14,
         "excerpt": "First part, gives one branch: The superior thoracic artery: arises at the lower border of subclavius muscle to supply it And upper part of the thoracic wall. Second part gives two branches:"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_df1c02c9720d6c1db2ac",
@@ -38375,7 +38583,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "5",
         "question": "30",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38385,7 +38594,8 @@ window.practiceQuestions = [
         "blockIndex": 43,
         "excerpt": "PosteriorPosterior:-posterior cord, separating the artery from the subscapularis muscle.. Medial: The medial cord, separating the artery from the axillary vein. Medial pectoral nerve. Lateral: The lateral cord, separating the artery from the coracobrachialis. The arrangement of the 3 cords around the 2nd part of the artery according to their names, i.e. the lateral cord is lateral, the medial cord is medial and the posterior cord is posterior to the artery. Branches: 1. Thoracoacromial artery."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_24f529cd2aea57c2c54f",
@@ -38426,7 +38636,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "6",
         "question": "31",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38436,7 +38647,8 @@ window.practiceQuestions = [
         "blockIndex": 20,
         "excerpt": "1. The lateral pectoral nerve to supply pectoralis major muscle. 2. The musculo-cutaneous nerve to supply muscles of front of forearm"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_911f3ad2bdb4b64914e1",
@@ -38473,7 +38685,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "7",
         "question": "5",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38483,7 +38696,8 @@ window.practiceQuestions = [
         "blockIndex": 10,
         "excerpt": "into the lateral lip of bicipital groove. By bilaminar tendonNB: 2 heads of origin, 2 (bilaminar) tendon of insertion and 2 nerve supply Nerve supply: medial and lateral pectoral nerves. Action:1- The clavicular head, flexes the arm at the shoulder joint. 2- The sternocostal head, bring the flexed arm to the resting position. In climbing ,pulls the body upward 3- The 2 heads produce adduction , flextion and medial rotation of the arm.RELATIONS OF PECTORALIS MAJOR The pectoralis major lies over the 1-pectoralis minor 2-the clavipectoral fascia 3-separated from the deltoid by the delto-pectoral groove which lodges the cephalic vein 4-deltoid branch of thoraco-acromial artery 5-delto-pectoral lymph nodes.Pectoralis minor muscle"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_35a51ff51c244f224185",
@@ -38520,7 +38734,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "8",
         "question": "7",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38530,7 +38745,8 @@ window.practiceQuestions = [
         "blockIndex": 21,
         "excerpt": "glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.• Muscles of the backTrapezius"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_6a16d945418c045ae08a",
@@ -38567,7 +38783,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "8",
         "question": "12",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38577,7 +38794,8 @@ window.practiceQuestions = [
         "blockIndex": 47,
         "excerpt": "-Cephalic vein. -Deltoid branch of thoraco-acromial artery. -Delto-pectoral lymph nodes (1-2 nodes).B) Deep relations: *Bony parts: lesser tubercle, greater tubercle, coracoid process and surgical neck of the humerus. *Muscles: -One muscle attached to the lesser tubercle: subscapularis. -3 muscles attached to the greater tubercle: supraspinatus, infraspinatus and teres minor. -3 muscles attached to the coracoid process: coracobrachialis, short head of biceps and pectoralis minor. *Vessels: Posterior circumflex humeral vessels"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_70f3810fe641694017fc",
@@ -38614,7 +38832,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "9",
         "question": "13",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38624,7 +38843,8 @@ window.practiceQuestions = [
         "blockIndex": 49,
         "excerpt": "Bursa: subacromial bursa: lies under cover of the acromion and extends deep to the deltoid. *Ligament: Coraco-acromial ligament. *Lymph node *Capsule of shoulder Joint and the related 2 long heads: long head of biceps and long head of triceps. Bahega makes very nice biscutes love ly cake) bone muscles vessels nerve bursa ligament lymph capsuleSupraspinatus Origin: Medial 2/3 of supraspinous fossa. insertion: The top of the greater tubercle of the humerus. Nerve supply: suprascapular nerve Action: 1- Starts abduction of the arm from 0 -15."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_48a25176d9edb37b8825",
@@ -38661,7 +38881,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "9",
         "question": "18",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38677,7 +38898,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_ecce5385090bd7b02ce3",
@@ -38714,7 +38936,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "10",
         "question": "24",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38724,7 +38947,8 @@ window.practiceQuestions = [
         "blockIndex": 19,
         "excerpt": "-Prevents excessive movements of clavicle Serratus anterior 8 digitations from outer surfaces of upper 8 ribs midway between the angle and their costal cartilage."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_f5415f79942688f8708b",
@@ -38762,7 +38986,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "11",
         "question": "25",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38790,7 +39015,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "Muscle of shoulderSerratus anterior Origin: from the upper 8 ribs by 8 digitations insertion: Into the inner surface of the medial border of the scapula. -1st digitation: arises from both the 1st and 2nd ribs and passes horizontally to be inserted into the superior angle of the scapula. -2nd and 3rd digitations: spread in a fan-like manner to be inserted into the whole length of the medial border of the scapula. -Lower 5 digitations: converge on the inferior angle. (Note that more than 1/2 of the digitations is inserted into the inferior angle, and this is the part which rotates the scapula upwards.)Nerve supply: long thoracic nerve"
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_e8ff13b768c50e8cb365",
@@ -38827,7 +39053,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "12",
         "question": "31",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38837,7 +39064,8 @@ window.practiceQuestions = [
         "blockIndex": 53,
         "excerpt": "the glenoid cavity during abduction of the shoulder.Teres minor Origin: Upper 2/3 of of the back of the lateral border of the scapula. insertion: into the lower part of the greater tubercle of the humerus just below the infraspinatus Nerve supply: axillary nerve Action: 1- adduction and lateral rotation of the arm. 2- Steadies the head of the humerus in the glenoid cavity during abduction of the shoulder.Teres major Origin: Back of the inferior angle and lower 1/3 of the back of the lateral border of the scapula. insertion: The medial lip of the intertubercular groove. Nerve supply: Lower subscapular nerve. Action: Adduction and medial rotation of the arm.Subscapularis Origin: Medial 2/3 of subscapular fossa. insertion: The lesser tubercle of the humerus Nerve supply: Upper and lower subscapular nerves Action: 1- adduction and medial rotation of the arm."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "must101_e7c700c5a0b8800c16d5",
@@ -38874,7 +39102,8 @@ window.practiceQuestions = [
         "file": "Questions 101 midterm exercise clean_260709_052914.pdf",
         "page": "12",
         "question": "32",
-        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF"
+        "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
+        "label": "مهمه جدا"
       }
     ],
     "citations": [
@@ -38890,7 +39119,8 @@ window.practiceQuestions = [
         "blockIndex": 26,
         "excerpt": "I.Cephalic vein. 2.Thoraco-acromial artery. 3.Lateral pectoral nerve. 4.Lymphatics.from infraclavicular lymph nodes to the apical lymph nodes."
       }
-    ]
+    ],
+    "importance": 2
   },
   {
     "id": "exam101-1jytY2-p001-q001",
