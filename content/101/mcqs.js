@@ -90259,5 +90259,97 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "pastExam": true,
     "subtopic": "Biostat OLD online Exam"
+  },
+  {
+    "id": "exam101-1jytY2-p008-q002",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-embryology-general-embryology-0c071220"
+    ],
+    "topic": "General Embryology",
+    "question": "What is the best choice describing gametogenesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the process of formation of the three germ layers."
+      },
+      {
+        "id": "B",
+        "text": "The primary oocyte produces 2nd oocyte + 3 polar body"
+      },
+      {
+        "id": "C",
+        "text": "The gamete contains 24 chromosomes."
+      },
+      {
+        "id": "D",
+        "text": "Male gamete contains 21 autosomes and 2 sex chromosomes."
+      },
+      {
+        "id": "E",
+        "text": "Female gamete contains 22 autosomes and 2 sex chromosome."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "8",
+        "question": "2",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
+  },
+  {
+    "id": "exam101-1jytY2-p010-q008",
+    "moduleId": "fhb101",
+    "lectureIds": [
+      "101-fhb101-blood-2815d9b6c1"
+    ],
+    "topic": "Blood Physiology \u2014 Erythropoiesis",
+    "question": "A patient suffered from severe breathing problems, while doing too many tasks and he fainted, it was found due to decrease in the RBCs count, so after checking the rest of the body functions what is the main factor that stimulates erythropoiesis in this case?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypoxia"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "C",
+        "text": "Folic acid"
+      },
+      {
+        "id": "D",
+        "text": "Iron"
+      },
+      {
+        "id": "E",
+        "text": "Healthy bone marrow"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "",
+    "sources": [
+      {
+        "file": "Fhb exam 2026.pdf",
+        "page": "10",
+        "question": "8",
+        "driveId": "1jytY2kbKeNp-vWOg07oEPQAlW67YVKRg"
+      }
+    ],
+    "examStages": [
+      "final"
+    ],
+    "pastExam": true,
+    "subtopic": "Fhb exam 2026 \u00b7 2026"
   }
 ];
