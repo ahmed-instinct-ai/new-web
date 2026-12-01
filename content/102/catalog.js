@@ -723,12 +723,72 @@ window.libraryCatalog = {
     },
     {
       "id": "102-bio102-enz-vit-npn-xb-1da29284af",
-      "title": "ENZ+VIT+NPN+XB",
+      "title": "Enzymes",
       "subjectId": "biochemistry",
       "subjectTitle": "Biochemistry",
       "branch": null,
-      "order": 3,
+      "order": 3.0,
       "file": "102-bio102-enz-vit-npn-xb-1da29284af.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "bio102",
+        "title": "Biochemistry",
+        "order": 1
+      },
+      "subject": {
+        "id": "biochemistry",
+        "title": "Biochemistry",
+        "order": 1
+      }
+    },
+    {
+      "id": "102-bio102-084cf91ac9",
+      "title": "Vitamins",
+      "subjectId": "biochemistry",
+      "subjectTitle": "Biochemistry",
+      "branch": null,
+      "order": 3.1,
+      "file": "102-bio102-084cf91ac9.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "bio102",
+        "title": "Biochemistry",
+        "order": 1
+      },
+      "subject": {
+        "id": "biochemistry",
+        "title": "Biochemistry",
+        "order": 1
+      }
+    },
+    {
+      "id": "102-bio102-4cf754feda",
+      "title": "Non-protein nitrogenous constituents (NPN)",
+      "subjectId": "biochemistry",
+      "subjectTitle": "Biochemistry",
+      "branch": null,
+      "order": 3.2,
+      "file": "102-bio102-4cf754feda.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "bio102",
+        "title": "Biochemistry",
+        "order": 1
+      },
+      "subject": {
+        "id": "biochemistry",
+        "title": "Biochemistry",
+        "order": 1
+      }
+    },
+    {
+      "id": "102-bio102-a8d654d7d9",
+      "title": "Metabolism of xenobiotics",
+      "subjectId": "biochemistry",
+      "subjectTitle": "Biochemistry",
+      "branch": null,
+      "order": 3.3,
+      "file": "102-bio102-a8d654d7d9.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "bio102",
@@ -1963,12 +2023,52 @@ window.libraryCatalog = {
     },
     {
       "id": "102-fhb102-2-microbiology-9-infection-control-ch-11-self-study-iib4gw",
-      "title": "9.Infection control (Ch 11) - Self Study",
+      "title": "9.Infection control and standard precautions (Ch 11) - Self Study",
       "subjectId": "microbiology",
       "subjectTitle": "Microbiology",
       "branch": null,
-      "order": 29,
+      "order": 29.0,
       "file": "102-fhb102-2-microbiology-9-infection-control-ch-11-self-study-iib4gw.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb102-2",
+        "title": "Fundamentals of Human Body II",
+        "order": 3
+      },
+      "subject": {
+        "id": "microbiology",
+        "title": "Microbiology",
+        "order": 4
+      }
+    },
+    {
+      "id": "102-fhb102-2-microbiology-975cfec13c",
+      "title": "9b.Isolation precautions (Ch 11) - Self Study",
+      "subjectId": "microbiology",
+      "subjectTitle": "Microbiology",
+      "branch": null,
+      "order": 29.1,
+      "file": "102-fhb102-2-microbiology-975cfec13c.json",
+      "reviewStatus": "needs-review",
+      "module": {
+        "id": "fhb102-2",
+        "title": "Fundamentals of Human Body II",
+        "order": 3
+      },
+      "subject": {
+        "id": "microbiology",
+        "title": "Microbiology",
+        "order": 4
+      }
+    },
+    {
+      "id": "102-fhb102-2-microbiology-95ec76cbdc",
+      "title": "9c.Sterilization and disinfection (Ch 11) - Self Study",
+      "subjectId": "microbiology",
+      "subjectTitle": "Microbiology",
+      "branch": null,
+      "order": 29.2,
+      "file": "102-fhb102-2-microbiology-95ec76cbdc.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "fhb102-2",
