@@ -42,26 +42,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-msk102-1-medial-side-of-the-thigh-0cc110b5",
-      "title": "Medial Side of the Thigh",
-      "subjectId": "anatomy",
-      "subjectTitle": "Anatomy",
-      "branch": null,
-      "order": 3,
-      "file": "102-msk102-1-medial-side-of-the-thigh-0cc110b5.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk102-1",
-        "title": "Musculoskeletal System 102-1",
-        "order": 2
-      },
-      "subject": {
-        "id": "anatomy",
-        "title": "Anatomy",
-        "order": 1
-      }
-    },
-    {
       "id": "102-msk102-1-back-of-the-thigh-and-popliteal-fossa-d2aae79f",
       "title": "Back of the Thigh and Popliteal Fossa",
       "subjectId": "anatomy",
@@ -69,26 +49,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 4,
       "file": "102-msk102-1-back-of-the-thigh-and-popliteal-fossa-d2aae79f.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "msk102-1",
-        "title": "Musculoskeletal System 102-1",
-        "order": 2
-      },
-      "subject": {
-        "id": "anatomy",
-        "title": "Anatomy",
-        "order": 1
-      }
-    },
-    {
-      "id": "102-msk102-1-gluteal-region-0d6214ef",
-      "title": "Gluteal Region",
-      "subjectId": "anatomy",
-      "subjectTitle": "Anatomy",
-      "branch": null,
-      "order": 5,
-      "file": "102-msk102-1-gluteal-region-0d6214ef.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "msk102-1",
@@ -862,26 +822,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-pcd102-vital-signs-088380a3",
-      "title": "Vital Signs",
-      "subjectId": "clinical-skills",
-      "subjectTitle": "Clinical Skills",
-      "branch": null,
-      "order": 2,
-      "file": "102-pcd102-vital-signs-088380a3.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "pcd102",
-        "title": "Professional & Clinical Development",
-        "order": 4
-      },
-      "subject": {
-        "id": "clinical-skills",
-        "title": "Clinical Skills",
-        "order": 2
-      }
-    },
-    {
       "id": "102-pcd102-history-taking-9621bdc9",
       "title": "History Taking",
       "subjectId": "clinical-skills",
@@ -1089,26 +1029,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 5,
       "file": "102-eth102-medical-ethics-ethics-chapter-3-4-puzl2n.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "eth102",
-        "title": "Ethics",
-        "order": 2
-      },
-      "subject": {
-        "id": "medical-ethics",
-        "title": "Medical Ethics",
-        "order": 1
-      }
-    },
-    {
-      "id": "102-eth102-medical-ethics-chapter-3-4-must-presentation-pisorh",
-      "title": "Chapter 3&4 MUST Presentation",
-      "subjectId": "medical-ethics",
-      "subjectTitle": "Medical Ethics",
-      "branch": null,
-      "order": 6,
-      "file": "102-eth102-medical-ethics-chapter-3-4-must-presentation-pisorh.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "eth102",
@@ -1419,26 +1339,6 @@ window.libraryCatalog = {
         "id": "medical-terminology",
         "title": "Medical Terminology",
         "order": 1
-      }
-    },
-    {
-      "id": "102-fhb102-2-microbiology-cell-wall-z0in6g",
-      "title": "cell wall",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 1,
-      "file": "102-fhb102-2-microbiology-cell-wall-z0in6g.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 4
       }
     },
     {
@@ -2202,26 +2102,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-fhb102-2-microbiology-ch-10-general-characteristics-of-gram-posi-uqjew6",
-      "title": "CH 10: General characteristics of gram positive cocci",
-      "subjectId": "microbiology",
-      "subjectTitle": "Microbiology",
-      "branch": null,
-      "order": 25,
-      "file": "102-fhb102-2-microbiology-ch-10-general-characteristics-of-gram-posi-uqjew6.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "microbiology",
-        "title": "Microbiology",
-        "order": 4
-      }
-    },
-    {
       "id": "102-fhb102-2-microbiology-5-general-characteristics-of-medically-rel-ds0efu",
       "title": "5.General characteristics of medically relevant bacteria (Ch 10)",
       "subjectId": "microbiology",
@@ -2522,26 +2402,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-fhb102-2-parasitology-1-introduction-to-medical-parasitology-fy5igt",
-      "title": "1 - Introduction to Medical Parasitology",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 5,
-      "file": "102-fhb102-2-parasitology-1-introduction-to-medical-parasitology-fy5igt.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 1
-      }
-    },
-    {
       "id": "102-msk102-2-tunga-fleas-d4f1a6b4",
       "title": "Tunga Fleas",
       "subjectId": "parasitology",
@@ -2602,26 +2462,6 @@ window.libraryCatalog = {
       }
     },
     {
-      "id": "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq",
-      "title": "2 - Arthropoda + Myiasis",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 7,
-      "file": "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 1
-      }
-    },
-    {
       "id": "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2",
       "title": "2.Flies & Myiasis",
       "subjectId": "parasitology",
@@ -2679,26 +2519,6 @@ window.libraryCatalog = {
         "id": "parasitology",
         "title": "Parasitology",
         "order": 4
-      }
-    },
-    {
-      "id": "102-fhb102-2-parasitology-9-ticks-p5lu80",
-      "title": "9 ticks",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 9,
-      "file": "102-fhb102-2-parasitology-9-ticks-p5lu80.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 1
       }
     },
     {
@@ -2789,66 +2609,6 @@ window.libraryCatalog = {
       "branch": null,
       "order": 13,
       "file": "102-fhb102-2-parasitology-para-revision-lecture-3-by-maii-mahmoud-nbaora.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 1
-      }
-    },
-    {
-      "id": "102-fhb102-2-parasitology-cyclop-scorpion-jbdud",
-      "title": "cyclop-scorpion",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 14,
-      "file": "102-fhb102-2-parasitology-cyclop-scorpion-jbdud.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 1
-      }
-    },
-    {
-      "id": "102-fhb102-2-parasitology-3-mosquitoes-wxjlrj",
-      "title": "3 - Mosquitoes",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 15,
-      "file": "102-fhb102-2-parasitology-3-mosquitoes-wxjlrj.json",
-      "reviewStatus": "needs-review",
-      "module": {
-        "id": "fhb102-2",
-        "title": "Fundamentals of Human Body II",
-        "order": 3
-      },
-      "subject": {
-        "id": "parasitology",
-        "title": "Parasitology",
-        "order": 1
-      }
-    },
-    {
-      "id": "102-fhb102-2-parasitology-diagnostic-parasitology-lecture-5jmkox",
-      "title": "Diagnostic_Parasitology_Lecture",
-      "subjectId": "parasitology",
-      "subjectTitle": "Parasitology",
-      "branch": null,
-      "order": 16,
-      "file": "102-fhb102-2-parasitology-diagnostic-parasitology-lecture-5jmkox.json",
       "reviewStatus": "needs-review",
       "module": {
         "id": "fhb102-2",
@@ -3924,6 +3684,18 @@ window.libraryCatalog = {
   ],
   "aliases": {
     "102-fhb102-2-microbiology-general-antibacterial-2-1-by-ezzeldin-9fu-dn": "102-fhb102-2-microbiology-general-antibacterial-2-il5ubz",
-    "102-fhb102-2-microbiology-general-antibacterial-1-by-ezzeldin-idpmug": "102-fhb102-2-microbiology-general-antibacterial-1-qi7a8y"
+    "102-fhb102-2-microbiology-general-antibacterial-1-by-ezzeldin-idpmug": "102-fhb102-2-microbiology-general-antibacterial-1-qi7a8y",
+    "102-eth102-medical-ethics-chapter-3-4-must-presentation-pisorh": "102-eth102-medical-ethics-ethics-chapter-3-4-puzl2n",
+    "102-fhb102-2-microbiology-cell-wall-z0in6g": "102-fhb102-2-microbiology-general-antibacterial-2-il5ubz",
+    "102-fhb102-2-parasitology-cyclop-scorpion-jbdud": "102-fhb102-2-parasitology-5-cyclops-scorpions-htp1gc",
+    "102-pcd102-vital-signs-088380a3": "102-pcd102-vital-signs-2c6b914306",
+    "102-fhb102-2-parasitology-3-mosquitoes-wxjlrj": "102-fhb102-2-parasitology-3-mosquitoes-lh0kux",
+    "102-fhb102-2-parasitology-9-ticks-p5lu80": "102-fhb102-2-parasitology-6-ticks-qmelch",
+    "102-msk102-1-gluteal-region-0d6214ef": "102-msk102-1-gluteal-region-4c394b6811",
+    "102-fhb102-2-parasitology-1-introduction-to-medical-parasitology-fy5igt": "102-fhb102-2-parasitology-1-introduction-to-medical-parasitology-zrbhz3",
+    "102-fhb102-2-microbiology-ch-10-general-characteristics-of-gram-posi-uqjew6": "102-fhb102-2-microbiology-5-general-characteristics-of-medically-rel-ds0efu",
+    "102-msk102-1-medial-side-of-the-thigh-0cc110b5": "102-msk102-1-medial-of-thigh-c17386f9d4",
+    "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq": "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2",
+    "102-fhb102-2-parasitology-diagnostic-parasitology-lecture-5jmkox": "102-fhb102-2-parasitology-8-diagnostic-parasitology-asj782"
   }
 };

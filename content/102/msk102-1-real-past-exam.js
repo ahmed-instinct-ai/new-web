@@ -159,7 +159,7 @@ window.separateExamQuestions = [
     "id": "msk102-1-midterm-2025-q04",
     "moduleId": "msk102-1",
     "lectureIds": [
-      "102-msk102-1-medial-side-of-the-thigh-0cc110b5"
+      "102-msk102-1-medial-of-thigh-c17386f9d4"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -212,7 +212,7 @@ window.separateExamQuestions = [
     "id": "msk102-1-midterm-2025-q05",
     "moduleId": "msk102-1",
     "lectureIds": [
-      "102-msk102-1-medial-side-of-the-thigh-0cc110b5"
+      "102-msk102-1-medial-of-thigh-c17386f9d4"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -624,7 +624,7 @@ window.separateExamQuestions = [
     "id": "msk102-1-midterm-2025-q13",
     "moduleId": "msk102-1",
     "lectureIds": [
-      "102-msk102-1-gluteal-region-0d6214ef"
+      "102-msk102-1-gluteal-region-4c394b6811"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -676,7 +676,7 @@ window.separateExamQuestions = [
     "id": "msk102-1-midterm-2025-q14",
     "moduleId": "msk102-1",
     "lectureIds": [
-      "102-msk102-1-gluteal-region-0d6214ef"
+      "102-msk102-1-gluteal-region-4c394b6811"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -833,7 +833,7 @@ window.separateExamQuestions = [
     "id": "msk102-1-midterm-2025-q17",
     "moduleId": "msk102-1",
     "lectureIds": [
-      "102-msk102-1-gluteal-region-0d6214ef"
+      "102-msk102-1-gluteal-region-4c394b6811"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -992,7 +992,7 @@ window.separateExamQuestions = [
     "id": "msk102-1-midterm-2025-q20",
     "moduleId": "msk102-1",
     "lectureIds": [
-      "102-msk102-1-gluteal-region-0d6214ef"
+      "102-msk102-1-gluteal-region-4c394b6811"
     ],
     "topic": "Real past exam",
     "examStages": [

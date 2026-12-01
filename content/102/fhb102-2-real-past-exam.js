@@ -464,7 +464,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q10",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
+      "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -569,7 +569,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q12",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
+      "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -673,7 +673,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q14",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
+      "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -882,7 +882,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q18",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-parasitology-2-arthropoda-myiasis-xb3gsq"
+      "102-fhb102-2-parasitology-2-flies-myiasis-2wi1v2"
     ],
     "topic": "Real past exam",
     "examStages": [
@@ -1090,7 +1090,7 @@ window.separateExamQuestions = [
     "id": "fhb102-2-written-2025-q22",
     "moduleId": "fhb102-2",
     "lectureIds": [
-      "102-fhb102-2-microbiology-cell-wall-z0in6g"
+      "102-fhb102-2-microbiology-general-antibacterial-2-il5ubz"
     ],
     "topic": "Real past exam",
     "examStages": [
