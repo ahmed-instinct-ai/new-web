@@ -9519,6 +9519,1091 @@ window.practiceQuestions = [
     ]
   },
   {
+    "id": "must301_cns-2_24_0",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The central nervous system is connected with the peripheral NS by all the following types of nerve fibers, except: )(سؤال فلسفي",
+    "options": [
+      {
+        "id": "A",
+        "text": "postganglionic autonomic fibers"
+      },
+      {
+        "id": "B",
+        "text": "preganglionic autonomic fibers"
+      },
+      {
+        "id": "C",
+        "text": "somatic motor fibers"
+      },
+      {
+        "id": "D",
+        "text": "autonomic sensory fibers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: postganglionic autonomic fibers",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_1",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding inhibitory synaptic transmission mechanism, all statements are correct EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "are always postsynaptic."
+      },
+      {
+        "id": "B",
+        "text": "may depolarize the presynaptic membrane."
+      },
+      {
+        "id": "C",
+        "text": "may involve a postsynaptic increase in Cl- conductance."
+      },
+      {
+        "id": "D",
+        "text": "tends to decrease the frequency of action potentials in the post synaptic nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: are always postsynaptic.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_2",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding presynaptic inhibition",
+    "options": [
+      {
+        "id": "A",
+        "text": "the postsynaptic neurone membrane is hyperpolarized."
+      },
+      {
+        "id": "B",
+        "text": "there is a decrease in the release of chemical transmitters from the presynaptic neuron"
+      },
+      {
+        "id": "C",
+        "text": "there is increased Ca2+ influx into the presynaptic neurone."
+      },
+      {
+        "id": "D",
+        "text": "there is closure of K+ channels of the presynaptic neurone."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: there is a decrease in the release of chemical transmitters from the presynaptic neuron",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_3",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The release of neurotransmitter at a chemical synapse in the central nervous system is dependent upon which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "synthesis of acetylcholinesterase"
+      },
+      {
+        "id": "B",
+        "text": "hyperpolarization of the synaptic terminal"
+      },
+      {
+        "id": "C",
+        "text": "opening of ligand-gated ion calcium channels"
+      },
+      {
+        "id": "D",
+        "text": "influx of calcium into the presynaptic terminal"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: influx of calcium into the presynaptic terminal",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_4",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding synapses",
+    "options": [
+      {
+        "id": "A",
+        "text": "presynaptic knobs contain vesicles which have t-snare in their membranes"
+      },
+      {
+        "id": "B",
+        "text": "v-snare of the vesicles has high affinity to t-snare in the active zone of the presynaptic membrane."
+      },
+      {
+        "id": "C",
+        "text": "Ca2+ voltage gated channels of the pre-synaptic knob open during repolarization"
+      },
+      {
+        "id": "D",
+        "text": "synaptic cleft contain high concentration of K+."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: presynaptic knobs contain vesicles which have t-snare in their membranes",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_5",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Excitatory postsynaptic potential",
+    "options": [
+      {
+        "id": "A",
+        "text": "cannot be summated."
+      },
+      {
+        "id": "B",
+        "text": "is a state of local depolarization."
+      },
+      {
+        "id": "C",
+        "text": "is due to opening of voltage gated Na+ channels."
+      },
+      {
+        "id": "D",
+        "text": "is due to opening of chemical gated K+ channels"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: is a state of local depolarization.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_6",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Grand post-synaptic potential, may cause the postsynaptic membrane to",
+    "options": [
+      {
+        "id": "A",
+        "text": "be more excitable if EPSP > IPSP."
+      },
+      {
+        "id": "B",
+        "text": "be less excitable if IPSP > EPSP."
+      },
+      {
+        "id": "C",
+        "text": "reach firing if there is summation of EPSPs"
+      },
+      {
+        "id": "D",
+        "text": "all of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: be less excitable if IPSP > EPSP.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_7",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Presynaptic inhibition is characterized by",
+    "options": [
+      {
+        "id": "A",
+        "text": "decreased Ci- influx into presynaptic terminals"
+      },
+      {
+        "id": "B",
+        "text": "hyperpolarization of presynaptic terminals"
+      },
+      {
+        "id": "C",
+        "text": "increased Ca2+ influx into post-synaptic neuron"
+      },
+      {
+        "id": "D",
+        "text": "a 3rd neuron secreting serotonin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: a 3rd neuron secreting serotonin",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_8",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Synaptic transmission is terminated by which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "block of postsynaptic receptors"
+      },
+      {
+        "id": "B",
+        "text": "elevation of Ca++ in presynaptic knobs"
+      },
+      {
+        "id": "C",
+        "text": "reuptake of neurotransmitters by postsynaptic neurons"
+      },
+      {
+        "id": "D",
+        "text": "degradation of neurotransmitters by specific enzymes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: elevation of Ca++ in presynaptic knobs",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_9",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding synapses",
+    "options": [
+      {
+        "id": "A",
+        "text": "synaptic cleft contain high K+ concentration"
+      },
+      {
+        "id": "B",
+        "text": "Ca++ voltage gated channels of the presynaptic knobs open during repolarization"
+      },
+      {
+        "id": "C",
+        "text": "extracellular Ca++ concentration equals that of intracellular"
+      },
+      {
+        "id": "D",
+        "text": "presynaptic knobs contain vesicles with V-Snare proteins in their membranes"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: presynaptic knobs contain vesicles with V-Snare proteins in their membranes",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_10",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Excitatory postsynaptic potential",
+    "options": [
+      {
+        "id": "A",
+        "text": "shows reversal of polarity"
+      },
+      {
+        "id": "B",
+        "text": "obeys all or none rule"
+      },
+      {
+        "id": "C",
+        "text": "cannot be propagated"
+      },
+      {
+        "id": "D",
+        "text": "cannot be summated"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: cannot be summated",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_11",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The excitatory postsynaptic potential (EPSP) is",
+    "options": [
+      {
+        "id": "A",
+        "text": "produced as a result of release of GABA"
+      },
+      {
+        "id": "B",
+        "text": "a state of partial depolarization"
+      },
+      {
+        "id": "C",
+        "text": "due to increased permeability to Cl- in the postsynaptic membrane"
+      },
+      {
+        "id": "D",
+        "text": "unable to undergo summation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: due to increased permeability to Cl- in the postsynaptic membrane",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_12",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Ionotropic receptors",
+    "options": [
+      {
+        "id": "A",
+        "text": "act by changing levels of intracellular CAMP"
+      },
+      {
+        "id": "B",
+        "text": "are ligand gated ion channels"
+      },
+      {
+        "id": "C",
+        "text": "act by increasing intracellular IP3"
+      },
+      {
+        "id": "D",
+        "text": "are voltage gated ion channels"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: are ligand gated ion channels",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_13",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The inhibitory postsynaptic potential (IPSP) is",
+    "options": [
+      {
+        "id": "A",
+        "text": "produced as a result of release of acetyl choline"
+      },
+      {
+        "id": "B",
+        "text": "involved in the gate theory of pain control"
+      },
+      {
+        "id": "C",
+        "text": "a state of hyperpolarization"
+      },
+      {
+        "id": "D",
+        "text": "due to increased Na+ permeability in the postsynaptic membrane"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: involved in the gate theory of pain control",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_14",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "IPSP differs from EPSP in",
+    "options": [
+      {
+        "id": "A",
+        "text": "being of short duration"
+      },
+      {
+        "id": "B",
+        "text": "being unable to summate"
+      },
+      {
+        "id": "C",
+        "text": "moving the postsynaptic membrane potential away from threshold"
+      },
+      {
+        "id": "D",
+        "text": "being propagated at same rate as action potential"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: moving the postsynaptic membrane potential away from threshold",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_15",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Presynaptic inhibition",
+    "options": [
+      {
+        "id": "A",
+        "text": "produced as a result of release of GABA"
+      },
+      {
+        "id": "B",
+        "text": "leads to decreased release of neurotransmitter"
+      },
+      {
+        "id": "C",
+        "text": "is involved in the gate theory of pain control"
+      },
+      {
+        "id": "D",
+        "text": "all of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: is involved in the gate theory of pain control",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_16",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Excitatory presynaptic potential",
+    "options": [
+      {
+        "id": "A",
+        "text": "needs excitatory 3rd neuron"
+      },
+      {
+        "id": "B",
+        "text": "needs inhibitory 3rd neuron"
+      },
+      {
+        "id": "C",
+        "text": "leads to hyperpolarization of presynaptic membrane"
+      },
+      {
+        "id": "D",
+        "text": "directly excites the postsynaptic membrane"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: directly excites the postsynaptic membrane",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_17",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Temporal summation",
+    "options": [
+      {
+        "id": "A",
+        "text": "occurs by rapid repetitive stimuli originating from one presynaptic neuron"
+      },
+      {
+        "id": "B",
+        "text": "occurs by rapid repetitive stimuli originating from many presynaptic neurons"
+      },
+      {
+        "id": "C",
+        "text": "occurs by multiple stimuli originating from one presynaptic neuron"
+      },
+      {
+        "id": "D",
+        "text": "occurs by multiple stimuli originating from many presynaptic neurons"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: occurs by rapid repetitive stimuli originating from one presynaptic neuron",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_18",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Synaptic transmission is stimulated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "hypercalcemia"
+      },
+      {
+        "id": "B",
+        "text": "alkalosis"
+      },
+      {
+        "id": "C",
+        "text": "acidosis"
+      },
+      {
+        "id": "D",
+        "text": "botulism"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: hypercalcemia",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_19",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Synaptic depression may result from all of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "botulin."
+      },
+      {
+        "id": "B",
+        "text": "hypoxia"
+      },
+      {
+        "id": "C",
+        "text": "acidosis."
+      },
+      {
+        "id": "D",
+        "text": "strychnine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: hypoxia",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_20",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Tetanus toxin leads to",
+    "options": [
+      {
+        "id": "A",
+        "text": "spastic paralysis due to inhibition of acetyl choline release"
+      },
+      {
+        "id": "B",
+        "text": "convulsions due to competitive inhibition with inhibitory transmitters"
+      },
+      {
+        "id": "C",
+        "text": "flaccid paralysis due to inhibition of GABA release"
+      },
+      {
+        "id": "D",
+        "text": "spastic paralysis due to inhibition of GABA release"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: spastic paralysis due to inhibition of GABA release",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_21",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Habituation of synapses",
+    "options": [
+      {
+        "id": "A",
+        "text": "is due to decrease release of neurotransmitters from the presynaptic neuron."
+      },
+      {
+        "id": "B",
+        "text": "is due to nocious stimuli."
+      },
+      {
+        "id": "C",
+        "text": "is due to increase Ca2+ influx in presynaptic neuron"
+      },
+      {
+        "id": "D",
+        "text": "a & c are correct"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: a & c are correct",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_22",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Post-tetanic potentiation is due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "rapid active Ca2+ pump out of the presynaptic neuron."
+      },
+      {
+        "id": "B",
+        "text": "repetitive stimulation of the presynaptic neuron not to the extent to produce fatigue"
+      },
+      {
+        "id": "C",
+        "text": "is due to nocious stimuli."
+      },
+      {
+        "id": "D",
+        "text": "repetitive benign stimuli at intervals."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: rapid active Ca2+ pump out of the presynaptic neuron.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_23",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Habituation is",
+    "options": [
+      {
+        "id": "A",
+        "text": "persistent decrease in synaptic strength after weak intensity stimuli"
+      },
+      {
+        "id": "B",
+        "text": "continuous discharge from postsynaptic neuron after brief tetanizing stimuli"
+      },
+      {
+        "id": "C",
+        "text": "gradual loss of response to repeated benign neutral stimuli"
+      },
+      {
+        "id": "D",
+        "text": "augmented response to repeated benign neutral stimuli"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: continuous discharge from postsynaptic neuron after brief tetanizing stimuli",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_24",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Habituation of synapses",
+    "options": [
+      {
+        "id": "A",
+        "text": "is due to excess release of neurotransmitters from the presynaptic neuron."
+      },
+      {
+        "id": "B",
+        "text": "is due to noxious stimuli."
+      },
+      {
+        "id": "C",
+        "text": "is due to increase Ca2+ influx in presynaptic neurone."
+      },
+      {
+        "id": "D",
+        "text": "is due to a gradual decrease of response of the postsynaptic membrane due to inactivation of calcium channels in presynaptic neurons."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: is due to increase Ca2+ influx in presynaptic neurone.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_25",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Sensitization of synapses",
+    "options": [
+      {
+        "id": "A",
+        "text": "is due to decreased release of neurotransmitter from presynaptic neuron"
+      },
+      {
+        "id": "B",
+        "text": "causes hyperpolarization of postsynaptic neuron"
+      },
+      {
+        "id": "C",
+        "text": "is explained by presynaptic facilitation"
+      },
+      {
+        "id": "D",
+        "text": "is due to accumulation of Ca++ in presynaptic knob"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: is due to accumulation of Ca++ in presynaptic knob",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_26",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Divergence",
+    "options": [
+      {
+        "id": "A",
+        "text": "helps amplification of the signal."
+      },
+      {
+        "id": "B",
+        "text": "means that several input fibres supply a single neuron."
+      },
+      {
+        "id": "C",
+        "text": "helps the process of summation."
+      },
+      {
+        "id": "D",
+        "text": "explains the process of occlusion"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: helps the process of summation.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_27",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding the excitation field",
+    "options": [
+      {
+        "id": "A",
+        "text": "neurons in the periphery receive large number of knobs."
+      },
+      {
+        "id": "B",
+        "text": "are of the discharge zone is in the periphery."
+      },
+      {
+        "id": "C",
+        "text": "neurons in the centre receive large number of knobs."
+      },
+      {
+        "id": "D",
+        "text": "neurons in the periphery are inhibited"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: neurons in the periphery receive large number of knobs.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_28",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Renshaw cell",
+    "options": [
+      {
+        "id": "A",
+        "text": "is activated by glycine."
+      },
+      {
+        "id": "B",
+        "text": "shows the phenomenon of negative feedback inhibition."
+      },
+      {
+        "id": "C",
+        "text": "is present in dorsal horn of the spinal cord."
+      },
+      {
+        "id": "D",
+        "text": "are excitatory neurons."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: is present in dorsal horn of the spinal cord.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_29",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Occlusion",
+    "options": [
+      {
+        "id": "A",
+        "text": "occurs due to overlap of facilitation zones of two adjacent neuronal pools"
+      },
+      {
+        "id": "B",
+        "text": "occurs due to overlap of discharge zones of two adjacent neuronal pools"
+      },
+      {
+        "id": "C",
+        "text": "increases the combined effect of two adjacent neurons when stimulated simultaneously"
+      },
+      {
+        "id": "D",
+        "text": "is continued output discharge after stoppage of stimulation of input"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: occurs due to overlap of discharge zones of two adjacent neuronal pools",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_24_30",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Physiology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Lateral inhibition",
+    "options": [
+      {
+        "id": "A",
+        "text": "helps sharpening of sensation"
+      },
+      {
+        "id": "B",
+        "text": "needs only inhibitory neurons"
+      },
+      {
+        "id": "C",
+        "text": "occurs by inhibition of a central neuron and exciting the surrounding neurons"
+      },
+      {
+        "id": "D",
+        "text": "occurs by one type of chemical transmitter"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: needs only inhibitory neurons",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (10)",
+        "driveId": "1ST7G5gO479HNdMjP_-Bx0v3Wa02JUgbC"
+      }
+    ]
+  },
+  {
     "id": "must301_cns-2_25_0",
     "moduleId": "cns-2",
     "lectureIds": [],
@@ -11324,6 +12409,345 @@ window.practiceQuestions = [
     ]
   },
   {
+    "id": "must301_cns-2_35_0",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which drug is most effective in alleviating withdrawal symptoms of morphine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetaminophen"
+      },
+      {
+        "id": "B",
+        "text": "Codeine"
+      },
+      {
+        "id": "C",
+        "text": "Diazepam"
+      },
+      {
+        "id": "D",
+        "text": "Methadone"
+      },
+      {
+        "id": "E",
+        "text": "Naltrexone"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Methadone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_2",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Methadone is effective in rehabilitation programs of heroin addicts because it",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is an antagonist at the morphine receptors"
+      },
+      {
+        "id": "B",
+        "text": "Is a non-narcotic"
+      },
+      {
+        "id": "C",
+        "text": "Is longer acting than morphine, with milder withdrawal manifestations"
+      },
+      {
+        "id": "D",
+        "text": "Does not cause constipation"
+      },
+      {
+        "id": "E",
+        "text": "Is non-addictive"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Is longer acting than morphine, with milder withdrawal manifestations. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_4",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The pain of a patient with bone cancer has been managed with a morphine pump. However, he has become tolerant to morphine. Which of the following might be indicated to relieve his pain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meperidine"
+      },
+      {
+        "id": "B",
+        "text": "Codeine"
+      },
+      {
+        "id": "C",
+        "text": "Fentanyl"
+      },
+      {
+        "id": "D",
+        "text": "Methadone"
+      },
+      {
+        "id": "E",
+        "text": "Buprenorphine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Methadone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_5",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "You suddenly got an attack of diarrhea on your way to the exam. The following drug is an over-the-counter opioid with antidiarrheal action and could be used in such case",
+    "options": [
+      {
+        "id": "A",
+        "text": "Codeine"
+      },
+      {
+        "id": "B",
+        "text": "Dextromethorphan"
+      },
+      {
+        "id": "C",
+        "text": "Loperamide"
+      },
+      {
+        "id": "D",
+        "text": "Atropine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Loperamide. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_6",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following drug is used for diagnosis of opiate addiction",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methadone"
+      },
+      {
+        "id": "B",
+        "text": "Naloxone"
+      },
+      {
+        "id": "C",
+        "text": "Meperidine"
+      },
+      {
+        "id": "D",
+        "text": "Dextromethorphan"
+      },
+      {
+        "id": "E",
+        "text": "Clonazepam"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Naloxone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_7",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following statement concerning tramadol is incorrect",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overdose produces seizures"
+      },
+      {
+        "id": "B",
+        "text": "Used for neuropathic pain"
+      },
+      {
+        "id": "C",
+        "text": "Contraindicated in patients with history of epilepsy"
+      },
+      {
+        "id": "D",
+        "text": "It acts by blocking 2-HT receptors"
+      },
+      {
+        "id": "E",
+        "text": "It has a weak opioid action"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): It acts by blocking 2-HT receptors. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_11",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Regarding morphine, all the following are stimulant actions except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Euphoria"
+      },
+      {
+        "id": "B",
+        "text": "Cardioinhibitory center (bradycardia)"
+      },
+      {
+        "id": "C",
+        "text": "Oculomotor nerve nucleus (miosis)"
+      },
+      {
+        "id": "D",
+        "text": "Vasomotor center (elevation of blood pressure)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Vasomotor center (elevation of blood pressure). Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_13",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "On GIT, morphine produces all the following except",
+    "options": [
+      {
+        "id": "A",
+        "text": "It decreases all secretion"
+      },
+      {
+        "id": "B",
+        "text": "Constipation"
+      },
+      {
+        "id": "C",
+        "text": "Diarrhea"
+      },
+      {
+        "id": "D",
+        "text": "Increased intra-biliary pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Diarrhea. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_17",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Pethidine is prescribed to relieve pain. It is used in the following indication/s",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pain of myocardial infarction"
+      },
+      {
+        "id": "B",
+        "text": "Colics"
+      },
+      {
+        "id": "C",
+        "text": "Pre-anesthetic medication"
+      },
+      {
+        "id": "D",
+        "text": "Labor"
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): All of the above. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
     "id": "must301_cns-2_35_18",
     "moduleId": "cns-2",
     "lectureIds": [],
@@ -11359,6 +12783,251 @@ window.practiceQuestions = [
     ]
   },
   {
+    "id": "must301_cns-2_35_19",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All the followings are actions of meperidine EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Miosis"
+      },
+      {
+        "id": "B",
+        "text": "Analgesia"
+      },
+      {
+        "id": "C",
+        "text": "Vomiting"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory center depression"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Miosis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_20",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a pure opioid antagonist",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methadone"
+      },
+      {
+        "id": "B",
+        "text": "Naloxone"
+      },
+      {
+        "id": "C",
+        "text": "Nalbuphine"
+      },
+      {
+        "id": "D",
+        "text": "Fentanyl"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Naloxone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_22",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Indications of morphine do not include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesic in cancer pain"
+      },
+      {
+        "id": "B",
+        "text": "Acute pulmonary edema in acute left ventricular failure & myocardial infarction"
+      },
+      {
+        "id": "C",
+        "text": "In anesthesia"
+      },
+      {
+        "id": "D",
+        "text": "Severe pain following head injury"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Severe pain following head injury. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_23",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Most serious adverse effect/s of morphine",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dependence"
+      },
+      {
+        "id": "B",
+        "text": "Respiratory depression"
+      },
+      {
+        "id": "C",
+        "text": "Hypertension C. Hypertension"
+      },
+      {
+        "id": "D",
+        "text": "A and B"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): A and B. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_24",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Constipation associated with the use of morphine may be relieved by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Docusate"
+      },
+      {
+        "id": "B",
+        "text": "Loperamide"
+      },
+      {
+        "id": "C",
+        "text": "Codeine"
+      },
+      {
+        "id": "D",
+        "text": "Diphenoxylate"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Docusate. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_26",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following concerning naloxone is not correct",
+    "options": [
+      {
+        "id": "A",
+        "text": "Has a shorter half life than its agonist"
+      },
+      {
+        "id": "B",
+        "text": "Given orally"
+      },
+      {
+        "id": "C",
+        "text": "Given in anesthesia to reverse CNS depression of its agonist"
+      },
+      {
+        "id": "D",
+        "text": "It is a specific antagonist to opioid receptors"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Given orally. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_27",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is an opioid used in management of heroin withdrawal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Buspirone"
+      },
+      {
+        "id": "B",
+        "text": "Bupropion"
+      },
+      {
+        "id": "C",
+        "text": "Buprenorphine"
+      },
+      {
+        "id": "D",
+        "text": "Bromocriptine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Buprenorphine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
     "id": "must301_cns-2_35_28",
     "moduleId": "cns-2",
     "lectureIds": [],
@@ -11386,6 +13055,582 @@ window.practiceQuestions = [
     ],
     "correctOptionId": "D",
     "explanation": "Answer taken from the marked answer in the source file: Fentanyl / Droperidol",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_31",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Effects of morphine on CNS include all of the following except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesia"
+      },
+      {
+        "id": "B",
+        "text": "Miosis"
+      },
+      {
+        "id": "C",
+        "text": "Respiratory depression"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of ADH release"
+      },
+      {
+        "id": "E",
+        "text": "Depression of cough reflex"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Inhibition of ADH release. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_32",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Effects of morphine on the GIT include all of the following except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decrease biliary, pancreatic & intestinal secretion"
+      },
+      {
+        "id": "B",
+        "text": "Decrease gastric motility"
+      },
+      {
+        "id": "C",
+        "text": "Increase tone of small intestine"
+      },
+      {
+        "id": "D",
+        "text": "Increase propulsive peristaltic waves in colon"
+      },
+      {
+        "id": "E",
+        "text": "Increase intrabiliary pressure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Increase propulsive peristaltic waves in colon. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_34",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Symptoms of morphine toxicity include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coma, pin point pupils & depressed respiration"
+      },
+      {
+        "id": "B",
+        "text": "Hyperthermia"
+      },
+      {
+        "id": "C",
+        "text": "Abdominal cramps, diarrhea & miosis"
+      },
+      {
+        "id": "D",
+        "text": "Hypertension and cardiac arrhythmia"
+      },
+      {
+        "id": "E",
+        "text": "Dry mouth and mydriasis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Coma, pin point pupils & depressed respiration. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_36",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following opioid analgesics is a strong mu receptor agonist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Naloxone"
+      },
+      {
+        "id": "B",
+        "text": "Morphine"
+      },
+      {
+        "id": "C",
+        "text": "Pentazocine"
+      },
+      {
+        "id": "D",
+        "text": "Buprenorphine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Morphine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_37",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Indicate the narcotic analgesic, which is a natural agonist",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meperidine"
+      },
+      {
+        "id": "B",
+        "text": "Fentanyl"
+      },
+      {
+        "id": "C",
+        "text": "Morphine"
+      },
+      {
+        "id": "D",
+        "text": "Naloxone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Morphine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_38",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Indicate the opioid receptor type, which is responsible for dysphoria and vasomotor stimulation",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kappa-receptors"
+      },
+      {
+        "id": "B",
+        "text": "Delta-receptors"
+      },
+      {
+        "id": "C",
+        "text": "Mu-receptors"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Kappa-receptors. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_39",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following opioid receptor types is responsible for euphoria and respiratory depression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kappa-receptors"
+      },
+      {
+        "id": "B",
+        "text": "Delta-receptors"
+      },
+      {
+        "id": "C",
+        "text": "Mu-receptors"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Mu-receptors. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_40",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Morphine causes the following effects EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constipation"
+      },
+      {
+        "id": "B",
+        "text": "Dilatation of the biliary duct"
+      },
+      {
+        "id": "C",
+        "text": "Urinary retention"
+      },
+      {
+        "id": "D",
+        "text": "Bronchiolar constriction"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Dilatation of the biliary duct. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_42",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following opioid analgesics is used in obstetric labor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fentanyl"
+      },
+      {
+        "id": "B",
+        "text": "Pentazocine"
+      },
+      {
+        "id": "C",
+        "text": "Meperidine"
+      },
+      {
+        "id": "D",
+        "text": "Buprenorphine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Meperidine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_43",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following opioid analgesics is used in the treatment of acute pulmonary edema?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Morphine"
+      },
+      {
+        "id": "B",
+        "text": "Codeine"
+      },
+      {
+        "id": "C",
+        "text": "Fentanyl"
+      },
+      {
+        "id": "D",
+        "text": "Loperamide"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Morphine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_45",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Indicate the opioid analgesic, which has (80 times) analgesic potency and respiratory depressant properties of morphine, and is more effective than morphine in maintaining hemodynamic stability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fentanyl"
+      },
+      {
+        "id": "B",
+        "text": "Pentazocine"
+      },
+      {
+        "id": "C",
+        "text": "Meperidine"
+      },
+      {
+        "id": "D",
+        "text": "Nalmefene"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Fentanyl. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_46",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following opioid analgesics is used in combination with droperidol in neuroleptanalgesia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Morphine"
+      },
+      {
+        "id": "B",
+        "text": "Buprenorphine"
+      },
+      {
+        "id": "C",
+        "text": "Fentanyl"
+      },
+      {
+        "id": "D",
+        "text": "Morphine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Fentanyl. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_47",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following opioid agents is used in the treatment of acute opioid overdose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pentazocine"
+      },
+      {
+        "id": "B",
+        "text": "Methadone"
+      },
+      {
+        "id": "C",
+        "text": "Naloxone"
+      },
+      {
+        "id": "D",
+        "text": "Remifentanyl"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Naloxone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_48",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following drugs has weak mu agonist effects and inhibitory action on norepinephrine and serotonin reuptake in the CNS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loperamide"
+      },
+      {
+        "id": "B",
+        "text": "Tramadol"
+      },
+      {
+        "id": "C",
+        "text": "Fluoxetine"
+      },
+      {
+        "id": "D",
+        "text": "Butorphanol"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Tramadol. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_51",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 68-year-old man suffering from metastasized neck cancer had a characteristic pinpoint pupil because of subcutaneous infusion of morphine from a portable pump. Stimulation of which of the following brain areas most likely mediated this drug effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Locus ceruleus"
+      },
+      {
+        "id": "B",
+        "text": "Nucleus ambiguus"
+      },
+      {
+        "id": "C",
+        "text": "Edinger–Westphal nucleus"
+      },
+      {
+        "id": "D",
+        "text": "Area postrema"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Edinger–Westphal nucleus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب opioids",
+        "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_35_57",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 52-year-old man was in his physician’s office for a routine visit. The man, suffering from metastasized stomach cancer, had started a therapy with morphine 3 weeks ago. Which of the following morphine effects was most likely unchanged in the patient after 3 weeks of therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Respiratory depression"
+      },
+      {
+        "id": "B",
+        "text": "Miosis"
+      },
+      {
+        "id": "C",
+        "text": "Analgesia"
+      },
+      {
+        "id": "D",
+        "text": "Sedation"
+      },
+      {
+        "id": "E",
+        "text": "Euphoria"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Miosis. Not yet checked against a lecture.",
     "sources": [
       {
         "file": "CNS-2 / تدريب opioids",
