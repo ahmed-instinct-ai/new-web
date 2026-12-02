@@ -13728,10 +13728,6 @@ window.practiceQuestions = [
       {
         "id": "C",
         "text": "Glycine"
-      },
-      {
-        "id": "D",
-        "text": "Arginine"
       }
     ],
     "correctOptionId": "B",
@@ -33120,10 +33116,6 @@ window.practiceQuestions = [
       {
         "id": "C",
         "text": "Are present on preganglionic parasympathetic fibers"
-      },
-      {
-        "id": "D",
-        "text": "Are present on preganglionic parasympathetic fibers"
       }
     ],
     "correctOptionId": "B",
@@ -40312,14 +40304,10 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "– 40"
-      },
-      {
-        "id": "D",
         "text": "– 100"
       },
       {
-        "id": "E",
+        "id": "D",
         "text": "– 54"
       }
     ],
@@ -95616,10 +95604,6 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "The action potential in the muscle cell is prolonged to last as long as the contraction."
-      },
-      {
-        "id": "D",
         "text": "The action potential in the muscle cell is prolonged to last as long as the contraction."
       }
     ],

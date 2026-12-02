@@ -16508,8 +16508,8 @@ window.practiceQuestions = [
         "text": "All of the above"
       }
     ],
-    "correctOptionId": "B",
-    "explanation": "Ulcerative colitis is the classic premalignant condition for colorectal carcinoma (annotated 'most common' on the slide).",
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the highlighted option in the source paper (All of the above). The paper also has a handwritten note \"Most common\" next to ulcerative colitis, which is a comment, not the key. (An earlier version of this question used B.)",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16554,7 +16554,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Colorectal carcinoma appears as fungating, ulcerative or infiltrative masses.",
+    "explanation": "Colorectal carcinoma appears as fungating, ulcerative or infiltrative masses. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16599,7 +16599,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Crypt abscesses are characteristic of ulcerative colitis.",
+    "explanation": "Crypt abscesses are characteristic of ulcerative colitis. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16644,7 +16644,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Follicular adenocarcinoma is a thyroid tumor; papillary, mucoid and signet-ring are gastric patterns.",
+    "explanation": "Follicular adenocarcinoma is a thyroid tumor; papillary, mucoid and signet-ring are gastric patterns. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16689,7 +16689,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Pseudopolyps occur in ulcerative colitis.",
+    "explanation": "Pseudopolyps occur in ulcerative colitis. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16734,7 +16734,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Signet-ring (diffuse) adenocarcinoma carries the worst prognosis.",
+    "explanation": "Signet-ring (diffuse) adenocarcinoma carries the worst prognosis. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16779,7 +16779,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Skip lesions characterize Crohn's disease.",
+    "explanation": "Skip lesions characterize Crohn's disease. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16824,7 +16824,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Krukenberg tumor = transcoelomic spread of gastric carcinoma to the ovaries.",
+    "explanation": "Krukenberg tumor = transcoelomic spread of gastric carcinoma to the ovaries. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16869,7 +16869,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Trabecular growth with sinusoidal network is seen in hepatocellular carcinoma.",
+    "explanation": "Trabecular growth with sinusoidal network is seen in hepatocellular carcinoma. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16914,7 +16914,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Crypt abscesses = ulcerative colitis (repeat of Q3).",
+    "explanation": "Crypt abscesses = ulcerative colitis (repeat of Q3). Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -16959,7 +16959,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Bile retention in hepatocytes and canaliculi is cholestasis.",
+    "explanation": "Bile retention in hepatocytes and canaliculi is cholestasis. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17004,7 +17004,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Hourglass deformity results from scarring of a chronic gastric (peptic) ulcer.",
+    "explanation": "Hourglass deformity results from scarring of a chronic gastric (peptic) ulcer. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17049,7 +17049,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Regenerative nodules surrounded by fibrosis define cirrhosis.",
+    "explanation": "Regenerative nodules surrounded by fibrosis define cirrhosis. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17094,7 +17094,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Non-caseating granulomas characterize Crohn's disease.",
+    "explanation": "Non-caseating granulomas characterize Crohn's disease. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17138,8 +17138,8 @@ window.practiceQuestions = [
         "text": "All of the above"
       }
     ],
-    "correctOptionId": "C",
-    "explanation": "Peptic ulcer shows nonspecific chronic inflammation.",
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the highlighted option in the source paper: ulcerative colitis (nonspecific inflammation). (An earlier version of this question used C.)",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17184,7 +17184,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Ballooning (hydropic) degeneration of hepatocytes is typical of acute viral hepatitis.",
+    "explanation": "Ballooning (hydropic) degeneration of hepatocytes is typical of acute viral hepatitis. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17229,7 +17229,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Estrogen is increased (impaired hepatic inactivation), causing spiders and gynecomastia; it is not decreased.",
+    "explanation": "Estrogen is increased (impaired hepatic inactivation), causing spiders and gynecomastia; it is not decreased. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17274,7 +17274,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Linitis plastica is the infiltrative (diffuse) gross type of gastric carcinoma.",
+    "explanation": "Linitis plastica is the infiltrative (diffuse) gross type of gastric carcinoma. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17323,7 +17323,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "The first part of the duodenum is the major site of peptic ulcer.",
+    "explanation": "The first part of the duodenum is the major site of peptic ulcer. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17372,7 +17372,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "IBD is associated with autoimmune/immune dysregulation (marked on the slide; refined diet noted as 'maybe').",
+    "explanation": "IBD is associated with autoimmune/immune dysregulation (marked on the slide; refined diet noted as 'maybe'). Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17421,7 +17421,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Tuberculous granulomas are caseating; Crohn's granulomas lack caseation.",
+    "explanation": "Tuberculous granulomas are caseating; Crohn's granulomas lack caseation. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17470,7 +17470,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Barrett esophagus predisposes to adenocarcinoma of the esophagus.",
+    "explanation": "Barrett esophagus predisposes to adenocarcinoma of the esophagus. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17515,7 +17515,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Chronic gastritis is associated with H. pylori infection.",
+    "explanation": "Chronic gastritis is associated with H. pylori infection. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17556,7 +17556,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Paraneoplastic erythrocytosis, carcinoid syndrome and elevated HCG point to hepatocellular carcinoma.",
+    "explanation": "Paraneoplastic erythrocytosis, carcinoid syndrome and elevated HCG point to hepatocellular carcinoma. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17601,7 +17601,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "HAV causes self-limited hepatitis with complete recovery in most cases.",
+    "explanation": "HAV causes self-limited hepatitis with complete recovery in most cases. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17646,7 +17646,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Bleeding esophageal varices are the leading fatal complication of cirrhosis.",
+    "explanation": "Bleeding esophageal varices are the leading fatal complication of cirrhosis. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17691,7 +17691,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Fluid accumulation in the peritoneal cavity is ascites.",
+    "explanation": "Fluid accumulation in the peritoneal cavity is ascites. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17736,7 +17736,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Hypersplenism produces anemia, leukopenia and thrombocytopenia.",
+    "explanation": "Hypersplenism produces anemia, leukopenia and thrombocytopenia. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17781,7 +17781,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Alpha-fetoprotein is the key marker of hepatocellular carcinoma.",
+    "explanation": "Alpha-fetoprotein is the key marker of hepatocellular carcinoma. Answer taken from the highlighted option in the source paper.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17830,7 +17830,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Epigastric pain radiating to the back with vomiting and no prior dyspepsia: acute pancreatitis, caused by gallstones or alcohol.",
+    "explanation": "Epigastric pain radiating to the back with vomiting and no prior dyspepsia: acute pancreatitis, caused by gallstones or alcohol. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17879,7 +17879,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Raised amylase with shock after vomiting: acute hemorrhagic pancreatitis with third-space fluid loss.",
+    "explanation": "Raised amylase with shock after vomiting: acute hemorrhagic pancreatitis with third-space fluid loss. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17928,7 +17928,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Decompensated chronic liver disease with sudden hematemesis: ruptured esophageal varices.",
+    "explanation": "Decompensated chronic liver disease with sudden hematemesis: ruptured esophageal varices. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -17973,7 +17973,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Constrictive pericarditis causes transudative ascites; ovarian carcinoma and TB peritonitis cause exudate.",
+    "explanation": "Constrictive pericarditis causes transudative ascites; ovarian carcinoma and TB peritonitis cause exudate. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18018,7 +18018,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Malignant ulcers have everted (raised, rolled-out) edges, not inverted; large size, necrotic floor and indurated base are typical.",
+    "explanation": "Malignant ulcers have everted (raised, rolled-out) edges, not inverted; large size, necrotic floor and indurated base are typical. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18067,7 +18067,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "AST/ALT ratio above 2 with Mallory bodies is alcoholic hepatitis.",
+    "explanation": "AST/ALT ratio above 2 with Mallory bodies is alcoholic hepatitis. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18116,7 +18116,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Hepatic adenoma is the OCP-associated benign liver tumor; AFP is normal.",
+    "explanation": "Hepatic adenoma is the OCP-associated benign liver tumor; AFP is normal. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18165,7 +18165,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "HCC on a background of chronic HCV: order alpha-fetoprotein.",
+    "explanation": "HCC on a background of chronic HCV: order alpha-fetoprotein. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18214,7 +18214,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Alpha-1 antitrypsin deficiency is the classic cause of childhood cirrhosis with negative viral serology.",
+    "explanation": "Alpha-1 antitrypsin deficiency is the classic cause of childhood cirrhosis with negative viral serology. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18263,7 +18263,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Neuropsychiatric signs plus cirrhosis with negative serology: Wilson disease; look for Kayser-Fleischer rings.",
+    "explanation": "Neuropsychiatric signs plus cirrhosis with negative serology: Wilson disease; look for Kayser-Fleischer rings. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18312,7 +18312,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Aspirin given during a viral illness in a young child: Reye syndrome.",
+    "explanation": "Aspirin given during a viral illness in a young child: Reye syndrome. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18361,7 +18361,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Liver abscess after two weeks of diarrhea in a malnourished patient: Entamoeba histolytica.",
+    "explanation": "Liver abscess after two weeks of diarrhea in a malnourished patient: Entamoeba histolytica. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18410,7 +18410,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "E",
-    "explanation": "Continuous inflammation confined to the rectum with bloody mucoid stool: ulcerative colitis.",
+    "explanation": "Continuous inflammation confined to the rectum with bloody mucoid stool: ulcerative colitis. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18459,7 +18459,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Atrial fibrillation plus a sharply demarcated dark hemorrhagic bowel loop: ischemic bowel disease from embolism.",
+    "explanation": "Atrial fibrillation plus a sharply demarcated dark hemorrhagic bowel loop: ischemic bowel disease from embolism. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18508,7 +18508,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Reflux esophagitis leads to Barrett metaplasia and then esophageal adenocarcinoma.",
+    "explanation": "Reflux esophagitis leads to Barrett metaplasia and then esophageal adenocarcinoma. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18557,7 +18557,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Periumbilical pain shifting to the right iliac fossa with fever: acute appendicitis.",
+    "explanation": "Periumbilical pain shifting to the right iliac fossa with fever: acute appendicitis. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18606,7 +18606,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Anti-intrinsic-factor antibodies with B12 deficiency indicate autoimmune atrophic gastritis (pernicious anemia).",
+    "explanation": "Anti-intrinsic-factor antibodies with B12 deficiency indicate autoimmune atrophic gastritis (pernicious anemia). Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18655,7 +18655,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Burning epigastric pain and vomiting soon after starting NSAIDs: acute (hemorrhagic) gastritis.",
+    "explanation": "Burning epigastric pain and vomiting soon after starting NSAIDs: acute (hemorrhagic) gastritis. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18704,7 +18704,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Chronic reflux puts her at risk of columnar metaplasia of the distal esophagus (Barrett).",
+    "explanation": "Chronic reflux puts her at risk of columnar metaplasia of the distal esophagus (Barrett). Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18753,7 +18753,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Chronic (H. pylori) gastritis leads to intestinal-type gastric adenocarcinoma.",
+    "explanation": "Chronic (H. pylori) gastritis leads to intestinal-type gastric adenocarcinoma. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18802,7 +18802,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Alcoholic steatosis is fully reversible with abstinence.",
+    "explanation": "Alcoholic steatosis is fully reversible with abstinence. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18851,7 +18851,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Episodic flushing, wheezing and diarrhea with a lung mass: carcinoid tumor with carcinoid syndrome.",
+    "explanation": "Episodic flushing, wheezing and diarrhea with a lung mass: carcinoid tumor with carcinoid syndrome. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18900,7 +18900,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Polycythemia vera predisposes to hepatic vein thrombosis (Budd-Chiari syndrome): tender hepatomegaly and ascites with near-normal LFTs.",
+    "explanation": "Polycythemia vera predisposes to hepatic vein thrombosis (Budd-Chiari syndrome): tender hepatomegaly and ascites with near-normal LFTs. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18949,7 +18949,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Meckel diverticulum can contain ectopic gastric mucosa that ulcerates adjacent ileal mucosa.",
+    "explanation": "Meckel diverticulum can contain ectopic gastric mucosa that ulcerates adjacent ileal mucosa. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -18998,7 +18998,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Vinyl chloride exposure is the classic risk factor for hepatic angiosarcoma.",
+    "explanation": "Vinyl chloride exposure is the classic risk factor for hepatic angiosarcoma. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19047,7 +19047,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "D",
-    "explanation": "Left supraclavicular (Virchow/Troisier) node points to a gastric primary.",
+    "explanation": "Left supraclavicular (Virchow/Troisier) node points to a gastric primary. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19096,7 +19096,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "NSAID use plus smoking with post-prandial epigastric pain relieved by vomiting: peptic ulcer disease.",
+    "explanation": "NSAID use plus smoking with post-prandial epigastric pain relieved by vomiting: peptic ulcer disease. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19145,7 +19145,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Steatorrhea with macrophage-laden lamina propria: Whipple disease.",
+    "explanation": "Steatorrhea with macrophage-laden lamina propria: Whipple disease. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19194,7 +19194,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Acute suppurative appendicitis shows transmural neutrophilic infiltrate.",
+    "explanation": "Acute suppurative appendicitis shows transmural neutrophilic infiltrate. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19243,7 +19243,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "E",
-    "explanation": "Slow-growing painless parotid mass in an older woman: pleomorphic adenoma; the facial nerve is at risk during excision.",
+    "explanation": "Slow-growing painless parotid mass in an older woman: pleomorphic adenoma; the facial nerve is at risk during excision. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19292,7 +19292,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "The classic lesion of Crohn disease is the skip lesion.",
+    "explanation": "The classic lesion of Crohn disease is the skip lesion. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19341,7 +19341,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Deep fissuring ulcers, lymphoid aggregates, fibrosis, granulomas and fistulas: Crohn disease.",
+    "explanation": "Deep fissuring ulcers, lymphoid aggregates, fibrosis, granulomas and fistulas: Crohn disease. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19390,7 +19390,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "H. pylori is the established risk factor for gastric carcinoma among the options.",
+    "explanation": "H. pylori is the established risk factor for gastric carcinoma among the options. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19439,7 +19439,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Malignant risk in adenomas correlates with size, histologic type (villous) and grade of dysplasia.",
+    "explanation": "Malignant risk in adenomas correlates with size, histologic type (villous) and grade of dysplasia. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19488,7 +19488,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "C",
-    "explanation": "Trypsin, once activated from trypsinogen, activates the other zymogens and the clotting, kinin and complement systems.",
+    "explanation": "Trypsin, once activated from trypsinogen, activates the other zymogens and the clotting, kinin and complement systems. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",
@@ -19537,7 +19537,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "B",
-    "explanation": "Waterborne hepatitis outbreak with deaths in pregnant women: hepatitis E virus.",
+    "explanation": "Waterborne hepatitis outbreak with deaths in pregnant women: hepatitis E virus. Derived answer (the source paper has no answer key). Not yet checked against a lecture.",
     "sources": [
       {
         "file": "Patho DHB202-2 Mid Spring 2026.pdf",

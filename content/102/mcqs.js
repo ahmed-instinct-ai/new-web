@@ -2166,10 +2166,6 @@ window.practiceQuestions = [
       {
         "id": "D",
         "text": "Streptomycin"
-      },
-      {
-        "id": "E",
-        "text": "Ethambutol"
       }
     ],
     "correctOptionId": "D",
@@ -39201,10 +39197,6 @@ window.practiceQuestions = [
       },
       {
         "id": "C",
-        "text": "3rd filariform larva"
-      },
-      {
-        "id": "D",
         "text": "Adult and microfilaria"
       }
     ],
