@@ -4448,6 +4448,4894 @@ window.practiceQuestions = [
     }
   },
   {
+    "id": "must302_ent_52_3",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 19-year-old male presents to the clinic complaining of itching in the ear. On examination, the canal was full of white debris with blackish spots. The diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Malignant Otitis Externa"
+      },
+      {
+        "id": "B",
+        "text": "Otomycosis"
+      },
+      {
+        "id": "C",
+        "text": "Acute Otitis Externa"
+      },
+      {
+        "id": "D",
+        "text": "Referred Pain (Otalgia)"
+      },
+      {
+        "id": "E",
+        "text": "Acute Mastoiditis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Otomycosis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_4",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In Malignant Otitis Externa",
+    "options": [
+      {
+        "id": "A",
+        "text": "The organism is Pseudomonas Aeruginosa"
+      },
+      {
+        "id": "B",
+        "text": "Patient is diabetic with low immunity"
+      },
+      {
+        "id": "C",
+        "text": "Pathology is microangiopathy leading to osteomyelitis of skull base"
+      },
+      {
+        "id": "D",
+        "text": "Treatment is quinolones"
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_5",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 20-year-old male suffered a blow to the right side of his head by a blunt object. Then, he had few drops of blood coming from right ear with diminution of hearing. On examination, a perforation was seen in his right tympanic membrane. The edges were ragged and irregular, with blood clots around. Management of this case is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nothing per ear until spontaneous healing"
+      },
+      {
+        "id": "B",
+        "text": "Ear wash to remove any blood clots or debris"
+      },
+      {
+        "id": "C",
+        "text": "Hearing aid fitting"
+      },
+      {
+        "id": "D",
+        "text": "Immediate Myringoplasty"
+      },
+      {
+        "id": "E",
+        "text": "Ear exploration under general anesthesia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Nothing per ear until spontaneous healing",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_6",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Acute Mastoiditis may present by any of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sagging of posterosuperior meatal wall"
+      },
+      {
+        "id": "B",
+        "text": "Reservoir Sign"
+      },
+      {
+        "id": "C",
+        "text": "Ear drum perforation"
+      },
+      {
+        "id": "D",
+        "text": "Granulations on the floor of external auditory meatus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Granulations on the floor of external auditory meatus",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_7",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Treatment of Auricular Hematoma is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Excision"
+      },
+      {
+        "id": "B",
+        "text": "Cautery"
+      },
+      {
+        "id": "C",
+        "text": "Tympanoplasty"
+      },
+      {
+        "id": "D",
+        "text": "Evacuation"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Evacuation",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_8",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Treatment of Otosclerosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radical Mastoidectomy"
+      },
+      {
+        "id": "B",
+        "text": "Myringoplasty"
+      },
+      {
+        "id": "C",
+        "text": "Myringotomy and ventilation tube insertion"
+      },
+      {
+        "id": "D",
+        "text": "Cortical Mastoidectomy"
+      },
+      {
+        "id": "E",
+        "text": "Stapedectomy and Teflon piston insertion"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Stapedectomy and Teflon piston insertion",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_9",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In left middle ear effusion, Weber’s test will be",
+    "options": [
+      {
+        "id": "A",
+        "text": "Centralized"
+      },
+      {
+        "id": "B",
+        "text": "Lateralized to the right"
+      },
+      {
+        "id": "C",
+        "text": "Lateralized to the left"
+      },
+      {
+        "id": "D",
+        "text": "Reduced positive"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Lateralized to the left",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_10",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Medial wall of the middle ear",
+    "options": [
+      {
+        "id": "A",
+        "text": "Separates the attic from the middle cranial fossa"
+      },
+      {
+        "id": "B",
+        "text": "Contains the opening of the eustachian tube"
+      },
+      {
+        "id": "C",
+        "text": "Separates the middle ear from the jugular bulb"
+      },
+      {
+        "id": "D",
+        "text": "Contains both the oval window and the round window"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Contains both the oval window and the round window",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_11",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All of the following are characteristic clinical features of Meniere’s Disease EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fluctuating Deafness"
+      },
+      {
+        "id": "B",
+        "text": "Vertigo"
+      },
+      {
+        "id": "C",
+        "text": "Tinnitus"
+      },
+      {
+        "id": "D",
+        "text": "Loss of Consciousness"
+      },
+      {
+        "id": "E",
+        "text": "Vomiting"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Loss of Consciousness",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_12",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An intracranial complication of CSOM is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bezold’s abscess"
+      },
+      {
+        "id": "B",
+        "text": "Extradural abscess"
+      },
+      {
+        "id": "C",
+        "text": "Mastoiditis"
+      },
+      {
+        "id": "D",
+        "text": "Labyrinth Fistula"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Extradural abscess",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_13",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Commonest cause of Facial Paralysis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bell’s Palsy"
+      },
+      {
+        "id": "B",
+        "text": "Mastoid Surgery"
+      },
+      {
+        "id": "C",
+        "text": "Guillain-Barre Syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Trauma to facial nerve"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Bell’s Palsy",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_14",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 6-year-old boy was brought by his parents for progressive right ear pain for two days. This is associated with fever and runny nose. On examination, the external canal was healthy; however, the right tympanic membrane was reddish. Management of this condition may include all of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Systemic Antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Local and Systemic pain control"
+      },
+      {
+        "id": "C",
+        "text": "Cold fomentation and antipyretics"
+      },
+      {
+        "id": "D",
+        "text": "MRI scan petrous bones to stand on the extent of disease"
+      },
+      {
+        "id": "E",
+        "text": "Myringotomy if not responsive to medical treatment"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: MRI scan petrous bones to stand on the extent of disease",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_15",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pulsatile Tinnitus in ear is due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Malignant Otitis Externa"
+      },
+      {
+        "id": "B",
+        "text": "Osteoma"
+      },
+      {
+        "id": "C",
+        "text": "Mastoiditis"
+      },
+      {
+        "id": "D",
+        "text": "Glomus Jugulare Tumor"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Glomus Jugulare Tumor",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_16",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Cholesteatoma is characterized by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continuous mucopurulent ear discharge"
+      },
+      {
+        "id": "B",
+        "text": "Foul smelling ear discharge"
+      },
+      {
+        "id": "C",
+        "text": "Central Tympanic Membrane perforation"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Foul smelling ear discharge",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_17",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 4-year-old child presented by his mother complaining of lack of attention, mouth breathing and hyponasality",
+    "options": [
+      {
+        "id": "A",
+        "text": "Secretory Otitis Media is suspected"
+      },
+      {
+        "id": "B",
+        "text": "Adenoid is suspected"
+      },
+      {
+        "id": "C",
+        "text": "Both 1 & 2"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Both 1 & 2",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_18",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A child with retracted drum and conductive deafness after inadequate treatment of Acute Suppurative Otitis Media is suffering from",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chronic Tubotympanic Otitis Media"
+      },
+      {
+        "id": "B",
+        "text": "Chronic Atticoantral Otitis Media"
+      },
+      {
+        "id": "C",
+        "text": "Otitis Media with Effusion"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Otitis Media with Effusion",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_19",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Throbbing and severe earache is present in the following stage of Acute Otitis Media",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stage of salpingitis"
+      },
+      {
+        "id": "B",
+        "text": "Stage of Catarrhal Otitis Media"
+      },
+      {
+        "id": "C",
+        "text": "Stage of Suppurative Otitis Media"
+      },
+      {
+        "id": "D",
+        "text": "Stage of Tympanic Membrane Perforation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Stage of Suppurative Otitis Media",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_20",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The first line of treatment in a child who develops LMN Facial Paralysis after AOM is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antibiotics and Corticosteroids"
+      },
+      {
+        "id": "B",
+        "text": "Decompression of Facial Nerve"
+      },
+      {
+        "id": "C",
+        "text": "Exploration of Facial Nerve"
+      },
+      {
+        "id": "D",
+        "text": "Myringotomy"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Myringotomy",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_21",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following statements is wrong concerning Myringotomy operation",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is indicated in Acute Suppurative Otitis Media with bulging drum"
+      },
+      {
+        "id": "B",
+        "text": "It is indicated in Secretory Otitis Media after failure of medical treatment"
+      },
+      {
+        "id": "C",
+        "text": "It is better done in the postero-superior quadrant of the tympanic membrane"
+      },
+      {
+        "id": "D",
+        "text": "Residual perforation of the tympanic membrane is one of its complications"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: It is better done in the postero-superior quadrant of the tympanic membrane",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_22",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The commonest cause of Sensorineural Deafness in children is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Post-meningitic"
+      },
+      {
+        "id": "B",
+        "text": "Congenital Cholesteatoma"
+      },
+      {
+        "id": "C",
+        "text": "Secretory Otitis media"
+      },
+      {
+        "id": "D",
+        "text": "Cochlear Otosclerosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Post-meningitic",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_23",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following are manifestations of Meniere’s disease EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vertigo"
+      },
+      {
+        "id": "B",
+        "text": "Posterior Reservoir Sign"
+      },
+      {
+        "id": "C",
+        "text": "Sensory Hearing Loss"
+      },
+      {
+        "id": "D",
+        "text": "Tinnitus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Posterior Reservoir Sign",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_24",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The causative organism in ear furuncle is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proteus"
+      },
+      {
+        "id": "B",
+        "text": "Pseudomonas"
+      },
+      {
+        "id": "C",
+        "text": "Staph. Aureus"
+      },
+      {
+        "id": "D",
+        "text": "E.coli"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Staph. Aureus",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_25",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In otosclerosis, the following is true EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Usually affects both ears"
+      },
+      {
+        "id": "B",
+        "text": "Shows more progress during pregnancy"
+      },
+      {
+        "id": "C",
+        "text": "Shows type As curve on Tympanometry"
+      },
+      {
+        "id": "D",
+        "text": "Tympanoplasty is the operation of choice"
+      },
+      {
+        "id": "E",
+        "text": "Family history is commonly positive"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Tympanoplasty is the operation of choice",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_26",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Traumatic perforation of the tympanic membrane is characterized by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Irregular edges"
+      },
+      {
+        "id": "B",
+        "text": "Purulent discharge"
+      },
+      {
+        "id": "C",
+        "text": "Attic perforation"
+      },
+      {
+        "id": "D",
+        "text": "Congested middle ear mucosa"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Irregular edges",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_27",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The primary goal of surgery for cholesteatoma is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hearing improvement"
+      },
+      {
+        "id": "B",
+        "text": "Reconstruction of the ossicular chain"
+      },
+      {
+        "id": "C",
+        "text": "Removal of all the disease"
+      },
+      {
+        "id": "D",
+        "text": "Reconstruction of the tympanic membrane"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Removal of all the disease",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_28",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Treatment of a small dry Traumatic Rupture of tympanic membrane is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antibiotic ear drops"
+      },
+      {
+        "id": "B",
+        "text": "Myringoplasty"
+      },
+      {
+        "id": "C",
+        "text": "Ear pack"
+      },
+      {
+        "id": "D",
+        "text": "Protection of ear against water"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Protection of ear against water",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_29",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common cause of bilateral Conductive Deafness in a child is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Otosclerosis"
+      },
+      {
+        "id": "B",
+        "text": "Congenital Cholesteatoma"
+      },
+      {
+        "id": "C",
+        "text": "Adhesive Otitis Media"
+      },
+      {
+        "id": "D",
+        "text": "Secretory Otitis Media"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Secretory Otitis Media",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_30",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following have an Ototoxic effect EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gentamycin"
+      },
+      {
+        "id": "B",
+        "text": "Streptomycin"
+      },
+      {
+        "id": "C",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "D",
+        "text": "Quinine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Amoxicillin",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_31",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Uncontrolled diabetes in an elderly patient may predispose to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cholesteatoma"
+      },
+      {
+        "id": "B",
+        "text": "Malignant Otitis Externa"
+      },
+      {
+        "id": "C",
+        "text": "Meniere’s Disease"
+      },
+      {
+        "id": "D",
+        "text": "Vestibular Neuritis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Malignant Otitis Externa",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_32",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 30-year-old female presented by bilateral gradual hearing loss, more in the right ear. Her older sister had the same problem. On examination, a healthy intact tympanic membrane was seen. Rinne test was negative on the right and positive on the left. Weber test was lateralized to the right. The most probable diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Otosclerosis"
+      },
+      {
+        "id": "B",
+        "text": "Ototoxicity"
+      },
+      {
+        "id": "C",
+        "text": "Presbycusis"
+      },
+      {
+        "id": "D",
+        "text": "Early Middle Ear Effusion"
+      },
+      {
+        "id": "E",
+        "text": "Glomus Tympanicum"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Otosclerosis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_33",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following fibers are present in the facial nerve EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Secreto-motor fibers to the lacrimal gland through the GSPN"
+      },
+      {
+        "id": "B",
+        "text": "Secreto-motor fibers to the submandibular gland through the Chorda Tympani"
+      },
+      {
+        "id": "C",
+        "text": "Taste sensation fibers to the anterior third of the tongue through the Chorda Tympani"
+      },
+      {
+        "id": "D",
+        "text": "Motor fibers to the tensor tympani muscle"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Motor fibers to the tensor tympani muscle",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_34",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 35-year-old male presented with right ear discharge in the last five years. The discharge is intermittent and profuse in nature. On examination, the right external canal was seen full of mucopurulent discharge. Suction revealed a central kidney-shaped perforation in the ear drum. If this condition is left untreated, the most probable consequence will be",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeated attacks of mucopurulent discharge"
+      },
+      {
+        "id": "B",
+        "text": "Progressive hearing loss up to complete deafness"
+      },
+      {
+        "id": "C",
+        "text": "Right sided Facial Paralysis"
+      },
+      {
+        "id": "D",
+        "text": "Spread of infection to the intracranial cavity"
+      },
+      {
+        "id": "E",
+        "text": "Septicemia secondary to septic focus in the ear"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Repeated attacks of mucopurulent discharge",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_35",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 6-year-old boy was brought by his parents for progressive right ear pain of two days duration. This is associated with fever and runny nose. On examination, the external canal was healthy. However, the right tympanic membrane was obviously reddish. Management of this condition may include all of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Systemic antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Local and systemic pain control"
+      },
+      {
+        "id": "C",
+        "text": "Cold fomentations"
+      },
+      {
+        "id": "D",
+        "text": "CT scan petrous bones to stand on the extent of the disease"
+      },
+      {
+        "id": "E",
+        "text": "Myringotomy if not responsive to medical treatment"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: CT scan petrous bones to stand on the extent of the disease",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_36",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Otitis Media with Effusion in children should be initially treated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medical treatment in the form of systemic steroids for several weeks"
+      },
+      {
+        "id": "B",
+        "text": "Medical treatment in the form of systemic steroids only for 48 hours"
+      },
+      {
+        "id": "C",
+        "text": "Adenoidectomy and Myringotomy"
+      },
+      {
+        "id": "D",
+        "text": "Adenoidectomy and placement of Ventilation Tubes"
+      },
+      {
+        "id": "E",
+        "text": "Long term Penicillin till the age of 15 years"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Medical treatment in the form of systemic steroids for several weeks",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_37",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following are true in Otosclerosis EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "The condition is hereditary and more common in females"
+      },
+      {
+        "id": "B",
+        "text": "Conductive Deafness is due to fixation of Stapes Footplate"
+      },
+      {
+        "id": "C",
+        "text": "Sensorineural Hearing Loss never occur in this disease"
+      },
+      {
+        "id": "D",
+        "text": "The Stapes is the only ossicle that is involved"
+      },
+      {
+        "id": "E",
+        "text": "Stapedectomy is a good treatment option"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Sensorineural Hearing Loss never occur in this disease",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_38",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Cholesteatoma is characterized by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scanty offensive ear discharge"
+      },
+      {
+        "id": "B",
+        "text": "Marginal tympanic membrane perforation"
+      },
+      {
+        "id": "C",
+        "text": "Possibility of intracranial complications"
+      },
+      {
+        "id": "D",
+        "text": "Erosion of the ossicles to cause conductive deafness"
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_39",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common cause of diminution of hearing in a 5-year-old child is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bilateral Middle Ear Effusion"
+      },
+      {
+        "id": "B",
+        "text": "Congenital Deaf Mutism"
+      },
+      {
+        "id": "C",
+        "text": "Tympanosclerosis with ossicular fixation"
+      },
+      {
+        "id": "D",
+        "text": "Frequent exposure to loud sound"
+      },
+      {
+        "id": "E",
+        "text": "Traumatic rupture of the tympanic membrane"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Bilateral Middle Ear Effusion",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_40",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which one of the following statements truly represents Bell’s Palsy",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemiparesis and contralateral Facial Nerve Paralysis"
+      },
+      {
+        "id": "B",
+        "text": "Combined paralysis of the facial, abducent, and trigeminal nerves"
+      },
+      {
+        "id": "C",
+        "text": "Bilateral Facial Palsy due to congenital anomaly of the facial nerve"
+      },
+      {
+        "id": "D",
+        "text": "Idiopathic paralysis of the facial nerve that recovers completely in most cases"
+      },
+      {
+        "id": "E",
+        "text": "Facial nerve paralysis following ear surgery"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Idiopathic paralysis of the facial nerve that recovers completely in most cases",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_41",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A positive Kernig’s sign means",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflex inhibition of the hips and knees when the neck is flexed"
+      },
+      {
+        "id": "B",
+        "text": "Inability to extend the knee completely when the hip is flexed on the abdomen"
+      },
+      {
+        "id": "C",
+        "text": "Inability to do rapid alternating movements"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Inability to extend the knee completely when the hip is flexed on the abdomen",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_43",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following facts regarding “Deviated Nasal Septum” are true EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It may be caused by an old trauma"
+      },
+      {
+        "id": "B",
+        "text": "A sharp septal deviation may be a cause of nasal bleeding"
+      },
+      {
+        "id": "C",
+        "text": "The treatment of choice is septoplasty"
+      },
+      {
+        "id": "D",
+        "text": "Surgery is contraindicated to avoid septal perforation"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Surgery is contraindicated to avoid septal perforation",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_44",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 20-year-old female presented with right unilateral watery nasal discharge. This condition is exaggerated on leaning forward. Management of her condition include all of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biochemical analysis of discharge"
+      },
+      {
+        "id": "B",
+        "text": "MRI scan of the nose and paranasal sinuses"
+      },
+      {
+        "id": "C",
+        "text": "CT cisternography using intrathecal contrast"
+      },
+      {
+        "id": "D",
+        "text": "Nasal vaso-constrictive drops"
+      },
+      {
+        "id": "E",
+        "text": "Systemic Antibiotics"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Nasal vaso-constrictive drops",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_45",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding antro-choanal polyp, which is the true statement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It usually indicates an underlying fungal infection"
+      },
+      {
+        "id": "B",
+        "text": "It arises primarily from the ethmoidal sinus"
+      },
+      {
+        "id": "C",
+        "text": "The primary treatment is endoscopic sinus surgery"
+      },
+      {
+        "id": "D",
+        "text": "It is precancerous if left untreated"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The primary treatment is endoscopic sinus surgery",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_46",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Infections in the dangerous area of the face include",
+    "options": [
+      {
+        "id": "A",
+        "text": "AOM"
+      },
+      {
+        "id": "B",
+        "text": "Infected preauricular cyst"
+      },
+      {
+        "id": "C",
+        "text": "Furunculosis of the nasal vestibule"
+      },
+      {
+        "id": "D",
+        "text": "CSOM"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Furunculosis of the nasal vestibule",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_47",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Invasive fulminant fungal sinusitis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occurs in immunocompromised individuals"
+      },
+      {
+        "id": "B",
+        "text": "Mucormycosis is the causative organism"
+      },
+      {
+        "id": "C",
+        "text": "Treated by Amphotericin B"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_48",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The middle meatus drains all of the following sinuses EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maxillary Sinus"
+      },
+      {
+        "id": "B",
+        "text": "Frontal Sinus"
+      },
+      {
+        "id": "C",
+        "text": "Anterior Ethmoidal Air Cells"
+      },
+      {
+        "id": "D",
+        "text": "Middle Ethmoidal Air Cells"
+      },
+      {
+        "id": "E",
+        "text": "Posterior Ethmoidal Air Cells"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Posterior Ethmoidal Air Cells",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      },
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_49",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Endoscopic Sinus Surgery is indicated in the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allergic Fungal Sinusitis"
+      },
+      {
+        "id": "B",
+        "text": "Extensive Sinonasal Polyposis"
+      },
+      {
+        "id": "C",
+        "text": "Atrophic Rhinitis"
+      },
+      {
+        "id": "D",
+        "text": "Antrochoanal Polyp"
+      },
+      {
+        "id": "E",
+        "text": "Inverted Papilloma"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Atrophic Rhinitis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_50",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 28-year-old male presented to the Emergency Room 30 minutes after sustaining a blow to his face. Bleeding was noted from the nose. His nose was found to be deviated to the left side. There were no obvious facial edema or ecchymosis. X-ray showed fractured nasal bone. Reduction of this fracture should be performed",
+    "options": [
+      {
+        "id": "A",
+        "text": "Within a week"
+      },
+      {
+        "id": "B",
+        "text": "After 3 weeks"
+      },
+      {
+        "id": "C",
+        "text": "After 3 months"
+      },
+      {
+        "id": "D",
+        "text": "Should never be performed"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Within a week",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_51",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In the atrophic stage of Rhinoscleroma",
+    "options": [
+      {
+        "id": "A",
+        "text": "The middle and inferior turbinates are markedly swollen"
+      },
+      {
+        "id": "B",
+        "text": "Excessive watery nasal discharge is seen"
+      },
+      {
+        "id": "C",
+        "text": "The patient has nasal itching and excessive sneezing"
+      },
+      {
+        "id": "D",
+        "text": "There are bilateral nasal masses"
+      },
+      {
+        "id": "E",
+        "text": "The nose is roomy with considerable crusts"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: The nose is roomy with considerable crusts",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_52",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 10-year-old girl presented to the Emergency Room with swollen left eye lid. Her condition stared one week earlier by fever, nasal discharge, and facial pain. This progressed to pain around the left eye and edema of both eyelids. The most informative investigation in her case is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Culture and sensitivity of her nasal discharge"
+      },
+      {
+        "id": "B",
+        "text": "Measurement of serum IgE levels"
+      },
+      {
+        "id": "C",
+        "text": "Complete blood picture"
+      },
+      {
+        "id": "D",
+        "text": "Ocular ultrasonography"
+      },
+      {
+        "id": "E",
+        "text": "CT scan of the nose and paranasal sinuses"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: CT scan of the nose and paranasal sinuses",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_53",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 4-year-old child presented with unilateral nasal offensive purulent discharge. The likely diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "CSF Rhinorrhea"
+      },
+      {
+        "id": "B",
+        "text": "Antro-choanal Polyp"
+      },
+      {
+        "id": "C",
+        "text": "FB in the nose"
+      },
+      {
+        "id": "D",
+        "text": "Allergic Rhinitis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: FB in the nose",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_54",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What is not true about Septal Hematoma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It might cause Saddle Nose"
+      },
+      {
+        "id": "B",
+        "text": "Treated by decongestants and anti-histamines"
+      },
+      {
+        "id": "C",
+        "text": "Needs surgical drainage"
+      },
+      {
+        "id": "D",
+        "text": "Can cause secondary infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Treated by decongestants and anti-histamines",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_55",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common cause of Oro-antral fistula is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute sinusitis"
+      },
+      {
+        "id": "B",
+        "text": "Car accident"
+      },
+      {
+        "id": "C",
+        "text": "Dental extraction of upper second molar tooth"
+      },
+      {
+        "id": "D",
+        "text": "Radical antrum operation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Dental extraction of upper second molar tooth",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_56",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Unilateral clear watery nasal discharge reducing Fehling’s solution is suggestive of",
+    "options": [
+      {
+        "id": "A",
+        "text": "CSF Rhinorrhea"
+      },
+      {
+        "id": "B",
+        "text": "Allergic Rhinitis"
+      },
+      {
+        "id": "C",
+        "text": "Viral Rhinitis"
+      },
+      {
+        "id": "D",
+        "text": "Nasal Diphtheria"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: CSF Rhinorrhea",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_57",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common complication associated with acute ethmoid sinusitis in children is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Orbital cellulitis"
+      },
+      {
+        "id": "B",
+        "text": "Osteomyelitis of the frontal bone"
+      },
+      {
+        "id": "C",
+        "text": "Subdural abscess"
+      },
+      {
+        "id": "D",
+        "text": "Cavernous sinus thrombosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Orbital cellulitis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_58",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Bilateral choanal atresia in a neonate is best treated by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transnasal puncture"
+      },
+      {
+        "id": "B",
+        "text": "Inserting an oral airway"
+      },
+      {
+        "id": "C",
+        "text": "Transpalatal repair"
+      },
+      {
+        "id": "D",
+        "text": "Transnasal by endoscope"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Transnasal by endoscope",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_59",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All the following is true about CSF Rhinorrhea EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clear fluid drips from the nose"
+      },
+      {
+        "id": "B",
+        "text": "Initial treatment is to pack the nose"
+      },
+      {
+        "id": "C",
+        "text": "Fluid contains glucose"
+      },
+      {
+        "id": "D",
+        "text": "Fluid has salty taste"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Initial treatment is to pack the nose",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_60",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Unilateral offensive blood-tinged purulent rhinorrhea in a 3-year-old is more likely due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rhinoscleroma"
+      },
+      {
+        "id": "B",
+        "text": "Lupus"
+      },
+      {
+        "id": "C",
+        "text": "Foreign body"
+      },
+      {
+        "id": "D",
+        "text": "Atrophic Rhinitis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Foreign body",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_61",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A patient with anosmia will still respond to inhalation of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coffee"
+      },
+      {
+        "id": "B",
+        "text": "Vanilla"
+      },
+      {
+        "id": "C",
+        "text": "Ammonia"
+      },
+      {
+        "id": "D",
+        "text": "Garlic"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Ammonia",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_62",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Rhinolalia Aperta (hypernasality) is caused by the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cleft palate"
+      },
+      {
+        "id": "B",
+        "text": "Rhinoscleroma"
+      },
+      {
+        "id": "C",
+        "text": "Palatal Paralysis"
+      },
+      {
+        "id": "D",
+        "text": "Fistula of the palate"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Rhinoscleroma",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_64",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Inverted Papilloma of the nose",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is a locally malignant tumor"
+      },
+      {
+        "id": "B",
+        "text": "Arises from the nasal septum in most cases"
+      },
+      {
+        "id": "C",
+        "text": "Is best diagnosed by Carotid Angiography"
+      },
+      {
+        "id": "D",
+        "text": "Should be treated by “wide surgical resection” to avoid recurrence"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Should be treated by “wide surgical resection” to avoid recurrence",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_65",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 3-year-old boy was brought to you by his parents for right sided offensive nasal discharge of two weeks. They tried several courses of antibiotics and anti-allergic medications with no success. The most probable diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unilateral choanal atresia"
+      },
+      {
+        "id": "B",
+        "text": "Neglected foreign body"
+      },
+      {
+        "id": "C",
+        "text": "Deviated nasal septum"
+      },
+      {
+        "id": "D",
+        "text": "Rhinoscleroma"
+      },
+      {
+        "id": "E",
+        "text": "Angiofibroma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Neglected foreign body",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_66",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 28-year-old male presented to the Emergency Room 30 minutes after sustaining a blow to his face. Bleeding was noted from the nose. His nose was found to be deviated to the left side. There were no obvious facial edema or ecchymosis. X-ray showed fractured nasal bone. Reduction of this fracture should be performed",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediately"
+      },
+      {
+        "id": "B",
+        "text": "After 24 hours"
+      },
+      {
+        "id": "C",
+        "text": "After 48 hours"
+      },
+      {
+        "id": "D",
+        "text": "After 1 week"
+      },
+      {
+        "id": "E",
+        "text": "After 3 months"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Immediately",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_67",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 10-year-old girl presented to the ER with swollen left eye lid. Her condition started one week earlier by fever, nasal discharge, and facial pain. This progressed to pain around the left eye and edema of both eye lids. The most informative investigation in her case is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Culture and Sensitivity of her nasal discharge"
+      },
+      {
+        "id": "B",
+        "text": "Measurement of the serum IgE levels"
+      },
+      {
+        "id": "C",
+        "text": "Complete blood picture"
+      },
+      {
+        "id": "D",
+        "text": "Ocular ultrasonography"
+      },
+      {
+        "id": "E",
+        "text": "CT scan of the nose and paranasal sinuses"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: CT scan of the nose and paranasal sinuses",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_68",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 15-year-old boy presented with history of recurrent epistaxis and protrusion of the eye ball that started one year ago. On examination there was a unilateral fleshy nasal mass on the side of the proptosis. The first important step to do is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Schedule the patient for urgent surgery to remove the mass"
+      },
+      {
+        "id": "B",
+        "text": "Do CT of the nose and paranasal sinuses and angiography if found to be vascular"
+      },
+      {
+        "id": "C",
+        "text": "Take biopsy from the mass to reach a histological diagnosis"
+      },
+      {
+        "id": "D",
+        "text": "Do ophthalmology consultation to assess the condition of the eye and orbit"
+      },
+      {
+        "id": "E",
+        "text": "Give blood transfusion to correct anemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Do CT of the nose and paranasal sinuses and angiography if found to be vascular",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_69",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 4-year-old child presented with offensive blood-stained nasal discharge 4 days ago. The likely diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unilateral Choanal Atresia"
+      },
+      {
+        "id": "B",
+        "text": "Antrochoanal Polyp"
+      },
+      {
+        "id": "C",
+        "text": "Foreign body"
+      },
+      {
+        "id": "D",
+        "text": "CSF Rhinorrhea"
+      },
+      {
+        "id": "E",
+        "text": "Allergic Fungal Sinusitis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Foreign body",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_70",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In the atrophic stage of Rhinoscleroma",
+    "options": [
+      {
+        "id": "A",
+        "text": "The middle and inferior turbinates are markedly swollen"
+      },
+      {
+        "id": "B",
+        "text": "Excessive watery nasal discharge is seen"
+      },
+      {
+        "id": "C",
+        "text": "The patient heavily smells a bad odor"
+      },
+      {
+        "id": "D",
+        "text": "There is recurrent severe epistaxis"
+      },
+      {
+        "id": "E",
+        "text": "The nose is roomy with considerable crusts"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: The nose is roomy with considerable crusts",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_72",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A common cause of Hypopharyngeal Carcinoma",
+    "options": [
+      {
+        "id": "A",
+        "text": "Esophageal Atresia"
+      },
+      {
+        "id": "B",
+        "text": "Zenker’s diverticulum"
+      },
+      {
+        "id": "C",
+        "text": "Plummer Vinson’s Syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Occult primary"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Plummer Vinson’s Syndrome",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_73",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Accumulation of pus in Ludwig’s Angina occurs in the",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parapharyngeal space"
+      },
+      {
+        "id": "B",
+        "text": "Retropharyngeal space"
+      },
+      {
+        "id": "C",
+        "text": "Submandibular space"
+      },
+      {
+        "id": "D",
+        "text": "Prevertebral space"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Submandibular space",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_74",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 30-year-old female, otherwise healthy, presented with odynophagia of few days duration. On examination of the oral cavity, multiple ulcers were seen in the soft palate, inner cheeks and oropharyngeal walls. The most probable pathogenesis of such ulcers is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aphthous ulcers"
+      },
+      {
+        "id": "B",
+        "text": "Leukoplakia"
+      },
+      {
+        "id": "C",
+        "text": "Diphtheria"
+      },
+      {
+        "id": "D",
+        "text": "Carcinoma in situ"
+      },
+      {
+        "id": "E",
+        "text": "Candida"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Aphthous ulcers",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_75",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "“Beck’s Triad include all of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Swelling in the lateral pharyngeal wall pushing a normal tonsil medially"
+      },
+      {
+        "id": "B",
+        "text": "Tender firm external swelling in the lateral side of the neck"
+      },
+      {
+        "id": "C",
+        "text": "Trismus"
+      },
+      {
+        "id": "D",
+        "text": "White spots on the surface of the tonsil"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: White spots on the surface of the tonsil",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_76",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The main cause of Secondary Post-Tonsillectomy Bleeding is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elevated blood pressure"
+      },
+      {
+        "id": "B",
+        "text": "Slipped ligature in the tonsillar bed"
+      },
+      {
+        "id": "C",
+        "text": "Coagulation factors deficiency"
+      },
+      {
+        "id": "D",
+        "text": "Infection in the operative bed"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Infection in the operative bed",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_77",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A middle aged female with gradually progressive dysphagia, koilonychia, hypochromic anemia, and glazed tongue is suffering from",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plummer Vinson’s Syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Hypopharyngeal Carcinoma"
+      },
+      {
+        "id": "C",
+        "text": "Esophageal Carcinoma"
+      },
+      {
+        "id": "D",
+        "text": "Achalasia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Plummer Vinson’s Syndrome",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_78",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In a teenager male with recurrent severe left epistaxis, pallor, and conductive deafness on the left ear, you should suspect",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antrochoanal polyp"
+      },
+      {
+        "id": "B",
+        "text": "Inverted papilloma"
+      },
+      {
+        "id": "C",
+        "text": "Nasopharyngeal angiofibroma"
+      },
+      {
+        "id": "D",
+        "text": "Septal hematoma"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Nasopharyngeal angiofibroma",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_79",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Nasopharyngeal Carcinoma can cause paralysis of the following nerves EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vagus"
+      },
+      {
+        "id": "B",
+        "text": "Facial"
+      },
+      {
+        "id": "C",
+        "text": "Glossopharyngeal"
+      },
+      {
+        "id": "D",
+        "text": "Abducent"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Facial",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_80",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The commonest cause of obstructive sleep apnea in adults is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allergic Rhinitis"
+      },
+      {
+        "id": "B",
+        "text": "Allergic Nasal Polyp"
+      },
+      {
+        "id": "C",
+        "text": "Marked Obesity"
+      },
+      {
+        "id": "D",
+        "text": "Elongated Uvula"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Marked Obesity",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_81",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Polysomnography is a method to investigate a case with",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sinusitis"
+      },
+      {
+        "id": "B",
+        "text": "Sleep Apnea Syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Acute Rhinitis"
+      },
+      {
+        "id": "D",
+        "text": "Nasal Allergy"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Sleep Apnea Syndrome",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_82",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 20-year-old man with fever & increasing sore throat with drippling saliva & trismus for only 2 days. On examination, the right tonsil is pushed medially & forward. No response to antibiotics. Rapid relief can be obtained by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Short course radiotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Assurance & rest"
+      },
+      {
+        "id": "C",
+        "text": "Antidiphtheric serum"
+      },
+      {
+        "id": "D",
+        "text": "Incision and Drainage"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Incision and Drainage",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_83",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In diphtheria, the antitoxic serum is given",
+    "options": [
+      {
+        "id": "A",
+        "text": "To neutralize the circulating exotoxin"
+      },
+      {
+        "id": "B",
+        "text": "To neutralize the fixed exotoxin"
+      },
+      {
+        "id": "C",
+        "text": "To kill the diphtheria bacilli"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: To neutralize the circulating exotoxin",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_84",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Tonsillectomy is absolutely contraindicated in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chronic tonsillitis"
+      },
+      {
+        "id": "B",
+        "text": "Quinsy"
+      },
+      {
+        "id": "C",
+        "text": "Hemophilia"
+      },
+      {
+        "id": "D",
+        "text": "Below 5 years"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Hemophilia",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_85",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Quinsy is due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blood disease"
+      },
+      {
+        "id": "B",
+        "text": "Peritonsillar infection"
+      },
+      {
+        "id": "C",
+        "text": "Pharyngoscleroma"
+      },
+      {
+        "id": "D",
+        "text": "Retropharyngeal Suppuration"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Peritonsillar infection",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_86",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common presenting sign or symptom of nasopharyngeal cancer is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nasal obstruction"
+      },
+      {
+        "id": "B",
+        "text": "Nasal bleeding"
+      },
+      {
+        "id": "C",
+        "text": "Neck mass"
+      },
+      {
+        "id": "D",
+        "text": "Facial pain"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Neck mass",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_87",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All of the following about nasopharyngeal angiofibroma is true EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occurs exclusively in males"
+      },
+      {
+        "id": "B",
+        "text": "Epistaxis and nasal obstruction are common"
+      },
+      {
+        "id": "C",
+        "text": "Radiotherapy is the treatment of choice"
+      },
+      {
+        "id": "D",
+        "text": "Arises from the sphenopalatine foramen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Radiotherapy is the treatment of choice",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_88",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An apnea is defined as cessation of breathing for",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 seconds"
+      },
+      {
+        "id": "B",
+        "text": "12 seconds"
+      },
+      {
+        "id": "C",
+        "text": "15 seconds"
+      },
+      {
+        "id": "D",
+        "text": "18 seconds"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: 10 seconds",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_89",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Plummer Vinson’s syndrome is characterized by all the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Koilonychia"
+      },
+      {
+        "id": "B",
+        "text": "Dysphagia"
+      },
+      {
+        "id": "C",
+        "text": "Glossitis"
+      },
+      {
+        "id": "D",
+        "text": "Hematemesis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Hematemesis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_90",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In which of the following locations there is collection of pus in Quinsy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parapharyngeal space"
+      },
+      {
+        "id": "B",
+        "text": "Retropharyngeal space"
+      },
+      {
+        "id": "C",
+        "text": "Peritonsillar space"
+      },
+      {
+        "id": "D",
+        "text": "Within the tonsil"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Peritonsillar space",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_91",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 20-year-old male presented to the Emergency Room complaining of severe throbbing pain in the right of his throat. His pain started two days ago and rapidly progressed and became throbbing in nature. On examination, his temperature was 38. He could not open his mouth properly during oral examination. His palate was found to be swollen and the tonsil was pushed medially and downwards. His upper deep cervical LNs were enlarged and tender. The initial line of treatment is",
+    "options": [
+      {
+        "id": "A",
+        "text": "IV broad spectrum antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Incision and Drainage under local anesthesia"
+      },
+      {
+        "id": "C",
+        "text": "CT scan to diagnose the extension of the disease"
+      },
+      {
+        "id": "D",
+        "text": "IV Fluids to avoid dehydration"
+      },
+      {
+        "id": "E",
+        "text": "Tracheostomy to avoid any airway compromise"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Incision and Drainage under local anesthesia",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_92",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following spaces can be the site of “abscess formation” in the area of the head and neck EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peritonsillar space"
+      },
+      {
+        "id": "B",
+        "text": "Paraglottic space"
+      },
+      {
+        "id": "C",
+        "text": "Parapharyngeal space"
+      },
+      {
+        "id": "D",
+        "text": "Retropharyngeal space"
+      },
+      {
+        "id": "E",
+        "text": "Submandibular space"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Paraglottic space",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_93",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 5-year-old boy presented to the emergency room with bleeding from the mouth. He underwent tonsillectomy one week ago. His surgery went uneventful and he was discharged home at the same day in a stable condition. Six days later, he started to spit few blood drops. Then, bleeding gradually progressed. His Hb on admission was 11.5. Management of this case should be",
+    "options": [
+      {
+        "id": "A",
+        "text": "Surgical intervention in the form of ligation of the bleeders"
+      },
+      {
+        "id": "B",
+        "text": "Admission to the hospital, observation, and IV antibiotics"
+      },
+      {
+        "id": "C",
+        "text": "Immediate tracheostomy to save his airway"
+      },
+      {
+        "id": "D",
+        "text": "Immediate blood transfusion to replace his blood loss"
+      },
+      {
+        "id": "E",
+        "text": "Angiography and embolization of the bleeding vessels"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Admission to the hospital, observation, and IV antibiotics",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_94",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Secondary hemorrhage after tonsillectomy is most commonly seen",
+    "options": [
+      {
+        "id": "A",
+        "text": "During the surgery"
+      },
+      {
+        "id": "B",
+        "text": "Immediately after the surgery"
+      },
+      {
+        "id": "C",
+        "text": "24 hours after surgery"
+      },
+      {
+        "id": "D",
+        "text": "6 days after surgery"
+      },
+      {
+        "id": "E",
+        "text": "4 weeks after surgery"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: 6 days after surgery",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_95",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following are true about Plummer Vinson’s syndrome EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "More common in females"
+      },
+      {
+        "id": "B",
+        "text": "There is iron deficiency anemia"
+      },
+      {
+        "id": "C",
+        "text": "There is glossitis with spooning of the nails"
+      },
+      {
+        "id": "D",
+        "text": "Dysphagia is present due to upper esophageal web"
+      },
+      {
+        "id": "E",
+        "text": "Laryngeal carcinoma may occur if left untreated"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Laryngeal carcinoma may occur if left untreated",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_96",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following conditions cause a membrane on the tonsils EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute follicular tonsils"
+      },
+      {
+        "id": "B",
+        "text": "Peritonsillar abscess"
+      },
+      {
+        "id": "C",
+        "text": "Vincent’s Angina"
+      },
+      {
+        "id": "D",
+        "text": "Diphtheria"
+      },
+      {
+        "id": "E",
+        "text": "Infectious Mononucleosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Peritonsillar abscess",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_97",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Adenoid enlargement may result in any of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bilateral middle ear effusion"
+      },
+      {
+        "id": "B",
+        "text": "Recurrent epistaxis"
+      },
+      {
+        "id": "C",
+        "text": "High arched palate as a feature of adenoid facies"
+      },
+      {
+        "id": "D",
+        "text": "Snoring and sleep apnea"
+      },
+      {
+        "id": "E",
+        "text": "Recurrent AOM"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Recurrent epistaxis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_98",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 55-year-old male with blood-stained discharge and conductive deafness. Examination revealed large nasopharyngeal mass. CT showed an enhancing mass in the nasopharynx. The most likely diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nasopharyngeal carcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Angiofibroma"
+      },
+      {
+        "id": "C",
+        "text": "Rhinoscleroma"
+      },
+      {
+        "id": "D",
+        "text": "Maxillary sinus carcinoma"
+      },
+      {
+        "id": "E",
+        "text": "Inverted papilloma"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Nasopharyngeal carcinoma",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_99",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Trotter’s Triad consists of all of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unilateral CHL"
+      },
+      {
+        "id": "B",
+        "text": "Ipsilateral Earache and facial pain"
+      },
+      {
+        "id": "C",
+        "text": "Ipsilateral proptosis"
+      },
+      {
+        "id": "D",
+        "text": "Ipsilateral immobilization of the soft palate"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Ipsilateral proptosis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_101",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "T3 Cancer Larynx means",
+    "options": [
+      {
+        "id": "A",
+        "text": "Extra-laryngeal spread"
+      },
+      {
+        "id": "B",
+        "text": "Fixed vocal cord"
+      },
+      {
+        "id": "C",
+        "text": "Multiple ipsilateral lymph nodes in the neck less than 6 cm"
+      },
+      {
+        "id": "D",
+        "text": "Tumor involving two regions in the larynx"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Fixed vocal cord",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_102",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 3-year-old girl was brought to the ER after swallowing a coin. She has been vomiting and drooling since then. On examination, there were no signs of airway compromise. The first step in management of this girl is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Barium Swallow"
+      },
+      {
+        "id": "B",
+        "text": "Neck ultrasound"
+      },
+      {
+        "id": "C",
+        "text": "Plain X-ray of the neck and chest"
+      },
+      {
+        "id": "D",
+        "text": "MRI of the neck"
+      },
+      {
+        "id": "E",
+        "text": "Bronchoscopy"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Plain X-ray of the neck and chest",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_103",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Subglottic Stenosis is a condition that could occur as a result of any of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neglected laryngeal trauma with thyroid cartilage fracture"
+      },
+      {
+        "id": "B",
+        "text": "Rhinolaryngoscleroma"
+      },
+      {
+        "id": "C",
+        "text": "Leukoplakia"
+      },
+      {
+        "id": "D",
+        "text": "Prolonged endotracheal intubation"
+      },
+      {
+        "id": "E",
+        "text": "High tracheostomy with cricoid injury"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Leukoplakia",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      },
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_104",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "High Tracheostomy",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is usually done in emergency cases"
+      },
+      {
+        "id": "B",
+        "text": "Has the risk of cricoid injury with subsequent subglottic stenosis"
+      },
+      {
+        "id": "C",
+        "text": "Rapid and easy"
+      },
+      {
+        "id": "D",
+        "text": "Is done in the first two tracheal rings"
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_105",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The treatment of advanced cancer larynx with neck lymph nodes metastasis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partial laryngectomy"
+      },
+      {
+        "id": "B",
+        "text": "Antibiotics"
+      },
+      {
+        "id": "C",
+        "text": "Total laryngectomy and radical neck dissection"
+      },
+      {
+        "id": "D",
+        "text": "Laser cordectomy"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Total laryngectomy and radical neck dissection",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_106",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following statements about Vocal Cord Nodules are true EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Caused by voice abuse"
+      },
+      {
+        "id": "B",
+        "text": "Presented by hoarseness of voice"
+      },
+      {
+        "id": "C",
+        "text": "Can be treated conservatively by voice therapy"
+      },
+      {
+        "id": "D",
+        "text": "If not treated may present late by respiratory distress"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: If not treated may present late by respiratory distress",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_107",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All of the following is correct about leukoplakia of the larynx EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is caused by excessive smoking"
+      },
+      {
+        "id": "B",
+        "text": "It never turns malignant"
+      },
+      {
+        "id": "C",
+        "text": "It causes gradual hoarseness of voice"
+      },
+      {
+        "id": "D",
+        "text": "It is white in color"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It never turns malignant",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_108",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 3-year-old boy complained of sudden acute respiratory distress with spasmodic cough, cyanosis & and acting accessory respiratory muscles is most probably due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute Follicular Tonsillitis"
+      },
+      {
+        "id": "B",
+        "text": "Foreign body inhalation"
+      },
+      {
+        "id": "C",
+        "text": "Adenoid hypertrophy"
+      },
+      {
+        "id": "D",
+        "text": "Vocal cord nodule"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Foreign body inhalation",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_109",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The commonest presentation of Laryngoscleroma is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vocal cord paralysis"
+      },
+      {
+        "id": "B",
+        "text": "Stridor & Hoarseness"
+      },
+      {
+        "id": "C",
+        "text": "Pain & Night Sweating"
+      },
+      {
+        "id": "D",
+        "text": "Metastatic LNs"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Stridor & Hoarseness",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_110",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Stridor is a characteristic feature of the following diseases EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Laryngeal Diphtheria"
+      },
+      {
+        "id": "B",
+        "text": "Angioneurotic Edema"
+      },
+      {
+        "id": "C",
+        "text": "Adenoid Hypertrophy"
+      },
+      {
+        "id": "D",
+        "text": "Bilateral Abductor VC Paralysis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Adenoid Hypertrophy",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_111",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Surgical Emphysema after tracheostomy is corrected by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Taking more stitches of the wound"
+      },
+      {
+        "id": "B",
+        "text": "Cold compress"
+      },
+      {
+        "id": "C",
+        "text": "Widening of the wound by removal of some stitches"
+      },
+      {
+        "id": "D",
+        "text": "Antihistaminic intake"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Widening of the wound by removal of some stitches",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_112",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common laryngeal site of involvement in Laryngoscleroma is",
+    "options": [
+      {
+        "id": "A",
+        "text": "True vocal cords"
+      },
+      {
+        "id": "B",
+        "text": "Epiglottis"
+      },
+      {
+        "id": "C",
+        "text": "Subglottis"
+      },
+      {
+        "id": "D",
+        "text": "Arytenoids"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Subglottis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_113",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most important function of the larynx is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voice production"
+      },
+      {
+        "id": "B",
+        "text": "Protection during swallowing"
+      },
+      {
+        "id": "C",
+        "text": "Cough production"
+      },
+      {
+        "id": "D",
+        "text": "Increasing subglottic pressure"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Protection during swallowing",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_114",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An infant is noticed to have stridor and a hoarse cry. All the following diagnoses are possible EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Laryngeal web"
+      },
+      {
+        "id": "B",
+        "text": "Laryngeal paralysis"
+      },
+      {
+        "id": "C",
+        "text": "Congenital laryngeal cyst"
+      },
+      {
+        "id": "D",
+        "text": "Laryngomalacia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Laryngomalacia",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_115",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Malignancy is suspected in enlarged LN if it has the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hard"
+      },
+      {
+        "id": "B",
+        "text": "Painful"
+      },
+      {
+        "id": "C",
+        "text": "Progressive"
+      },
+      {
+        "id": "D",
+        "text": "Fixed"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Painful",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_116",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Hot potato voice is caused by the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supraglottic Carcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Epiglottis"
+      },
+      {
+        "id": "C",
+        "text": "Glottic carcinoma"
+      },
+      {
+        "id": "D",
+        "text": "Tonsillar Hypertrophy"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Glottic carcinoma",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_117",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 7-year-old boy presented to the ER with stridor. He had hoarseness of voice for a year. On examination, his temperature was 37 C. Nasal and oral examination showed no evidence of disease. Laryngeal examination showed warty growths affecting both vocal cords reducing the respiratory shink. The most likely diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Juvenile Onset Recurrent Respiratory Papillomatosis"
+      },
+      {
+        "id": "B",
+        "text": "Laryngeal Nodules"
+      },
+      {
+        "id": "C",
+        "text": "Laryngoscleroma"
+      },
+      {
+        "id": "D",
+        "text": "Laryngomalacia"
+      },
+      {
+        "id": "E",
+        "text": "Chronic laryngitis secondary to GERD"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Juvenile Onset Recurrent Respiratory Papillomatosis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_118",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Laryngeal SCC is characterized by all of the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smoking is a predisposing factor in carcinogenesis"
+      },
+      {
+        "id": "B",
+        "text": "It seldom arises from the subglottic area"
+      },
+      {
+        "id": "C",
+        "text": "Invasion of the laryngeal cartilages is staged as T4 disease"
+      },
+      {
+        "id": "D",
+        "text": "It commonly sends distant metastases to the lungs, bone, and liver"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: It commonly sends distant metastases to the lungs, bone, and liver",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_119",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 6-year-old boy presented to the Emergence Room with Stridor. Examination of the larynx showed swollen epiglottis blocking the laryngeal inlet. The most common organism in such a case is",
+    "options": [
+      {
+        "id": "A",
+        "text": "B-hemolytic streptococcus"
+      },
+      {
+        "id": "B",
+        "text": "Penicillinase producing Staphylococcus"
+      },
+      {
+        "id": "C",
+        "text": "Pseudomonas aeruginosa"
+      },
+      {
+        "id": "D",
+        "text": "Hemophilus influenzae"
+      },
+      {
+        "id": "E",
+        "text": "EBV"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Hemophilus influenzae",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_120",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following benign lesion in the larynx can be pre-cancerous",
+    "options": [
+      {
+        "id": "A",
+        "text": "Leukoplakia"
+      },
+      {
+        "id": "B",
+        "text": "Reinke’s edema"
+      },
+      {
+        "id": "C",
+        "text": "Laryngeal nodule"
+      },
+      {
+        "id": "D",
+        "text": "Laryngoscleroma"
+      },
+      {
+        "id": "E",
+        "text": "Juvenile onset recurrent respiratory papillomatosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Leukoplakia",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_121",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 60-year-old male, chronic heavy smoker presented with hoarseness of voice of several months not responsive to medical treatment. Laryngeal examination showed a fungating mass arising from the right vocal cord, which was found fixed. CT scan in such case is indicated in order to determine",
+    "options": [
+      {
+        "id": "A",
+        "text": "The exact site of the tumor"
+      },
+      {
+        "id": "B",
+        "text": "The exact size of the tumor"
+      },
+      {
+        "id": "C",
+        "text": "Extension of the tumor to the hypopharynx"
+      },
+      {
+        "id": "D",
+        "text": "Extension of the tumor to tongue base"
+      },
+      {
+        "id": "E",
+        "text": "Extension of the tumor to the cartilage and/or intralaryngeal spaces"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Extension of the tumor to the cartilage and/or intralaryngeal spaces",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_122",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following are indications of Tracheostomy EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Expected prolonged intubation in the ICU"
+      },
+      {
+        "id": "B",
+        "text": "Before resection of large Oro-mandibular tumor"
+      },
+      {
+        "id": "C",
+        "text": "Extensive leukoplakia affecting both vocal cords"
+      },
+      {
+        "id": "D",
+        "text": "Bilateral vocal cord paralysis after total thyroidectomy"
+      },
+      {
+        "id": "E",
+        "text": "Advanced supraglottic laryngeal cancer obstructing the laryngeal inlet"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Extensive leukoplakia affecting both vocal cords",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_123",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Choose the correct statement regarding Laryngomalacia",
+    "options": [
+      {
+        "id": "A",
+        "text": "Starts in infancy and persists till adulthood"
+      },
+      {
+        "id": "B",
+        "text": "There is hoarseness of voice in all cases"
+      },
+      {
+        "id": "C",
+        "text": "Stridor decreases on lying on the back and increases on lying on face"
+      },
+      {
+        "id": "D",
+        "text": "Most cases need only observation as the condition resolves spontaneously"
+      },
+      {
+        "id": "E",
+        "text": "Frequently needs to maintain the airway with tracheostomy or endotracheal intubation"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Most cases need only observation as the condition resolves spontaneously",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_124",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 5-year-old boy was brought by his parents to the emergency room with obvious Stridor. His temperature was 38 C. On examination, the boy was clearly distressed. Retraction of the intercostal and suprasternal notch was noted. The most probable diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Laryngomalacia"
+      },
+      {
+        "id": "B",
+        "text": "Inhaled Foreign Body"
+      },
+      {
+        "id": "C",
+        "text": "Acute Laryngo-Tracheo-Bronchitis"
+      },
+      {
+        "id": "D",
+        "text": "Diphtheria"
+      },
+      {
+        "id": "E",
+        "text": "Juvenile onset recurrent respiratory papillomatosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Acute Laryngo-Tracheo-Bronchitis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_126",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An 8-year-old boy had urgent tracheostomy done under local anesthesia for Stridor due to laryngeal papillomatosis. Immediately after surgery he became distressed with increased effort of breathing and intercostal retractions despite adequate air flow from the tracheostomy tube. The most likely that happened is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slipped tracheostomy tube out of the trachea"
+      },
+      {
+        "id": "B",
+        "text": "Pneumothorax due to injury of the pleura"
+      },
+      {
+        "id": "C",
+        "text": "Surgical emphysema in the neck"
+      },
+      {
+        "id": "D",
+        "text": "Bilateral injury of the recurrent laryngeal nerves"
+      },
+      {
+        "id": "E",
+        "text": "Occluded lumen of the tracheostomy tube with dry mucus crust"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Pneumothorax due to injury of the pleura",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_52_127",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following arise the suspicion of inhaled foreign body in a young child?",
+    "options": [
+      {
+        "id": "A",
+        "text": "History of an attack of sudden cough, chocking, and cyanosis"
+      },
+      {
+        "id": "B",
+        "text": "A chest X-ray showing unilateral lung emphysema"
+      },
+      {
+        "id": "C",
+        "text": "A chest X-ray showing unilateral lung atelectasis"
+      },
+      {
+        "id": "D",
+        "text": "Persistent wheezes over one lung"
+      },
+      {
+        "id": "E",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت  (6)",
+        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
     "id": "must302_ent_57_0",
     "moduleId": "ent",
     "lectureIds": [],
