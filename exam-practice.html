@@ -13,7 +13,13 @@
         <a class="navigation-link active" href="library.html">Library</a>
         <a class="navigation-link" href="news.html">News</a>
       </nav>
-      <a id="exam-back" class="lecture-back" href="library.html">← Library</a>
+      <div class="library-toolbar">
+        <a id="exam-back" class="lecture-back" href="library.html">← Library</a>
+        <div id="exam-view-switch" class="segmented-control library-view-switch" role="group" aria-label="Module view" hidden>
+          <a id="exam-lectures-view" class="segment-button" aria-label="Lectures" title="Lectures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5C5 4 8.5 4 12 6c3.5-2 7-2 10-.5v13C19 17 15.5 17 12 19c-3.5-2-7-2-10-.5v-13z"/><path d="M12 6v13"/></svg></a>
+          <a id="exam-practice-view" class="segment-button active" aria-label="Exam practice" title="Exam practice" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5l5 5L8 21H3v-5L14.5 4.5z"/><path d="M12.5 6.5l5 5"/></svg></a>
+        </div>
+      </div>
       <h1>Exam Practice</h1>
       <h2 id="exam-module" hidden></h2>
       <div id="exam-controls" hidden>

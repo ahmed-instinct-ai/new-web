@@ -1,4 +1,6 @@
 const examBack = document.getElementById("exam-back");
+const examViewSwitch = document.getElementById("exam-view-switch");
+const examLecturesView = document.getElementById("exam-lectures-view");
 const examModule = document.getElementById("exam-module");
 const examControls = document.getElementById("exam-controls");
 const examButtons = [...examControls.querySelectorAll("[data-exam]")];
@@ -172,6 +174,8 @@ async function openExamPractice() {
   }
 
   examBack.href = `library.html?${new URLSearchParams({ semester, module: moduleId })}`;
+  examLecturesView.href = examBack.href;
+  examViewSwitch.hidden = false;
   examModule.textContent = module.title;
   examModule.hidden = false;
   const bank = await loadPracticeQuestions(semester);
