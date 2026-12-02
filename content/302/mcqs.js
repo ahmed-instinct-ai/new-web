@@ -6016,6 +6016,726 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
+    "id": "must302_com_61_0",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What is the widely accepted definition of epidemiology?",
+    "options": [
+      {
+        "id": "A",
+        "text": "\"The study of how to control health problems in a specified population.\""
+      },
+      {
+        "id": "B",
+        "text": "\"The study of the diagnosis of health-related events.\""
+      },
+      {
+        "id": "C",
+        "text": "\"The study of the distribution and determinants of health-related states or events in specified populations.\""
+      },
+      {
+        "id": "D",
+        "text": "\"The study of treatment methods for health problems.\""
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: \"The study of the distribution and determinants of health-related states or events in specified populations.\". Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_1",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "According to the International Epidemiological Association, what are the three main aims of epidemiology?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To avoid diseases, identify all diseases, promote healthy communities."
+      },
+      {
+        "id": "B",
+        "text": "To describe and analyze diseases, provide services for diseases, and eliminate all diseases."
+      },
+      {
+        "id": "C",
+        "text": "To describe and analyze diseases occurrence, identify etiological factors, and provide data essential for services."
+      },
+      {
+        "id": "D",
+        "text": "To study diseases in isolation, prevent all diseases, and promote individual health."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: To describe and analyze diseases occurrence, identify etiological factors, and provide data essential for services.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_2",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What is the definition of an epidemic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The constant presence of a disease within a given geographical area or population group."
+      },
+      {
+        "id": "B",
+        "text": "A localized sudden occurrence of a disease affecting a group in the community."
+      },
+      {
+        "id": "C",
+        "text": "Only affecting individuals of a certain age group."
+      },
+      {
+        "id": "D",
+        "text": "The appearance of a disease in epidemic proportions across several countries."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: A localized sudden occurrence of a disease affecting a group in the community.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_3",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What are some examples of important epidemiological variables?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eye color, shoe size, hair length."
+      },
+      {
+        "id": "B",
+        "text": "Age, sex, race, occupation."
+      },
+      {
+        "id": "C",
+        "text": "Favorite food, preferred movie genre, shoe brand."
+      },
+      {
+        "id": "D",
+        "text": "Birthplace, favorite sports team, social media platform."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Age, sex, race, occupation.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_4",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "How does occupational disease differ from work-related disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occupational diseases occur outside the workplace."
+      },
+      {
+        "id": "B",
+        "text": "Work-related diseases affect individuals with certain occupations."
+      },
+      {
+        "id": "C",
+        "text": "Occupational diseases are cause-specific and compensable."
+      },
+      {
+        "id": "D",
+        "text": "Work-related diseases are always preventable."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Occupational diseases are cause-specific and compensable.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_5",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which factor can be related to diseases based on an individual's selection into certain occupations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Favorite color."
+      },
+      {
+        "id": "B",
+        "text": "Physical fitness level."
+      },
+      {
+        "id": "C",
+        "text": "Socioeconomic status."
+      },
+      {
+        "id": "D",
+        "text": "Skill level required for the job."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Favorite color.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_6",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "How does marital status influence health and disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has no impact on health."
+      },
+      {
+        "id": "B",
+        "text": "Widowed individuals have lower death rates."
+      },
+      {
+        "id": "C",
+        "text": "Single individuals report more cases of mental illness."
+      },
+      {
+        "id": "D",
+        "text": "Married individuals may have lower death rates for various causes."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Married individuals may have lower death rates for various causes.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_7",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Why is socioeconomic status an important epidemiological variable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It determines an individual's favorite hobbies."
+      },
+      {
+        "id": "B",
+        "text": "It indicates how many pets a person has."
+      },
+      {
+        "id": "C",
+        "text": "It is related to income, occupation, and education."
+      },
+      {
+        "id": "D",
+        "text": "It reflects an individual's taste in music."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: It is related to income, occupation, and education.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_8",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which demographic variable is often associated with hormonal effects on disease frequency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethnicity."
+      },
+      {
+        "id": "B",
+        "text": "Occupation."
+      },
+      {
+        "id": "C",
+        "text": "Socioeconomic status."
+      },
+      {
+        "id": "D",
+        "text": "Sex."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Sex.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_9",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What is the main difference between race and ethnic group in epidemiological terms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Race is more precise and less emotive."
+      },
+      {
+        "id": "B",
+        "text": "Ethnic groups have greater homogeneity."
+      },
+      {
+        "id": "C",
+        "text": "Ethnic groups relate only to religion."
+      },
+      {
+        "id": "D",
+        "text": "Race has no political connotations."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Ethnic groups have greater homogeneity.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_10",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "How does sex influence the frequency of certain diseases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has no impact on disease frequency."
+      },
+      {
+        "id": "B",
+        "text": "Hormonal effects are not related to sex."
+      },
+      {
+        "id": "C",
+        "text": "Anatomical or physiological differences may be a factor."
+      },
+      {
+        "id": "D",
+        "text": "All diseases affect males and females equally."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Anatomical or physiological differences may be a factor.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_11",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What effect can age have on disease incidence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Age has no impact on disease incidence."
+      },
+      {
+        "id": "B",
+        "text": "Older people tend to develop fewer diseases."
+      },
+      {
+        "id": "C",
+        "text": "Children are more prone to certain diseases due to factors such as lack of immunity."
+      },
+      {
+        "id": "D",
+        "text": "Young adults are generally healthier than other age groups."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Children are more prone to certain diseases due to factors such as lack of immunity.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_12",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "How does the pattern of disease distribution differ between an epidemic and an endemic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is no difference between an epidemic and an endemic."
+      },
+      {
+        "id": "B",
+        "text": "An epidemic affects a larger population."
+      },
+      {
+        "id": "C",
+        "text": "An epidemic is localized, while an endemic is widespread."
+      },
+      {
+        "id": "D",
+        "text": "An endemic is always more severe than an epidemic."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: An epidemic affects a larger population.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_13",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which environmental factor is considered in epidemiological triads?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Social factors."
+      },
+      {
+        "id": "B",
+        "text": "Political factors."
+      },
+      {
+        "id": "C",
+        "text": "Economic factors."
+      },
+      {
+        "id": "D",
+        "text": "Religious factors."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Social factors.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_14",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Why is age considered one of the most important variables in epidemiological surveys?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It determines an individual's height."
+      },
+      {
+        "id": "B",
+        "text": "It reflects an individual's favorite food."
+      },
+      {
+        "id": "C",
+        "text": "Age distribution may reflect associations between diseases and aging changes."
+      },
+      {
+        "id": "D",
+        "text": "It has no relevance to disease incidence."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Age distribution may reflect associations between diseases and aging changes.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_15",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What is the purpose of studying the distribution of diseases in epidemiology?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To confuse researchers."
+      },
+      {
+        "id": "B",
+        "text": "To control or prevent diseases."
+      },
+      {
+        "id": "C",
+        "text": "To promote the spread of diseases."
+      },
+      {
+        "id": "D",
+        "text": "To increase disease occurrence."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: To control or prevent diseases.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_16",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In epidemiology, what does the term \"endemic\" refer to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The sudden occurrence of a disease."
+      },
+      {
+        "id": "B",
+        "text": "The constant presence of a disease within a specific area or population group."
+      },
+      {
+        "id": "C",
+        "text": "The analysis of diseases based on time."
+      },
+      {
+        "id": "D",
+        "text": "The isolation of disease cases."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: The constant presence of a disease within a specific area or population group.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_17",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "How does socioeconomic status influence disease spread?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has no impact on disease spread."
+      },
+      {
+        "id": "B",
+        "text": "Lower socioeconomic status is linked to higher mortality and disability rates."
+      },
+      {
+        "id": "C",
+        "text": "Higher socioeconomic status leads to increased disease prevalence."
+      },
+      {
+        "id": "D",
+        "text": "Socioeconomic status affects individual taste in music."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Lower socioeconomic status is linked to higher mortality and disability rates.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_18",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What are the aims of epidemiology according to the International Epidemiological Association?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To confuse diseases, identify irrelevant factors, and inhibit services."
+      },
+      {
+        "id": "B",
+        "text": "To describe and analyze diseases, eliminate consequences, and promote the spread of diseases."
+      },
+      {
+        "id": "C",
+        "text": "To describe and analyze diseases occurrence, identify etiological factors, and provide data essential for services."
+      },
+      {
+        "id": "D",
+        "text": "To study diseases in isolation, prevent all diseases, and promote individual health."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: To describe and analyze diseases occurrence, identify etiological factors, and provide data essential for services.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_61_19",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "How do environmental factors contribute to the epidemiological triads?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have no impact on diseases."
+      },
+      {
+        "id": "B",
+        "text": "Environmental factors include physical, biological, and psychosocial elements."
+      },
+      {
+        "id": "C",
+        "text": "Only biological factors influence disease occurrence."
+      },
+      {
+        "id": "D",
+        "text": "Environmental factors primarily focus on mental health. Answer Key (Always review AI generated answers for accuracy - Math is more likely to be inaccurate)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the answer key in the source file, which says it is AI-generated and may be inaccurate: Environmental factors include physical, biological, and psychosocial elements.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "COM302 / ريتن مهم (1)",
+        "driveId": "1EGgx96VUYT1R9veNfxjwnL6NaJRGjn56"
+      }
+    ],
+    "importance": 1
+  },
+  {
     "id": "must302_com_62_0",
     "moduleId": "com",
     "lectureIds": [],
