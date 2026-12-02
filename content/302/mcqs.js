@@ -1184,46 +1184,6 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
-    "id": "must302_ent_50_16",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "The causative agent in otomycosis is",
-    "options": [
-      {
-        "id": "A",
-        "text": "Aspergillus nigers & / or Candida albicans."
-      },
-      {
-        "id": "B",
-        "text": "Streptococci."
-      },
-      {
-        "id": "C",
-        "text": "Staphylococci."
-      },
-      {
-        "id": "D",
-        "text": "E. coli"
-      },
-      {
-        "id": "E",
-        "text": "B. pyocyaneus."
-      }
-    ],
-    "correctOptionId": "A",
-    "explanation": "Derived answer (the source file has no answer key): Aspergillus nigers & / or Candida albicans.. Not yet checked against a lecture.",
-    "sources": [
-      {
-        "file": "ENT302 / مهمه جدااا",
-        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
-      }
-    ],
-    "importance": 1
-  },
-  {
     "id": "must302_ent_50_17",
     "moduleId": "ent",
     "lectureIds": [],
@@ -2056,42 +2016,6 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
-    "id": "must302_ent_50_64",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "The commonest organism in malignant otitis externa",
-    "options": [
-      {
-        "id": "A",
-        "text": "Streptococci."
-      },
-      {
-        "id": "B",
-        "text": "Pneumococci."
-      },
-      {
-        "id": "C",
-        "text": "Pseudomonas aeroginosa."
-      },
-      {
-        "id": "D",
-        "text": "Moraxella catarrhalis."
-      }
-    ],
-    "correctOptionId": "C",
-    "explanation": "Derived answer (the source file has no answer key): Pseudomonas aeroginosa.. Not yet checked against a lecture.",
-    "sources": [
-      {
-        "file": "ENT302 / مهمه جدااا",
-        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
-      }
-    ],
-    "importance": 1
-  },
-  {
     "id": "must302_ent_50_65",
     "moduleId": "ent",
     "lectureIds": [],
@@ -2820,42 +2744,6 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
-    "id": "must302_ent_50_105",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "The inferior meatus receives the opening of",
-    "options": [
-      {
-        "id": "A",
-        "text": "The maxillary sinus."
-      },
-      {
-        "id": "B",
-        "text": "The anterior ethmoidal sinus."
-      },
-      {
-        "id": "C",
-        "text": "The posterior ethmoidal sinus."
-      },
-      {
-        "id": "D",
-        "text": "Nasolacrimal duct."
-      }
-    ],
-    "correctOptionId": "D",
-    "explanation": "Derived answer (the source file has no answer key): Nasolacrimal duct.. Not yet checked against a lecture.",
-    "sources": [
-      {
-        "file": "ENT302 / مهمه جدااا",
-        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
-      }
-    ],
-    "importance": 1
-  },
-  {
     "id": "must302_ent_50_108",
     "moduleId": "ent",
     "lectureIds": [],
@@ -3108,82 +2996,6 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
-    "id": "must302_ent_50_128",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "The most common site of nasal bleeding is",
-    "options": [
-      {
-        "id": "A",
-        "text": "Little's area."
-      },
-      {
-        "id": "B",
-        "text": "Mac Ewing triangle."
-      },
-      {
-        "id": "C",
-        "text": "Pyriform fossa."
-      },
-      {
-        "id": "D",
-        "text": "Sphenoethmoidal recess."
-      }
-    ],
-    "correctOptionId": "A",
-    "explanation": "Derived answer (the source file has no answer key): Little's area.. Not yet checked against a lecture.",
-    "sources": [
-      {
-        "file": "ENT302 / مهمه جدااا",
-        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
-      }
-    ],
-    "importance": 1
-  },
-  {
-    "id": "must302_ent_50_132",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "The commonest complication of sinusitis is",
-    "options": [
-      {
-        "id": "A",
-        "text": "Meningitis."
-      },
-      {
-        "id": "B",
-        "text": "Orbital."
-      },
-      {
-        "id": "C",
-        "text": "Extradural abscess."
-      },
-      {
-        "id": "D",
-        "text": "Brain abscess."
-      }
-    ],
-    "correctOptionId": "B",
-    "explanation": "Derived answer (the source file has no answer key): Orbital.. Not yet checked against a lecture.",
-    "sources": [
-      {
-        "file": "ENT302 / مهمه جدااا",
-        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
-      },
-      {
-        "file": "_Needs Review - Unclassified or Mixed / تدريب (2)",
-        "driveId": "1E97MQ-oo9-8wjY_grc7aq_tL5Q8sYotF"
-      }
-    ],
-    "importance": 1
-  },
-  {
     "id": "must302_ent_50_134",
     "moduleId": "ent",
     "lectureIds": [],
@@ -3363,38 +3175,6 @@ window.practiceQuestions = [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (2)",
         "driveId": "1E97MQ-oo9-8wjY_grc7aq_tL5Q8sYotF"
-      }
-    ],
-    "importance": 1
-  },
-  {
-    "id": "must302_ent_50_143",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "The point of tenderness in acute ethmoidal sinusitis is",
-    "options": [
-      {
-        "id": "A",
-        "text": "The inner canthus."
-      },
-      {
-        "id": "B",
-        "text": "The supra-orbital margin."
-      },
-      {
-        "id": "C",
-        "text": "The infra-orbital margin."
-      }
-    ],
-    "correctOptionId": "A",
-    "explanation": "Derived answer (the source file has no answer key): The inner canthus.. Not yet checked against a lecture.",
-    "sources": [
-      {
-        "file": "ENT302 / مهمه جدااا",
-        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
       }
     ],
     "importance": 1
@@ -7111,49 +6891,6 @@ window.practiceQuestions = [
     ],
     "correctOptionId": "C",
     "explanation": "Answer taken from the marked answer in the source file: Foreign body",
-    "sources": [
-      {
-        "file": "ENT302 / امتحان سنين فاتت  (6)",
-        "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
-      }
-    ],
-    "examBadge": {
-      "text": "Past Exams 👑",
-      "label": "Past exam"
-    }
-  },
-  {
-    "id": "must302_ent_52_70",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "In the atrophic stage of Rhinoscleroma",
-    "options": [
-      {
-        "id": "A",
-        "text": "The middle and inferior turbinates are markedly swollen"
-      },
-      {
-        "id": "B",
-        "text": "Excessive watery nasal discharge is seen"
-      },
-      {
-        "id": "C",
-        "text": "The patient heavily smells a bad odor"
-      },
-      {
-        "id": "D",
-        "text": "There is recurrent severe epistaxis"
-      },
-      {
-        "id": "E",
-        "text": "The nose is roomy with considerable crusts"
-      }
-    ],
-    "correctOptionId": "E",
-    "explanation": "Answer taken from the marked answer in the source file: The nose is roomy with considerable crusts",
     "sources": [
       {
         "file": "ENT302 / امتحان سنين فاتت  (6)",
@@ -15495,6 +15232,30 @@ window.practiceQuestions = [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
         "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      },
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت  (3)",
+        "driveId": "17VoF879Gz5fhNMdQU2-_qN1UTDq9J51M"
+      },
+      {
+        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
+        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
+      },
+      {
+        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
+        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
+      },
+      {
+        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
+        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
+      },
+      {
+        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
+        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
+      },
+      {
+        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
+        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
       }
     ]
   },
@@ -20065,45 +19826,6 @@ window.practiceQuestions = [
     }
   },
   {
-    "id": "must302_ent_37_39",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "Which one of the following statements truly represents Bell's palsy?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Hemiparesis and contralateral nerve paralysis"
-      },
-      {
-        "id": "B",
-        "text": "Facial nerve paralysis following ear surgery"
-      },
-      {
-        "id": "C",
-        "text": "Idiopathic facial paralysis that recovers completely in most cases"
-      },
-      {
-        "id": "D",
-        "text": "Bilateral paralysis due to congenital anomaly of the facial nerve"
-      }
-    ],
-    "correctOptionId": "C",
-    "explanation": "Answer taken from the marked answer in the source file: Idiopathic facial paralysis that recovers completely in most cases",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت  (3)",
-        "driveId": "17VoF879Gz5fhNMdQU2-_qN1UTDq9J51M"
-      }
-    ],
-    "examBadge": {
-      "text": "Past Exams 👑",
-      "label": "Past exam"
-    }
-  },
-  {
     "id": "must302_ent_37_40",
     "moduleId": "ent",
     "lectureIds": [],
@@ -20445,46 +20167,6 @@ window.practiceQuestions = [
     ],
     "correctOptionId": "A",
     "explanation": "Answer taken from the marked answer in the source file: Family physicians in heath care units",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
-        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
-      }
-    ],
-    "importance": 1
-  },
-  {
-    "id": "must302_com_43_3",
-    "moduleId": "com",
-    "lectureIds": [],
-    "topic": "Community Medicine",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "The tertiary level of health care services includes all of the following Except:",
-    "options": [
-      {
-        "id": "A",
-        "text": "Practiced in specialized hospitals and institutions"
-      },
-      {
-        "id": "B",
-        "text": "Aimed to cover up to 5 % of the health problems"
-      },
-      {
-        "id": "C",
-        "text": "Needs higher technology equipment"
-      },
-      {
-        "id": "D",
-        "text": "Includes travelers' immunization"
-      },
-      {
-        "id": "E",
-        "text": "It is provided by specialists and consultants"
-      }
-    ],
-    "correctOptionId": "D",
-    "explanation": "Answer taken from the marked answer in the source file: Includes travelers' immunization",
     "sources": [
       {
         "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
@@ -21278,46 +20960,6 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
-    "id": "must302_com_43_26",
-    "moduleId": "com",
-    "lectureIds": [],
-    "topic": "Community Medicine",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "A child can receive immunization against the following diseases through the EPI program Except:",
-    "options": [
-      {
-        "id": "A",
-        "text": "Meningitis"
-      },
-      {
-        "id": "B",
-        "text": "Hepatitis B"
-      },
-      {
-        "id": "C",
-        "text": "Typhoid Fever"
-      },
-      {
-        "id": "D",
-        "text": "German measles"
-      },
-      {
-        "id": "E",
-        "text": "A and C"
-      }
-    ],
-    "correctOptionId": "E",
-    "explanation": "Answer taken from the marked answer in the source file: A and C",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
-        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
-      }
-    ],
-    "importance": 1
-  },
-  {
     "id": "must302_com_43_27",
     "moduleId": "com",
     "lectureIds": [],
@@ -21549,42 +21191,6 @@ window.practiceQuestions = [
     ],
     "correctOptionId": "D",
     "explanation": "Answer taken from the marked answer in the source file: Has three scheduled doses in the EPI program",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
-        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
-      }
-    ],
-    "importance": 1
-  },
-  {
-    "id": "must302_com_43_33",
-    "moduleId": "com",
-    "lectureIds": [],
-    "topic": "Community Medicine",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "6-month-old infant came to the immunization center for vaccination. It is recommended to give him the following vaccines according to EPI schedule:",
-    "options": [
-      {
-        "id": "A",
-        "text": "BCG vaccine, oral Polio vaccine and pentavalent vaccine"
-      },
-      {
-        "id": "B",
-        "text": "Pentavalent vaccine, oral and Salk Polio vaccine"
-      },
-      {
-        "id": "C",
-        "text": "MMR, pentavalent vaccine, and oral Polio vaccine"
-      },
-      {
-        "id": "D",
-        "text": "Pentavalent vaccine, oral Polio vaccine and Vitamin A capsule"
-      }
-    ],
-    "correctOptionId": "B",
-    "explanation": "Answer taken from the marked answer in the source file: Pentavalent vaccine, oral and Salk Polio vaccine",
     "sources": [
       {
         "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
@@ -22042,46 +21648,6 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
-    "id": "must302_com_43_46",
-    "moduleId": "com",
-    "lectureIds": [],
-    "topic": "Community Medicine",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "Which of the following infants should Not receive some EPI (Expanded Program of Immunization) vaccine?",
-    "options": [
-      {
-        "id": "A",
-        "text": "An infant whose temperature is 37.7 °C"
-      },
-      {
-        "id": "B",
-        "text": "An infant who has mild diarrhea"
-      },
-      {
-        "id": "C",
-        "text": "An infant who has flu"
-      },
-      {
-        "id": "D",
-        "text": "An infant with dental eruption"
-      },
-      {
-        "id": "E",
-        "text": "An infant who has recurrent convulsions"
-      }
-    ],
-    "correctOptionId": "E",
-    "explanation": "Answer taken from the marked answer in the source file: An infant who has recurrent convulsions",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
-        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
-      }
-    ],
-    "importance": 1
-  },
-  {
     "id": "must302_com_43_47",
     "moduleId": "com",
     "lectureIds": [],
@@ -22438,46 +22004,6 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
-    "id": "must302_com_43_56",
-    "moduleId": "com",
-    "lectureIds": [],
-    "topic": "Community Medicine",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "The objectives of family planning are all the following Except:",
-    "options": [
-      {
-        "id": "A",
-        "text": "To avoid unwanted births"
-      },
-      {
-        "id": "B",
-        "text": "To determine the gender of the children"
-      },
-      {
-        "id": "C",
-        "text": "To regulate the intervals between pregnancies"
-      },
-      {
-        "id": "D",
-        "text": "To contro the time of pregnancy and births"
-      },
-      {
-        "id": "E",
-        "text": "To determine the number of children"
-      }
-    ],
-    "correctOptionId": "B",
-    "explanation": "Answer taken from the marked answer in the source file: To determine the gender of the children",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
-        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
-      }
-    ],
-    "importance": 1
-  },
-  {
     "id": "must302_com_43_57",
     "moduleId": "com",
     "lectureIds": [],
@@ -22725,42 +22251,6 @@ window.practiceQuestions = [
     ],
     "correctOptionId": "B",
     "explanation": "Answer taken from the marked answer in the source file: Puerperal sepsis following abortion or delivery",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
-        "driveId": "1h14hiDI6fCRSkMqvnGAxKCa8YfqG8UXA"
-      }
-    ],
-    "importance": 1
-  },
-  {
-    "id": "must302_com_43_64",
-    "moduleId": "com",
-    "lectureIds": [],
-    "topic": "Community Medicine",
-    "showInExamPractice": true,
-    "priority": "high",
-    "question": "During premarital examination females are given all the following when indicated except:",
-    "options": [
-      {
-        "id": "A",
-        "text": "Vaccination against rubella"
-      },
-      {
-        "id": "B",
-        "text": "Vaccination against measles"
-      },
-      {
-        "id": "C",
-        "text": "Hepatitis B vaccine"
-      },
-      {
-        "id": "D",
-        "text": "CBC for ABo group and Rh factor"
-      }
-    ],
-    "correctOptionId": "B",
-    "explanation": "Answer taken from the marked answer in the source file: Vaccination against measles",
     "sources": [
       {
         "file": "_Needs Review - Unclassified or Mixed / مهمه تدريب com",
@@ -23759,41 +23249,6 @@ window.practiceQuestions = [
     ],
     "correctOptionId": "B",
     "explanation": "Answer taken from the marked answer in the source file: Infection with chickenpox virus",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
-        "driveId": "1GWtiCFv_--R5HAars2X8Abkc1vq5-LKC"
-      }
-    ]
-  },
-  {
-    "id": "must302_ent_38_11",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "normal",
-    "question": "Bullous myringitis affects:",
-    "options": [
-      {
-        "id": "A",
-        "text": "Superficial layer of the drum"
-      },
-      {
-        "id": "B",
-        "text": "Middle layer of the drum"
-      },
-      {
-        "id": "C",
-        "text": "Deep layer of the drum"
-      },
-      {
-        "id": "D",
-        "text": "All layers of the drum"
-      }
-    ],
-    "correctOptionId": "A",
-    "explanation": "Answer taken from the marked answer in the source file: Superficial layer of the drum",
     "sources": [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
@@ -24833,6 +24288,10 @@ window.practiceQuestions = [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
         "driveId": "1GWtiCFv_--R5HAars2X8Abkc1vq5-LKC"
+      },
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
       }
     ]
   },
@@ -24938,6 +24397,10 @@ window.practiceQuestions = [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
         "driveId": "1GWtiCFv_--R5HAars2X8Abkc1vq5-LKC"
+      },
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
       }
     ]
   },
@@ -25568,41 +25031,6 @@ window.practiceQuestions = [
     ],
     "correctOptionId": "C",
     "explanation": "Derived answer (the source file has no answer key): Swimmers. Not yet checked against a lecture.",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
-        "driveId": "1GWtiCFv_--R5HAars2X8Abkc1vq5-LKC"
-      }
-    ]
-  },
-  {
-    "id": "must302_ent_38_62",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "normal",
-    "question": "Diffuse otitis externa is more common in:",
-    "options": [
-      {
-        "id": "A",
-        "text": "Winter season with coldness"
-      },
-      {
-        "id": "B",
-        "text": "Spring season with increased allergy"
-      },
-      {
-        "id": "C",
-        "text": "Autumn season"
-      },
-      {
-        "id": "D",
-        "text": "Summer season"
-      }
-    ],
-    "correctOptionId": "D",
-    "explanation": "Answer taken from the marked answer in the source file: Summer season",
     "sources": [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
@@ -28952,41 +28380,6 @@ window.practiceQuestions = [
     ]
   },
   {
-    "id": "must302_ent_38_158",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "normal",
-    "question": "A patient with long-standing ear discharge and vertigo on tragal pressure. The most likely diagnosis is:",
-    "options": [
-      {
-        "id": "A",
-        "text": "Meniere's disease"
-      },
-      {
-        "id": "B",
-        "text": "Vestibular neuritis"
-      },
-      {
-        "id": "C",
-        "text": "BPPV"
-      },
-      {
-        "id": "D",
-        "text": "Fistula complicating cholesteatoma"
-      }
-    ],
-    "correctOptionId": "D",
-    "explanation": "Derived answer (the source file has no answer key): Fistula complicating cholesteatoma. Not yet checked against a lecture.",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
-        "driveId": "1GWtiCFv_--R5HAars2X8Abkc1vq5-LKC"
-      }
-    ]
-  },
-  {
     "id": "must302_ent_38_159",
     "moduleId": "ent",
     "lectureIds": [],
@@ -29154,41 +28547,6 @@ window.practiceQuestions = [
     ],
     "correctOptionId": "C",
     "explanation": "Answer taken from the marked answer in the source file: Labyrinthine fistula",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
-        "driveId": "1GWtiCFv_--R5HAars2X8Abkc1vq5-LKC"
-      }
-    ]
-  },
-  {
-    "id": "must302_ent_38_164",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "normal",
-    "question": "Complications of unsafe CSOM include the following EXCEPT:",
-    "options": [
-      {
-        "id": "A",
-        "text": "Facial paralysis"
-      },
-      {
-        "id": "B",
-        "text": "Glue ear"
-      },
-      {
-        "id": "C",
-        "text": "Labyrinthine fistula"
-      },
-      {
-        "id": "D",
-        "text": "Brain abscess"
-      }
-    ],
-    "correctOptionId": "B",
-    "explanation": "Answer taken from the marked answer in the source file: Glue ear",
     "sources": [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
@@ -29994,41 +29352,6 @@ window.practiceQuestions = [
     ],
     "correctOptionId": "D",
     "explanation": "Answer taken from the marked answer in the source file: Perforated tympanic membrane",
-    "sources": [
-      {
-        "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
-        "driveId": "1GWtiCFv_--R5HAars2X8Abkc1vq5-LKC"
-      }
-    ]
-  },
-  {
-    "id": "must302_ent_38_188",
-    "moduleId": "ent",
-    "lectureIds": [],
-    "topic": "Otolaryngology",
-    "showInExamPractice": true,
-    "priority": "normal",
-    "question": "A postero-superior retraction pocket if allowed to progress leads to:",
-    "options": [
-      {
-        "id": "A",
-        "text": "Congenital cholesteatoma"
-      },
-      {
-        "id": "B",
-        "text": "Secondary cholesteatoma"
-      },
-      {
-        "id": "C",
-        "text": "Otosclerosis"
-      },
-      {
-        "id": "D",
-        "text": "Glue ear"
-      }
-    ],
-    "correctOptionId": "B",
-    "explanation": "Answer taken from the marked answer in the source file: Secondary cholesteatoma",
     "sources": [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (1)",
@@ -30947,6 +30270,10 @@ window.practiceQuestions = [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (2)",
         "driveId": "1E97MQ-oo9-8wjY_grc7aq_tL5Q8sYotF"
+      },
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
       }
     ]
   },
@@ -34183,6 +33510,10 @@ window.practiceQuestions = [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (2)",
         "driveId": "1E97MQ-oo9-8wjY_grc7aq_tL5Q8sYotF"
+      },
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
       }
     ]
   },
@@ -34681,6 +34012,10 @@ window.practiceQuestions = [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (2)",
         "driveId": "1E97MQ-oo9-8wjY_grc7aq_tL5Q8sYotF"
+      },
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
       }
     ]
   },
@@ -37917,6 +37252,10 @@ window.practiceQuestions = [
       {
         "file": "_Needs Review - Unclassified or Mixed / تدريب (2)",
         "driveId": "1E97MQ-oo9-8wjY_grc7aq_tL5Q8sYotF"
+      },
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
       }
     ]
   },
