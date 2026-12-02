@@ -819,6 +819,11 @@ window.practiceQuestions = [
         "file": "⭐️ - 05 - Pathology - Bone Diseases and Osteomyelitis - Scanned MCQs.pdf",
         "question": "23",
         "driveId": "1Mqrvv750e_A7ECxTdDcdXWzCxO6kRXNQ"
+      },
+      {
+        "file": "Training - 11 - Pathology - Midterm Practice MCQs.docx",
+        "question": "139",
+        "driveId": "16Eyue1Jbc83n9sUQ20GUK5orfDMfXNUs"
       }
     ],
     "importance": 1
@@ -36503,45 +36508,6 @@ window.practiceQuestions = [
       {
         "file": "Training - 11 - Pathology - Midterm Practice MCQs.docx",
         "question": "130",
-        "driveId": "16Eyue1Jbc83n9sUQ20GUK5orfDMfXNUs"
-      }
-    ]
-  },
-  {
-    "id": "msk1022_patho11lec_139",
-    "moduleId": "msk102-2",
-    "lectureIds": [],
-    "topic": "Bone diseases and osteomyelitis",
-    "showInExamPractice": true,
-    "question": "The mode of infection spread in tuberculosis of bones and joints is:",
-    "options": [
-      {
-        "id": "A",
-        "text": "Primary infection"
-      },
-      {
-        "id": "B",
-        "text": "Hematogenous infections"
-      },
-      {
-        "id": "C",
-        "text": "lymphatic spread"
-      },
-      {
-        "id": "D",
-        "text": "Direct spread"
-      },
-      {
-        "id": "E",
-        "text": "All the above"
-      }
-    ],
-    "correctOptionId": "B",
-    "explanation": "Lecture-derived answer (the source file has no answer key). Bone TB is secondary, spread by blood. Source lecture: Bone Disorders I, MSK102-2.",
-    "sources": [
-      {
-        "file": "Training - 11 - Pathology - Midterm Practice MCQs.docx",
-        "question": "139",
         "driveId": "16Eyue1Jbc83n9sUQ20GUK5orfDMfXNUs"
       }
     ]
