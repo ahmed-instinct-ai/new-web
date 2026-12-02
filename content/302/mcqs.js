@@ -852,6 +852,786 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
+    "id": "must302_ent_51_0",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Posterior end of middle meatus contain",
+    "options": [
+      {
+        "id": "A",
+        "text": "Opening of frontal sinus"
+      },
+      {
+        "id": "B",
+        "text": "Opening of maxillary sinus"
+      },
+      {
+        "id": "C",
+        "text": "Opening of posterior ethmoidal sinus"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Opening of maxillary sinus",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_1",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Anterior group of paranasal sinuses include except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Frontal sinus"
+      },
+      {
+        "id": "B",
+        "text": "Maxillary sinus"
+      },
+      {
+        "id": "C",
+        "text": "Sphenoid sinus"
+      },
+      {
+        "id": "D",
+        "text": "Anterior ethmoidal sinus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Sphenoid sinus",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_2",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "we use oral insertion of plastic oral airway as a management of",
+    "options": [
+      {
+        "id": "A",
+        "text": "CSF rhinorrhea"
+      },
+      {
+        "id": "B",
+        "text": "Congenital choanal atresia"
+      },
+      {
+        "id": "C",
+        "text": "Fracture nasal bone"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Congenital choanal atresia",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_3",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Unilateral watery nasal discharge with salty taste is a clinical picture of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oroantral fistula"
+      },
+      {
+        "id": "B",
+        "text": "F.B in nose"
+      },
+      {
+        "id": "C",
+        "text": "CSF rhinorrhea"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: CSF rhinorrhea",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_4",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Oroantral fistula caused after dental extraction of",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st and 2nd premolar"
+      },
+      {
+        "id": "B",
+        "text": "1st molar and 1st premolar"
+      },
+      {
+        "id": "C",
+        "text": "1st and 2nd molar"
+      },
+      {
+        "id": "D",
+        "text": "1st molar and 2nd premolar"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: 1st molar and 2nd premolar",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_5",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "At any stage of acute rhinitis smell and taste are decreased",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stage of suppuration"
+      },
+      {
+        "id": "B",
+        "text": "Stage of ischemia"
+      },
+      {
+        "id": "C",
+        "text": "Stage of congestion"
+      },
+      {
+        "id": "D",
+        "text": "All stages"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Stage of suppuration",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_6",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "About treatment of nasal polyps one of the following is incorrect",
+    "options": [
+      {
+        "id": "A",
+        "text": "we use systemic steroids with ethmoidal polyp"
+      },
+      {
+        "id": "B",
+        "text": "there is no rule of medical treatment in both types"
+      },
+      {
+        "id": "C",
+        "text": "we do functional endoscopic sinus surgery (FESS)"
+      },
+      {
+        "id": "D",
+        "text": "in antrochoanal polyp there is no rule of medical treatment"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: there is no rule of medical treatment in both types",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_7",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding causes of Chronic hypertrophic rhinitis one of the following is incorrect",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeated acute rhinitis"
+      },
+      {
+        "id": "B",
+        "text": "Prolonged use of antibiotics"
+      },
+      {
+        "id": "C",
+        "text": "Vasomotor rhinitis"
+      },
+      {
+        "id": "D",
+        "text": "Chronic use of local vasoconstrictor nasal drops"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Prolonged use of antibiotics",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_8",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Thick crusty greenish nasal discharge is clinical picture of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypertrophic rhinitis"
+      },
+      {
+        "id": "B",
+        "text": "Atrophic rhinitis"
+      },
+      {
+        "id": "C",
+        "text": "Rhinoscleroma"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Atrophic rhinitis",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_9",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Apple jelly nodules is a characterstic of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syphilis"
+      },
+      {
+        "id": "B",
+        "text": "Rhinoscleroma"
+      },
+      {
+        "id": "C",
+        "text": "Lupus"
+      },
+      {
+        "id": "D",
+        "text": "T.B"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Lupus",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_10",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following more common in middle age females",
+    "options": [
+      {
+        "id": "A",
+        "text": "Syphilis"
+      },
+      {
+        "id": "B",
+        "text": "Rhinoscleroma"
+      },
+      {
+        "id": "C",
+        "text": "Lupus"
+      },
+      {
+        "id": "D",
+        "text": "T.B"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Rhinoscleroma",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_11",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Most common complication of sinusitis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Orbital complications"
+      },
+      {
+        "id": "B",
+        "text": "Cranial complications"
+      },
+      {
+        "id": "C",
+        "text": "Intracranial complications"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Orbital complications",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_12",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In which stage of orbital complications contain pus and irreversible diminution of vision",
+    "options": [
+      {
+        "id": "A",
+        "text": "Orbital oedema"
+      },
+      {
+        "id": "B",
+        "text": "Orbital cellulitis"
+      },
+      {
+        "id": "C",
+        "text": "Orbital abscess"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Orbital abscess",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_13",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following not affect optic nerve",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isolated optic neuritis"
+      },
+      {
+        "id": "B",
+        "text": "Superior orbital fissure syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Orbital apex syndrome"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Superior orbital fissure syndrome",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_14",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Ethmoidal mucocele push the eye",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inward"
+      },
+      {
+        "id": "B",
+        "text": "Downwards"
+      },
+      {
+        "id": "C",
+        "text": "Outwards"
+      },
+      {
+        "id": "D",
+        "text": "Upwards"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Outwards",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_15",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Most common malignant tumor of nose",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenocarcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Squamous cell carcinoma"
+      },
+      {
+        "id": "C",
+        "text": "Inverted Papilloma"
+      },
+      {
+        "id": "D",
+        "text": "Admantinoma"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Squamous cell carcinoma",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_16",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All of the following cause bilateral nasal obstruction except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deviated nasal septum S- shaped"
+      },
+      {
+        "id": "B",
+        "text": "Deviated nasal septum C-shaped"
+      },
+      {
+        "id": "C",
+        "text": "Fracture nasal bone"
+      },
+      {
+        "id": "D",
+        "text": "Acute rhinitis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Deviated nasal septum C-shaped",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_17",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following has unilateral nasal discharge",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allergic rhinitis"
+      },
+      {
+        "id": "B",
+        "text": "CSF rhinorrhea"
+      },
+      {
+        "id": "C",
+        "text": "Oroantral fistula"
+      },
+      {
+        "id": "D",
+        "text": "B and C"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: B and C",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_18",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Most common cause of epistaxis in adults is",
+    "options": [
+      {
+        "id": "A",
+        "text": "idiopathic"
+      },
+      {
+        "id": "B",
+        "text": "hypertension"
+      },
+      {
+        "id": "C",
+        "text": "traumatic"
+      },
+      {
+        "id": "D",
+        "text": "neoplastic"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: hypertension",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_ent_51_19",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Old nasal operations include except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endoscopic sinus surgery"
+      },
+      {
+        "id": "B",
+        "text": "Antral Puncture and lavage"
+      },
+      {
+        "id": "C",
+        "text": "Radical antrum operation"
+      },
+      {
+        "id": "D",
+        "text": "External fronto-ethmoidectomy"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Endoscopic sinus surgery",
+    "sources": [
+      {
+        "file": "ENT302 / امتحان سنين فاتت",
+        "driveId": "10jnJFD5CIvrWUey6LOlKitCjRFEWC8XU"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
     "id": "must302_ent_57_0",
     "moduleId": "ent",
     "lectureIds": [],
@@ -4450,5 +5230,1725 @@ window.practiceQuestions = [
       }
     ],
     "importance": 1
+  },
+  {
+    "id": "must302_com_60_0",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The tertiary level of health care services includes all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Practiced in specialized hospitals and institutions."
+      },
+      {
+        "id": "B",
+        "text": "Aimed to cover up to 5 % of the health problems."
+      },
+      {
+        "id": "C",
+        "text": "Needs higher technology equipment."
+      },
+      {
+        "id": "D",
+        "text": "Includes travelers’ immunization."
+      },
+      {
+        "id": "E",
+        "text": "It is provided by specialists & consultants."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Includes travelers’ immunization.",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_1",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "When Primary Health care( PHC) centers are mainly located in urban areas than in rural areas, this denotes",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inequitable distribution"
+      },
+      {
+        "id": "B",
+        "text": "Uni-sectorial approach of health problems"
+      },
+      {
+        "id": "C",
+        "text": "Absence of community participation"
+      },
+      {
+        "id": "D",
+        "text": "Inappropriate use of technology"
+      },
+      {
+        "id": "E",
+        "text": "Not supported from higher levels of care"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Inequitable distribution",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_2",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Primary level of health care services includes all of the followings Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the first contact between the community and the health care system."
+      },
+      {
+        "id": "B",
+        "text": "It covers about 80% of health problems."
+      },
+      {
+        "id": "C",
+        "text": "Services are provided through health care centers."
+      },
+      {
+        "id": "D",
+        "text": "It needs higher technology equipment."
+      },
+      {
+        "id": "E",
+        "text": "Its role is prevention of health hazards and illnesses in the community."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: It needs higher technology equipment.",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_3",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Appropriate technology used in primary health care means",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cheaper technology"
+      },
+      {
+        "id": "B",
+        "text": "Effective technology"
+      },
+      {
+        "id": "C",
+        "text": "Acceptable by the community"
+      },
+      {
+        "id": "D",
+        "text": "To deliver the comprehensive health services"
+      },
+      {
+        "id": "E",
+        "text": "All the above"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: All the above",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_4",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Primary Health Care Elements includes the following Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Health Education"
+      },
+      {
+        "id": "B",
+        "text": "Comprehensive Maternal and Child Health Care"
+      },
+      {
+        "id": "C",
+        "text": "Appropriate treatment of rare diseases"
+      },
+      {
+        "id": "D",
+        "text": "Provision of adequate supply of safe water and basic sanitation"
+      },
+      {
+        "id": "E",
+        "text": "Immunization of children."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Appropriate treatment of rare diseases",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_5",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Evaluation of Woman Health care Services is done by calculation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Infant Mortality Rate"
+      },
+      {
+        "id": "B",
+        "text": "Maternal Mortality Rate"
+      },
+      {
+        "id": "C",
+        "text": "Percentage of coverage by antenatal care"
+      },
+      {
+        "id": "D",
+        "text": "A and B"
+      },
+      {
+        "id": "E",
+        "text": "B and C"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: B and C",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_6",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following activities is not included in reproductive health program",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cancer treatment"
+      },
+      {
+        "id": "B",
+        "text": "Family planning"
+      },
+      {
+        "id": "C",
+        "text": "Safe motherhood"
+      },
+      {
+        "id": "D",
+        "text": "Neonatal health"
+      },
+      {
+        "id": "E",
+        "text": "Unsafe abortion"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Cancer treatment",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_7",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "During the first antenatal care visit of a pregnant female to the primary health care center,the physician found that: she is suffering from rheumatic heart disease. He should decide to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Follow up her in the primary health care center."
+      },
+      {
+        "id": "B",
+        "text": "Refer her to obstetric consultant in the district hospital."
+      },
+      {
+        "id": "C",
+        "text": "Do further investigation and management in the primary health care center."
+      },
+      {
+        "id": "D",
+        "text": "Give her iron supplementation only."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Refer her to obstetric consultant in the district hospital.",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_8",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most preventable cause of maternal mortality is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemorrhage"
+      },
+      {
+        "id": "B",
+        "text": "Toxemia of pregnancy"
+      },
+      {
+        "id": "C",
+        "text": "Puerperal sepsis"
+      },
+      {
+        "id": "D",
+        "text": "Obstructed labor"
+      },
+      {
+        "id": "E",
+        "text": "Anemia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Puerperal sepsis",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_9",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The objectives of family planning are all the following Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "To avoid unwanted births"
+      },
+      {
+        "id": "B",
+        "text": "To determine the gender of the children"
+      },
+      {
+        "id": "C",
+        "text": "To regulate the intervals between pregnancies"
+      },
+      {
+        "id": "D",
+        "text": "To control the time of pregnancy and births"
+      },
+      {
+        "id": "E",
+        "text": "To determine the number of children"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: To determine the gender of the children",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_10",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Antenatal care includes the following activities Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antenatal visits"
+      },
+      {
+        "id": "B",
+        "text": "Immunization by MMR vaccine during pregnancy"
+      },
+      {
+        "id": "C",
+        "text": "Health education during pregnancy"
+      },
+      {
+        "id": "D",
+        "text": "Early diagnosis and management of at-risk pregnancy"
+      },
+      {
+        "id": "E",
+        "text": "Immunization by Tetanus toxoid."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Immunization by MMR vaccine during pregnancy",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_11",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A child coming to the health center at 18-month age should receive:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Booster dose of Pentavalent and Polio and vitamin A capsule"
+      },
+      {
+        "id": "B",
+        "text": "Booster dose of Pentavalent, MMR and vitamin A capsule"
+      },
+      {
+        "id": "C",
+        "text": "Booster dose of Pentavalent, Polio, MMR."
+      },
+      {
+        "id": "D",
+        "text": "Booster dose of MMR, DPT, Polio and vitamin A capsule"
+      },
+      {
+        "id": "E",
+        "text": "Booster dose of BCG, MMR, DPT and vitamin A capsule"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Booster dose of MMR, DPT, Polio and vitamin A capsule",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_13",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 6-month-old infant came to the immunization center for vaccination, It is recommended to give him the following vaccines according to EPI schedule",
+    "options": [
+      {
+        "id": "A",
+        "text": "BCG vaccine, Oral Polio vaccine and pentavalent vaccine"
+      },
+      {
+        "id": "B",
+        "text": "Pentavalent vaccine, Oral and Salk Polio vaccine"
+      },
+      {
+        "id": "C",
+        "text": "MMR, pentavalent vaccine, and Oral Polio vaccine"
+      },
+      {
+        "id": "D",
+        "text": "Pentavalent vaccine, Oral Polio vaccine and Vitamin A capsule"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Pentavalent vaccine, Oral and Salk Polio vaccine",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_14",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A child can receive immunization against the following diseases through the EPI program Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningitis"
+      },
+      {
+        "id": "B",
+        "text": "Hepatitis B"
+      },
+      {
+        "id": "C",
+        "text": "Typhoid Fever"
+      },
+      {
+        "id": "D",
+        "text": "German measles"
+      },
+      {
+        "id": "E",
+        "text": "A&C"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: A&C",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_15",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following vaccine(s) is destroyed by direct sunlight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hepatitis B vaccine"
+      },
+      {
+        "id": "B",
+        "text": "DPT vaccine"
+      },
+      {
+        "id": "C",
+        "text": "BCG vaccine"
+      },
+      {
+        "id": "D",
+        "text": "All the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: BCG vaccine",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_16",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A child less than 5 years of age should not be immunized if",
+    "options": [
+      {
+        "id": "A",
+        "text": "He was previously immunized."
+      },
+      {
+        "id": "B",
+        "text": "Sick but can go home without need for referral."
+      },
+      {
+        "id": "C",
+        "text": "Sick and need urgent referral."
+      },
+      {
+        "id": "D",
+        "text": "He is suffering from diarrhea."
+      },
+      {
+        "id": "E",
+        "text": "He is staying at home and not attending a nursery."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Sick and need urgent referral.",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_17",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following infants should NOT receive some EPI (Expanded Program of Immunization) vaccine:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An infant whose temperature is 37.7 ° C."
+      },
+      {
+        "id": "B",
+        "text": "An infant who has mild diarrhea."
+      },
+      {
+        "id": "C",
+        "text": "An infant who has flue"
+      },
+      {
+        "id": "D",
+        "text": "An infant with dental eruption"
+      },
+      {
+        "id": "E",
+        "text": "An infant who has recurrent convulsions"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: An infant who has recurrent convulsions",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_18",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following vaccines is given once in the EPI program?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hepatitis B vaccine"
+      },
+      {
+        "id": "B",
+        "text": "DPT vaccine"
+      },
+      {
+        "id": "C",
+        "text": "MMR vaccine"
+      },
+      {
+        "id": "D",
+        "text": "BCG vaccine"
+      },
+      {
+        "id": "E",
+        "text": "Polio vaccine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: BCG vaccine",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_19",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The left thigh of the infant is the site of vaccination with",
+    "options": [
+      {
+        "id": "A",
+        "text": "DPT vaccine"
+      },
+      {
+        "id": "B",
+        "text": "BCG vaccine"
+      },
+      {
+        "id": "C",
+        "text": "HBV vaccine"
+      },
+      {
+        "id": "D",
+        "text": "MMR vaccine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: DPT vaccine",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_60_20",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the vaccine vial monitor (VVM) all are true Except",
+    "options": [
+      {
+        "id": "A",
+        "text": "VVM color changes are due to the combined effects of time and temperature."
+      },
+      {
+        "id": "B",
+        "text": "VVM color changes due to heat exposure are reversible."
+      },
+      {
+        "id": "C",
+        "text": "Polio vaccine vial has a VVM on it."
+      },
+      {
+        "id": "D",
+        "text": "The VVM shows the health worker if a specific vial of polio vaccine is valid."
+      },
+      {
+        "id": "E",
+        "text": "VVM represents the effect of the cold chain"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: VVM color changes due to heat exposure are reversible.",
+    "sources": [
+      {
+        "file": "COM302 / مهمه (6)",
+        "driveId": "1iR2thKFd90a1HPHSCFILXiDZ4GE8f2j7"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_com_62_0",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Prevention of occupational accidents include control of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Working environment"
+      },
+      {
+        "id": "B",
+        "text": "Working conditions"
+      },
+      {
+        "id": "C",
+        "text": "Personal factors"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_1",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Control of personal factors include all of the following except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Periodic medical examination for early detection and treatment of disease"
+      },
+      {
+        "id": "B",
+        "text": "Special care for the young and the old workers"
+      },
+      {
+        "id": "C",
+        "text": "Control of hazardous processes"
+      },
+      {
+        "id": "D",
+        "text": "Proper pre-employment and replacement examination"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Control of hazardous processes",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_2",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Prevention of occupational diseases include",
+    "options": [
+      {
+        "id": "A",
+        "text": "General prevention as medical control and periodic medical exam"
+      },
+      {
+        "id": "B",
+        "text": "Specific prevention as sanitation of work environment"
+      },
+      {
+        "id": "C",
+        "text": "Specific prevention as engineering control and periodic checkup of work environment"
+      },
+      {
+        "id": "D",
+        "text": "General prevention as use of protective medical devices"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Specific prevention as engineering control and periodic checkup of work environment",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_3",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Good nutrition is",
+    "options": [
+      {
+        "id": "A",
+        "text": "To meet and satisfy worker's health needs, food customs and workload"
+      },
+      {
+        "id": "B",
+        "text": "Establish an industrial feeding program to supply nutritional and work requirements"
+      },
+      {
+        "id": "C",
+        "text": "Nutritional health education for both the worker and his family"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_4",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Health education include except",
+    "options": [
+      {
+        "id": "A",
+        "text": "General health education about personal hygiene, nutritional education"
+      },
+      {
+        "id": "B",
+        "text": "Special health education for occupational hazards only"
+      },
+      {
+        "id": "C",
+        "text": "Health education can be done through training, during personal contact with doctors or nurses"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Special health education for occupational hazards only",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_5",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Sanitation of work environment can be achieved through except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proper ventilation whether external or internal"
+      },
+      {
+        "id": "B",
+        "text": "The plant site and design should fulfill sanitary air requirements and make use of natural wind direction"
+      },
+      {
+        "id": "C",
+        "text": "Internal ventilation includes natural only"
+      },
+      {
+        "id": "D",
+        "text": "Internal ventilation includes natural and artificial"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Internal ventilation includes natural only",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_6",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Natural ventilation include proper window position and space that",
+    "options": [
+      {
+        "id": "A",
+        "text": "not allow drafts and less than1/10 the floor area"
+      },
+      {
+        "id": "B",
+        "text": "not allow drafts and not less than1/10 the floor area"
+      },
+      {
+        "id": "C",
+        "text": "not allow drafts and not less than1/5 the floor area"
+      },
+      {
+        "id": "D",
+        "text": "not allow drafts and less than 1/6 the floor area"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: not allow drafts and not less than1/10 the floor area",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_7",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Engineering control include except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Engineering control of noise can be done by sound conditioning"
+      },
+      {
+        "id": "B",
+        "text": "Engineering control of light by use of direct light and ensure proper light intensity that fulfill job requirements"
+      },
+      {
+        "id": "C",
+        "text": "Engineering control of dust by use of closed operating system"
+      },
+      {
+        "id": "D",
+        "text": "Engineering control of radiation by lead shielding and remote-control devices"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Engineering control of light by use of direct light and ensure proper light intensity that fulfill job requirements",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_8",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Examples of equipment used by the industrial hygienist for Periodic checkup of work environment except",
+    "options": [
+      {
+        "id": "A",
+        "text": "remote-control devices"
+      },
+      {
+        "id": "B",
+        "text": "gas and radiation detectors"
+      },
+      {
+        "id": "C",
+        "text": "dry and wet bulb thermometers"
+      },
+      {
+        "id": "D",
+        "text": "personal dust samplers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: remote-control devices",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_9",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Medical control method include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pre-employment examination"
+      },
+      {
+        "id": "B",
+        "text": "Periodical medical examination"
+      },
+      {
+        "id": "C",
+        "text": "Rehabilitation and pre-placement examination"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_10",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Specific investigation in pre-employment examination such as",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pulmonary functions in case of exposure to volatile hydrocarbons"
+      },
+      {
+        "id": "B",
+        "text": "Liver functions in case of exposure to benzene"
+      },
+      {
+        "id": "C",
+        "text": "Blood picture in case of exposure to volatile hydrocarbons"
+      },
+      {
+        "id": "D",
+        "text": "Skin test in case of exposure to sensitizers"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Skin test in case of exposure to sensitizers",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_11",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The essential Triad of rapid diagnosis of heat stroke",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperpyrexia (Rectal temp 40.6° C)"
+      },
+      {
+        "id": "B",
+        "text": "Loss of consciousness"
+      },
+      {
+        "id": "C",
+        "text": "Red Hot Dry Skin"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_12",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Evaporation of Sweat is done by exposing the patient to except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Water spraying to replace the absent sweat"
+      },
+      {
+        "id": "B",
+        "text": "Air current by fans"
+      },
+      {
+        "id": "C",
+        "text": "Ice cold water"
+      },
+      {
+        "id": "D",
+        "text": "Chlorpromazine in case of convulsions, fluids for dehydration"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Ice cold water",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_13",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "About cold all is true except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Core temperature less than 35 degrees causes flaccidity"
+      },
+      {
+        "id": "B",
+        "text": "We use hot water filled blankets to raise body temperature"
+      },
+      {
+        "id": "C",
+        "text": "Frostbite is most common in extremities"
+      },
+      {
+        "id": "D",
+        "text": "High caloric food intake and minimize body movements as a prevention"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Core temperature less than 35 degrees causes flaccidity",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_14",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In electric Shock separate the Person from Current's Source through except",
+    "options": [
+      {
+        "id": "A",
+        "text": "If you can't turn off power, stand on something dry and non-conductive"
+      },
+      {
+        "id": "B",
+        "text": "Try to separate the person from current and if you feel a tingling sensation in your legs,stand on one leg"
+      },
+      {
+        "id": "C",
+        "text": "Turn off power"
+      },
+      {
+        "id": "D",
+        "text": "Try to separate the person from current using non-conductive object"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Try to separate the person from current and if you feel a tingling sensation in your legs,stand on one leg",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_15",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Gases are classified according to their health effects into",
+    "options": [
+      {
+        "id": "A",
+        "text": "Asphyxiant"
+      },
+      {
+        "id": "B",
+        "text": "Irritant"
+      },
+      {
+        "id": "C",
+        "text": "Toxic"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_16",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In Simple asphyxiants gases rapid death occurs when",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen falls below 10%"
+      },
+      {
+        "id": "B",
+        "text": "Oxygen falls below 20%"
+      },
+      {
+        "id": "C",
+        "text": "Oxygen falls below 30%"
+      },
+      {
+        "id": "D",
+        "text": "Oxygen falls below 40%"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Oxygen falls below 10%",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_17",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Exposure to hydrogen sulfide in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron and Steel industry"
+      },
+      {
+        "id": "B",
+        "text": "Cement industry"
+      },
+      {
+        "id": "C",
+        "text": "Electroplating of metals."
+      },
+      {
+        "id": "D",
+        "text": "Petroleum industry"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Petroleum industry",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_18",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following gases causing inhibition of the respiratory center",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrogen cyanide"
+      },
+      {
+        "id": "B",
+        "text": "Hydrogen sulfide"
+      },
+      {
+        "id": "C",
+        "text": "Carbon monoxide"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Hydrogen sulfide",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_19",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Lower respiratory tract irritant gas",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlorine"
+      },
+      {
+        "id": "B",
+        "text": "Sulfur dioxide"
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen oxides"
+      },
+      {
+        "id": "D",
+        "text": "Ammonia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Nitrogen oxides",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_20",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which gas that the effect appears after the workers leave the exposure and goes home (after 3 to 30 hours)",
+    "options": [
+      {
+        "id": "A",
+        "text": "NO2"
+      },
+      {
+        "id": "B",
+        "text": "Cl"
+      },
+      {
+        "id": "C",
+        "text": "Ammonia"
+      },
+      {
+        "id": "D",
+        "text": "SO2"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: NO2",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_21",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "SOLVENTS include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzene and Toluene"
+      },
+      {
+        "id": "B",
+        "text": "Phenol and Naphthalene"
+      },
+      {
+        "id": "C",
+        "text": "Xylene"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_22",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Most common exposure use of solvents",
+    "options": [
+      {
+        "id": "A",
+        "text": "Degreasing"
+      },
+      {
+        "id": "B",
+        "text": "Cleaning"
+      },
+      {
+        "id": "C",
+        "text": "Thinning"
+      },
+      {
+        "id": "D",
+        "text": "Extraction"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Cleaning",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must302_com_62_23",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Causes of mechanical accidents include",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bare electric wires"
+      },
+      {
+        "id": "B",
+        "text": "Lack of ergonomics"
+      },
+      {
+        "id": "C",
+        "text": "Negligence and non-usage of PPE"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "COM302 / امتحان سنين فاتت (1)",
+        "driveId": "1-qodg3zObtXsiOagPxw0g4wN_FxKm63N"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
   }
 ];
