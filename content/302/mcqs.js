@@ -852,6 +852,2822 @@ window.practiceQuestions = [
     "importance": 1
   },
   {
+    "id": "must302_ent_50_0",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Ramsay-Hunt syndrome is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Herpes-zoster affection of the geniculate ganglion of the facial nerve."
+      },
+      {
+        "id": "B",
+        "text": "Dysphagia in middle aged female."
+      },
+      {
+        "id": "C",
+        "text": "Dysphagia in old male."
+      },
+      {
+        "id": "D",
+        "text": "Sensory-neural deafness in newly born. Early acute suppurative otitis media is manifested by: a. Retracted tympanic membrane. b. Aural fullness. c. Deafness. d. All of the above. The pathology in case of Bell's palsy is: a. Facial nerve tumor. b. Cut in the tympanic segment in the facial nerve. c. Edema of the facial nerve inside its bony canal. d. Hemorrhage in the facial nerve nucleus. The most accurate diagnostic test to detect degeneration of the facial nerve: a. Nerve excitability test. b. Electromyography. c. Electroneurography. d. Stapedial reflex. Cholesteatoma is: a. Benign middle ear tumor. b. Skin in a wrong place. c. Specific middle ear granuloma. d. None of the above. Bezold's abscess is a swelling: a. Behind the ear. b. Below the ear in the neck. c. Above the ear. d. In front of the ear. Stapedectomy is one line for treatment of: a. Otosclerosis. b. Otomycosis. c. Otitic barotrauma. d. Secretory otitis media."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Herpes-zoster affection of the geniculate ganglion of the facial nerve.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_1",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Bloody discharge from the ear occurs in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fracture base of the skull."
+      },
+      {
+        "id": "B",
+        "text": "Glomus jugular tumor."
+      },
+      {
+        "id": "C",
+        "text": "Hemorrhagic otitis media."
+      },
+      {
+        "id": "D",
+        "text": "Rupture drum."
+      },
+      {
+        "id": "E",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_2",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common cause of deafness in children",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute otitis media."
+      },
+      {
+        "id": "B",
+        "text": "Secretory otitis media."
+      },
+      {
+        "id": "C",
+        "text": "Chronic otitis media."
+      },
+      {
+        "id": "D",
+        "text": "Cholesteatoma."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Secretory otitis media.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_4",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Crescentic hairline is an otoscopic finding in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Otomycosis."
+      },
+      {
+        "id": "B",
+        "text": "Otosclerosis."
+      },
+      {
+        "id": "C",
+        "text": "Secretory otitis media."
+      },
+      {
+        "id": "D",
+        "text": "Acute otitis media."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Secretory otitis media.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_5",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Reservoir is a characteristic sign in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute mastoid abscess."
+      },
+      {
+        "id": "B",
+        "text": "Acute otitis media."
+      },
+      {
+        "id": "C",
+        "text": "Chronic otitis media."
+      },
+      {
+        "id": "D",
+        "text": "Secretory otitis media."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Acute mastoid abscess.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_6",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Gradinigo syndrome occurs in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute mastoid abscess."
+      },
+      {
+        "id": "B",
+        "text": "Acute Petrositis."
+      },
+      {
+        "id": "C",
+        "text": "Chronic otitis media."
+      },
+      {
+        "id": "D",
+        "text": "Secretory otitis media."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Acute Petrositis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_8",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Fever in lateral sinus thrombosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intermittent."
+      },
+      {
+        "id": "B",
+        "text": "Remittent."
+      },
+      {
+        "id": "C",
+        "text": "Low grade."
+      },
+      {
+        "id": "D",
+        "text": "High grade."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Intermittent.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_9",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Tobey-Ayer's test is a characteristic sign in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brain abscess."
+      },
+      {
+        "id": "B",
+        "text": "Lateral sinus thrombosis."
+      },
+      {
+        "id": "C",
+        "text": "Extradural abscess."
+      },
+      {
+        "id": "D",
+        "text": "Meningitis."
+      },
+      {
+        "id": "E",
+        "text": "Cavernous sinus thrombosis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Lateral sinus thrombosis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_10",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pain in acute tonsillitis is referred to the ear through",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 5th nerve."
+      },
+      {
+        "id": "B",
+        "text": "The 9th nerve."
+      },
+      {
+        "id": "C",
+        "text": "The 10th nerve."
+      },
+      {
+        "id": "D",
+        "text": "2nd & 3rd cervical nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): The 9th nerve.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_16",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The causative agent in otomycosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspergillus nigers & / or Candida albicans."
+      },
+      {
+        "id": "B",
+        "text": "Streptococci."
+      },
+      {
+        "id": "C",
+        "text": "Staphylococci."
+      },
+      {
+        "id": "D",
+        "text": "E. coli"
+      },
+      {
+        "id": "E",
+        "text": "B. pyocyaneus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Aspergillus nigers & / or Candida albicans.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_17",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pain in acute sinusitis is referred to the ear through",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 5th nerve."
+      },
+      {
+        "id": "B",
+        "text": "The 9th nerve."
+      },
+      {
+        "id": "C",
+        "text": "The 10th nerve."
+      },
+      {
+        "id": "D",
+        "text": "2nd & 3rd cervical nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): The 5th nerve.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_18",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pain in tempro-mandibular joint is referred to the ear through",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 5th nerve."
+      },
+      {
+        "id": "B",
+        "text": "The 9th nerve."
+      },
+      {
+        "id": "C",
+        "text": "The 10th nerve."
+      },
+      {
+        "id": "D",
+        "text": "2nd & 3rd cervical nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): The 5th nerve.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_19",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pain in cancer larynx is referred to the ear through",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 5th nerve."
+      },
+      {
+        "id": "B",
+        "text": "The 9th nerve."
+      },
+      {
+        "id": "C",
+        "text": "The 10th nerve."
+      },
+      {
+        "id": "D",
+        "text": "2nd & 3rd cervical nerve."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): The 10th nerve.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_20",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pain in salivary calculi is referred to the ear through",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 5th nerve."
+      },
+      {
+        "id": "B",
+        "text": "The 9th nerve."
+      },
+      {
+        "id": "C",
+        "text": "The 10th nerve."
+      },
+      {
+        "id": "D",
+        "text": "2nd & 3rd cervical nerve."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): The 5th nerve.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_22",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The discharge in case of cholesteatoma is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copious purulent."
+      },
+      {
+        "id": "B",
+        "text": "Copious offensive."
+      },
+      {
+        "id": "C",
+        "text": "Scanty offensive."
+      },
+      {
+        "id": "D",
+        "text": "Thick scanty creamy."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Scanty offensive.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_29",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In lesion of the facial nerve at the stylomastoid foramen, there is",
+    "options": [
+      {
+        "id": "A",
+        "text": "L.M.N.L of the facial muscles."
+      },
+      {
+        "id": "B",
+        "text": "No impairment of taste."
+      },
+      {
+        "id": "C",
+        "text": "No impairment of salivation."
+      },
+      {
+        "id": "D",
+        "text": "No impairment of lacrimation."
+      },
+      {
+        "id": "E",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_32",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In lesion of the facial nerve at the geniculate ganglion, there is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loss of taste."
+      },
+      {
+        "id": "B",
+        "text": "Impairment of salivation."
+      },
+      {
+        "id": "C",
+        "text": "Impairment of lacrimation."
+      },
+      {
+        "id": "D",
+        "text": "Hyperacusis."
+      },
+      {
+        "id": "E",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_39",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Intra cranial complications of chronic suppurative otitis media includes all except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mastoiditis."
+      },
+      {
+        "id": "B",
+        "text": "Meningitis."
+      },
+      {
+        "id": "C",
+        "text": "Extradural abscess"
+      },
+      {
+        "id": "D",
+        "text": "Brain abscess."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Mastoiditis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_41",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "CSF examination in case of meningitis shows all except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protein diminished."
+      },
+      {
+        "id": "B",
+        "text": "Sugar diminished."
+      },
+      {
+        "id": "C",
+        "text": "Chloride diminished."
+      },
+      {
+        "id": "D",
+        "text": "Cell count increased."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Protein diminished.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_42",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All are correct about Meniere's disease EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is an endolymphatic hydrops."
+      },
+      {
+        "id": "B",
+        "text": "Males are more affected than females."
+      },
+      {
+        "id": "C",
+        "text": "The type of deafness is conductive."
+      },
+      {
+        "id": "D",
+        "text": "Decompression of the labyrinth is indicated if the vertiginous attack is crippling."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): The type of deafness is conductive.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_45",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The pain in acute suppurative otitis media in the suppurative stage is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dull aching."
+      },
+      {
+        "id": "B",
+        "text": "Throbbing."
+      },
+      {
+        "id": "C",
+        "text": "Boring."
+      },
+      {
+        "id": "D",
+        "text": "Burning."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Throbbing.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_46",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The pain in acute suppurative otitis media in the catarrhal stage is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dull aching."
+      },
+      {
+        "id": "B",
+        "text": "Throbbing."
+      },
+      {
+        "id": "C",
+        "text": "Boring."
+      },
+      {
+        "id": "D",
+        "text": "Burning."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Dull aching.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_47",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The pain in acute suppurative otitis media is more severe at",
+    "options": [
+      {
+        "id": "A",
+        "text": "Night."
+      },
+      {
+        "id": "B",
+        "text": "Morning."
+      },
+      {
+        "id": "C",
+        "text": "Mid-day."
+      },
+      {
+        "id": "D",
+        "text": "All day."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Night.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_48",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The pain in acute suppurative otitis media disappear after",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bulging of the drum."
+      },
+      {
+        "id": "B",
+        "text": "Perforation of the drum."
+      },
+      {
+        "id": "C",
+        "text": "Congestion of the drum."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Perforation of the drum.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_49",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In malignant otitis externa all the following is true EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is common in old diabetic."
+      },
+      {
+        "id": "B",
+        "text": "There may be facial paralysis."
+      },
+      {
+        "id": "C",
+        "text": "The commonest organism is pseudomonas."
+      },
+      {
+        "id": "D",
+        "text": "Mainly treated surgically."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Mainly treated surgically.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_50",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "McEwen's triangle is the surface landmark of",
+    "options": [
+      {
+        "id": "A",
+        "text": "The tympanic part of the facial nerve."
+      },
+      {
+        "id": "B",
+        "text": "Mastoid antrum."
+      },
+      {
+        "id": "C",
+        "text": "Dome of the lateral semicircular canal."
+      },
+      {
+        "id": "D",
+        "text": "Icudo-stapedial joint."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Mastoid antrum.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_52",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The middle ear magnifies the sound",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 times."
+      },
+      {
+        "id": "B",
+        "text": "22 times."
+      },
+      {
+        "id": "C",
+        "text": "200 times."
+      },
+      {
+        "id": "D",
+        "text": "21 times."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): 22 times.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_53",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The test of hearing in infants is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rinne test."
+      },
+      {
+        "id": "B",
+        "text": "Weber test."
+      },
+      {
+        "id": "C",
+        "text": "Pure tone audiometry."
+      },
+      {
+        "id": "D",
+        "text": "ABR \"Auditory Brain stem Response\"."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): ABR \"Auditory Brain stem Response\".. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_54",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "ABR \"Auditory Brain stem Response\" is used in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test of hearing in malingering."
+      },
+      {
+        "id": "B",
+        "text": "Test of hearing in retrochoclear lesion."
+      },
+      {
+        "id": "C",
+        "text": "Detection of acoustic neuroma."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_58",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Inability to raise the eyebrow & close the same eye with deviation of the angle of the mouth to the opposite side is",
+    "options": [
+      {
+        "id": "A",
+        "text": "UMNL 7th cranial nerve palsy."
+      },
+      {
+        "id": "B",
+        "text": "UMNL 5th cranial nerve palsy."
+      },
+      {
+        "id": "C",
+        "text": "LMNL 5th cranial nerve palsy."
+      },
+      {
+        "id": "D",
+        "text": "LMNL 7th cranial nerve palsy."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): LMNL 7th cranial nerve palsy.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_59",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Conductive deafness is the main presentation of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Furunculosis of the external auditory canal."
+      },
+      {
+        "id": "B",
+        "text": "Ear wax."
+      },
+      {
+        "id": "C",
+        "text": "Hematoma Auris."
+      },
+      {
+        "id": "D",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Ear wax.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_60",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Unilateral hearing loss with pulsating tinnitus is suggestive of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Otosclerosis."
+      },
+      {
+        "id": "B",
+        "text": "Extradural abscess complicating CSOM."
+      },
+      {
+        "id": "C",
+        "text": "Glomus tumor."
+      },
+      {
+        "id": "D",
+        "text": "Acoustic neuroma."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Glomus tumor.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_62",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common vertigo is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acoustic neuroma."
+      },
+      {
+        "id": "B",
+        "text": "Ototoxicity."
+      },
+      {
+        "id": "C",
+        "text": "Meniere's disease."
+      },
+      {
+        "id": "D",
+        "text": "Benign paroxysmal positional vertigo."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Benign paroxysmal positional vertigo.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_64",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The commonest organism in malignant otitis externa",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococci."
+      },
+      {
+        "id": "B",
+        "text": "Pneumococci."
+      },
+      {
+        "id": "C",
+        "text": "Pseudomonas aeroginosa."
+      },
+      {
+        "id": "D",
+        "text": "Moraxella catarrhalis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Pseudomonas aeroginosa.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_65",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The medial wall of the middle ear shows the following EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "The oval window."
+      },
+      {
+        "id": "B",
+        "text": "The promontory."
+      },
+      {
+        "id": "C",
+        "text": "The pyramid."
+      },
+      {
+        "id": "D",
+        "text": "The lateral semicircular canal."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): The pyramid.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_66",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Mixed hearing loss may be caused by one of the following",
+    "options": [
+      {
+        "id": "A",
+        "text": "Otosclerosis."
+      },
+      {
+        "id": "B",
+        "text": "Meniere's disease."
+      },
+      {
+        "id": "C",
+        "text": "Ear wax."
+      },
+      {
+        "id": "D",
+        "text": "Acoustic neuroma."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Otosclerosis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_70",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Fever & rigor developing in a case of cholesteatoma is suggestive of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cerebellar abscess."
+      },
+      {
+        "id": "B",
+        "text": "Acute mastoiditis."
+      },
+      {
+        "id": "C",
+        "text": "Lateral sinus thrombosis."
+      },
+      {
+        "id": "D",
+        "text": "Labyrinthitis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Lateral sinus thrombosis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_71",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Vertigo is a case of cholesteatoma is a suggestive of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temporal lobe abscess."
+      },
+      {
+        "id": "B",
+        "text": "Acute Petrositis."
+      },
+      {
+        "id": "C",
+        "text": "Lateral sinus thrombosis."
+      },
+      {
+        "id": "D",
+        "text": "Labyrinthine fistula."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Labyrinthine fistula.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_72",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Equilibrium during angular \"rotational\" movement is the function of",
+    "options": [
+      {
+        "id": "A",
+        "text": "The utricle."
+      },
+      {
+        "id": "B",
+        "text": "The saccule."
+      },
+      {
+        "id": "C",
+        "text": "The cochlea."
+      },
+      {
+        "id": "D",
+        "text": "The semicircular canal."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): The semicircular canal.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_74",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Facial palsy is most commonly",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neoplastic."
+      },
+      {
+        "id": "B",
+        "text": "Traumatic."
+      },
+      {
+        "id": "C",
+        "text": "Herpetic."
+      },
+      {
+        "id": "D",
+        "text": "Bell's palsy."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Bell's palsy.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_75",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Slowly progressive conductive deafness in middle aged female with normal drum & Eustachian tube function is most probably due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Otitis media with effusion."
+      },
+      {
+        "id": "B",
+        "text": "Otosclerosis."
+      },
+      {
+        "id": "C",
+        "text": "Malingering."
+      },
+      {
+        "id": "D",
+        "text": "Tympanosclerosis."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Otosclerosis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_77",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Following ear surgery, LMNL facial palsy with intact taste sensation of the anterior 2/3 of the tongue indicates injury at the level of",
+    "options": [
+      {
+        "id": "A",
+        "text": "The parotid gland."
+      },
+      {
+        "id": "B",
+        "text": "The internal auditory canal."
+      },
+      {
+        "id": "C",
+        "text": "The stylomastoid foramen."
+      },
+      {
+        "id": "D",
+        "text": "The tympanic segment."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): The stylomastoid foramen.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_78",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Anesthesia of the face may be caused by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Facial paralysis."
+      },
+      {
+        "id": "B",
+        "text": "Oculomotor paralysis."
+      },
+      {
+        "id": "C",
+        "text": "Trigeminal paralysis."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Trigeminal paralysis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_80",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The concept that the facial nerve supplies the auricle is related to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ramsy-Hunt syndrome."
+      },
+      {
+        "id": "B",
+        "text": "Jugular foramen syndrome."
+      },
+      {
+        "id": "C",
+        "text": "Horner's syndrome."
+      },
+      {
+        "id": "D",
+        "text": "Bell's palsy."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Ramsy-Hunt syndrome.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_85",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following drugs are ototoxic",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neomycin."
+      },
+      {
+        "id": "B",
+        "text": "Gramycin."
+      },
+      {
+        "id": "C",
+        "text": "Salicylates."
+      },
+      {
+        "id": "D",
+        "text": "Kanamycin."
+      },
+      {
+        "id": "E",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_86",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following are tests of hearing sensitivity EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tuning fork tests."
+      },
+      {
+        "id": "B",
+        "text": "Tympanometry."
+      },
+      {
+        "id": "C",
+        "text": "Auditory Brain stem Response."
+      },
+      {
+        "id": "D",
+        "text": "Pure tone audiometry."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Tympanometry.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_87",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All are true about the Eustachian tube EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "It opens during swallowing."
+      },
+      {
+        "id": "B",
+        "text": "It ventilates the middle ear."
+      },
+      {
+        "id": "C",
+        "text": "It is wider & horizontal in children."
+      },
+      {
+        "id": "D",
+        "text": "It opens in the oropharynx."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): It opens in the oropharynx.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_88",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The triad of ear discharge, retro-orbital pain % 6th nerve paralysis is due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mastoiditis."
+      },
+      {
+        "id": "B",
+        "text": "Labyrinthitis."
+      },
+      {
+        "id": "C",
+        "text": "Apical Petrositis."
+      },
+      {
+        "id": "D",
+        "text": "Lateral sinus thrombosis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Apical Petrositis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_90",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Fluctuant SNHL usually occurs in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Presbycusis."
+      },
+      {
+        "id": "B",
+        "text": "Meniere's disease."
+      },
+      {
+        "id": "C",
+        "text": "Otosclerosis."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Meniere's disease.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_91",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Nystagmus & vertigo induced by pressure on the tragus is a sign of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fistula complicating cholesteatoma."
+      },
+      {
+        "id": "B",
+        "text": "Benign paroxysmal vertigo."
+      },
+      {
+        "id": "C",
+        "text": "Vestibular neuritis."
+      },
+      {
+        "id": "D",
+        "text": "Cholesteatoma only."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Fistula complicating cholesteatoma.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_96",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The ideal intranasal decongestant",
+    "options": [
+      {
+        "id": "A",
+        "text": "Must not damage the cilia."
+      },
+      {
+        "id": "B",
+        "text": "Must not be followed by rebound congestion."
+      },
+      {
+        "id": "C",
+        "text": "Must be isotonic & faintly alkaline."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_97",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The mechanism of nasal allergy is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Type 1 hypersensitivity reaction."
+      },
+      {
+        "id": "B",
+        "text": "Type 2 hypersensitivity reaction."
+      },
+      {
+        "id": "C",
+        "text": "Type 3 hypersensitivity reaction."
+      },
+      {
+        "id": "D",
+        "text": "Type 4 hypersensitivity reaction."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Type 1 hypersensitivity reaction.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_98",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Eosinophils in great numbers in nasal secretion is a finding in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atrophic rhinitis."
+      },
+      {
+        "id": "B",
+        "text": "Chronic rhinitis."
+      },
+      {
+        "id": "C",
+        "text": "Allergic rhinitis."
+      },
+      {
+        "id": "D",
+        "text": "Acute rhinitis."
+      },
+      {
+        "id": "E",
+        "text": "Both B & C"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): Both B & C. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_101",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Sneezing is a prominent feature in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atrophic rhinitis."
+      },
+      {
+        "id": "B",
+        "text": "Chronic rhinitis."
+      },
+      {
+        "id": "C",
+        "text": "Allergic rhinitis."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Allergic rhinitis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_105",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The inferior meatus receives the opening of",
+    "options": [
+      {
+        "id": "A",
+        "text": "The maxillary sinus."
+      },
+      {
+        "id": "B",
+        "text": "The anterior ethmoidal sinus."
+      },
+      {
+        "id": "C",
+        "text": "The posterior ethmoidal sinus."
+      },
+      {
+        "id": "D",
+        "text": "Nasolacrimal duct."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Nasolacrimal duct.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_108",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Mikulicz cell is a characteristic histological finding in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rhioscleroma."
+      },
+      {
+        "id": "B",
+        "text": "Rhinosporodosis."
+      },
+      {
+        "id": "C",
+        "text": "Aspergilloses."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Rhioscleroma.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_110",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Perforation of bony part of the nasal septum occurs in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sarcoïdoses."
+      },
+      {
+        "id": "B",
+        "text": "Rhioscleroma."
+      },
+      {
+        "id": "C",
+        "text": "Tuberculosis."
+      },
+      {
+        "id": "D",
+        "text": "Syphilis."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Syphilis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_111",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Unilateral polypoidal mass arising from the lateral wall of the nose in 55 years old man is most probably",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inverted papilloma."
+      },
+      {
+        "id": "B",
+        "text": "Rhioscleroma."
+      },
+      {
+        "id": "C",
+        "text": "Allergic nasal polyp."
+      },
+      {
+        "id": "D",
+        "text": "Antrochoanal polyp."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Inverted papilloma.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_112",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Anterior ethmoid presents bulge in the middle meatus called",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bulla ethmoidalis."
+      },
+      {
+        "id": "B",
+        "text": "Concha bullosa."
+      },
+      {
+        "id": "C",
+        "text": "Lamina papyracea."
+      },
+      {
+        "id": "D",
+        "text": "Haitaus semilunaris."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Bulla ethmoidalis.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_113",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common site of origin of allergic nasal polpi is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maxillary sinus."
+      },
+      {
+        "id": "B",
+        "text": "Ethmoidal sinus."
+      },
+      {
+        "id": "C",
+        "text": "Frontal sinus."
+      },
+      {
+        "id": "D",
+        "text": "Sphenoid sinus."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Ethmoidal sinus.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_117",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is used to confirm nasal allergy",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eosinophilia in nasal secretion."
+      },
+      {
+        "id": "B",
+        "text": "Eosinophilia in blood."
+      },
+      {
+        "id": "C",
+        "text": "Elevated serum IGE."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_125",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Unilateral nasal obstruction in newly born infant may be due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antrochoanal polyp."
+      },
+      {
+        "id": "B",
+        "text": "Allergic nasal polyp."
+      },
+      {
+        "id": "C",
+        "text": "Choanal atresia."
+      },
+      {
+        "id": "D",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Choanal atresia.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_128",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most common site of nasal bleeding is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Little's area."
+      },
+      {
+        "id": "B",
+        "text": "Mac Ewing triangle."
+      },
+      {
+        "id": "C",
+        "text": "Pyriform fossa."
+      },
+      {
+        "id": "D",
+        "text": "Sphenoethmoidal recess."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Little's area.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_132",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The commonest complication of sinusitis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningitis."
+      },
+      {
+        "id": "B",
+        "text": "Orbital."
+      },
+      {
+        "id": "C",
+        "text": "Extradural abscess."
+      },
+      {
+        "id": "D",
+        "text": "Brain abscess."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Orbital.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_134",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Cyclic asphyxia is the presenting symptom is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bilateral choanal atresia."
+      },
+      {
+        "id": "B",
+        "text": "Adenoids."
+      },
+      {
+        "id": "C",
+        "text": "Acute laryngitis."
+      },
+      {
+        "id": "D",
+        "text": "Nasal allergy."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Bilateral choanal atresia.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_135",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The main manifestation of Antrochoanal polyp is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proptosis."
+      },
+      {
+        "id": "B",
+        "text": "Unilateral nasal obstruction."
+      },
+      {
+        "id": "C",
+        "text": "Headache."
+      },
+      {
+        "id": "D",
+        "text": "Sneezing."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Unilateral nasal obstruction.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_136",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The commonest cause of epistaxis in 50 years old man is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypertension."
+      },
+      {
+        "id": "B",
+        "text": "Angiofibroma."
+      },
+      {
+        "id": "C",
+        "text": "Allergic nasal polypi."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Hypertension.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_138",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following is complication of SMR of deviated nasal septum",
+    "options": [
+      {
+        "id": "A",
+        "text": "Septal hematoma."
+      },
+      {
+        "id": "B",
+        "text": "Septal abscess."
+      },
+      {
+        "id": "C",
+        "text": "Septal perforation."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_142",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The point of tenderness in acute frontal sinusitis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "The inner canthus."
+      },
+      {
+        "id": "B",
+        "text": "The supra-orbital margin."
+      },
+      {
+        "id": "C",
+        "text": "The infra-orbital margin."
+      },
+      {
+        "id": "D",
+        "text": "None of them."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): The supra-orbital margin.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_143",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The point of tenderness in acute ethmoidal sinusitis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "The inner canthus."
+      },
+      {
+        "id": "B",
+        "text": "The supra-orbital margin."
+      },
+      {
+        "id": "C",
+        "text": "The infra-orbital margin."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): The inner canthus.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_149",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The nasolacrimal duct opens in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superior meatus."
+      },
+      {
+        "id": "B",
+        "text": "Middle meatus."
+      },
+      {
+        "id": "C",
+        "text": "Inferior meatus."
+      },
+      {
+        "id": "D",
+        "text": "None of them."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Inferior meatus.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_153",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Nasopharyngeal carcinoma cause Horner's syndrome as a result of infiltration of",
+    "options": [
+      {
+        "id": "A",
+        "text": "3rd cranial nerve."
+      },
+      {
+        "id": "B",
+        "text": "5th cranial nerve."
+      },
+      {
+        "id": "C",
+        "text": "7th cranial nerve."
+      },
+      {
+        "id": "D",
+        "text": "Cervical sympathetic chain."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Cervical sympathetic chain.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_155",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following lesions may lead to proptosis EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nasopharyngeal angiofibroma."
+      },
+      {
+        "id": "B",
+        "text": "Nasopharyngeal carcinoma."
+      },
+      {
+        "id": "C",
+        "text": "Adenoid hypertrophy,"
+      },
+      {
+        "id": "D",
+        "text": "Nasopharyngeal sarcoma."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Adenoid hypertrophy,. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_160",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Headache may be due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eye origin."
+      },
+      {
+        "id": "B",
+        "text": "Dental origin."
+      },
+      {
+        "id": "C",
+        "text": "None of them."
+      },
+      {
+        "id": "D",
+        "text": "All of them."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of them.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_161",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Headache may be due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sinus origin."
+      },
+      {
+        "id": "B",
+        "text": "Cervical origin."
+      },
+      {
+        "id": "C",
+        "text": "None of the above."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_162",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Headache may be due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temporal arteritis."
+      },
+      {
+        "id": "B",
+        "text": "Neurogenic origin."
+      },
+      {
+        "id": "C",
+        "text": "None of them."
+      },
+      {
+        "id": "D",
+        "text": "All of them."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of them.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_163",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "FB in the nose may be characterized by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unilateral nasal discharge."
+      },
+      {
+        "id": "B",
+        "text": "Unilateral obstruction."
+      },
+      {
+        "id": "C",
+        "text": "Unilateral epistaxis."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must302_ent_50_166",
+    "moduleId": "ent",
+    "lectureIds": [],
+    "topic": "Otolaryngology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Headache may be due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anemia."
+      },
+      {
+        "id": "B",
+        "text": "Premenstrual."
+      },
+      {
+        "id": "C",
+        "text": "Hypoglycemia."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of the above.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "ENT302 / مهمه جدااا",
+        "driveId": "1sMfYhXQnaHkVl0PgOZG_UvLnSZsZB63R"
+      }
+    ],
+    "importance": 1
+  },
+  {
     "id": "must302_ent_51_0",
     "moduleId": "ent",
     "lectureIds": [],
