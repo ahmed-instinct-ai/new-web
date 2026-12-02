@@ -7670,5 +7670,3085 @@ window.practiceQuestions = [
       "text": "Past Exams 👑",
       "label": "Past exam"
     }
+  },
+  {
+    "id": "must302_com_40_0",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the main purpose of a screening test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To diagnose diseases after symptoms appear"
+      },
+      {
+        "id": "B",
+        "text": "To initiate treatment immediately"
+      },
+      {
+        "id": "C",
+        "text": "To detect diseases early in apparently healthy individuals"
+      },
+      {
+        "id": "D",
+        "text": "To replace diagnostic tests for confirmed cases"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: To detect diseases early in apparently healthy individuals",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_1",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is a type of screening for high risk groups?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selective screening"
+      },
+      {
+        "id": "B",
+        "text": "Mass screening"
+      },
+      {
+        "id": "C",
+        "text": "Routine screening"
+      },
+      {
+        "id": "D",
+        "text": "Random screening"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Selective screening",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_2",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "According to the characteristics of a screening test, what does reliability refer to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consistency of results"
+      },
+      {
+        "id": "B",
+        "text": "Cost-effectiveness"
+      },
+      {
+        "id": "C",
+        "text": "Ease of performance"
+      },
+      {
+        "id": "D",
+        "text": "Acceptance by people"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Consistency of results",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_3",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is sensitivity in the context of a screening test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ability to correctly identify those without the disease"
+      },
+      {
+        "id": "B",
+        "text": "Ability to correctly identify those with the disease"
+      },
+      {
+        "id": "C",
+        "text": "Ability to keep costs low"
+      },
+      {
+        "id": "D",
+        "text": "Ability to prevent diseases"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Ability to correctly identify those with the disease",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_4",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the evaluation measure that checks if the test is excluding those without the disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sensitivity"
+      },
+      {
+        "id": "B",
+        "text": "Specificity"
+      },
+      {
+        "id": "C",
+        "text": "PV+"
+      },
+      {
+        "id": "D",
+        "text": "PV-"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Specificity",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_5",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Where do we set the cut-off for a screening test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To ensure all cases are missed"
+      },
+      {
+        "id": "B",
+        "text": "Based on the cost of testing"
+      },
+      {
+        "id": "C",
+        "text": "Considering not missing any cases and minimizing false positives"
+      },
+      {
+        "id": "D",
+        "text": "Completely randomly"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Considering not missing any cases and minimizing false positives",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_6",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the incubation period of a disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The period during which the patient is infectious"
+      },
+      {
+        "id": "B",
+        "text": "The period between detection and diagnosis"
+      },
+      {
+        "id": "C",
+        "text": "The time taken for a disease to be treated"
+      },
+      {
+        "id": "D",
+        "text": "The interval between contact and onset of illness"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: The interval between contact and onset of illness",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_7",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How can the incubation period be utilized for preventive measures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait for symptoms to appear before taking any action"
+      },
+      {
+        "id": "B",
+        "text": "Implement passive immunization during this period"
+      },
+      {
+        "id": "C",
+        "text": "Keep the exposed individual away from observation"
+      },
+      {
+        "id": "D",
+        "text": "Utilize chemoprophylaxis after symptoms occur"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Implement passive immunization during this period",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_8",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the period of communicability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The time taken for disease prevention measures"
+      },
+      {
+        "id": "B",
+        "text": "The time at which symptoms start to appear"
+      },
+      {
+        "id": "C",
+        "text": "The period when the patient is infectious"
+      },
+      {
+        "id": "D",
+        "text": "The time when treatment starts to work"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: The period when the patient is infectious",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_9",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the importance of the communicability period epidemiologically?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It determines the cost of treatment"
+      },
+      {
+        "id": "B",
+        "text": "It helps in tracing the source of the infection"
+      },
+      {
+        "id": "C",
+        "text": "It indicates the effectiveness of preventive measures"
+      },
+      {
+        "id": "D",
+        "text": "It guides the duration of isolation for the patient"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It helps in tracing the source of the infection",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_10",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of diseases are considered quarantinable due to their incubation period?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chronic diseases"
+      },
+      {
+        "id": "B",
+        "text": "Contagious diseases"
+      },
+      {
+        "id": "C",
+        "text": "Nutritional diseases"
+      },
+      {
+        "id": "D",
+        "text": "Genetic diseases"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Contagious diseases",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_11",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a key reason for determining the period of communicability in an infectious disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To predict the outcome of the illness"
+      },
+      {
+        "id": "B",
+        "text": "To estimate the cost of treatment"
+      },
+      {
+        "id": "C",
+        "text": "To prevent transmission to others"
+      },
+      {
+        "id": "D",
+        "text": "To decide on the type of treatment"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: To prevent transmission to others",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_12",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How does the incubation period help in estimating the prognosis of a disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By indicating the severity of the illness"
+      },
+      {
+        "id": "B",
+        "text": "By showing when symptoms will start"
+      },
+      {
+        "id": "C",
+        "text": "By determining the duration of treatment"
+      },
+      {
+        "id": "D",
+        "text": "By providing insights into the course of the disease"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: By providing insights into the course of the disease",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_13",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the primary focus during the communicability period of a disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ensuring the patient receives proper care"
+      },
+      {
+        "id": "B",
+        "text": "Preventing the spread of infection to others"
+      },
+      {
+        "id": "C",
+        "text": "Minimizing the cost of treatment"
+      },
+      {
+        "id": "D",
+        "text": "Maximizing the recovery period"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Preventing the spread of infection to others",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_14",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "According to the screening system mentioned, which quality should a screening test possess to be economically balanced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acceptable cost to people"
+      },
+      {
+        "id": "B",
+        "text": "High cost relative to other medical care"
+      },
+      {
+        "id": "C",
+        "text": "Unreliable results"
+      },
+      {
+        "id": "D",
+        "text": "Ineffective treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Acceptable cost to people",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_15",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the goal of a screening test in terms of prognosis improvement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To worsen the prognosis"
+      },
+      {
+        "id": "B",
+        "text": "To maintain the current prognosis"
+      },
+      {
+        "id": "C",
+        "text": "To delay treatment initiation"
+      },
+      {
+        "id": "D",
+        "text": "To improve the prognosis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: To improve the prognosis",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_16",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of screening is intended for the whole population?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selective screening"
+      },
+      {
+        "id": "B",
+        "text": "Routine screening"
+      },
+      {
+        "id": "C",
+        "text": "Mass screening"
+      },
+      {
+        "id": "D",
+        "text": "Targeted screening"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Mass screening",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_17",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What should be understood about the natural history of a health problem for effective screening?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Symptoms and treatment options"
+      },
+      {
+        "id": "B",
+        "text": "Prevalence and cost of treatment"
+      },
+      {
+        "id": "C",
+        "text": "Progression and outcomes over time"
+      },
+      {
+        "id": "D",
+        "text": "Patient demographics and location"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Progression and outcomes over time",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_18",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What are the three main aims of Epidemiology according to the International Epidemiological Association (IEA)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To describe and analyze social events"
+      },
+      {
+        "id": "B",
+        "text": "To identify etiological factors in plant growth"
+      },
+      {
+        "id": "C",
+        "text": "To provide data essential for space exploration"
+      },
+      {
+        "id": "D",
+        "text": "To describe and analyze diseases occurrence and distribution in human populations"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: To describe and analyze diseases occurrence and distribution in human populations",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_19",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is one of the most important variables analyzed in epidemiological surveys related to a person?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hair color"
+      },
+      {
+        "id": "B",
+        "text": "Favorite food"
+      },
+      {
+        "id": "C",
+        "text": "Age"
+      },
+      {
+        "id": "D",
+        "text": "Shoe size"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Age",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_20",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is NOT a type of epidemic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epidemic"
+      },
+      {
+        "id": "B",
+        "text": "Outbreak"
+      },
+      {
+        "id": "C",
+        "text": "Epidural"
+      },
+      {
+        "id": "D",
+        "text": "Pandemic"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Epidural",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_21",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Among the given factors, which is related to disease in individuals based on their lifestyle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Favorite color"
+      },
+      {
+        "id": "B",
+        "text": "Religious belief"
+      },
+      {
+        "id": "C",
+        "text": "Socioeconomic status"
+      },
+      {
+        "id": "D",
+        "text": "Sports team preference"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Socioeconomic status",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_22",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which occupation tends to result in obesity due to a high standard of living?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Farmers"
+      },
+      {
+        "id": "B",
+        "text": "Doctors"
+      },
+      {
+        "id": "C",
+        "text": "Musicians"
+      },
+      {
+        "id": "D",
+        "text": "Athletes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Doctors",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_23",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a mode of infection classified as infection via the respiratory tract?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Food-Borne Infection"
+      },
+      {
+        "id": "B",
+        "text": "Droplet Infection “"
+      },
+      {
+        "id": "C",
+        "text": "Arthropod-Borne Infection"
+      },
+      {
+        "id": "D",
+        "text": "Contact Infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Droplet Infection “",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_24",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of immunity describes resistance to a specific agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Social immunity"
+      },
+      {
+        "id": "B",
+        "text": "Cultural immunity"
+      },
+      {
+        "id": "C",
+        "text": "Species immunity"
+      },
+      {
+        "id": "D",
+        "text": "Universal immunity"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Species immunity",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_25",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What type of carrier excretes the agent before the onset of illness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Convalescent carrier"
+      },
+      {
+        "id": "B",
+        "text": "Incubatory carrier"
+      },
+      {
+        "id": "C",
+        "text": "Travel carrier"
+      },
+      {
+        "id": "D",
+        "text": "Party carrier"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Incubatory carrier",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_26",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a mechanism that protects the body against any foreign agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Specific Immunity"
+      },
+      {
+        "id": "B",
+        "text": "Non-Specific Protective Mechanisms"
+      },
+      {
+        "id": "C",
+        "text": "Genetic makeup"
+      },
+      {
+        "id": "D",
+        "text": "Athletic performance"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Non-Specific Protective Mechanisms",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_27",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a classification of infection routes via skin or mucous membrane contact?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Airborne Infection"
+      },
+      {
+        "id": "B",
+        "text": "Contact Infection"
+      },
+      {
+        "id": "C",
+        "text": "Water-Borne Infection"
+      },
+      {
+        "id": "D",
+        "text": "Earth-Borne Infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Contact Infection",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_28",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of epidemic has a single common contaminated source such as food poisoning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Common source epidemic"
+      },
+      {
+        "id": "B",
+        "text": "Propagated epidemic"
+      },
+      {
+        "id": "C",
+        "text": "Rare source epidemic"
+      },
+      {
+        "id": "D",
+        "text": "Unique source epidemic"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Common source epidemic",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_29",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a potential cause of differences in disease frequency between ethnic groups?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Favorite music genre"
+      },
+      {
+        "id": "B",
+        "text": "Exposure to environmental influences"
+      },
+      {
+        "id": "C",
+        "text": "Social media usage"
+      },
+      {
+        "id": "D",
+        "text": "Hat preferences"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Exposure to environmental influences",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_30",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is NOT a mode of direct transmission for communicable diseases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direct contact"
+      },
+      {
+        "id": "B",
+        "text": "Indirect contact"
+      },
+      {
+        "id": "C",
+        "text": "Secretions"
+      },
+      {
+        "id": "D",
+        "text": "Droplet spread"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Indirect contact",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_31",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of carrier is in close contact with a patient suffering from a contagious disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Incubatory carrier"
+      },
+      {
+        "id": "B",
+        "text": "Convalescent carrier"
+      },
+      {
+        "id": "C",
+        "text": "Contact carrier"
+      },
+      {
+        "id": "D",
+        "text": "Emotional carrier"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Contact carrier",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_32",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a potential site of infection for internal carriers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skin"
+      },
+      {
+        "id": "B",
+        "text": "Urinary tract"
+      },
+      {
+        "id": "C",
+        "text": "Saliva"
+      },
+      {
+        "id": "D",
+        "text": "Eyes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Urinary tract",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_33",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of epidemic has a relatively slow and prolonged rise and then a gradual decline in the number of individuals infected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Common source epidemic"
+      },
+      {
+        "id": "B",
+        "text": "Propagated epidemic"
+      },
+      {
+        "id": "C",
+        "text": "Sudden source epidemic"
+      },
+      {
+        "id": "D",
+        "text": "Rapid source epidemic"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Propagated epidemic",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_34",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Among the given factors, which describes the capacity of the body when exposed to infection to remain free of illness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resistance"
+      },
+      {
+        "id": "B",
+        "text": "Vulnerability"
+      },
+      {
+        "id": "C",
+        "text": "Sensitivity"
+      },
+      {
+        "id": "D",
+        "text": "Reactivity"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Resistance",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_35",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a classification of infection routes through biting by insect vectors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zoonotic Infection"
+      },
+      {
+        "id": "B",
+        "text": "Arthropod-Borne Infection"
+      },
+      {
+        "id": "C",
+        "text": "Plant-Borne Infection"
+      },
+      {
+        "id": "D",
+        "text": "Human-Borne Infection Community Medicine."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Arthropod-Borne Infection",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_36",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the main triggering factor for heat stroke manifestation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Successful sweating mechanism"
+      },
+      {
+        "id": "B",
+        "text": "Increase in body temperature"
+      },
+      {
+        "id": "C",
+        "text": "Disturbance of body functions"
+      },
+      {
+        "id": "D",
+        "text": "Excessive heat loss"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Disturbance of body functions",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_37",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is NOT a prodromal symptom of heat stroke?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Headache"
+      },
+      {
+        "id": "B",
+        "text": "Rapid pulse"
+      },
+      {
+        "id": "C",
+        "text": "High blood pressure"
+      },
+      {
+        "id": "D",
+        "text": "Cold clammy skin “"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Cold clammy skin “",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_38",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the essential Triad for the rapid diagnosis of heat stroke?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypotension, confusion, cold skin"
+      },
+      {
+        "id": "B",
+        "text": "Hyperpyrexia, loss of consciousness, cold skin"
+      },
+      {
+        "id": "C",
+        "text": "Hyperpyrexia, loss of consciousness, red hot dry skin"
+      },
+      {
+        "id": "D",
+        "text": "Tachycardia, sweating, disorientation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Hyperpyrexia, loss of consciousness, red hot dry skin",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_39",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the most efficient way to cool down a patient with heat stroke?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immersing in ice-cold water"
+      },
+      {
+        "id": "B",
+        "text": "Placing in a hot sauna"
+      },
+      {
+        "id": "C",
+        "text": "Spraying with water"
+      },
+      {
+        "id": "D",
+        "text": "Exercising vigorously"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Spraying with water",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_40",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the key factor in determining the severity of an electric shock?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voltage"
+      },
+      {
+        "id": "B",
+        "text": "Resistance"
+      },
+      {
+        "id": "C",
+        "text": "Temperature"
+      },
+      {
+        "id": "D",
+        "text": "Humidity"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Voltage",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_41",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which gas acts by replacing oxygen in the air and can lead to rapid death?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrogen"
+      },
+      {
+        "id": "B",
+        "text": "Hydrogen"
+      },
+      {
+        "id": "C",
+        "text": "Methane"
+      },
+      {
+        "id": "D",
+        "text": "Oxygen"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Methane",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_42",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the primary mechanism of action of irritant gases on the respiratory system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibition of hemoglobin"
+      },
+      {
+        "id": "B",
+        "text": "Initiating chemical inflammation"
+      },
+      {
+        "id": "C",
+        "text": "Increasing oxygen levels"
+      },
+      {
+        "id": "D",
+        "text": "Lowering blood pressure"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Initiating chemical inflammation",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_43",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What do solvents dissolve to form a solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Powder"
+      },
+      {
+        "id": "B",
+        "text": "Gas"
+      },
+      {
+        "id": "C",
+        "text": "Solid"
+      },
+      {
+        "id": "D",
+        "text": "Another substance"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Another substance",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_44",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which major group of diseases did the triad model of Agent-Host-Environment fail to explain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Communicable diseases"
+      },
+      {
+        "id": "B",
+        "text": "Chronic diseases"
+      },
+      {
+        "id": "C",
+        "text": "Cardiovascular diseases"
+      },
+      {
+        "id": "D",
+        "text": "Genetic diseases"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Chronic diseases",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_45",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the treatment for carbon monoxide poisoning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen supply"
+      },
+      {
+        "id": "B",
+        "text": "Corticosteroids"
+      },
+      {
+        "id": "C",
+        "text": "Water immersion"
+      },
+      {
+        "id": "D",
+        "text": "Antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Oxygen supply",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_46",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a primary skin irritant caused by the defatting action of solvents?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eczema"
+      },
+      {
+        "id": "B",
+        "text": "Rash"
+      },
+      {
+        "id": "C",
+        "text": "Swelling"
+      },
+      {
+        "id": "D",
+        "text": "Itchiness"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Eczema",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_47",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which condition is caused by chronic exposure to cold atmosphere and leads to peripheral vascular neuropathy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypothermia"
+      },
+      {
+        "id": "B",
+        "text": "Frostbite"
+      },
+      {
+        "id": "C",
+        "text": "Immersion foot"
+      },
+      {
+        "id": "D",
+        "text": "Carbon monoxide poisoning"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Immersion foot",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_48",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the main factor leading to injuries from mechanical hazards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Good lighting"
+      },
+      {
+        "id": "B",
+        "text": "Proper maintenance"
+      },
+      {
+        "id": "C",
+        "text": "Use of personal protective equipment"
+      },
+      {
+        "id": "D",
+        "text": "Slippery floors"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Proper maintenance",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_49",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the primary variable for determining the severity of an electric shock?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voltage"
+      },
+      {
+        "id": "B",
+        "text": "Current"
+      },
+      {
+        "id": "C",
+        "text": "Resistance"
+      },
+      {
+        "id": "D",
+        "text": "Frequency"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Voltage",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_50",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which gas is classified as a toxic gas due to its action on inhibiting the respiratory center?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon monoxide"
+      },
+      {
+        "id": "B",
+        "text": "Hydrogen sulfide"
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen"
+      },
+      {
+        "id": "D",
+        "text": "Oxygen"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Hydrogen sulfide",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_51",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the first aid measure for someone exposed to irritant gases causing respiratory distress?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Corticosteroids"
+      },
+      {
+        "id": "B",
+        "text": "Oxygen supply"
+      },
+      {
+        "id": "C",
+        "text": "CPR"
+      },
+      {
+        "id": "D",
+        "text": "Well-ventilated place"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Oxygen supply",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_52",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What category of diseases did the Web model of disease epidemiology better explain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-communicable diseases"
+      },
+      {
+        "id": "B",
+        "text": "Infectious diseases"
+      },
+      {
+        "id": "C",
+        "text": "Genetic diseases"
+      },
+      {
+        "id": "D",
+        "text": "Autoimmune diseases"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Non-communicable diseases",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_53",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which mechanism of action causes a combination of gas and hemoglobin in carbon monoxide poisoning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of carboxy-hemoglobin"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of respiratory center"
+      },
+      {
+        "id": "C",
+        "text": "Replacement of oxygen"
+      },
+      {
+        "id": "D",
+        "text": "Increase in cytochrome oxidase Physical Hazards."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Formation of carboxy-hemoglobin",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_54",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the definition of noise?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The DESIRED SOUND"
+      },
+      {
+        "id": "B",
+        "text": "The UNWANTED SOUND"
+      },
+      {
+        "id": "C",
+        "text": "The SILENT SOUND"
+      },
+      {
+        "id": "D",
+        "text": "The SOOTHING SOUND"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The UNWANTED SOUND",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_55",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "According to noise duration, which category includes sounds of explosions and firearms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continuous noise"
+      },
+      {
+        "id": "B",
+        "text": "Interrupted noise"
+      },
+      {
+        "id": "C",
+        "text": "Impulse and impact noise"
+      },
+      {
+        "id": "D",
+        "text": "Low frequency noise"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Interrupted noise",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_56",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the main effect of exposure to noise?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skin irritation"
+      },
+      {
+        "id": "B",
+        "text": "Hair loss"
+      },
+      {
+        "id": "C",
+        "text": "Loss of hearing"
+      },
+      {
+        "id": "D",
+        "text": "Improved vision"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Loss of hearing",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_57",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How is noise measured?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liter"
+      },
+      {
+        "id": "B",
+        "text": "Meter"
+      },
+      {
+        "id": "C",
+        "text": "Decibel"
+      },
+      {
+        "id": "D",
+        "text": "Watt"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Decibel",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_58",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the classification of whole body vibration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Segmental vibration"
+      },
+      {
+        "id": "B",
+        "text": "Low back pain"
+      },
+      {
+        "id": "C",
+        "text": "Impaired vision"
+      },
+      {
+        "id": "D",
+        "text": "Vasoconstriction"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Low back pain",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_59",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of radiation induces free radicals that attack cell constituents?",
+    "options": [
+      {
+        "id": "A",
+        "text": "lonizing radiation"
+      },
+      {
+        "id": "B",
+        "text": "Non-ionizing radiation"
+      },
+      {
+        "id": "C",
+        "text": "Infrared radiation"
+      },
+      {
+        "id": "D",
+        "text": "Ultraviolet radiation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: lonizing radiation",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_60",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a delayed effect of ionizing radiation exposure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat rash"
+      },
+      {
+        "id": "B",
+        "text": "Back pain"
+      },
+      {
+        "id": "C",
+        "text": "Skin cancer"
+      },
+      {
+        "id": "D",
+        "text": "Cataract"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Skin cancer",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_61",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the occupational exposure associated with non-ionizing radiation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Working in front of ovens"
+      },
+      {
+        "id": "B",
+        "text": "Handling radioactive materials"
+      },
+      {
+        "id": "C",
+        "text": "Airport security"
+      },
+      {
+        "id": "D",
+        "text": "Nuclear power plant operation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Working in front of ovens",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_62",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the main health effect of exposure to microwaves?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Frostbite"
+      },
+      {
+        "id": "B",
+        "text": "Skin cancer"
+      },
+      {
+        "id": "C",
+        "text": "Broken bones"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory issues"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Skin cancer",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_63",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How does decompression sickness occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Due to high atmospheric pressure"
+      },
+      {
+        "id": "B",
+        "text": "Increased blood circulation"
+      },
+      {
+        "id": "C",
+        "text": "Sudden reduction of ambient pressure"
+      },
+      {
+        "id": "D",
+        "text": "Overexposure to sunlight"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Sudden reduction of ambient pressure",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_64",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which occupational group is at risk of high altitude illness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Airline pilots"
+      },
+      {
+        "id": "B",
+        "text": "Deep sea divers"
+      },
+      {
+        "id": "C",
+        "text": "Tunnel builders"
+      },
+      {
+        "id": "D",
+        "text": "Farmers"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Deep sea divers",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_65",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the mechanism behind heat syncope?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vasodilation of blood vessels"
+      },
+      {
+        "id": "B",
+        "text": "Excessive sweating"
+      },
+      {
+        "id": "C",
+        "text": "High body temperature"
+      },
+      {
+        "id": "D",
+        "text": "Dehydration"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Vasodilation of blood vessels",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_66",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the main cause of heat exhaustion due to salt depletion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dilution of NaCl in the blood"
+      },
+      {
+        "id": "B",
+        "text": "High water intake"
+      },
+      {
+        "id": "C",
+        "text": "Excessive sweating"
+      },
+      {
+        "id": "D",
+        "text": "Lack of energy"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Dilution of NaCl in the blood",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_67",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the ultimate consequence of heat stroke?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rapid weight loss"
+      },
+      {
+        "id": "B",
+        "text": "Sudden muscle growth"
+      },
+      {
+        "id": "C",
+        "text": "Thermoregulatory failure"
+      },
+      {
+        "id": "D",
+        "text": "Enhanced brain function Prevention and Control of Occupational Hazards."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Thermoregulatory failure",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_68",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is a method of control of personal factors in prevention of occupational hazards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proper nutrition and health education"
+      },
+      {
+        "id": "B",
+        "text": "Modern machine design and maintenance"
+      },
+      {
+        "id": "C",
+        "text": "Provision of recreation facilities and good social relationship"
+      },
+      {
+        "id": "D",
+        "text": "Good nutrition and health education"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Provision of recreation facilities and good social relationship",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_69",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is included in the general prevention of occupational hazards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proper pre-employment examination"
+      },
+      {
+        "id": "B",
+        "text": "Assure safe building and maintenance"
+      },
+      {
+        "id": "C",
+        "text": "Provision of recreation facilities and good social relationship"
+      },
+      {
+        "id": "D",
+        "text": "Control of hazardous processes"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Proper pre-employment examination",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_70",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How can sanitation of the work environment be achieved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proper ventilation whether external or internal"
+      },
+      {
+        "id": "B",
+        "text": "Nutritional health education for workers"
+      },
+      {
+        "id": "C",
+        "text": "Use of protective medical devices"
+      },
+      {
+        "id": "D",
+        "text": "Good nutrition for the workers"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Proper ventilation whether external or internal",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_71",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which is an example of engineering control in prevention of occupational hazards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Good nutrition"
+      },
+      {
+        "id": "B",
+        "text": "Rehabilitation and pre-placement examination"
+      },
+      {
+        "id": "C",
+        "text": "Barrier creams for skin protection"
+      },
+      {
+        "id": "D",
+        "text": "Engineering control of dust by wetting down with water"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Engineering control of dust by wetting down with water",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_72",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the purpose of a pre-employment examination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ensure that worker is free from illness"
+      },
+      {
+        "id": "B",
+        "text": "Thorough history taking and investigations"
+      },
+      {
+        "id": "C",
+        "text": "Screening and early diagnosis of diseases"
+      },
+      {
+        "id": "D",
+        "text": "Establish an industrial feeding program"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Ensure that worker is free from illness",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_73",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How can special care be provided for vulnerable groups of workers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Provision of recreation facilities"
+      },
+      {
+        "id": "B",
+        "text": "Proper M.C.H. care for pregnant females"
+      },
+      {
+        "id": "C",
+        "text": "Sanitation of work environment"
+      },
+      {
+        "id": "D",
+        "text": "Control of hazardous processes"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Proper M.C.H. care for pregnant females",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_74",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the value of keeping and analyzing health records in the workplace?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Help in planning and evaluation of industrial health program"
+      },
+      {
+        "id": "B",
+        "text": "Rehabilitation and pre-placement examination"
+      },
+      {
+        "id": "C",
+        "text": "Nutritional health education for workers"
+      },
+      {
+        "id": "D",
+        "text": "Provision of recreation facilities"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Help in planning and evaluation of industrial health program",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_75",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which is an example of specific prevention of occupational hazards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "General health education"
+      },
+      {
+        "id": "B",
+        "text": "Evaluation of previously taken preventive measures"
+      },
+      {
+        "id": "C",
+        "text": "Periodic environment checking"
+      },
+      {
+        "id": "D",
+        "text": "Specific measures against occupational infections"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Specific measures against occupational infections",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_76",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the importance of periodic medical examination (P.M.E.)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give an opportunity for doctors and nurses to health educate workers"
+      },
+      {
+        "id": "B",
+        "text": "Value of keeping and analyzing health records"
+      },
+      {
+        "id": "C",
+        "text": "Ensure safe building and maintenance"
+      },
+      {
+        "id": "D",
+        "text": "Provision of recreation facilities"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Give an opportunity for doctors and nurses to health educate workers",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_77",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How can sanitation of the work environment be ensured through internal ventilation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Include proper window position and space"
+      },
+      {
+        "id": "B",
+        "text": "Impose limitations on working hours"
+      },
+      {
+        "id": "C",
+        "text": "Evaluation of workplace cleanliness"
+      },
+      {
+        "id": "D",
+        "text": "Provision of recreation facilities"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Include proper window position and space",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_78",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the purpose of the periodic checkup of the work environment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assure safe working environment"
+      },
+      {
+        "id": "B",
+        "text": "Control of working conditions"
+      },
+      {
+        "id": "C",
+        "text": "Ensure workers are free from accidents"
+      },
+      {
+        "id": "D",
+        "text": "Periodical medical examination"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Assure safe working environment",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_79",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How can the prevention of occupational hazards be achieved by engineering control?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Engineering control of dust by closed operating systems"
+      },
+      {
+        "id": "B",
+        "text": "Provision of recreation facilities at the workplace"
+      },
+      {
+        "id": "C",
+        "text": "Periodical technical and safety educational courses"
+      },
+      {
+        "id": "D",
+        "text": "Provision of incentives for workers free from accidents"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Engineering control of dust by closed operating systems",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_80",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which is an example of a specific measure against occupational infections?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Establishment of industrial feeding programs"
+      },
+      {
+        "id": "B",
+        "text": "Engineering control of noise by lead shielding"
+      },
+      {
+        "id": "C",
+        "text": "Selection of suitable jobs for workers"
+      },
+      {
+        "id": "D",
+        "text": "Specific measures against zoonotic diseases"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Specific measures against zoonotic diseases",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_81",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What can be achieved through the value of pre-employment examination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Establishment of industrial feeding program"
+      },
+      {
+        "id": "B",
+        "text": "Screening and early diagnosis of existing diseases"
+      },
+      {
+        "id": "C",
+        "text": "Assurance of worker's fitness for the job"
+      },
+      {
+        "id": "D",
+        "text": "Provision of recreational activities for workers"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Assurance of worker's fitness for the job",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_82",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How can sanitation of the work environment be ensured through external ventilation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Implementation of personal protective equipment"
+      },
+      {
+        "id": "B",
+        "text": "Provision of health education for workers"
+      },
+      {
+        "id": "C",
+        "text": "Proper placement of windows for ventilation"
+      },
+      {
+        "id": "D",
+        "text": "Healthy eating habits for workers"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Proper placement of windows for ventilation",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_83",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the importance of good nutrition in the prevention of occupational hazards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ensure workers are free from accidents"
+      },
+      {
+        "id": "B",
+        "text": "Improve worker productivity"
+      },
+      {
+        "id": "C",
+        "text": "Control of hazardous processes"
+      },
+      {
+        "id": "D",
+        "text": "Cater to workers’ health needs"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Cater to workers’ health needs",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_84",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How can the control of personal factors be achieved in prevention of occupational hazards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Provision of recreation facilities"
+      },
+      {
+        "id": "B",
+        "text": "Provision of suitable clothes and protective devices"
+      },
+      {
+        "id": "C",
+        "text": "Good nutrition and health education"
+      },
+      {
+        "id": "D",
+        "text": "General health education"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Good nutrition and health education",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_85",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the value of periodic medical examination (P.M.E.)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Periodic environment checking"
+      },
+      {
+        "id": "B",
+        "text": "Establishing an industrial feeding program"
+      },
+      {
+        "id": "C",
+        "text": "Early detection of diseases for better prognosis"
+      },
+      {
+        "id": "D",
+        "text": "General prevention by good nutrition"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Early detection of diseases for better prognosis",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_86",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following is an example of medical control methods?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Good housekeeping and organization"
+      },
+      {
+        "id": "B",
+        "text": "Pre-employment examination"
+      },
+      {
+        "id": "C",
+        "text": "Engineering control of noise"
+      },
+      {
+        "id": "D",
+        "text": "Health education about personal hygiene"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Pre-employment examination",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
+  },
+  {
+    "id": "must302_com_40_87",
+    "moduleId": "com",
+    "lectureIds": [],
+    "topic": "Community Medicine",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "How can engineering control help prevent occupational hazards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regular sanitation of the work environment"
+      },
+      {
+        "id": "B",
+        "text": "Sound conditioning to control noise"
+      },
+      {
+        "id": "C",
+        "text": "Rehabilitation and pre-placement examination"
+      },
+      {
+        "id": "D",
+        "text": "Control of pollution at its source"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Control of pollution at its source",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / تدريب (16)",
+        "driveId": "1qhPg6gZrKiFyAgfOCL9xB8JV4iLW3S99"
+      }
+    ]
   }
 ];

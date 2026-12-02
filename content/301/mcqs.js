@@ -13637,5 +13637,1502 @@ window.practiceQuestions = [
         "driveId": "1JjkFsDYAIPsObqsV3LLG6NOiApDv3rAo"
       }
     ]
+  },
+  {
+    "id": "must301_cns-2_18_3",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The relief produced by intravenous morphine dyspnea from pulmonary edema is associated with reduced:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perception of shortness of breath"
+      },
+      {
+        "id": "B",
+        "text": "Patient anxiety"
+      },
+      {
+        "id": "C",
+        "text": "Cardiac preload (reduced venous tone) and afterload (decreased peripheral resistance)"
+      },
+      {
+        "id": "D",
+        "text": "Allthe above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Allthe above. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_4",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Rhinorrhea, lacrimation, chills, gooseflesh, hyperventilation, hyperthermia, mydriasis, muscular aches, vomiting, diarrhea, anxiety and hostility are effects of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tolerance"
+      },
+      {
+        "id": "B",
+        "text": "Opioid overdosage"
+      },
+      {
+        "id": "C",
+        "text": "Drug interactions between opioid analgesics and sedative-hypnotics"
+      },
+      {
+        "id": "D",
+        "text": "Abstinence syndrome"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Abstinence syndrome. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_5",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The diagnostic triad of opioid overdosage is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mydriasis, coma and hyperventilation"
+      },
+      {
+        "id": "B",
+        "text": "Coma, depressed respiration and miosis"
+      },
+      {
+        "id": "C",
+        "text": "Mydriasis, chills and abdominal cramps"
+      },
+      {
+        "id": "D",
+        "text": "Miosis, tremor and vomiting"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Coma, depressed respiration and miosis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_7",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following local anesthetic is a short-acting drug?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Procaine"
+      },
+      {
+        "id": "B",
+        "text": "Tetracaine"
+      },
+      {
+        "id": "C",
+        "text": "Bupivacaine"
+      },
+      {
+        "id": "D",
+        "text": "Ropivacaine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Procaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_9",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Correct statements concerning bupivacaine include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ithas low cardiotoxicity"
+      },
+      {
+        "id": "B",
+        "text": "Ithas amide linkage"
+      },
+      {
+        "id": "C",
+        "text": "Itis a long-acting drug"
+      },
+      {
+        "id": "D",
+        "text": "Anintravenous injection can lead to seizures"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Ithas low cardiotoxicity. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_12",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "_ Which of the following is the most commonly used local anesthetic due to its rapid tissue penetration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Procaine"
+      },
+      {
+        "id": "B",
+        "text": "Benzocaine"
+      },
+      {
+        "id": "C",
+        "text": "Lidocaine"
+      },
+      {
+        "id": "D",
+        "text": "Bupivacaine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Lidocaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_13",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following agents is used only for surface anesthesia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lidocaine"
+      },
+      {
+        "id": "B",
+        "text": "Bupivacaine"
+      },
+      {
+        "id": "C",
+        "text": "Cocaine"
+      },
+      {
+        "id": "D",
+        "text": "Procaine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Cocaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_14",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which local anesthetic has a high potential for abuse and is restricted to topical use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lidocaine"
+      },
+      {
+        "id": "B",
+        "text": "Cocaine"
+      },
+      {
+        "id": "C",
+        "text": "Benzocaine"
+      },
+      {
+        "id": "D",
+        "text": "Procaine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Cocaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_15",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following local anesthetics has slow tissue penetration andis not used for surface anesthesia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lidocaine"
+      },
+      {
+        "id": "B",
+        "text": "Procaine"
+      },
+      {
+        "id": "C",
+        "text": "Cocaine"
+      },
+      {
+        "id": "D",
+        "text": "Benzocaine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Procaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_18",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Indicate the anesthetic agent of choice in patients with liver disease:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lidocaine"
+      },
+      {
+        "id": "B",
+        "text": "Bupivacaine"
+      },
+      {
+        "id": "C",
+        "text": "Procaine"
+      },
+      {
+        "id": "D",
+        "text": "Etidocaine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Procaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_19",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "- Which statement about Methylnaltrexone is TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It causes central withdrawal symptoms"
+      },
+      {
+        "id": "B",
+        "text": "Itreduces analgesic efficacy of opioids"
+      },
+      {
+        "id": "C",
+        "text": "It acts peripherally and does not affect central opioid effects"
+      },
+      {
+        "id": "D",
+        "text": "Itincreases opioid potency"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): It acts peripherally and does not affect central opioid effects. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_20",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The primary mechanism of action of local anesthetics is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activation of ligand-gated potassium channels"
+      },
+      {
+        "id": "B",
+        "text": "Blockade of voltage-gated sodium channels"
+      },
+      {
+        "id": "C",
+        "text": "Stimulation of voltage-gated N-type calcium channels"
+      },
+      {
+        "id": "D",
+        "text": "Blockade the GABA-gated chloride channels"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Blockade of voltage-gated sodium channels. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_21",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Indicate the drug, which has greater potency of the local anesthetic action:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lidocaine"
+      },
+      {
+        "id": "B",
+        "text": "Bupivacaine"
+      },
+      {
+        "id": "C",
+        "text": "Procaine"
+      },
+      {
+        "id": "D",
+        "text": "Mepivacaine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Bupivacaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_29",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Methylnaltrexone and Alvimopan are primarily used to treat:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Opioid overdose"
+      },
+      {
+        "id": "B",
+        "text": "Opioid-induced constipation and postoperative ileus"
+      },
+      {
+        "id": "C",
+        "text": "Neuropathic pain"
+      },
+      {
+        "id": "D",
+        "text": "Opioid addiction"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Opioid-induced constipation and postoperative ileus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_30",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following is a local anesthetic amide that has in addition an antiarrhythmic effect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cocaine"
+      },
+      {
+        "id": "B",
+        "text": "Lidocaine"
+      },
+      {
+        "id": "C",
+        "text": "Mepivacaine"
+      },
+      {
+        "id": "D",
+        "text": "Tetracaine ae"
+      },
+      {
+        "id": "E",
+        "text": "Benzocaine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Lidocaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_36",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following drugs is used in treatment of morphine or heroin addiction:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Butorphanol"
+      },
+      {
+        "id": "B",
+        "text": "Sufentanil"
+      },
+      {
+        "id": "C",
+        "text": "Alfentanil"
+      },
+      {
+        "id": "D",
+        "text": "Methadone"
+      },
+      {
+        "id": "E",
+        "text": "Dextropropoxyphene"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Methadone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_39",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "All are vasodilators except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Procaine"
+      },
+      {
+        "id": "B",
+        "text": "Lidocaine"
+      },
+      {
+        "id": "C",
+        "text": "Cocaine"
+      },
+      {
+        "id": "D",
+        "text": "Chlorprocaine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Cocaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_44",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Most cardiotoxic local anesthetic is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Procaine"
+      },
+      {
+        "id": "B",
+        "text": "Bupivacaine"
+      },
+      {
+        "id": "C",
+        "text": "Prilocaine"
+      },
+      {
+        "id": "D",
+        "text": "Tetracaine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Bupivacaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_45",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "N20 may be used in",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cancer patients"
+      },
+      {
+        "id": "B",
+        "text": "Acute pulmonary edema"
+      },
+      {
+        "id": "C",
+        "text": "Neuroleptanalgesia"
+      },
+      {
+        "id": "D",
+        "text": "Opioid withdrawal"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Neuroleptanalgesia. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_53",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "An addict presents with increased sweating, lacrimation, diarrhea, yawning and rhinorrhea. These symptoms may occur due to withdrawal of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heroin"
+      },
+      {
+        "id": "B",
+        "text": "Cocaine"
+      },
+      {
+        "id": "C",
+        "text": "Cannabis"
+      },
+      {
+        "id": "D",
+        "text": "Alcohol"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Heroin. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_60",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following are true about Neuroleptanalgesia except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Itcan be produced by injecting a combination of droperidol and fentanyl"
+      },
+      {
+        "id": "B",
+        "text": "Itcan cause loss of consciousness"
+      },
+      {
+        "id": "C",
+        "text": "Ithas antiemetic effect"
+      },
+      {
+        "id": "D",
+        "text": "It produces good Analgesia"
+      },
+      {
+        "id": "E",
+        "text": "Itcan be used during minor diagnostic procedures"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Itcan cause loss of consciousness. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_cns-2_18_67",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The following is not true concerning codeine:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibits cough center in medulla"
+      },
+      {
+        "id": "B",
+        "text": "Less potent antitussive than morphine"
+      },
+      {
+        "id": "C",
+        "text": "Diarrhea is a troublesome side effect"
+      },
+      {
+        "id": "D",
+        "text": "Analgesic"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Diarrhea is a troublesome side effect. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / تدريب (6)",
+        "driveId": "1HXivZ7TPnrSHU-5IlmYEoogtSUB5WeXi"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_2",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Complications of thiazide diuretic therapy include the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperlipidaemia & glucose intolerance"
+      },
+      {
+        "id": "B",
+        "text": "Hyponatremia., hypokalaemia & metabolic alkalosis"
+      },
+      {
+        "id": "C",
+        "text": "Hypercalciuria"
+      },
+      {
+        "id": "D",
+        "text": "Hyperuricemia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Hypercalciuria. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_3",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Indapamide has the following characters:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Can be given in sulphonamide allergy"
+      },
+      {
+        "id": "B",
+        "text": "It has less metabolic side effects than thiazides"
+      },
+      {
+        "id": "C",
+        "text": "Itis an important member of loop diuretics"
+      },
+      {
+        "id": "D",
+        "text": "AandB"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): AandB. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_4",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In impaired renal function, an effective thiazide diuretic is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrochlorothiazide"
+      },
+      {
+        "id": "B",
+        "text": "Chlorthalidone"
+      },
+      {
+        "id": "C",
+        "text": "Metolazone"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Metolazone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_5",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Frusemide and hydrochlorothiazide have opposite effects on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potassium excretion"
+      },
+      {
+        "id": "B",
+        "text": "Magnesium excretion"
+      },
+      {
+        "id": "C",
+        "text": "Calcium excretion"
+      },
+      {
+        "id": "D",
+        "text": "Uric acid excretion"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Calcium excretion. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_6",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Furosemide is useful for the treatment of the following conditions except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute pulmonary edema"
+      },
+      {
+        "id": "B",
+        "text": "Hypertensive encephalopathy"
+      },
+      {
+        "id": "C",
+        "text": "Acute renal failure"
+      },
+      {
+        "id": "D",
+        "text": "Hypercalciuria"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Hypercalciuria. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_8",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In patients with sulphonamide allergy, we can use:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrochlorothiazide"
+      },
+      {
+        "id": "B",
+        "text": "Bumetanide"
+      },
+      {
+        "id": "C",
+        "text": "Acetazolamide"
+      },
+      {
+        "id": "D",
+        "text": "Ethacrynic acid"
+      },
+      {
+        "id": "E",
+        "text": "Frusemide"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Ethacrynic acid. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_11",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Risk of ototoxicity with frusemide is increased by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ampicillin"
+      },
+      {
+        "id": "B",
+        "text": "Aminoglycosides"
+      },
+      {
+        "id": "C",
+        "text": "Both of the above"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Both of the above. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_20",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Aldosterone antagonists are not useful in the treatment of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypertension"
+      },
+      {
+        "id": "B",
+        "text": "Congestive heart failure"
+      },
+      {
+        "id": "C",
+        "text": "Gynecomastia"
+      },
+      {
+        "id": "D",
+        "text": "Hirsutism ,"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Gynecomastia. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_22",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Potassium sparing diuretics include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spironolactone"
+      },
+      {
+        "id": "B",
+        "text": "Triamterene"
+      },
+      {
+        "id": "C",
+        "text": "Amiloride i"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All of the above. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_24",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Most potent loop diuretic is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Furosemide"
+      },
+      {
+        "id": "B",
+        "text": "Bumetanide *"
+      },
+      {
+        "id": "C",
+        "text": "Torsemide"
+      },
+      {
+        "id": "D",
+        "text": "Ethacrynic acid"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Bumetanide *. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_25",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Both loop diuretics and thiazides can cause hypokalemia by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inhibiting proximal tubular K+ reabsorption"
+      },
+      {
+        "id": "B",
+        "text": "Inhibiting Na+-K+-2C1- cotransport in the ascending limb of loop of Henle"
+      },
+      {
+        "id": "C",
+        "text": "Increasing the availability of Na+ in the distal tubular fluid to exchange with interstitial K+"
+      },
+      {
+        "id": "D",
+        "text": "Potentiating the action of aldosterone"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Increasing the availability of Na+ in the distal tubular fluid to exchange with interstitial K+. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_27",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Amiloride differs from spironolactone in that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has greater natriuretic action"
+      },
+      {
+        "id": "B",
+        "text": "Its diuretic action is more in the presence of conditions with elevated aldosterone levels"
+      },
+      {
+        "id": "C",
+        "text": "It acts from the luminal membrane side of the distal tubular cells"
+      },
+      {
+        "id": "D",
+        "text": "It can cause hypokalemia on long term use"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): It acts from the luminal membrane side of the distal tubular cells. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_9_31",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "A 46-year-old female, Hajfa wahabi presented to the emergency with muscle weakness and cramping. He has been taking hydrochlorothiazide for recently diagnosed hypertension. Which of the following is the most likely the cause of his symptoms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypocalcemia"
+      },
+      {
+        "id": "B",
+        "text": "Hyponatremia"
+      },
+      {
+        "id": "C",
+        "text": "Hypokalemia"
+      },
+      {
+        "id": "D",
+        "text": "Hypoglycemia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Hypokalemia. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب (3)",
+        "driveId": "1UhX5psRXzHp1SQontYCjrnjsNTfgVDil"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_14_0",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following are the characteristic features ofurate stones EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are radio translucent"
+      },
+      {
+        "id": "B",
+        "text": "They are formed in acidic urine,"
+      },
+      {
+        "id": "C",
+        "text": "They are large and branched."
+      },
+      {
+        "id": "D",
+        "text": "More associated with cystitis"
+      },
+      {
+        "id": "E",
+        "text": "They form at renal pelvis or ureter,"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): They are large and branched.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه (2)",
+        "driveId": "1CqAeqq3EZwP-g1RyzETadkm2KK3NWePB"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_urs_14_1",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Females are more susceptible to urinary tact infection because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "High estrogen level"
+      },
+      {
+        "id": "B",
+        "text": "Short urethra"
+      },
+      {
+        "id": "C",
+        "text": "Low testosterone level"
+      },
+      {
+        "id": "D",
+        "text": "The immune system is weaker in females"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Short urethra. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه (2)",
+        "driveId": "1CqAeqq3EZwP-g1RyzETadkm2KK3NWePB"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_urs_14_4",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Factors predispose to pyelonephritis include all except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypertension"
+      },
+      {
+        "id": "B",
+        "text": "Diabetes mellitus"
+      },
+      {
+        "id": "C",
+        "text": "Bilharziasis"
+      },
+      {
+        "id": "D",
+        "text": "Urinary tract obstruction"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Hypertension. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه (2)",
+        "driveId": "1CqAeqq3EZwP-g1RyzETadkm2KK3NWePB"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_urs_14_7",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Microscopic picture of renal cell carcinoma inelude all except",
+    "options": [
+      {
+        "id": "A",
+        "text": "the stroma is very vascular"
+      },
+      {
+        "id": "B",
+        "text": "The cells have clear or granular cytoplasm"
+      },
+      {
+        "id": "C",
+        "text": "The cells contain mucin"
+      },
+      {
+        "id": "D",
+        "text": "It may show tubular or Papillary formation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): The cells contain mucin. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه (2)",
+        "driveId": "1CqAeqq3EZwP-g1RyzETadkm2KK3NWePB"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_urs_14_8",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Urinary stone may be complicated by all the following except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hematuria"
+      },
+      {
+        "id": "B",
+        "text": "Nephrotic syndrome"
+      },
+      {
+        "id": "C",
+        "text": "hydronephrosis"
+      },
+      {
+        "id": "D",
+        "text": "Ureteric stricture"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Nephrotic syndrome. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه (2)",
+        "driveId": "1CqAeqq3EZwP-g1RyzETadkm2KK3NWePB"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_urs_14_9",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following lesions cause enlargement of the kidney except",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydronephrosis"
+      },
+      {
+        "id": "B",
+        "text": "Hypernephroma"
+      },
+      {
+        "id": "C",
+        "text": "Acute pyelonephritis 4"
+      },
+      {
+        "id": "D",
+        "text": "Diabetic glomerulonephritis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Diabetic glomerulonephritis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه (2)",
+        "driveId": "1CqAeqq3EZwP-g1RyzETadkm2KK3NWePB"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_urs_14_10",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Hypernephroma is characterized by the following",
+    "options": [
+      {
+        "id": "A",
+        "text": "Malignant tumor"
+      },
+      {
+        "id": "B",
+        "text": "Early blood spread"
+      },
+      {
+        "id": "C",
+        "text": "Golden yellow color"
+      },
+      {
+        "id": "D",
+        "text": "All the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): All the above. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه (2)",
+        "driveId": "1CqAeqq3EZwP-g1RyzETadkm2KK3NWePB"
+      }
+    ],
+    "importance": 1
   }
 ];
