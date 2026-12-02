@@ -1845,6 +1845,10 @@ window.practiceQuestions = [
       {
         "file": "URS301 / تدريب (4)",
         "driveId": "1Te_nSAszgWHvJW2jDqA_yZcj0AAVmFoG"
+      },
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
       }
     ],
     "importance": 1
@@ -2202,6 +2206,10 @@ window.practiceQuestions = [
       {
         "file": "URS301 / تدريب (4)",
         "driveId": "1Te_nSAszgWHvJW2jDqA_yZcj0AAVmFoG"
+      },
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
       }
     ]
   },
@@ -2280,6 +2288,10 @@ window.practiceQuestions = [
       {
         "file": "URS301 / تدريب (4)",
         "driveId": "1Te_nSAszgWHvJW2jDqA_yZcj0AAVmFoG"
+      },
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
       }
     ]
   },
@@ -3034,6 +3046,10 @@ window.practiceQuestions = [
       {
         "file": "URS301 / مهمه (1)",
         "driveId": "1UmFPwXENIoPdOMXNSJ4uM4CV6bYJmc_L"
+      },
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
       }
     ],
     "importance": 1
@@ -3679,6 +3695,10 @@ window.practiceQuestions = [
       {
         "file": "URS301 / تدريب (4)",
         "driveId": "1Te_nSAszgWHvJW2jDqA_yZcj0AAVmFoG"
+      },
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
       }
     ]
   },
@@ -4648,6 +4668,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ],
     "importance": 1
@@ -4688,6 +4712,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ],
     "importance": 1
@@ -4764,6 +4792,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ],
     "importance": 1
@@ -6484,6 +6516,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / مهمه بتتكرر",
         "driveId": "1n_9j7y1u1HCDApcMxDvgf2dAgBhkHuRo"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ],
     "importance": 1
@@ -6556,6 +6592,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / مهمه بتتكرر",
         "driveId": "1n_9j7y1u1HCDApcMxDvgf2dAgBhkHuRo"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ],
     "importance": 1
@@ -7100,6 +7140,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7170,6 +7214,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7205,6 +7253,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7240,6 +7292,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7275,6 +7331,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7345,6 +7405,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7415,6 +7479,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7450,6 +7518,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7520,6 +7592,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7590,6 +7666,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -7625,6 +7705,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب (8)",
         "driveId": "1qxtkgKT7kSV3r5YTrA0-4sDQIwPOvRBh"
+      },
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
       }
     ]
   },
@@ -12296,6 +12380,10 @@ window.practiceQuestions = [
       {
         "file": "CNS-2 / تدريب",
         "driveId": "1NT4cg-_rL6eAsIRCjaBsHUh5nzHXfTBV"
+      },
+      {
+        "file": "CNS-2 / مهمه ",
+        "driveId": "1j8YtaKlST4h08TKxJJIAwztPd6e0BTZb"
       }
     ]
   },
@@ -15134,5 +15222,8874 @@ window.practiceQuestions = [
       }
     ],
     "importance": 1
+  },
+  {
+    "id": "must301_urs_1_0",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the ureter, one of the following statements is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pain sensation is carried from the ureter to the upper two thoracic and the upper two lumbar segments of the spinal cord"
+      },
+      {
+        "id": "B",
+        "text": "In the female, it is crossed by the vaginal artery just lateral to the cervix of the uterus"
+      },
+      {
+        "id": "C",
+        "text": "While lying on the psoas major, it is crossed by the genito-femoral nerve"
+      },
+      {
+        "id": "D",
+        "text": "It crosses the bifurcation of the common iliac artery"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: It crosses the bifurcation of the common iliac artery",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_1",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the kidney, one of the following statements is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The right kidney is slightly higher than the left kidney"
+      },
+      {
+        "id": "B",
+        "text": "The kidney is divided into five renovascular segments"
+      },
+      {
+        "id": "C",
+        "text": "At the hilum of the kidney, the renal artery lies anterior to the renal vein"
+      },
+      {
+        "id": "D",
+        "text": "The kidney and the suprarenal gland lie together within the same sheath of perirenal fascia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The kidney is divided into five renovascular segments",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_2",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the development of the kidney, mark one correct statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The collecting system of metanephros develops from the metanephric cap."
+      },
+      {
+        "id": "B",
+        "text": "The excretory system of metanephros develops from the ureteric bud."
+      },
+      {
+        "id": "C",
+        "text": "Early splitting of the ureteric bud results in duplication of the ureter."
+      },
+      {
+        "id": "D",
+        "text": "The ureteric bud arises from the paramesonephric duct."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Early splitting of the ureteric bud results in duplication of the ureter.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_3",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following part is derived from the metanephric cap:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bowman's capsule."
+      },
+      {
+        "id": "B",
+        "text": "Minor calyx."
+      },
+      {
+        "id": "C",
+        "text": "Pelvis of ureter."
+      },
+      {
+        "id": "D",
+        "text": "Collecting duct."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Bowman's capsule.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_4",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the development of the kidney, mark one correct statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The mesonephric ducts open cranially in the coelomic cavity."
+      },
+      {
+        "id": "B",
+        "text": "The kidney is lobulated in its early stages of development."
+      },
+      {
+        "id": "C",
+        "text": "The renal artery from the abdominal aorta supplies the kidney in all stages of its development."
+      },
+      {
+        "id": "D",
+        "text": "In early stages of development of the kidney, its hilum is directed dorsally."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The kidney is lobulated in its early stages of development.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_5",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the development of the urinary system, mark one correct statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The collecting part develops from the par-axial mesoderm."
+      },
+      {
+        "id": "B",
+        "text": "The excretory part develops from the paramesonephric duct."
+      },
+      {
+        "id": "C",
+        "text": "The kidneys develop in the pelvis then ascend to the abdominal cavity."
+      },
+      {
+        "id": "D",
+        "text": "Non union between the excretory and collecting parts results in formation agenesis of the kidney."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The excretory part develops from the paramesonephric duct.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_6",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following structure is derived from the ureteric bud:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Major Calyces."
+      },
+      {
+        "id": "B",
+        "text": "Bowman's capsule."
+      },
+      {
+        "id": "C",
+        "text": "Distal convoluted tubules."
+      },
+      {
+        "id": "D",
+        "text": "Proximal convoluted tubules."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Major Calyces.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_7",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the development of the urinary bladder and urethra, mark one correct statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epithelium of the urinary bladder is mesodermal in origin."
+      },
+      {
+        "id": "B",
+        "text": "Trigone of the urinary bladder is formed by absorption of the paramesonephric ducts."
+      },
+      {
+        "id": "C",
+        "text": "Pelvic part of urogenital sinus in male gives rise to membranous urethra and lower part of prostatic urethra."
+      },
+      {
+        "id": "D",
+        "text": "The lowermost part of the male urethra is mesodermal in origin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Pelvic part of urogenital sinus in male gives rise to membranous urethra and lower part of prostatic urethra.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_8",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following structure develops from the mesonephric duct in male:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paradidymis."
+      },
+      {
+        "id": "B",
+        "text": "Vasa efferentia."
+      },
+      {
+        "id": "C",
+        "text": "Seminal vesicle."
+      },
+      {
+        "id": "D",
+        "text": "Prostatic utricle."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Seminal vesicle.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_9",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which one of the following structures is a derivative of the mesonephric duct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ureter."
+      },
+      {
+        "id": "B",
+        "text": "Loop of Henle."
+      },
+      {
+        "id": "C",
+        "text": "Bowman's capsule."
+      },
+      {
+        "id": "D",
+        "text": "Appendix of testis."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Ureter.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_10",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the development of the gonads, mark one correct statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The primordial germ cells migrate along the dorsal mesentery of hindgut to reach the genital ridge."
+      },
+      {
+        "id": "B",
+        "text": "The developing testis is characterized by formation of a thin layer of tunica albuginea."
+      },
+      {
+        "id": "C",
+        "text": "Appearance of second generation of cortical cords is a characteristic of the developing testis."
+      },
+      {
+        "id": "D",
+        "text": "In the developing ovary, the medullary cords do not degenerate."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: The primordial germ cells migrate along the dorsal mesentery of hindgut to reach the genital ridge.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_11",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the descent of the testis, mark one correct statement:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The testis reaches the deep inguinal ring by the third month of development."
+      },
+      {
+        "id": "B",
+        "text": "The testis reaches the scrotum during the ninth month of development."
+      },
+      {
+        "id": "C",
+        "text": "Cryptorchism means persistence of the processus vaginalis."
+      },
+      {
+        "id": "D",
+        "text": "The lower part of the processus vaginalis forms the tunica albuginea."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The testis reaches the scrotum during the ninth month of development.",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_12",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following structures lies behind the left kidney:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The splenic vessels"
+      },
+      {
+        "id": "B",
+        "text": "The last rib"
+      },
+      {
+        "id": "C",
+        "text": "The stomach"
+      },
+      {
+        "id": "D",
+        "text": "The left colic flexure"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: The last rib",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_13",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "On tapping a hydrocele to aspirate the fluid, the needle will not pass through one of the following structures:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skin and Dartos muscle"
+      },
+      {
+        "id": "B",
+        "text": "Cremasteric muscle and fascia"
+      },
+      {
+        "id": "C",
+        "text": "Internal spermatic fascia"
+      },
+      {
+        "id": "D",
+        "text": "Tunica albuginea of the testis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Tunica albuginea of the testis",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_14",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the ureter, one of the following statements is not correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is about 25 cm long"
+      },
+      {
+        "id": "B",
+        "text": "It descends vertically along the tips of transverse processes of L2-L5"
+      },
+      {
+        "id": "C",
+        "text": "It is crossed in the abdomen by the gonadal artery"
+      },
+      {
+        "id": "D",
+        "text": "The inferior mesenteric vein lies on the lateral side of the left ureter"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: The inferior mesenteric vein lies on the lateral side of the left ureter",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_15",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the testis, one of the following statements is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Receives its arterial supply from the abdominal aorta"
+      },
+      {
+        "id": "B",
+        "text": "Has a venous drainage which ends on both sides in the renal veins"
+      },
+      {
+        "id": "C",
+        "text": "Has lymphatic drainage to the superficial inguinal lymph nodes"
+      },
+      {
+        "id": "D",
+        "text": "Is in the scrotum by the fifth month of intra-uterine life"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Receives its arterial supply from the abdominal aorta",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_16",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The right kidney is not related anteriorly:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Right lobe of liver"
+      },
+      {
+        "id": "B",
+        "text": "Right supra-renal gland"
+      },
+      {
+        "id": "C",
+        "text": "Right colic flexure"
+      },
+      {
+        "id": "D",
+        "text": "Right gonadal artery"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Right gonadal artery",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_17",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The left kidney is not related anteriorly to one of the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supra-renal gland"
+      },
+      {
+        "id": "B",
+        "text": "Stomach"
+      },
+      {
+        "id": "C",
+        "text": "Spleen"
+      },
+      {
+        "id": "D",
+        "text": "Liver"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Liver",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_18",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the testis, one of the following statements is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The left testicular vein is drained into the left renal vein"
+      },
+      {
+        "id": "B",
+        "text": "The artery of the vas is a branch of the inferior epigastric artery"
+      },
+      {
+        "id": "C",
+        "text": "The right testicular vein is drained into the right renal vein"
+      },
+      {
+        "id": "D",
+        "text": "Tunica vaginalis is the outer fibrous coat of the testis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: The left testicular vein is drained into the left renal vein",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_19",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following structures is not a content of the spermatic cord:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Testicular artery"
+      },
+      {
+        "id": "B",
+        "text": "Vas deferens"
+      },
+      {
+        "id": "C",
+        "text": "Iliohypogastric nerve"
+      },
+      {
+        "id": "D",
+        "text": "Pampiniform plexus of veins"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Iliohypogastric nerve",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_20",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the conjoint tendon, one of the following statements is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lies in the medial half of the posterior wall of the inguinal canal"
+      },
+      {
+        "id": "B",
+        "text": "It is controlled by the iliohypogastric nerve"
+      },
+      {
+        "id": "C",
+        "text": "It lies posterior to the lower part of the rectus sheath"
+      },
+      {
+        "id": "D",
+        "text": "It is formed of the fused arched fibers of the external oblique and transversus abdominis muscles"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: It lies in the medial half of the posterior wall of the inguinal canal",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_1_21",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Regarding the epididymis, one of the following statements is correct:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lies along the posterior border of the testis"
+      },
+      {
+        "id": "B",
+        "text": "Its sinus is lined by tunica vaginalis"
+      },
+      {
+        "id": "C",
+        "text": "Its body is 20 feet long"
+      },
+      {
+        "id": "D",
+        "text": "It lies on the medial side of the vas deferens"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: It lies on the medial side of the vas deferens",
+    "sources": [
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت ",
+        "driveId": "1RuD8TuQaMi1auDNdNhjanBluihYhZ8XK"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_0",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Furosemide is useful for the treatment of the following conditions except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute pulmonary edema"
+      },
+      {
+        "id": "B",
+        "text": "Acute renal failure"
+      },
+      {
+        "id": "C",
+        "text": "Hypertensive encephalopathy"
+      },
+      {
+        "id": "D",
+        "text": "Hypercalcuria"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Hypercalcuria",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_1",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following is not true concerning management of refractoriness to loop diuretics",
+    "options": [
+      {
+        "id": "A",
+        "text": "The diuretic is mixed with albumin and given IV."
+      },
+      {
+        "id": "B",
+        "text": "Triamterene counteracts the increase in Na+ reabsorption, 2° to hypertrophy of distal tubular cells"
+      },
+      {
+        "id": "C",
+        "text": "Increase furosemide dose to 5 folds & that of bumetanide to 10 folds"
+      },
+      {
+        "id": "D",
+        "text": "Spironolactone counteracts aldosterone dependent Na+ reabsorption in distal tubules"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Increase furosemide dose to 5 folds & that of bumetanide to 10 folds",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_2",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In patients with sulfonamide allergy, we can use:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrochlorothiazide"
+      },
+      {
+        "id": "B",
+        "text": "Bumetanide"
+      },
+      {
+        "id": "C",
+        "text": "Acetazolamide"
+      },
+      {
+        "id": "D",
+        "text": "Ethacrynic acid"
+      },
+      {
+        "id": "E",
+        "text": "Frusemide"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Ethacrynic acid",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_3",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Intravenous furosemide is used for rapid control of symptoms in acute left ventricular failure. It provides quick relief of dyspnoea by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Producing bronchodilation"
+      },
+      {
+        "id": "B",
+        "text": "Causing rapid diuresis and reducing circulating"
+      },
+      {
+        "id": "C",
+        "text": "blood volume"
+      },
+      {
+        "id": "D",
+        "text": "Causing venodilation"
+      },
+      {
+        "id": "E",
+        "text": "Stimulating left ventricular contractility"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Causing venodilation",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_4",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Most potent loop diuretic is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Furosamide"
+      },
+      {
+        "id": "B",
+        "text": "Bumetanide"
+      },
+      {
+        "id": "C",
+        "text": "Torsemide"
+      },
+      {
+        "id": "D",
+        "text": "Ethacrynic acid"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Furosamide",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_5",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Furosemide should not be administered with NSAIDs because latter:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevent platelet aggregation"
+      },
+      {
+        "id": "B",
+        "text": "Inhibit prostacyclin synthesis"
+      },
+      {
+        "id": "C",
+        "text": "Decrease sodium reabsorption"
+      },
+      {
+        "id": "D",
+        "text": "Increase the secretion of furosemide in urine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Inhibit prostacyclin synthesis",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_6",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All of the following diuretics inhibit Na+-K+-2Cl- symporter, EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Furosemide"
+      },
+      {
+        "id": "B",
+        "text": "Thiazide"
+      },
+      {
+        "id": "C",
+        "text": "Ethacrynic acid"
+      },
+      {
+        "id": "D",
+        "text": "Torsemide"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Thiazide. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_7",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Furosemide causes all except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperglycemia"
+      },
+      {
+        "id": "B",
+        "text": "Hypomagnesemia"
+      },
+      {
+        "id": "C",
+        "text": "Hypokalemia"
+      },
+      {
+        "id": "D",
+        "text": "Acidosis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Acidosis",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_8",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Furosemide is useful in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypertension"
+      },
+      {
+        "id": "B",
+        "text": "Refractory oedema"
+      },
+      {
+        "id": "C",
+        "text": "Hypocalcemia"
+      },
+      {
+        "id": "D",
+        "text": "Hypokalemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Refractory oedema",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_9",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Chronic use of this drug can lead to distal tubular hypertrophy, which may reduce its diuretic effect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetazolamide (Diamox)"
+      },
+      {
+        "id": "B",
+        "text": "Amiloride (Midamor)"
+      },
+      {
+        "id": "C",
+        "text": "Furosemide (Lasix)"
+      },
+      {
+        "id": "D",
+        "text": "Hydrochlorothiazide (HydroDiuril)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Hydrochlorothiazide (HydroDiuril)",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_10",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The drug can cause ototoxicity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Furosemide (Lasix)"
+      },
+      {
+        "id": "B",
+        "text": "Acetazolamide (Diamox)"
+      },
+      {
+        "id": "C",
+        "text": "Both of the above"
+      },
+      {
+        "id": "D",
+        "text": "Neither of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Furosemide (Lasix)",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_11",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The drug acts by competitively blocking the Na+/K+/2Cl- cotransporter:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loop diuretics"
+      },
+      {
+        "id": "B",
+        "text": "Thiazide diuretics"
+      },
+      {
+        "id": "C",
+        "text": "Potassium-sparing diuretics"
+      },
+      {
+        "id": "D",
+        "text": "Carbonic anhydrase inhibitors"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Loop diuretics",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_12",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The drug is the most potent diuretic:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loop diuretics"
+      },
+      {
+        "id": "B",
+        "text": "Thiazide diuretics"
+      },
+      {
+        "id": "C",
+        "text": "Potassium-sparing diuretics"
+      },
+      {
+        "id": "D",
+        "text": "Carbonic anhydrase inhibitors"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Loop diuretics",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_13",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The drug can cause ototoxicity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetazolamide (Diamox)"
+      },
+      {
+        "id": "B",
+        "text": "Furosemide (Lasix)"
+      },
+      {
+        "id": "C",
+        "text": "Hydrochlorothiazide (Hydrodiuril)"
+      },
+      {
+        "id": "D",
+        "text": "Amiloride (Midamor)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Furosemide (Lasix)",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_14",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The drug blocks the sodium/potassium/chloride cotransporter in the thick ascending loop of Henle:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetazolamide (Diamox)"
+      },
+      {
+        "id": "B",
+        "text": "Furosemide (Lasix)"
+      },
+      {
+        "id": "C",
+        "text": "Hydrochlorothiazide (Hydrodiuril)"
+      },
+      {
+        "id": "D",
+        "text": "Amiloride (Midamor)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Furosemide (Lasix)",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_15",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The drug is one of the most potent diuretics:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetazolamide (Diamox)"
+      },
+      {
+        "id": "B",
+        "text": "Furosemide (Lasix)"
+      },
+      {
+        "id": "C",
+        "text": "Hydrochlorothiazide (Hydrodiuril)"
+      },
+      {
+        "id": "D",
+        "text": "Amiloride (Midamor)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Furosemide (Lasix)",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_5_16",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The drug competitively blocks chloride channels and prevents movement of sodium, potassium, and chloride into the renal tubular cells:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Furosemide (Lasix)"
+      },
+      {
+        "id": "B",
+        "text": "Acetazolamide (Diamox)"
+      },
+      {
+        "id": "C",
+        "text": "Triamterene (Dyrenium)"
+      },
+      {
+        "id": "D",
+        "text": "Mannitol (Osmitrol)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Furosemide (Lasix)",
+    "sources": [
+      {
+        "file": "URS301 / امتحانات سنين فاتت  (1)",
+        "driveId": "1nZvagohhT5gKyZP-bUnxHYRanDrtCAkM"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_0",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The kidney has the following features except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is retroperitoneal."
+      },
+      {
+        "id": "B",
+        "text": "It is related to the quadratus lumborum muscle."
+      },
+      {
+        "id": "C",
+        "text": "Posterior relations are the same on both sides"
+      },
+      {
+        "id": "D",
+        "text": "The right kidney is a part of the stomach bed."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): The right kidney is a part of the stomach bed.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_1",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The ureter has the following features except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lies behind the vas deferens in males."
+      },
+      {
+        "id": "B",
+        "text": "Its intramural part lies outside the back of the urinary bladder."
+      },
+      {
+        "id": "C",
+        "text": "Is related to the psoas major muscle."
+      },
+      {
+        "id": "D",
+        "text": "It is crossed by the uterine artery in females."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Its intramural part lies outside the back of the urinary bladder.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_2",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The kidney has the following features except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The diaphragm forms a part of the muscle bed of the kidney."
+      },
+      {
+        "id": "B",
+        "text": "The hilum of the kidney lies in the transpyloric plane."
+      },
+      {
+        "id": "C",
+        "text": "The suprarenal gland lies within the renal fascia."
+      },
+      {
+        "id": "D",
+        "text": "Anterior relations are the same on both sides."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Anterior relations are the same on both sides.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_3",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The ureter has the following features except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its part in the wall of the bladder is called intramural part."
+      },
+      {
+        "id": "B",
+        "text": "The ureter descends in front of the quadrates lamborum muscle."
+      },
+      {
+        "id": "C",
+        "text": "It lies in front of seminal vesicle in males."
+      },
+      {
+        "id": "D",
+        "text": "It is related to cervix of the uterus in females."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): The ureter descends in front of the quadrates lamborum muscle.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_4",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The right ureter is crossed by one of the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sigmoid mesocolon."
+      },
+      {
+        "id": "B",
+        "text": "Transverse mesocolon."
+      },
+      {
+        "id": "C",
+        "text": "Mesentry of the small intestine."
+      },
+      {
+        "id": "D",
+        "text": "Inferior mesenteric artery."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Mesentry of the small intestine.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_5",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The ureter descends on the surface of one of the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quadratus lamborum muscle."
+      },
+      {
+        "id": "B",
+        "text": "Psoas major muscle."
+      },
+      {
+        "id": "C",
+        "text": "Transversus abdominis muscle."
+      },
+      {
+        "id": "D",
+        "text": "Diaphragm."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Psoas major muscle.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_6",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following nerves lies behind the kidney & enters the inguinal canal:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ilio-hypogastric nerve."
+      },
+      {
+        "id": "B",
+        "text": "Subcostal nerve."
+      },
+      {
+        "id": "C",
+        "text": "Ilio-inguinal nerve."
+      },
+      {
+        "id": "D",
+        "text": "Lateral cutaneous nerve of the thigh."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Ilio-inguinal nerve.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_7",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The renal vessels:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The right renal vein is longer than the left one."
+      },
+      {
+        "id": "B",
+        "text": "The right renal artery runs in front of the inferior vena cava."
+      },
+      {
+        "id": "C",
+        "text": "The left renal vein receives the left testicular vein."
+      },
+      {
+        "id": "D",
+        "text": "The left renal artery runs above the pancreas."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): The left renal vein receives the left testicular vein.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_8",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In the female the ureter has the following features EXCEPT ONE:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lies 1 inch lateral to the cervix."
+      },
+      {
+        "id": "B",
+        "text": "lies in front of the ovary."
+      },
+      {
+        "id": "C",
+        "text": "lies in the root of the broad ligament."
+      },
+      {
+        "id": "D",
+        "text": "related to the vagina."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): lies in front of the ovary.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_9",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The ureter has the following features EXCEPT ONE:",
+    "options": [
+      {
+        "id": "A",
+        "text": "in the male it lies behind the vas deferens."
+      },
+      {
+        "id": "B",
+        "text": "its intramural part lies outside the back of the urinary bladder."
+      },
+      {
+        "id": "C",
+        "text": "is related to the levator ani muscle."
+      },
+      {
+        "id": "D",
+        "text": "in the female it is crossed by the uterine artery."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): its intramural part lies outside the back of the urinary bladder.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_10",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The kidney lies opposite the following vertebrae EXCEPT ONE:",
+    "options": [
+      {
+        "id": "A",
+        "text": "12th thoracic."
+      },
+      {
+        "id": "B",
+        "text": "1st lumbar."
+      },
+      {
+        "id": "C",
+        "text": "3rd lumbar."
+      },
+      {
+        "id": "D",
+        "text": "4th lumbar."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): 4th lumbar.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_11",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following is correct concerning the renal vessels:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the right renal vein is longer than the left one"
+      },
+      {
+        "id": "B",
+        "text": "the right renal artery runs in front of the superior vena cava"
+      },
+      {
+        "id": "C",
+        "text": "the left renal vein receives the left suprarenal vein"
+      },
+      {
+        "id": "D",
+        "text": "The left renal artery runs above the pancreas"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): the left renal vein receives the left suprarenal vein. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_12",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The right renal artery passes behind one of the following structures:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Body of the pancreas."
+      },
+      {
+        "id": "B",
+        "text": "Splenic vein."
+      },
+      {
+        "id": "C",
+        "text": "Inferior vena cava."
+      },
+      {
+        "id": "D",
+        "text": "Left renal vein."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Inferior vena cava.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_13",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following is incorrect about the coverings of the kidney:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pararenal fat."
+      },
+      {
+        "id": "B",
+        "text": "Perirenal fat surrounds the kidney and suprarenal gland."
+      },
+      {
+        "id": "C",
+        "text": "Renal fascia."
+      },
+      {
+        "id": "D",
+        "text": "Fibrous capsule"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Perirenal fat surrounds the kidney and suprarenal gland.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_14",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The nephrons of the kidney develop from one of the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mesonephros."
+      },
+      {
+        "id": "B",
+        "text": "Ureteric bud."
+      },
+      {
+        "id": "C",
+        "text": "Metanephros."
+      },
+      {
+        "id": "D",
+        "text": "Genital ridge."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Metanephros.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_15",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "One of the following is a feature of the ureter:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has arterial supply from the renal artery only."
+      },
+      {
+        "id": "B",
+        "text": "It is about 10 cm long in adult"
+      },
+      {
+        "id": "C",
+        "text": "It opens in the inferolateral surface of the bladder"
+      },
+      {
+        "id": "D",
+        "text": "It becomes ureter proper at lower end of the kidney"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): It becomes ureter proper at lower end of the kidney. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_16",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The anterior relations of the right ureter are the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Duodenum."
+      },
+      {
+        "id": "B",
+        "text": "Root of mesentery."
+      },
+      {
+        "id": "C",
+        "text": "Sigmoid colon."
+      },
+      {
+        "id": "D",
+        "text": "Right colic vessels."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Sigmoid colon.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_17",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which one of the following is an anterior relation to the right kidney?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stomach."
+      },
+      {
+        "id": "B",
+        "text": "2nd part of duodenum."
+      },
+      {
+        "id": "C",
+        "text": "Spleen."
+      },
+      {
+        "id": "D",
+        "text": "Left colic flexure."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): 2nd part of duodenum.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_18",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In ureteric colic, the pain radiating to the upper part of front of thigh and contraction of cremaster muscle, occurs due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The irritation of T10."
+      },
+      {
+        "id": "B",
+        "text": "The ureter crosses the genitofemoral nerve (L1, L2)."
+      },
+      {
+        "id": "C",
+        "text": "The irritation of the T12, L1 nerve."
+      },
+      {
+        "id": "D",
+        "text": "The irritation of L1 nerve."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): The ureter crosses the genitofemoral nerve (L1, L2).. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_19",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The Aortic Opening of Diaphragm is present at the level of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The 8th thoracic vertebra."
+      },
+      {
+        "id": "B",
+        "text": "The 10th thoracic vertebra."
+      },
+      {
+        "id": "C",
+        "text": "The 11th thoracic vertebra."
+      },
+      {
+        "id": "D",
+        "text": "The 12th thoracic vertebra."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): The 12th thoracic vertebra.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_7_20",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Anatomy",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The ureter develops from the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ureteric bud."
+      },
+      {
+        "id": "B",
+        "text": "Metanephric cap."
+      },
+      {
+        "id": "C",
+        "text": "Urogenital sinus."
+      },
+      {
+        "id": "D",
+        "text": "Para-mesonephric ducts."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Ureteric bud.. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / مهمه بيجي منها",
+        "driveId": "10R3FX6PaAEgYoqiJySW5ggcWYridvbrD"
+      },
+      {
+        "file": "URS301 / مهمه",
+        "driveId": "17VmVsmJPQV5Y5KEZmLK_gkPTm6g2_Wm4"
+      },
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_11_0",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 56 years old male presented with heavy proteinuria, generalized edema and hypoproteinemia. Renal biopsy revealed fusion of the foot processes of the podocytes in most glomeruli, vacuolar degeneration and hyaline cast in renal tubules. The most possible diagnosis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Renal cell carcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Acute diffuse glomerulonephritis"
+      },
+      {
+        "id": "C",
+        "text": "Hydronephrosis"
+      },
+      {
+        "id": "D",
+        "text": "Nephrotic syndrome"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Nephrotic syndrome. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_11_1",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Wilms tumor arises from",
+    "options": [
+      {
+        "id": "A",
+        "text": "Totipotent germ cells"
+      },
+      {
+        "id": "B",
+        "text": "Primitive blastema mesenchymal cells"
+      },
+      {
+        "id": "C",
+        "text": "Renal tubular epithelial cells"
+      },
+      {
+        "id": "D",
+        "text": "Vascular endothelial cells"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Primitive blastema mesenchymal cells. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_11_2",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Polycythemia in patient with renal cell carcinoma is due to",
+    "options": [
+      {
+        "id": "A",
+        "text": "Infiltration of renal pelvis"
+      },
+      {
+        "id": "B",
+        "text": "Due to associated anemia"
+      },
+      {
+        "id": "C",
+        "text": "Paraneoplastic syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Associating renal cell failure"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Paraneoplastic syndrome. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_urs_11_3",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 71 year-old male, with a previous stroke and poor mobility came to the hospital and was reported by relatives with complaints of pruritus and pain in the periurethral area for seven days, with evidence of a small organism in the surface of the urethral catheter. In the hospital, there was a presence of larvae after traction of the urethral catheter and it was possible to manually remove the larvae from the urethral orifice. What is the diagnostic stage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microfilariae of Wuchereria bancrofti"
+      },
+      {
+        "id": "B",
+        "text": "Postieror spiarcles of Musca"
+      },
+      {
+        "id": "C",
+        "text": "Shistosoma haematobium Egg"
+      },
+      {
+        "id": "D",
+        "text": "Trichomonas vaginalis trophozoite"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Postieror spiarcles of Musca. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "URS301 / امتحان سنين فاتت ",
+        "driveId": "1XxjYE1yZLUl6A7Tse4NZPRf_YUow62bz"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_0",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following micro-organisms is considered the first cause of neonatal meningitis:",
+    "options": [
+      {
+        "id": "A",
+        "text": "L. monocytogenes"
+      },
+      {
+        "id": "B",
+        "text": "St. pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "St. agalactiae"
+      },
+      {
+        "id": "D",
+        "text": "E. coli"
+      },
+      {
+        "id": "E",
+        "text": "N. meningitides"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: St. agalactiae",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_1",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An 8-day-old infant has developed fever, irritability, decreased level of consciousness and a full anterior fontanelle. Prenatal laboratory tests results are not available, as the infant's mother received no prenatal care and delivered at home at 36 weeks' gestation. What routine prophylactic intrapartum antibiotic could the mother have been treated with in order to eradicate the likely cause of the infant's illness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fluconazole"
+      },
+      {
+        "id": "B",
+        "text": "Metronidazole"
+      },
+      {
+        "id": "C",
+        "text": "Moxifloxacin"
+      },
+      {
+        "id": "D",
+        "text": "Penicillin"
+      },
+      {
+        "id": "E",
+        "text": "Vancomycin"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Penicillin",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_2",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Rabies is a zoonotic disease caused by rabies virus. Which of the following statements best describe this disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has very short incubation period."
+      },
+      {
+        "id": "B",
+        "text": "Rabies virus is reached the CNS via blood."
+      },
+      {
+        "id": "C",
+        "text": "Post exposure vaccination is not successful."
+      },
+      {
+        "id": "D",
+        "text": "Recovery and survival are the rules."
+      },
+      {
+        "id": "E",
+        "text": "Rabies is a preventable viral disease."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Rabies is a preventable viral disease.",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_3",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Viral vaccines are the most effective mechanism of controlling disease in the population. Which of the following best describes the presently available for rabies in human?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Live attenuated vaccines."
+      },
+      {
+        "id": "B",
+        "text": "Synthetic lipid vaccine."
+      },
+      {
+        "id": "C",
+        "text": "Polysaccharide vaccine."
+      },
+      {
+        "id": "D",
+        "text": "Inactivated whole virus vaccines."
+      },
+      {
+        "id": "E",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Inactivated whole virus vaccines.",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_4",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 3-year-old is diagnosed with bacterial meningitis. Cerebrospinal fluid grows out gram-positive cocci in short chains and diplococci. This is most likely to be which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Group B Streptococcus"
+      },
+      {
+        "id": "B",
+        "text": "Salmonella"
+      },
+      {
+        "id": "C",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "E",
+        "text": "Streptococcus pneumonia"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus pneumonia",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_5",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following organisms produces double zone haemolysis on blood agar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus saprophyticus"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus agalactiae"
+      },
+      {
+        "id": "E",
+        "text": "Streptococcus viridians"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Streptococcus agalactiae",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_6",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Virulence of Niesseria meningitides is due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exotoxin production"
+      },
+      {
+        "id": "B",
+        "text": "DNAse production"
+      },
+      {
+        "id": "C",
+        "text": "Polysaccharide capsule"
+      },
+      {
+        "id": "D",
+        "text": "Fibrinolysin production"
+      },
+      {
+        "id": "E",
+        "text": "Leukocidin production"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Polysaccharide capsule",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_7",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The drug of choice for preventing epidemic cerebrospinal meningitis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin"
+      },
+      {
+        "id": "B",
+        "text": "Tetracycline"
+      },
+      {
+        "id": "C",
+        "text": "Chloramphenicol"
+      },
+      {
+        "id": "D",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "E",
+        "text": "Sulfonamides"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Rifampicin",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_8",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Neisseria species are positive for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coagulase"
+      },
+      {
+        "id": "B",
+        "text": "Indole"
+      },
+      {
+        "id": "C",
+        "text": "Oxidase"
+      },
+      {
+        "id": "D",
+        "text": "DNAse"
+      },
+      {
+        "id": "E",
+        "text": "Leukocidin"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Oxidase",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_9",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Neisseria meningitides carriers harbour the organism in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Skin"
+      },
+      {
+        "id": "B",
+        "text": "Blood"
+      },
+      {
+        "id": "C",
+        "text": "Stool"
+      },
+      {
+        "id": "D",
+        "text": "Nasopharynx"
+      },
+      {
+        "id": "E",
+        "text": "Oral cavity"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Nasopharynx",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_10",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which is the best way to prevent meningococcal meningitis in individuals intimately exposed to the disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vaccinate them against Neisseria meningitidis."
+      },
+      {
+        "id": "B",
+        "text": "Treat them with the antibiotic rifampicin."
+      },
+      {
+        "id": "C",
+        "text": "Culture their throat and hospitalize them for observation."
+      },
+      {
+        "id": "D",
+        "text": "Withdraw a sample of spinal fluid and begin antibacterial treatment if the cell count is high and the glucose is low."
+      },
+      {
+        "id": "E",
+        "text": "Have them return to their usual activities, but seek medical evaluation if symptoms of meningitis occur."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Treat them with the antibiotic rifampicin.",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_11",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 2-year-old child was admitted to the hospital with acute meningitis. The Gram stain revealed Gram-positive short rods, and the mother indicated that the child had received “all” of the meningitis vaccinations. What is the most likely cause of the disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "N. meningitidis, group A"
+      },
+      {
+        "id": "B",
+        "text": "N. meningitidis, group C"
+      },
+      {
+        "id": "C",
+        "text": "Listeria"
+      },
+      {
+        "id": "D",
+        "text": "S. pneumoniae"
+      },
+      {
+        "id": "E",
+        "text": "H. influenza"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Listeria",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_12",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The major virulence factor of Haemophilus influenzae type b is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its surface pili"
+      },
+      {
+        "id": "B",
+        "text": "Its surface polysaccharides"
+      },
+      {
+        "id": "C",
+        "text": "Its cell wall"
+      },
+      {
+        "id": "D",
+        "text": "Its cell membrane"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Its surface polysaccharides",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_13",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Important in the laboratory detection of Haemophilus influenzae is that it is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Beta hemolytic on sheep blood agar"
+      },
+      {
+        "id": "B",
+        "text": "Catalase positive"
+      },
+      {
+        "id": "C",
+        "text": "Exopigment-producer"
+      },
+      {
+        "id": "D",
+        "text": "Anaerobic"
+      },
+      {
+        "id": "E",
+        "text": "Fastidious"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Catalase positive",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_14",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All of the following statements considering H. influenzae are correct EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is pleomorphic Gram-negative bacilli"
+      },
+      {
+        "id": "B",
+        "text": "It often grows on simple media"
+      },
+      {
+        "id": "C",
+        "text": "Capsulated strain type b is highly virulent"
+      },
+      {
+        "id": "D",
+        "text": "It causes meningitis in young children"
+      },
+      {
+        "id": "E",
+        "text": "It can cause septic arthritis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It often grows on simple media",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_15",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The antibiotic of choice for treatment of meningitis caused by H. influenza is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin"
+      },
+      {
+        "id": "B",
+        "text": "Ceftriaxone"
+      },
+      {
+        "id": "C",
+        "text": "Rifampicin"
+      },
+      {
+        "id": "D",
+        "text": "Tetracycline"
+      },
+      {
+        "id": "E",
+        "text": "Gentamycin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Ceftriaxone",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_16",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The H. influenzae vaccine contains which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lipopolysaccharide (LPS)"
+      },
+      {
+        "id": "B",
+        "text": "Live attenuated H. influenzae"
+      },
+      {
+        "id": "C",
+        "text": "Polypeptide antigens containing D-glutamate"
+      },
+      {
+        "id": "D",
+        "text": "Polyribitol phosphate antigens"
+      },
+      {
+        "id": "E",
+        "text": "Toxoids"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Polyribitol phosphate antigens",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_17",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Vaccination against which bacterial species has been most successful at reducing the number of cases of invasive diseases, including meningitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "B",
+        "text": "Haemophilus influenzae b"
+      },
+      {
+        "id": "C",
+        "text": "Listeria monocytogenes"
+      },
+      {
+        "id": "D",
+        "text": "Neisseria meningitidis"
+      },
+      {
+        "id": "E",
+        "text": "Streptococcus pneumonia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Haemophilus influenzae b",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_18",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The source of N. meningitides is the nasopharynx of human carriers who exhibit no symptoms. The ability of this bacterium to colonize the respiratory mucosa is associated with its ability to synthesize which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coagulase."
+      },
+      {
+        "id": "B",
+        "text": "Collagenase."
+      },
+      {
+        "id": "C",
+        "text": "Capsule."
+      },
+      {
+        "id": "D",
+        "text": "Lipases."
+      },
+      {
+        "id": "E",
+        "text": "Pili."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Pili.",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_19",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 22-year-old female presents with a sudden onset of fever of 39 °C and a severe headache. Nuchal rigidity and papilledema are seen on physical examination. Gram stain of the cerebral spinal fluid showed Gram-negative diplococci. What is the drug of choice for treating the young woman in the above case?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Azithromycin."
+      },
+      {
+        "id": "B",
+        "text": "Aztreonam."
+      },
+      {
+        "id": "C",
+        "text": "Cefazolin."
+      },
+      {
+        "id": "D",
+        "text": "Imipenem."
+      },
+      {
+        "id": "E",
+        "text": "Penicillin."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Penicillin.",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_20",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "How could the infection in the above case have best been prevented?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Improved sanitation within the dormitory."
+      },
+      {
+        "id": "B",
+        "text": "Hand washing and use of hand sanitation gel."
+      },
+      {
+        "id": "C",
+        "text": "Prophylactic g-globulin."
+      },
+      {
+        "id": "D",
+        "text": "Prophylactic ribavirin."
+      },
+      {
+        "id": "E",
+        "text": "Vaccination."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Vaccination.",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_21",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is encapsulated yeast:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Candida albicans"
+      },
+      {
+        "id": "B",
+        "text": "Cryptococcus neoformans"
+      },
+      {
+        "id": "C",
+        "text": "Histoplasma capsulatum"
+      },
+      {
+        "id": "D",
+        "text": "Blastomyces dermatidis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Cryptococcus neoformans",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_22",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Cryptococcus neoformans have been isolated from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pigeon dropping"
+      },
+      {
+        "id": "B",
+        "text": "Cats faeces"
+      },
+      {
+        "id": "C",
+        "text": "Decaying wood"
+      },
+      {
+        "id": "D",
+        "text": "All of these"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Pigeon dropping",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_23",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Subacutesclerosingpanencephalitis (SSPE) can occur as complication of which of the following disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measels"
+      },
+      {
+        "id": "B",
+        "text": "Mumpes"
+      },
+      {
+        "id": "C",
+        "text": "Rubella"
+      },
+      {
+        "id": "D",
+        "text": "Chicken pox"
+      },
+      {
+        "id": "E",
+        "text": "Influenza"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Measels",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_24",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An eight-year-old presented with fever, severe headache and stiff neck. There was also projectile vomiting and the child entered into a coma. The most important laboratory procedure in this case is which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Complete blood picture."
+      },
+      {
+        "id": "B",
+        "text": "Blood sugar determination"
+      },
+      {
+        "id": "C",
+        "text": "Urine analysis"
+      },
+      {
+        "id": "D",
+        "text": "Lumbar puncture"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Lumbar puncture",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_25",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Meningitis is characterized by the acute onset of fever and stiff neck. Aseptic meningitis may be a variety of microbial agents. During the initial 24 hours of course of aseptic meningitis, an affected person's cerebrospinal fluid is characterized by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreased protein content."
+      },
+      {
+        "id": "B",
+        "text": "Marked elevated glucose concentration."
+      },
+      {
+        "id": "C",
+        "text": "Lymphocytosis."
+      },
+      {
+        "id": "D",
+        "text": "Polymorphonuclear leucocytosis."
+      },
+      {
+        "id": "E",
+        "text": "Eosinophilia."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Polymorphonuclear leucocytosis.",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_26",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 57-old man complains of fever, headache, confusion, aversion to light and neck rigidity. A presumptive diagnosis of bacterial meningitis is made. Antimicrobial therapy should be initiated after which one of the following occurrences?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fever is reduced by antipyretic."
+      },
+      {
+        "id": "B",
+        "text": "Sample of blood and cerebrospinal fluid have been taken."
+      },
+      {
+        "id": "C",
+        "text": "A Gram stain has been performed."
+      },
+      {
+        "id": "D",
+        "text": "The results of the antibacterial drug susceptibility are available."
+      },
+      {
+        "id": "E",
+        "text": "Infecting organism(s) have been identified by microbiology laboratory."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Sample of blood and cerebrospinal fluid have been taken.",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_27",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All of the following statements for Pseudomonas aeruginosa are true, except;",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is oxidase positive"
+      },
+      {
+        "id": "B",
+        "text": "It does not grow well at 42c"
+      },
+      {
+        "id": "C",
+        "text": "It is an opportunistic pathogen"
+      },
+      {
+        "id": "D",
+        "text": "It contains fimbriae"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: It does not grow well at 42c",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_27_28",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All are the cultural characteristics of gram-negative diplococcus Neisseriae spp, EXCEPT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Grow in aerobic as well as anaerobic conditions"
+      },
+      {
+        "id": "B",
+        "text": "They are oxidase positive"
+      },
+      {
+        "id": "C",
+        "text": "Grow on media containing heated blood"
+      },
+      {
+        "id": "D",
+        "text": "Growth is improved by incubation in the presence of 20 to 25 % CO2"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Grow in aerobic as well as anaerobic conditions",
+    "sources": [
+      {
+        "file": "CNS-2 / امتحان سنين فاتت  (1)",
+        "driveId": "1C6ewYW7rRPBBms1ZOu1za6XQsDioDMIR"
+      }
+    ],
+    "examBadge": {
+      "text": "Past Exams 👑",
+      "label": "Past exam"
+    }
+  },
+  {
+    "id": "must301_cns-2_17_0",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following is FALSE as regards Suppurative meningitis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Swollen edematous brain tissue"
+      },
+      {
+        "id": "B",
+        "text": "Dilated congested meningeal Vessels"
+      },
+      {
+        "id": "C",
+        "text": "Clear cerebrospinal fluid"
+      },
+      {
+        "id": "D",
+        "text": "high protein content"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Clear cerebrospinal fluid",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_1",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Route of infection of meningococcal meningitis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ingestion of contaminated food"
+      },
+      {
+        "id": "B",
+        "text": "Via skin"
+      },
+      {
+        "id": "C",
+        "text": "Parentally transmitted"
+      },
+      {
+        "id": "D",
+        "text": "Droplet infection"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Droplet infection",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_2",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following are CSF changes with acute PYOGENIC meningitis EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "High Sugar content"
+      },
+      {
+        "id": "B",
+        "text": "High protein content"
+      },
+      {
+        "id": "C",
+        "text": "Pus cells"
+      },
+      {
+        "id": "D",
+        "text": "Abundant neutrophils"
+      },
+      {
+        "id": "E",
+        "text": "Increase CSF amount"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: High Sugar content",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_3",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following may be complicated by brain abscess EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suppurative otitis media"
+      },
+      {
+        "id": "B",
+        "text": "Bacterial endocarditis"
+      },
+      {
+        "id": "C",
+        "text": "Suppurative lung disease"
+      },
+      {
+        "id": "D",
+        "text": "Suppurative peritonitis"
+      },
+      {
+        "id": "E",
+        "text": "Suppurative mastitis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Suppurative peritonitis",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_4",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "LeptoMeningitis means inflammation of",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pia & Arachnoid"
+      },
+      {
+        "id": "B",
+        "text": "Pia only"
+      },
+      {
+        "id": "C",
+        "text": "Dura only"
+      },
+      {
+        "id": "D",
+        "text": "Dura & Pia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Pia & Arachnoid",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_5",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Modes of infection in pyogenic meningitis include all EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Droplet infection"
+      },
+      {
+        "id": "B",
+        "text": "Blood transfusion"
+      },
+      {
+        "id": "C",
+        "text": "Local spread from paranasal sinuses"
+      },
+      {
+        "id": "D",
+        "text": "Via skin"
+      },
+      {
+        "id": "E",
+        "text": "Direct implantation in case of skull fracture"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Blood transfusion",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_6",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "CSF in acute septic meningitis does NOT show",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased amount"
+      },
+      {
+        "id": "B",
+        "text": "Increased protein content"
+      },
+      {
+        "id": "C",
+        "text": "Increased sugar content"
+      },
+      {
+        "id": "D",
+        "text": "Polymorphonuclear cells"
+      },
+      {
+        "id": "E",
+        "text": "Organisms"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Increased sugar content",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_7",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Cerebellar brain abscess is usually a complication of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suppurative otitis media"
+      },
+      {
+        "id": "B",
+        "text": "Suppurative lung diseases"
+      },
+      {
+        "id": "C",
+        "text": "Sinusitis"
+      },
+      {
+        "id": "D",
+        "text": "Skull fractures"
+      },
+      {
+        "id": "E",
+        "text": "Systemic pyaemia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Suppurative otitis media",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_8",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Gliosis means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regeneration of the brain tissue"
+      },
+      {
+        "id": "B",
+        "text": "Necrosis of the brain tissue"
+      },
+      {
+        "id": "C",
+        "text": "Fibrosis of the brain tissue"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Fibrosis of the brain tissue",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_9",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Infection spreads from suppurative lung diseases to the brain via:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vertebral arteries"
+      },
+      {
+        "id": "B",
+        "text": "Vertebral veins"
+      },
+      {
+        "id": "C",
+        "text": "Local extension"
+      },
+      {
+        "id": "D",
+        "text": "Peripheral nerves"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Vertebral veins",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_10",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Hydrocephalus means abnormal dilation of the ventricles due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Severe inflammation"
+      },
+      {
+        "id": "B",
+        "text": "Malignant tumors"
+      },
+      {
+        "id": "C",
+        "text": "Cerebral aneurysm"
+      },
+      {
+        "id": "D",
+        "text": "Accumulation of CSF"
+      },
+      {
+        "id": "E",
+        "text": "Cerebral haemorrhage"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Accumulation of CSF",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_11",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following may be complicated by brain abscess EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suppurative otitis media"
+      },
+      {
+        "id": "B",
+        "text": "Bacterial endocarditis"
+      },
+      {
+        "id": "C",
+        "text": "Suppurative lung disease"
+      },
+      {
+        "id": "D",
+        "text": "Suppurative peritonitis"
+      },
+      {
+        "id": "E",
+        "text": "Suppurative mastoiditis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Suppurative peritonitis",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_12",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Waterhouse-Friderichsen syndrome is caused by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrocephalus"
+      },
+      {
+        "id": "B",
+        "text": "Non specific acute suppurative meningitis"
+      },
+      {
+        "id": "C",
+        "text": "Meningococcal meningitis"
+      },
+      {
+        "id": "D",
+        "text": "Brain Abscess"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Meningococcal meningitis",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_13",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What is The most common pathogens that can cause brain abscesses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococci"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococci"
+      },
+      {
+        "id": "C",
+        "text": "E.coli"
+      },
+      {
+        "id": "D",
+        "text": "A and B"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: A and B",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_14",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What is the level of glucose in CSF of patient with brain abscesses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "normal"
+      },
+      {
+        "id": "B",
+        "text": "very high"
+      },
+      {
+        "id": "C",
+        "text": "low"
+      },
+      {
+        "id": "D",
+        "text": "very low"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: normal",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_15",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What is the level of glucose in CSF of patient with meningitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "normal"
+      },
+      {
+        "id": "B",
+        "text": "very high"
+      },
+      {
+        "id": "C",
+        "text": "low"
+      },
+      {
+        "id": "D",
+        "text": "Balanced with protein"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: low",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_16",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which one of the following is a complication of meningitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrocephalus"
+      },
+      {
+        "id": "B",
+        "text": "Endocarditis"
+      },
+      {
+        "id": "C",
+        "text": "cerebral abscess"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_17",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is a complication of meningitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thrombosis of the pia arteries"
+      },
+      {
+        "id": "B",
+        "text": "Hydrocephalus"
+      },
+      {
+        "id": "C",
+        "text": "Waterhouse Friderichsen syndrome"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_18",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Meningococcal meningitis caused by?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococci"
+      },
+      {
+        "id": "B",
+        "text": "Neisseria meningitides"
+      },
+      {
+        "id": "C",
+        "text": "Staphylococci"
+      },
+      {
+        "id": "D",
+        "text": "A&C"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Neisseria meningitides",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_19",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "What is the most common type of meningitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningococcal meningitis"
+      },
+      {
+        "id": "B",
+        "text": "Acute suppurative meningitis"
+      },
+      {
+        "id": "C",
+        "text": "Brain abscess"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Meningococcal meningitis",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_20",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Inflammation of pia, arachnoid and csf it is definition is ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pachymeningitis"
+      },
+      {
+        "id": "B",
+        "text": "Leptomeningitis"
+      },
+      {
+        "id": "C",
+        "text": "Brain abscess"
+      },
+      {
+        "id": "D",
+        "text": "Hydrocephalus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Leptomeningitis",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_21",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Mode of infection by bacterial in meningococcal meningitis ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "otitis media"
+      },
+      {
+        "id": "B",
+        "text": "blood transfusion"
+      },
+      {
+        "id": "C",
+        "text": "droplet infection"
+      },
+      {
+        "id": "D",
+        "text": "skull fracture"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: droplet infection",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_22",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Mode of infection by bacterial in acute suppurative meningitis ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "brain abscess"
+      },
+      {
+        "id": "B",
+        "text": "blood transfusion"
+      },
+      {
+        "id": "C",
+        "text": "droplet infection"
+      },
+      {
+        "id": "D",
+        "text": "Non of the above"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: brain abscess",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_23",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Blood spread in meningitis causes ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Empyema"
+      },
+      {
+        "id": "B",
+        "text": "Systemic pyemia"
+      },
+      {
+        "id": "C",
+        "text": "Infraction in the brain"
+      },
+      {
+        "id": "D",
+        "text": "Arthritis"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Systemic pyemia",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_24",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Healing by fibrosis in meningitis causes ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrocephalic"
+      },
+      {
+        "id": "B",
+        "text": "Increase ICP"
+      },
+      {
+        "id": "C",
+        "text": "Compression of nerve root"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_25",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following is true about waterhouse friderichsen ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sever meningococcemia with hemorrhage into adrenal gland"
+      },
+      {
+        "id": "B",
+        "text": "Caused by Neisseria meningitides"
+      },
+      {
+        "id": "C",
+        "text": "Complication of meningitis"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_26",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Method of infection in Brain abscess ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Systemic pyemia"
+      },
+      {
+        "id": "B",
+        "text": "Meningitis"
+      },
+      {
+        "id": "C",
+        "text": "Suppurative lung diseases"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_27",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A turbid(cloudy) CSF with high protein and low glucose is most likely the result of which of the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brain abscess"
+      },
+      {
+        "id": "B",
+        "text": "Acute Suppurative Meningitis"
+      },
+      {
+        "id": "C",
+        "text": "A and B"
+      },
+      {
+        "id": "D",
+        "text": "Non of the above"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Acute Suppurative Meningitis",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_28",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In bacterial meningitis the C.S.F picture shows:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Raised protein level"
+      },
+      {
+        "id": "B",
+        "text": "Raised sugar level"
+      },
+      {
+        "id": "C",
+        "text": "Normal sugar level"
+      },
+      {
+        "id": "D",
+        "text": "Low protein level"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Raised protein level",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_29",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Hydrocephalus is defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase C.S.F volume within ventricles"
+      },
+      {
+        "id": "B",
+        "text": "Decrease C.S.F volume within ventricles"
+      },
+      {
+        "id": "C",
+        "text": "Decrease C.S.F pressure within ventricles"
+      },
+      {
+        "id": "D",
+        "text": "inflammatory response to a local infection of the brain"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: increase C.S.F volume within ventricles",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_30",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following term is not explaining purulent meningitis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute type of inflammation"
+      },
+      {
+        "id": "B",
+        "text": "Large number of neutrophils"
+      },
+      {
+        "id": "C",
+        "text": "Large number of lymphocytes"
+      },
+      {
+        "id": "D",
+        "text": "Pyogenic type of inflammation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Large number of lymphocytes",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_31",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The site mostly involved in bacterial meningitis is",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subarachnoid space"
+      },
+      {
+        "id": "B",
+        "text": "Epidural space"
+      },
+      {
+        "id": "C",
+        "text": "Subdural space"
+      },
+      {
+        "id": "D",
+        "text": "Pia mater"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Subarachnoid space",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_32",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The following is FALSE as regards complications of meningitis",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waterhouse-Friderichsen syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Acute bacterial endocarditis"
+      },
+      {
+        "id": "C",
+        "text": "Hydrocephalus"
+      },
+      {
+        "id": "D",
+        "text": "Portal pyemia"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Portal pyemia",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_33",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Mode of infection in meningococcal meningitis is via:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Droplet"
+      },
+      {
+        "id": "B",
+        "text": "Direct form nearby otitis media"
+      },
+      {
+        "id": "C",
+        "text": "Skin"
+      },
+      {
+        "id": "D",
+        "text": "Skull fracture"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Droplet",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_34",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Pachymeningitis means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inflammation of the dura"
+      },
+      {
+        "id": "B",
+        "text": "Inflammation of pia and arachnoid"
+      },
+      {
+        "id": "C",
+        "text": "Inflammation not include CSF"
+      },
+      {
+        "id": "D",
+        "text": "Inflammation of brain tissue"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Inflammation of the dura",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_17_35",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pathology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Healing in brain abscess occurs by",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regeneration"
+      },
+      {
+        "id": "B",
+        "text": "Gliosis"
+      },
+      {
+        "id": "C",
+        "text": "Repair"
+      },
+      {
+        "id": "D",
+        "text": "Degeneration"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Gliosis",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتكرر ",
+        "driveId": "1MMDHpeF1-qCUcVKrj1ZyzAjdGNQ0p39G"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_0",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "True about naltrexone is all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acts on opioid receptors"
+      },
+      {
+        "id": "B",
+        "text": "Is used in treatment of alcohol dependence"
+      },
+      {
+        "id": "C",
+        "text": "Is used to reduce craving in dependence"
+      },
+      {
+        "id": "D",
+        "text": "Is an opioid agonist"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Is an opioid agonist",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_1",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Both barbiturates and salicylates are maximally absorbed in the stomach because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are weakly basic and highly ionised in the stomach"
+      },
+      {
+        "id": "B",
+        "text": "They are highly basic and less ionized"
+      },
+      {
+        "id": "C",
+        "text": "They are weakly acidic and do not ionise in the stomach"
+      },
+      {
+        "id": "D",
+        "text": "They are highly acidic and highly ionised"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: They are weakly acidic and do not ionise in the stomach",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_2",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Naltrexone is used for which of the following functions in opioid addiction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prevention of relapse"
+      },
+      {
+        "id": "B",
+        "text": "Treatment of withdrawal"
+      },
+      {
+        "id": "C",
+        "text": "Treatment of overdose"
+      },
+      {
+        "id": "D",
+        "text": "Prevention of withdrawal"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Prevention of relapse. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_3",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following actions is ascribed to delta type of opioid receptors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supraspinal analgesia"
+      },
+      {
+        "id": "B",
+        "text": "Respiratory depression"
+      },
+      {
+        "id": "C",
+        "text": "Euphoria"
+      },
+      {
+        "id": "D",
+        "text": "Reduced intestinal motility"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Reduced intestinal motility",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_4",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Actions of opiates in man include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constipation"
+      },
+      {
+        "id": "B",
+        "text": "Vomiting"
+      },
+      {
+        "id": "C",
+        "text": "Analgesia"
+      },
+      {
+        "id": "D",
+        "text": "Mydriasis"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Mydriasis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_5",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The drug NOT used for analgesia in a patient with head injury is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Morphine"
+      },
+      {
+        "id": "B",
+        "text": "NSAIDs"
+      },
+      {
+        "id": "C",
+        "text": "Rofecoxib"
+      },
+      {
+        "id": "D",
+        "text": "Acetaminophen"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Morphine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_6",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All of these are adverse effects of naloxone in the treatment of opioid poisoning EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypertension"
+      },
+      {
+        "id": "B",
+        "text": "Pulmonary edema"
+      },
+      {
+        "id": "C",
+        "text": "Seizures"
+      },
+      {
+        "id": "D",
+        "text": "Ventricular dysrythmia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Seizures",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_7",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Drug of choice for controlling severe pain in cancer patients is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Morphine"
+      },
+      {
+        "id": "B",
+        "text": "Diclofenac"
+      },
+      {
+        "id": "C",
+        "text": "Ibuprofen"
+      },
+      {
+        "id": "D",
+        "text": "Codeine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Morphine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_8",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The effect of morphine which has the least tolerance is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Analgesia"
+      },
+      {
+        "id": "B",
+        "text": "Respiratory depression"
+      },
+      {
+        "id": "C",
+        "text": "Constipation"
+      },
+      {
+        "id": "D",
+        "text": "Bradycardia"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Constipation",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_9",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which drug does not activate opioid receptors, is proposed in the management of opioid addiction, and with a single dose blocks injected heroin for up to 48 hours?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amphetamine"
+      },
+      {
+        "id": "B",
+        "text": "Buspirone"
+      },
+      {
+        "id": "C",
+        "text": "Methadone"
+      },
+      {
+        "id": "D",
+        "text": "Naltrexone"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Naltrexone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_10",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Endogenous opioid peptides include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enkephalins"
+      },
+      {
+        "id": "B",
+        "text": "Endorphins"
+      },
+      {
+        "id": "C",
+        "text": "Dynorphins"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: All of the above",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_11",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A young man with known heroin addiction is brought to the ER unconscious, with decreased bowel sounds, depressed respiration and pin-point pupils. Treatment of choice is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral naltrexone"
+      },
+      {
+        "id": "B",
+        "text": "IV naloxone"
+      },
+      {
+        "id": "C",
+        "text": "Oral diazepam"
+      },
+      {
+        "id": "D",
+        "text": "Oral buprenorphine"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): IV naloxone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_12",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which drug is used worldwide for maintenance therapy of opioid dependence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Naltrexone"
+      },
+      {
+        "id": "B",
+        "text": "Methadone"
+      },
+      {
+        "id": "C",
+        "text": "Pethidine"
+      },
+      {
+        "id": "D",
+        "text": "L-NAME"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Methadone. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_13",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Naltrexone is used to maintain abstinence following opioid withdrawal in addicts. It blocks all of the following features of opioid use EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Euphoriant effects of opioids"
+      },
+      {
+        "id": "B",
+        "text": "Craving for opioids"
+      },
+      {
+        "id": "C",
+        "text": "Miosis"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory depression"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Craving for opioids. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_14",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The mu opioid receptor is responsible for the following effect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Miosis"
+      },
+      {
+        "id": "B",
+        "text": "Tachycardia"
+      },
+      {
+        "id": "C",
+        "text": "Hyperthermia"
+      },
+      {
+        "id": "D",
+        "text": "Bronchodilation"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Miosis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_15",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Characteristic feature of opioid withdrawal is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rhinorrhea and lacrimation"
+      },
+      {
+        "id": "B",
+        "text": "Seizures"
+      },
+      {
+        "id": "C",
+        "text": "Delirium tremens"
+      },
+      {
+        "id": "D",
+        "text": "Transient visual, tactile or auditory hallucinations"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Rhinorrhea and lacrimation. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_16",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Morphine is used in the treatment of which one of the following:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Asthma"
+      },
+      {
+        "id": "B",
+        "text": "Kyphoscoliosis"
+      },
+      {
+        "id": "C",
+        "text": "Chronic cor pulmonale"
+      },
+      {
+        "id": "D",
+        "text": "Left ventricular failure"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Left ventricular failure. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_17",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The effect of thiopentone on the CNS is quickly terminated because of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rapid metabolism in the CNS"
+      },
+      {
+        "id": "B",
+        "text": "Quick first-pass elimination"
+      },
+      {
+        "id": "C",
+        "text": "Redistribution"
+      },
+      {
+        "id": "D",
+        "text": "Rapid metabolism in systemic circulation"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Redistribution. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_18",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Anaesthetic agent with vasoconstrictor is contraindicated in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Digital block"
+      },
+      {
+        "id": "B",
+        "text": "Spinal block"
+      },
+      {
+        "id": "C",
+        "text": "Epidural block"
+      },
+      {
+        "id": "D",
+        "text": "Regional anaesthesia"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Digital block. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_19",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Epinephrine added to a solution of lignocaine for a peripheral nerve block will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase risk of convulsions"
+      },
+      {
+        "id": "B",
+        "text": "Increase the duration of action of the local anesthetic"
+      },
+      {
+        "id": "C",
+        "text": "Both A and B"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Increase the duration of action of the local anesthetic. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_20",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "All of the following are properties of local anesthetics EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blockade of voltage dependent Na+ channels"
+      },
+      {
+        "id": "B",
+        "text": "Preferential binding to resting channels"
+      },
+      {
+        "id": "C",
+        "text": "Slowing of axonal impulse conduction"
+      },
+      {
+        "id": "D",
+        "text": "Increase in the membrane refractory period"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Preferential binding to resting channels. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_21",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The most important adverse effect of i.v. administration of a large dose of an amide anesthetic is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronchoconstriction"
+      },
+      {
+        "id": "B",
+        "text": "Hepatic damage"
+      },
+      {
+        "id": "C",
+        "text": "Renal failure"
+      },
+      {
+        "id": "D",
+        "text": "Seizures"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Seizures. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_22",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which of the following local anaesthetics belongs to the ester group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Procaine"
+      },
+      {
+        "id": "B",
+        "text": "Bupivacaine"
+      },
+      {
+        "id": "C",
+        "text": "Lignocaine"
+      },
+      {
+        "id": "D",
+        "text": "Mepivacaine"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Procaine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_23",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Local anesthetics act by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Affecting at the spinal level"
+      },
+      {
+        "id": "B",
+        "text": "Affecting the Na+ channels"
+      },
+      {
+        "id": "C",
+        "text": "Affecting the K+ channels"
+      },
+      {
+        "id": "D",
+        "text": "Blocking axonal transport"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Affecting the Na+ channels. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_24",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Local anesthetics:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Block the release of neurotransmitters"
+      },
+      {
+        "id": "B",
+        "text": "Block the influx of sodium into the cell"
+      },
+      {
+        "id": "C",
+        "text": "Increase the release of inhibitory neurotransmitters"
+      },
+      {
+        "id": "D",
+        "text": "Inhibit the efflux of sodium from neurons"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Block the influx of sodium into the cell. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_25",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "The mechanism of action of local anesthetics is that they act on Na+ channels in their:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activated state"
+      },
+      {
+        "id": "B",
+        "text": "Inactivated state"
+      },
+      {
+        "id": "C",
+        "text": "Resting state"
+      },
+      {
+        "id": "D",
+        "text": "Any state"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Activated state. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_26",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Adrenaline is added to lignocaine to prolong its effect and decrease its absorption into the blood stream in a ratio of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1:50,000"
+      },
+      {
+        "id": "B",
+        "text": "1:100,000"
+      },
+      {
+        "id": "C",
+        "text": "1:200,000"
+      },
+      {
+        "id": "D",
+        "text": "1:500,000"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): 1:200,000. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_27",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Which general anaesthetic selectively inhibits excitatory NMDA receptors:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thiopentone"
+      },
+      {
+        "id": "B",
+        "text": "Halothane"
+      },
+      {
+        "id": "C",
+        "text": "Desflurane"
+      },
+      {
+        "id": "D",
+        "text": "Ketamine"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Ketamine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_28",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Dissociative anaesthesia is produced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ketamine"
+      },
+      {
+        "id": "B",
+        "text": "Fentanyl"
+      },
+      {
+        "id": "C",
+        "text": "Propofol"
+      },
+      {
+        "id": "D",
+        "text": "Both A and B are correct"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Ketamine. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_22_29",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Pharmacology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An i.v. bolus dose of thiopentone leads to loss of consciousness within 10-15 sec and the patient regains consciousness in a few minutes. This is because it is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Renally excreted"
+      },
+      {
+        "id": "B",
+        "text": "Exhaled rapidly"
+      },
+      {
+        "id": "C",
+        "text": "Rapidly metabolised by hepatic enzymes"
+      },
+      {
+        "id": "D",
+        "text": "Redistributed from brain to other body tissues"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Redistributed from brain to other body tissues. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه",
+        "driveId": "1hSfTx6h45h7DK_0n3qbOZ8WmMXfWinOa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_0",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 1-week-old newborn develops meningitis. Short, gram-positive rods are isolated. The mother had eaten unpasteurized cheese during pregnancy and recalled a flu-like illness. Most likely etiologic microorganism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "B",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "C",
+        "text": "Group B streptococci"
+      },
+      {
+        "id": "D",
+        "text": "Listeria monocytogenes"
+      },
+      {
+        "id": "E",
+        "text": "Streptococcus pneumoniae"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Listeria monocytogenes. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_1",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 55-year-old man treated for adenocarcinoma of the lung has fever (38.9C), chest pain, dry cough and hyponatremia. Sputum Gram stain is unremarkable; culture reveals small gram-negative rods able to grow only on charcoal yeast extract agar. Most likely organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlamydia trachomatis"
+      },
+      {
+        "id": "B",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "C",
+        "text": "Legionella pneumophila"
+      },
+      {
+        "id": "D",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "E",
+        "text": "Staphylococcus aureus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Legionella pneumophila. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_2",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A premature neonate has pneumonia and sepsis. Sputum culture on blood agar yields pinpoint hemolytic colonies. Simple test to determine whether the organism is S. agalactiae or Listeria monocytogenes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacitracin sensitivity test"
+      },
+      {
+        "id": "B",
+        "text": "Catalase test"
+      },
+      {
+        "id": "C",
+        "text": "Coagulase test"
+      },
+      {
+        "id": "D",
+        "text": "Polymerase chain reaction (PCR)"
+      },
+      {
+        "id": "E",
+        "text": "Sugar fermentation test"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Catalase test. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_3",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 2-year-old child has fever, stiff neck and is irritable. Gram stain of spinal fluid reveals gram-negative small pleomorphic coccobacillary organisms. Most likely etiologic microorganism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "B",
+        "text": "E. coli"
+      },
+      {
+        "id": "C",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "D",
+        "text": "Staphylococcus aureus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Haemophilus influenzae. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_4",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "For the child with gram-negative coccobacillary meningitis, the most appropriate procedure to reach an etiological diagnosis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Culture the spinal fluid in mannitol-salt agar"
+      },
+      {
+        "id": "B",
+        "text": "Perform a catalase test of the isolated organism"
+      },
+      {
+        "id": "C",
+        "text": "Culture the spinal fluid in chocolate agar and identify the organism by growth factors"
+      },
+      {
+        "id": "D",
+        "text": "Perform coagulase test with the isolate"
+      },
+      {
+        "id": "E",
+        "text": "Perform a latex agglutination test to detect the specific antibody in the spinal fluid"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Culture the spinal fluid in chocolate agar and identify the organism by growth factors. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_5",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 12-year-old boy has sudden onset of fever, headache and stiff neck. Two days earlier he swam in a lake believed contaminated with dog excreta. Leptospirosis is suspected. Most appropriate laboratory test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Agglutination test for leptospiral antigen"
+      },
+      {
+        "id": "B",
+        "text": "Counterimmunoelectrophoresis of urine sample"
+      },
+      {
+        "id": "C",
+        "text": "Gram stain of urine specimen"
+      },
+      {
+        "id": "D",
+        "text": "Spinal fluid for dark-field microscopy and culture in Fletcher serum medium"
+      },
+      {
+        "id": "E",
+        "text": "Urine culture on EMB and Thayer-Martin agar"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Spinal fluid for dark-field microscopy and culture in Fletcher serum medium. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_6",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An AIDS patient developed meningitis. Spinal fluid demonstrated high antigen titers of the causative organism; India ink preparations revealed encapsulated yeast cells. This opportunistic infection is most likely due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neisseria meningitidis"
+      },
+      {
+        "id": "B",
+        "text": "Histoplasma capsulatum"
+      },
+      {
+        "id": "C",
+        "text": "Cryptococcus neoformans"
+      },
+      {
+        "id": "D",
+        "text": "Candida albicans"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Cryptococcus neoformans. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_7",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 10-year-old boy has severe headache and vomiting, temperature 39C, stiff neck. Spinal fluid reveals gram-negative diplococci, high protein, very low glucose; culture on chocolate blood agar shows bacterial colonies. Most likely cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neisseria meningitidis"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "C",
+        "text": "Cryptococcus neoformans"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pneumoniae"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Neisseria meningitidis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_8",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "For the family members of the boy with meningococcal meningitis, which should be considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No prophylaxis or other measure is necessary"
+      },
+      {
+        "id": "B",
+        "text": "They should be given vaccine"
+      },
+      {
+        "id": "C",
+        "text": "They should be given rifampicin as prophylaxis"
+      },
+      {
+        "id": "D",
+        "text": "They should be given sulfonamide prophylaxis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): They should be given rifampicin as prophylaxis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_9",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 3-year-old girl has fever and pain in her right ear. The drum is perforated and a bloody exudate is seen; Gram stain reveals gram-negative, catalase-negative diplococci. Most likely cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "C",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pneumoniae"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Streptococcus pneumoniae. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_10",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 62-year-old male heavy smoker on immunosuppressive therapy for severe arthritis has shortness of breath. Lung biopsy shows septate hyphae with V-shaped (acute-angle) branches; culture shows conidia with spores in radiating columns. Consistent diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspergillosis"
+      },
+      {
+        "id": "B",
+        "text": "Viral pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Histoplasmosis"
+      },
+      {
+        "id": "D",
+        "text": "Tuberculosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Aspergillosis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_11",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A chronically ill young male who raises and trains pigeons develops mild pulmonary infection, then headache, mental status changes and fever. Meningitis is confirmed with a latex agglutination test on CSF for capsular polysaccharide. Most likely causative agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspergillus fumigatus"
+      },
+      {
+        "id": "B",
+        "text": "Candida albicans"
+      },
+      {
+        "id": "C",
+        "text": "Cryptococcus neoformans"
+      },
+      {
+        "id": "D",
+        "text": "Histoplasma capsulatum"
+      },
+      {
+        "id": "E",
+        "text": "Neisseria meningitidis"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Cryptococcus neoformans. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_12",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 57-year-old obese female has a sore throat with a white pseudomembranous lesion of epithelial cells and organisms. She has type 1 diabetes and recent penicillin use. What will most likely be present on microscopic examination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abundance of septate hyphae"
+      },
+      {
+        "id": "B",
+        "text": "Asci containing 2 to 8 ascospores"
+      },
+      {
+        "id": "C",
+        "text": "Metachromatic granules"
+      },
+      {
+        "id": "D",
+        "text": "Spherules containing endospores"
+      },
+      {
+        "id": "E",
+        "text": "Yeasts and pseudohyphae"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): Yeasts and pseudohyphae. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_13",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "You are coordinating construction of a bone marrow transplant unit with extensive removal of walls and floors to install laminar flow rooms. From the standpoint of frequency and lethality, which fungi should be your biggest concern?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspergillus species"
+      },
+      {
+        "id": "B",
+        "text": "Blastomyces species"
+      },
+      {
+        "id": "C",
+        "text": "Candida species"
+      },
+      {
+        "id": "D",
+        "text": "Cryptococcus species"
+      },
+      {
+        "id": "E",
+        "text": "Wangiella species"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Aspergillus species. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_14",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 7-month-old child has 4 days of fever, deep cough and dyspnea. Chest x-ray shows multiple interstitial infiltrates and hyperinflation; multinucleated giant cells with cytoplasmic inclusion bodies are seen when a nasal wash is inoculated into tissue culture. Most appropriate therapy includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acyclovir"
+      },
+      {
+        "id": "B",
+        "text": "Ganciclovir"
+      },
+      {
+        "id": "C",
+        "text": "Ribavirin"
+      },
+      {
+        "id": "D",
+        "text": "Trifluorothymidine"
+      },
+      {
+        "id": "E",
+        "text": "Zidovudine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Ribavirin. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_15",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Two siblings, ages 2 and 4, have fever, rhinitis and pharyngitis resulting in laryngotracheobronchitis, with a harsh bark-like cough and hoarseness. Leading viral cause of their syndrome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenovirus"
+      },
+      {
+        "id": "B",
+        "text": "Coxsackievirus B"
+      },
+      {
+        "id": "C",
+        "text": "Parainfluenza virus"
+      },
+      {
+        "id": "D",
+        "text": "Rhinovirus"
+      },
+      {
+        "id": "E",
+        "text": "Rotavirus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Parainfluenza virus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_16",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 38-year-old woman developed crops of vesicular lesions; after 3 days she developed pneumonia and was hospitalized. What would be most likely present in lung cells obtained by bronchoalveolar biopsy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cowdry A inclusion bodies"
+      },
+      {
+        "id": "B",
+        "text": "Guarnieri bodies"
+      },
+      {
+        "id": "C",
+        "text": "Koilocytes"
+      },
+      {
+        "id": "D",
+        "text": "Negri bodies"
+      },
+      {
+        "id": "E",
+        "text": "Owl's eye cells"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Cowdry A inclusion bodies. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_17",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A patient diagnosed with influenza reported onset of symptoms 18 hours ago. The most appropriate treatment for this patient is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amantadine"
+      },
+      {
+        "id": "B",
+        "text": "Foscarnet"
+      },
+      {
+        "id": "C",
+        "text": "Oseltamivir"
+      },
+      {
+        "id": "D",
+        "text": "Ribavirin"
+      },
+      {
+        "id": "E",
+        "text": "Zidovudine"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Oseltamivir. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_18",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In some years the influenza vaccine is less effective in neutralizing the virus even though the circulating strains are the same as the previous year. Which mechanism is responsible for this problem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antigenic drift"
+      },
+      {
+        "id": "B",
+        "text": "Antigenic shift"
+      },
+      {
+        "id": "C",
+        "text": "Complementation"
+      },
+      {
+        "id": "D",
+        "text": "Intramolecular recombination"
+      },
+      {
+        "id": "E",
+        "text": "Phenotypic mixing"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Antigenic drift. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_19",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Common colds remain widespread in the population because of the multiple serotypes identified. Which virus represents this problem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytomegalovirus"
+      },
+      {
+        "id": "B",
+        "text": "Mumps virus"
+      },
+      {
+        "id": "C",
+        "text": "Rabies virus"
+      },
+      {
+        "id": "D",
+        "text": "Respiratory syncytial virus"
+      },
+      {
+        "id": "E",
+        "text": "Rhinovirus"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): Rhinovirus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_20",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 3-year-old girl develops an acute respiratory virus infection requiring hospitalization. Ribavirin therapy is considered. Ribavirin is approved for treatment of which situation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lower respiratory tract infection caused by respiratory syncytial virus in infants"
+      },
+      {
+        "id": "B",
+        "text": "Respiratory tract infection caused by rhinovirus"
+      },
+      {
+        "id": "C",
+        "text": "Pneumonia caused by measles virus in adults"
+      },
+      {
+        "id": "D",
+        "text": "Bronchopneumonia caused by influenza virus"
+      },
+      {
+        "id": "E",
+        "text": "Respiratory tract infection caused by parainfluenza virus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Lower respiratory tract infection caused by respiratory syncytial virus in infants. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_21",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 10-month-old infant born 4 weeks premature has high fever, rhinorrhea, cough and difficulty breathing; admitted to PICU with respiratory failure. Tests for RSV, parainfluenza, influenza A and B, and adenovirus are negative. Most likely etiologic agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cytomegalovirus"
+      },
+      {
+        "id": "B",
+        "text": "HSV type 1"
+      },
+      {
+        "id": "C",
+        "text": "Human metapneumovirus"
+      },
+      {
+        "id": "D",
+        "text": "Parvovirus B19"
+      },
+      {
+        "id": "E",
+        "text": "Rhinovirus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Human metapneumovirus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_22",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 70-year-old nursing home patient refused the influenza vaccine, developed influenza, and died of acute pneumonia 1 week after contracting the flu. Most common cause of acute post-influenzal pneumonia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Legionella"
+      },
+      {
+        "id": "B",
+        "text": "Listeria"
+      },
+      {
+        "id": "C",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "D",
+        "text": "Klebsiella"
+      },
+      {
+        "id": "E",
+        "text": "Escherichia coli"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Staphylococcus aureus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_23",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An 11-year-old boy at summer camp develops sore throat, headache, fatigue and conjunctivitis, fever 39.8C; several other campers develop similar symptoms. The outbreak is related to an under-chlorinated swimming pool. The cause of this outbreak is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Varicella-zoster virus"
+      },
+      {
+        "id": "B",
+        "text": "Epstein-Barr virus"
+      },
+      {
+        "id": "C",
+        "text": "Herpes simplex type 1 virus"
+      },
+      {
+        "id": "D",
+        "text": "Adenovirus"
+      },
+      {
+        "id": "E",
+        "text": "Rhinovirus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Adenovirus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_24",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 70-year-old woman who recently received a liver transplant develops high fever, severe dyspnea and a cracking cough. Chest x-ray reveals severe interstitial pneumonitis. Most likely causative organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coxsackie A virus"
+      },
+      {
+        "id": "B",
+        "text": "Cytomegalovirus"
+      },
+      {
+        "id": "C",
+        "text": "Influenza virus"
+      },
+      {
+        "id": "D",
+        "text": "Human herpesvirus-8"
+      },
+      {
+        "id": "E",
+        "text": "Rhinovirus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Cytomegalovirus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_25",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 3-month-old boy has persistent cough and severe wheezing for 2 days, temperature 39C, coarse rhonchi bilaterally; chest x-ray shows interstitial infiltrates. Diagnosis was made by ELISA detecting viral antigen in nasal washings, and giant cells (syncytia) in respiratory secretions. Causative agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parainfluenza virus"
+      },
+      {
+        "id": "B",
+        "text": "Influenza virus"
+      },
+      {
+        "id": "C",
+        "text": "Respiratory syncytial virus"
+      },
+      {
+        "id": "D",
+        "text": "Rhinovirus"
+      },
+      {
+        "id": "E",
+        "text": "Measles virus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Respiratory syncytial virus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_26",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 3-year-old boy has a harsh, barking cough with hoarseness. The virus responsible for this illness belongs to which family?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Papovavirus"
+      },
+      {
+        "id": "B",
+        "text": "Paramyxovirus"
+      },
+      {
+        "id": "C",
+        "text": "Parvovirus"
+      },
+      {
+        "id": "D",
+        "text": "Picornavirus"
+      },
+      {
+        "id": "E",
+        "text": "Poxvirus"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Paramyxovirus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_27",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 60-year-old man with a kidney transplant and one rejection episode treated with increased prednisone has nonproductive cough and fever for 1 week, no response to erythromycin; Legionella and Mycoplasma unlikely. Owl's eye inclusion bodies are seen within the nucleus of infected cells in bronchoalveolar lavage fluid. Diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Influenza pneumonia"
+      },
+      {
+        "id": "B",
+        "text": "Cytomegalovirus (CMV) pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "SARS caused by coronavirus"
+      },
+      {
+        "id": "D",
+        "text": "Bronchopneumonia caused by parainfluenza type 3"
+      },
+      {
+        "id": "E",
+        "text": "Measles induced pneumonia"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Cytomegalovirus (CMV) pneumonia. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_28",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 6-year-old boy has red eyes with watery, non-purulent discharge, fever 102F and sore throat; rapid test for Group A Streptococcus is negative. Most likely cause of his infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenovirus"
+      },
+      {
+        "id": "B",
+        "text": "Chlamydia trachomatis"
+      },
+      {
+        "id": "C",
+        "text": "Haemophilus aegyptius"
+      },
+      {
+        "id": "D",
+        "text": "HSV type 1"
+      },
+      {
+        "id": "E",
+        "text": "Staphylococcus aureus"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Derived answer (the source file has no answer key): Adenovirus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_29",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An outbreak of influenza occurred in a rural community. Since influenza can be treated if therapy is begun within 48 hours, specific detection of the virus is important. Most rapid test for detection of influenza viruses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cold agglutinin test"
+      },
+      {
+        "id": "B",
+        "text": "Culture of respiratory secretions on monkey kidney cells"
+      },
+      {
+        "id": "C",
+        "text": "Detection of influenza antigen in respiratory secretions"
+      },
+      {
+        "id": "D",
+        "text": "Electron microscopy of sputum"
+      },
+      {
+        "id": "E",
+        "text": "Paired sera for specific antibody response"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Detection of influenza antigen in respiratory secretions. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_30",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 35-year-old HIV-positive man with low CD4 count cannot remember the simplest things. MRI shows widely scattered brain lesions (progressive multifocal encephalopathy); over 4 months he develops visual field defects, becomes paralysed and dies. Autopsy: neurons lost myelin and contain intracellular inclusions; EM reveals non-enveloped viruses. Most likely cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenovirus"
+      },
+      {
+        "id": "B",
+        "text": "Cytomegalovirus"
+      },
+      {
+        "id": "C",
+        "text": "Herpes simplex virus"
+      },
+      {
+        "id": "D",
+        "text": "Polyoma virus (JC virus)"
+      },
+      {
+        "id": "E",
+        "text": "Coxsackievirus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Polyoma virus (JC virus). Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_31",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "In January, a 74-year-old woman has recent onset of high fever and headache, confusion for 2 days, a seizure, left-sided weakness and neck stiffness. MRI shows encephalitis localized to the right temporal lobe. Most likely causative agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenovirus"
+      },
+      {
+        "id": "B",
+        "text": "Coxsackievirus B"
+      },
+      {
+        "id": "C",
+        "text": "HSV type 1"
+      },
+      {
+        "id": "D",
+        "text": "Listeria monocytogenes"
+      },
+      {
+        "id": "E",
+        "text": "WNV"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): HSV type 1. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_32",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 35-year-old man has severe headache and vomiting, temperature 40C, increasingly combative, grand-mal seizure, foaming at the mouth, cannot drink liquids. Spinal fluid normal, no organisms on Gram stain; he dies two days later. Brain pathology reveals eosinophilic inclusion bodies in the cytoplasm of neurons. Most probable causative agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prion"
+      },
+      {
+        "id": "B",
+        "text": "Polyoma JC virus"
+      },
+      {
+        "id": "C",
+        "text": "Rabies virus"
+      },
+      {
+        "id": "D",
+        "text": "Parvovirus B19"
+      },
+      {
+        "id": "E",
+        "text": "Herpes simplex virus type 1"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Rabies virus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_33",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An 18-year-old man has fever and headache for 36 hours and a stiff neck; no bacterial agents found, initial diagnosis of aseptic meningitis. Which laboratory finding in the cerebrospinal fluid led to this diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreased protein content"
+      },
+      {
+        "id": "B",
+        "text": "Increased protein content"
+      },
+      {
+        "id": "C",
+        "text": "Elevated glucose concentration"
+      },
+      {
+        "id": "D",
+        "text": "Eosinophilic pleocytosis"
+      },
+      {
+        "id": "E",
+        "text": "Lymphocytic pleocytosis"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): Lymphocytic pleocytosis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_34",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 12-year-old girl had a seizure, temperature 40C, no nuchal rigidity, CT normal. CSF protein and glucose normal, Gram stain no organisms. She became comatose and died; blood and CSF cultures grew no organism. Brain autopsy showed eosinophilic inclusion bodies in the cytoplasm of neurons. Most likely cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prion"
+      },
+      {
+        "id": "B",
+        "text": "Polyoma JC virus"
+      },
+      {
+        "id": "C",
+        "text": "Rabies virus"
+      },
+      {
+        "id": "D",
+        "text": "Parvovirus B19"
+      },
+      {
+        "id": "E",
+        "text": "Herpes simplex virus type 1"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Rabies virus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_35",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Healthcare workers from the US went to India to work with children admitted with acute flaccid paralysis. None of the workers became ill because they had been vaccinated against this disease. Which viral vaccine protected these workers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HAV"
+      },
+      {
+        "id": "B",
+        "text": "Measles virus"
+      },
+      {
+        "id": "C",
+        "text": "Poliovirus"
+      },
+      {
+        "id": "D",
+        "text": "Rubella virus"
+      },
+      {
+        "id": "E",
+        "text": "Yellow fever virus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Poliovirus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_36",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A patient with nuchal rigidity and headache undergoes lumbar puncture. CSF contains markedly increased numbers of lymphocytes, leading to a presumptive diagnosis of viral meningitis. Which group of viruses is most likely involved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenoviruses"
+      },
+      {
+        "id": "B",
+        "text": "Enteroviruses"
+      },
+      {
+        "id": "C",
+        "text": "Human papillomaviruses"
+      },
+      {
+        "id": "D",
+        "text": "Poxviruses"
+      },
+      {
+        "id": "E",
+        "text": "Reoviruses"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Enteroviruses. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_37",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "About a month after being bitten by a bat, a man develops an influenza-like illness, then striking mood changes, pharyngeal spasms with drooling, seizures, coma and death. This deterioration was most likely caused by a virus from which group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bunyaviruses"
+      },
+      {
+        "id": "B",
+        "text": "Caliciviruses"
+      },
+      {
+        "id": "C",
+        "text": "Flaviviruses"
+      },
+      {
+        "id": "D",
+        "text": "Rhabdoviruses"
+      },
+      {
+        "id": "E",
+        "text": "Togaviruses"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Rhabdoviruses. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_38",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 53-year-old woman develops fever and focal neurologic signs; MRI shows a left temporal lobe lesion. Which test would be most appropriate to confirm a diagnosis of herpes simplex encephalitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brain biopsy"
+      },
+      {
+        "id": "B",
+        "text": "Tzanck smear"
+      },
+      {
+        "id": "C",
+        "text": "Polymerase chain reaction for viral DNA in cerebrospinal fluid"
+      },
+      {
+        "id": "D",
+        "text": "Serologic test for viral IgM antibody"
+      },
+      {
+        "id": "E",
+        "text": "Western blot technique"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Polymerase chain reaction for viral DNA in cerebrospinal fluid. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_39",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Subacute sclerosing panencephalitis (SSPE) begins with mild changes in personality, behavior and memory, and seizures; it is progressive and ends with dementia and death. Infection with which virus precedes SSPE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epstein-Barr virus"
+      },
+      {
+        "id": "B",
+        "text": "HIV"
+      },
+      {
+        "id": "C",
+        "text": "JC polyomavirus"
+      },
+      {
+        "id": "D",
+        "text": "Measles virus"
+      },
+      {
+        "id": "E",
+        "text": "Mumps virus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Measles virus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_40",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 20-year-old man has severe headache and vomiting, is confused, temperature 39C, neck stiff. Spinal fluid: no bacteria on Gram stain, lymphocytosis, normal protein and glucose; culture on blood agar shows no colonies. Diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Viral encephalitis"
+      },
+      {
+        "id": "B",
+        "text": "Bacterial encephalitis"
+      },
+      {
+        "id": "C",
+        "text": "Bacterial meningitis"
+      },
+      {
+        "id": "D",
+        "text": "Viral encephalopathy"
+      },
+      {
+        "id": "E",
+        "text": "Viral meningitis"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Derived answer (the source file has no answer key): Viral meningitis. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_41",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 50-year-old woman has had gradually worsening headaches for 3 weeks, is confused, febrile to 39C. Spinal fluid: normal glucose and protein, Gram stain no organisms. MRI reveals a 2 cm radiolucent lesion in the temporal lobe; biopsy shows multinucleated giant cells with intranuclear inclusion bodies. Most likely causative organism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenovirus"
+      },
+      {
+        "id": "B",
+        "text": "Coxsackie virus"
+      },
+      {
+        "id": "C",
+        "text": "Cytomegalovirus"
+      },
+      {
+        "id": "D",
+        "text": "Herpes simplex virus type 1"
+      },
+      {
+        "id": "E",
+        "text": "Influenza virus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Herpes simplex virus type 1. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_42",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 20-month-old boy had an illness with fever, conjunctivitis and a brick-red rash spreading downward and outward. At age 9 he was diagnosed with subacute sclerosing panencephalitis. Which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defective varicella-zoster virus is present in brain cells"
+      },
+      {
+        "id": "B",
+        "text": "High titers of measles antibody are found in CSF"
+      },
+      {
+        "id": "C",
+        "text": "The incidence of the disease is rising since the introduction of MMR vaccine"
+      },
+      {
+        "id": "D",
+        "text": "Rapidly progressive deterioration of brain functions occurs"
+      },
+      {
+        "id": "E",
+        "text": "The disease is a rare complication of rubella infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): High titers of measles antibody are found in CSF. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_43",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 35-year-old HIV-positive man with CD4 count of 30 cannot remember the simplest things; MRI shows widely scattered brain lesions; he develops visual field defects, becomes paralyzed and dies. Autopsy: neurons lost myelin and contain intranuclear inclusions; EM shows non-enveloped viruses. Most likely cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenovirus"
+      },
+      {
+        "id": "B",
+        "text": "Cytomegalovirus"
+      },
+      {
+        "id": "C",
+        "text": "Herpes simplex virus"
+      },
+      {
+        "id": "D",
+        "text": "JC virus"
+      },
+      {
+        "id": "E",
+        "text": "Coxsackie virus"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): JC virus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_44",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 20-year-old man who for many years received daily injections of growth hormone prepared from human pituitary glands develops ataxia, slurred speech and dementia. Brain autopsy shows widespread neuronal degeneration and a spongy appearance with many vacuoles, no inflammation, no virus particles. Most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Herpes encephalitis"
+      },
+      {
+        "id": "B",
+        "text": "Creutzfeldt-Jakob disease"
+      },
+      {
+        "id": "C",
+        "text": "Subacute sclerosing panencephalitis"
+      },
+      {
+        "id": "D",
+        "text": "Progressive multifocal leukoencephalopathy"
+      },
+      {
+        "id": "E",
+        "text": "Rabies"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Creutzfeldt-Jakob disease. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_45",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 64-year-old man with chronic lymphatic leukemia develops progressive deterioration of mental and neuromuscular function. Brain autopsy shows enlarged oligodendrocytes whose nuclei contain naked icosahedral virus particles. Most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Herpes encephalitis"
+      },
+      {
+        "id": "B",
+        "text": "Creutzfeldt-Jakob disease"
+      },
+      {
+        "id": "C",
+        "text": "Subacute sclerosing panencephalitis"
+      },
+      {
+        "id": "D",
+        "text": "Progressive multifocal leukoencephalopathy"
+      },
+      {
+        "id": "E",
+        "text": "Rabies"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Derived answer (the source file has no answer key): Progressive multifocal leukoencephalopathy. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_46",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 10-day-old neonate has several vesicles on the scalp and around the eyes, otherwise well and afebrile. Giemsa-stained smear from the base of a vesicle shows multinucleated giant cells with intranuclear inclusions. This neonatal infection is most probably caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Varicella-zoster virus"
+      },
+      {
+        "id": "B",
+        "text": "Coxsackie virus A"
+      },
+      {
+        "id": "C",
+        "text": "Herpes simplex virus type 2"
+      },
+      {
+        "id": "D",
+        "text": "Human herpes virus"
+      },
+      {
+        "id": "E",
+        "text": "Cytomegalovirus"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Derived answer (the source file has no answer key): Herpes simplex virus type 2. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_47",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 65-year-old woman has had episodes of confusion and memory loss, staggering gait and myoclonus; over months she deteriorates and dies. Brain autopsy shows many vacuoles but no viral inclusion bodies. Diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Herpes encephalitis"
+      },
+      {
+        "id": "B",
+        "text": "Creutzfeldt-Jakob disease"
+      },
+      {
+        "id": "C",
+        "text": "Subacute sclerosing panencephalitis"
+      },
+      {
+        "id": "D",
+        "text": "Progressive multifocal leukoencephalopathy"
+      },
+      {
+        "id": "E",
+        "text": "Rabies"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Creutzfeldt-Jakob disease. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_48",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "An immunocompromised patient has progressive cerebral deterioration with difficulty speaking, memory loss and loss of coordination leading to paralysis. MRI: white matter lesions; biopsy: demyelination, astrocytosis, nuclear inclusions in oligodendrocytes; CSF normal but viral DNA found by PCR. Etiologic agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HPV"
+      },
+      {
+        "id": "B",
+        "text": "JC polyomavirus"
+      },
+      {
+        "id": "C",
+        "text": "Prion variant CJD"
+      },
+      {
+        "id": "D",
+        "text": "Measles virus"
+      },
+      {
+        "id": "E",
+        "text": "WNV"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): JC polyomavirus. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_32_49",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A neonate was born with microcephaly, jaundice and hepatosplenomegaly. Urine contained multinucleated giant cells with intranuclear inclusions. Diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rubella infection acquired in utero"
+      },
+      {
+        "id": "B",
+        "text": "Cytomegalovirus infection acquired in utero"
+      },
+      {
+        "id": "C",
+        "text": "Human immunodeficiency virus acquired in utero"
+      },
+      {
+        "id": "D",
+        "text": "Hepatitis B virus acquired in utero"
+      },
+      {
+        "id": "E",
+        "text": "Hepatitis C virus acquired in utero"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Derived answer (the source file has no answer key): Cytomegalovirus infection acquired in utero. Not yet checked against a lecture.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه بتتتكرر",
+        "driveId": "15yW6Ze35MLXpwowmxDaVf6jg_p6RASUa"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_33_0",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Ciprofloxacin is used as a prophylaxis against epidemic cerebrospinal meningitis in adults because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has a broad spectrum activity."
+      },
+      {
+        "id": "B",
+        "text": "Efficiently secreted into the saliva."
+      },
+      {
+        "id": "C",
+        "text": "Resistance to the drug developed rarely."
+      },
+      {
+        "id": "D",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Efficiently secreted into the saliva.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه ",
+        "driveId": "1j8YtaKlST4h08TKxJJIAwztPd6e0BTZb"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_33_1",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "N. menigitidis differ from N. gonorrhoeae in that it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ferments glucose and maltose."
+      },
+      {
+        "id": "B",
+        "text": "Has a polysaccharide capsule."
+      },
+      {
+        "id": "C",
+        "text": "Oxidase positive."
+      },
+      {
+        "id": "D",
+        "text": "Grows inside neutrophils."
+      },
+      {
+        "id": "E",
+        "text": "Both a & b."
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Both a & b.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه ",
+        "driveId": "1j8YtaKlST4h08TKxJJIAwztPd6e0BTZb"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_33_2",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Three organisms, Strept. pneumoniae, Neisseria meningitidis, and Haemophilus influenzae, cause the vast majority of cases of bacterial meningitis. What is the MOST important pathogenic component they share?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protein A"
+      },
+      {
+        "id": "B",
+        "text": "Capsule"
+      },
+      {
+        "id": "C",
+        "text": "Endotoxin"
+      },
+      {
+        "id": "D",
+        "text": "B-Lactamase."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Capsule",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه ",
+        "driveId": "1j8YtaKlST4h08TKxJJIAwztPd6e0BTZb"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_33_3",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Virulence factor associated with E. coli causing meningitis include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bundle-forming pili (BFP)."
+      },
+      {
+        "id": "B",
+        "text": "Enterotoxins."
+      },
+      {
+        "id": "C",
+        "text": "Colonization factor antigens (CFAs)."
+      },
+      {
+        "id": "D",
+        "text": "K1 – capsular antigen."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: K1 – capsular antigen.",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه ",
+        "driveId": "1j8YtaKlST4h08TKxJJIAwztPd6e0BTZb"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_33_4",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "Virulence factor associated with uropathogenic E. coli include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pili"
+      },
+      {
+        "id": "B",
+        "text": "Enterotoxins."
+      },
+      {
+        "id": "C",
+        "text": "Motility"
+      },
+      {
+        "id": "D",
+        "text": "K1 – capsular antigen."
+      },
+      {
+        "id": "E",
+        "text": "Both A, C"
+      }
+    ],
+    "correctOptionId": "E",
+    "explanation": "Answer taken from the marked answer in the source file: Both A, C",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه ",
+        "driveId": "1j8YtaKlST4h08TKxJJIAwztPd6e0BTZb"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_cns-2_33_5",
+    "moduleId": "cns-2",
+    "lectureIds": [],
+    "topic": "Microbiology",
+    "showInExamPractice": true,
+    "priority": "high",
+    "question": "A 10-year-old boy has a severe headache and vomiting that began yesterday. He is now confused. On examination, his temperature is 39°C and his neck is stiff. Spinal fluid reveals Gram negative diplococci on Gram stain, high protein, very low glucose. Culture of the spinal fluid on chocolate blood agar shows bacterial colonies, which is oxidase +ve, ferments glucose and maltose. Of the following, which one is the MOST likely cause?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neisseria meningitidis"
+      },
+      {
+        "id": "B",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "C",
+        "text": "Cryptococcus neoformans"
+      },
+      {
+        "id": "D",
+        "text": "Streptococcus pneumoniae"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Answer taken from the marked answer in the source file: Neisseria meningitidis",
+    "sources": [
+      {
+        "file": "CNS-2 / مهمه ",
+        "driveId": "1j8YtaKlST4h08TKxJJIAwztPd6e0BTZb"
+      }
+    ],
+    "importance": 1
+  },
+  {
+    "id": "must301_urs_2_0",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which type of gland is the kidney?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alveolar gland"
+      },
+      {
+        "id": "B",
+        "text": "Simple branched gland"
+      },
+      {
+        "id": "C",
+        "text": "Compound tubular gland"
+      },
+      {
+        "id": "D",
+        "text": "Simple tubular gland"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Compound tubular gland",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_2_1",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the type of epithelium lining parietal layer of Bowman's capsule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple columnar"
+      },
+      {
+        "id": "B",
+        "text": "Simple squamous"
+      },
+      {
+        "id": "C",
+        "text": "Stratified squamous"
+      },
+      {
+        "id": "D",
+        "text": "Transitional"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Simple squamous",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_2_2",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "What is the structural unit of the kidney?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glomerulus"
+      },
+      {
+        "id": "B",
+        "text": "Nephron"
+      },
+      {
+        "id": "C",
+        "text": "Bowman's capsule"
+      },
+      {
+        "id": "D",
+        "text": "Proximal tubule"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Nephron",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_2_3",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "In Bowman's Capsule, function of the podocyte cells is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phagocytosis of foreign bodies."
+      },
+      {
+        "id": "B",
+        "text": "Secretion of erythropoietin."
+      },
+      {
+        "id": "C",
+        "text": "Secretion of renin."
+      },
+      {
+        "id": "D",
+        "text": "Synthesis of glomerular basement membrane."
+      },
+      {
+        "id": "E",
+        "text": "Continuous turnover of basement membrane."
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Synthesis of glomerular basement membrane.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_2_4",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Cells with phagocytic functions in Kidney are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endothelial cells"
+      },
+      {
+        "id": "B",
+        "text": "Juxtaglomerular cells"
+      },
+      {
+        "id": "C",
+        "text": "Lacis cells"
+      },
+      {
+        "id": "D",
+        "text": "Mesangial cells"
+      },
+      {
+        "id": "E",
+        "text": "Podocytes"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Mesangial cells",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_2_5",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The epithelial lining of proximal convoluted tubules is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple columnar"
+      },
+      {
+        "id": "B",
+        "text": "Simple squamous"
+      },
+      {
+        "id": "C",
+        "text": "Transitional"
+      },
+      {
+        "id": "D",
+        "text": "Simple cubical epithelium"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Simple cubical epithelium",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_2_6",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The epithelial lining of distal convoluted tubules is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple columnar"
+      },
+      {
+        "id": "B",
+        "text": "Simple squamous"
+      },
+      {
+        "id": "C",
+        "text": "Transitional"
+      },
+      {
+        "id": "D",
+        "text": "Simple cubical epithelium"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Simple cubical epithelium",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_2_7",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "The stroma of the kidney consist of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medullary rays"
+      },
+      {
+        "id": "B",
+        "text": "Uriniferous tubules"
+      },
+      {
+        "id": "C",
+        "text": "Nephron & collecting tubule"
+      },
+      {
+        "id": "D",
+        "text": "Capsule and reticular tissue"
+      },
+      {
+        "id": "E",
+        "text": "Bowmans capsule"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": "Answer taken from the marked answer in the source file: Capsule and reticular tissue",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_2_8",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Mesangial cells are characterized by all of the following except:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stellate shaped cells"
+      },
+      {
+        "id": "B",
+        "text": "Have supportive role by elastic fibers"
+      },
+      {
+        "id": "C",
+        "text": "Phagocytosis function"
+      },
+      {
+        "id": "D",
+        "text": "Between glomerulus capillaries"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": "Answer taken from the marked answer in the source file: Have supportive role by elastic fibers",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
+  },
+  {
+    "id": "must301_urs_2_9",
+    "moduleId": "urs",
+    "lectureIds": [],
+    "topic": "Histology",
+    "showInExamPractice": true,
+    "priority": "normal",
+    "question": "Which of the following can reabsorb water and Na under effect of antidiuretic hormone (ADH)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proximal convoluted tubule."
+      },
+      {
+        "id": "B",
+        "text": "Loop of Henle."
+      },
+      {
+        "id": "C",
+        "text": "Distal convoluted tubule."
+      },
+      {
+        "id": "D",
+        "text": "Collecting duct"
+      },
+      {
+        "id": "E",
+        "text": "Ureter"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": "Answer taken from the marked answer in the source file: Distal convoluted tubule.",
+    "sources": [
+      {
+        "file": "URS301 / تدريب",
+        "driveId": "1R4zxeHBHBNN7gqOeRavYJuzZ12JgkkAv"
+      }
+    ]
   }
 ];
