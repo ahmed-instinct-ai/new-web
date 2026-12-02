@@ -33290,12 +33290,6 @@ window.practiceQuestions = [
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
         "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 12,
-        "excerpt": "supply rhomboideus major and rhomboideus minor, and levator scapulae muscles."
-      },
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
-        "lectureTitle": "6.Brachial plexus",
         "blockIndex": 14,
         "excerpt": "3. C5,6,7 give branches to form the long thoracic nerve (nerve to serratus anterior)"
       },
@@ -33665,14 +33659,6 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "citations": [
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
-        "lectureTitle": "16 Shoulder joint",
-        "blockIndex": 30,
-        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
-      }
-    ],
     "importance": 2
   },
   {
@@ -33977,14 +33963,6 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "citations": [
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-1ofrpgtnd5iy8ux9v1pls8tgylvd6dbmf",
-        "lectureTitle": "6 axillary nerve ,",
-        "blockIndex": 8,
-        "excerpt": "* Causes: 1. Fracture of surgical neck of the humerus. 2. Downward dislocation of the head of the humerus. 3. Compression by an axillary crutch. * Effects:: 1. Motor: Paralysis of the deltoid leads to failure of abduction of the arm from 15, to 90'"
-      }
-    ],
     "importance": 2
   },
   {
@@ -34081,12 +34059,6 @@ window.practiceQuestions = [
         "lectureTitle": "5.Anastomosis of axillary a",
         "blockIndex": 19,
         "excerpt": "scapula. It joins the anastomosis through its circumflex scapular branch.b. Anastomosis in the infraspinous fossa between:"
-      },
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-1w-yw19gthebyrikxlbvmwpigjjjkrevc",
-        "lectureTitle": "5.Anastomosis of axillary a",
-        "blockIndex": 319,
-        "excerpt": "1. Suprascapular artery: It is a branch from thyrocervical trunk from the 1st part of"
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-13zrldmudbefmauabzhys6iioff-eu9zx",
@@ -34197,12 +34169,6 @@ window.practiceQuestions = [
         "lectureTitle": "6.Brachial plexus",
         "blockIndex": 13,
         "excerpt": "Formed by the ventral rami of C5-8 and T1 nerves. Also, C4 and T2 nerves send branches to C5 and T1 respectively.a. Branches from the roots: 1. C5 gives a branch to the phrenic nerve to the diaphragm. 2. C5 gives a branch to form the dorsal scapular nerve (nerve to rhomboids) to"
-      },
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
-        "lectureTitle": "6.Brachial plexus",
-        "blockIndex": 12,
-        "excerpt": "supply rhomboideus major and rhomboideus minor, and levator scapulae muscles."
       },
       {
         "lectureId": "101-msk101-1-anatomy-drive-1bpxysgvwc2hp7ssjtkis7vwtoqymfkkb",
@@ -34978,14 +34944,6 @@ window.practiceQuestions = [
         "question": "19",
         "driveId": "15fupefmrkASW3dqVzB5R5OTwkbiEAHEB",
         "label": "مهمه جدا"
-      }
-    ],
-    "citations": [
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
-        "lectureTitle": "16 Shoulder joint",
-        "blockIndex": 30,
-        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
       }
     ],
     "importance": 2
@@ -36158,14 +36116,6 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "citations": [
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
-        "lectureTitle": "16 Shoulder joint",
-        "blockIndex": 30,
-        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
-      }
-    ],
     "importance": 2
   },
   {
@@ -36650,14 +36600,6 @@ window.practiceQuestions = [
         "label": "مهمه جدا"
       }
     ],
-    "citations": [
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
-        "lectureTitle": "16 Shoulder joint",
-        "blockIndex": 30,
-        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
-      }
-    ],
     "importance": 2
   },
   {
@@ -36697,14 +36639,6 @@ window.practiceQuestions = [
         "question": "28",
         "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
         "label": "مهمه جدا"
-      }
-    ],
-    "citations": [
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
-        "lectureTitle": "16 Shoulder joint",
-        "blockIndex": 30,
-        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
       }
     ],
     "importance": 2
@@ -36801,14 +36735,6 @@ window.practiceQuestions = [
         "question": "27",
         "driveId": "17Km62629667w-oivCyi58i9ZY6Nly9pF",
         "label": "مهمه جدا"
-      }
-    ],
-    "citations": [
-      {
-        "lectureId": "101-msk101-1-anatomy-drive-12nanpvf9xbrpvczkgybfiaq4kmeyovzq",
-        "lectureTitle": "16 Shoulder joint",
-        "blockIndex": 30,
-        "excerpt": "C. Abduction: 1. Supra-spinatus 2. Middle (acromial) fibers of deltoid D. Adduction: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Coraco-brachialis 5. Subscapularis 6. Infraspinatus 7. Teres minor E. Medial rotation: 1. Pectoralis major 2. Teres major 3. Latissimus dorsi 4. Anterior fibers of deltoid. 5. Subscapularis F. Lateral rotation: 1. Infra-spinatus. 2. Posterior fibers of deltoid. 3. Teres minor. G. Circumduction: it is a combination of the above-mentioned movements"
       }
     ],
     "importance": 2
