@@ -231,7 +231,9 @@ async function openLecture() {
   const canonicalId = aliases?.[lectureId];
   if (canonicalId) {
     // Merged duplicate: the old ID keeps working and opens the kept lecture.
-    location.replace(`lecture.html?id=${encodeURIComponent(canonicalId)}`);
+    const params = new URLSearchParams(location.search);
+    params.set("id", canonicalId);
+    location.replace(`lecture.html?${params.toString()}`);
     return;
   }
   const lecture = lectures.find(entry => entry.id === lectureId);
