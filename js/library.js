@@ -2,9 +2,7 @@ const libraryOptions = document.getElementById("library-options");
 const libraryLectures = document.getElementById("library-lectures");
 const libraryPath = document.getElementById("library-path");
 const libraryBack = document.getElementById("library-back");
-const libraryExamPractice = document.getElementById("library-exam-practice");
 const libraryViewSwitch = document.getElementById("library-view-switch");
-const libraryLecturesView = document.getElementById("library-lectures-view");
 const semesterSelect = document.getElementById("library-semester");
 const params = new URLSearchParams(location.search);
 const returnId = params.get("from");
@@ -83,11 +81,7 @@ function displayModules() {
 function selectModule(module) {
   selectedModule = module;
   libraryViewSwitch.hidden = module === null;
-  if (module) {
-    const query = new URLSearchParams({ semester, module: module.id });
-    libraryExamPractice.href = `exam-practice.html?${query}`;
-    libraryLecturesView.href = `library.html?${query}`;
-  }
+  if (module) renderModuleViewSwitch(libraryViewSwitch, { semester, moduleId: module.id, active: "lectures" });
 }
 
 function openModule(module) {

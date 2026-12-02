@@ -57,5 +57,30 @@ function applyNavigationIcons() {
   }
 }
 
+
+const moduleViewIcons = {
+  lectures: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5C5 4 8.5 4 12 6c3.5-2 7-2 10-.5v13C19 17 15.5 17 12 19c-3.5-2-7-2-10-.5v-13z"/><path d="M12 6v13"/></svg>',
+  examPractice: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5l5 5L8 21H3v-5L14.5 4.5z"/><path d="M12.5 6.5l5 5"/></svg>'
+};
+
+function renderModuleViewSwitch(container, { semester, moduleId, active }) {
+  const query = new URLSearchParams({ semester, module: moduleId });
+  const views = [
+    { key: "lectures", label: "Lectures", href: `library.html?${query}`, svg: moduleViewIcons.lectures },
+    { key: "exam-practice", label: "Exam practice", href: `exam-practice.html?${query}`, svg: moduleViewIcons.examPractice }
+  ];
+  container.replaceChildren();
+  for (const view of views) {
+    const link = document.createElement("a");
+    link.className = "segment-button" + (view.key === active ? " active" : "");
+    link.href = view.href;
+    link.setAttribute("aria-label", view.label);
+    link.title = view.label;
+    if (view.key === active) link.setAttribute("aria-current", "page");
+    link.innerHTML = view.svg;
+    container.append(link);
+  }
+}
+
 setNavigationSemester(getSelectedSemester());
 applyNavigationIcons();
