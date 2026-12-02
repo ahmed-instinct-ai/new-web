@@ -20,7 +20,10 @@
         <div class="library-toolbar">
           <button id="library-back" class="library-back" type="button" hidden>← Back</button>
           <h2 id="library-path">Subjects</h2>
-          <a id="library-exam-practice" class="library-back library-exam-link" hidden>Exam Practice</a>
+          <div id="library-view-switch" class="segmented-control library-view-switch" role="group" aria-label="Module view" hidden>
+            <a id="library-lectures-view" class="segment-button active" aria-label="Lectures" title="Lectures" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5C5 4 8.5 4 12 6c3.5-2 7-2 10-.5v13C19 17 15.5 17 12 19c-3.5-2-7-2-10-.5v-13z"/><path d="M12 6v13"/></svg></a>
+            <a id="library-exam-practice" class="segment-button" aria-label="Exam practice" title="Exam practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5l5 5L8 21H3v-5L14.5 4.5z"/><path d="M12.5 6.5l5 5"/></svg></a>
+          </div>
         </div>
         <div id="library-options" class="library-options"></div>
         <ul id="library-lectures" class="library-lectures" hidden></ul>

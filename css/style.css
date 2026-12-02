@@ -39,6 +39,21 @@ body {
 }
 
 .navigation-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.navigation-link svg,
+.segment-button svg {
+    display: block;
+    width: 20px;
+    height: 20px;
+}
+
+a.segment-button {
+    display: inline-flex;
+    align-items: center;
     text-decoration: none;
 }
 
@@ -238,9 +253,8 @@ body {
     border-radius: 9px;
 }
 
-.library-exam-link {
+.library-view-switch {
     margin-inline-start: auto;
-    text-decoration: none;
 }
 
 #exam-controls:not([hidden]) {
