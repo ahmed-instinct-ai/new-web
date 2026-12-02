@@ -14,19 +14,19 @@ window.practiceQuestions = [
     "options": [
       {
         "id": "A",
-        "text": "a) Input = output"
+        "text": "Input = output"
       },
       {
         "id": "B",
-        "text": "b) Input < output"
+        "text": "Input < output"
       },
       {
         "id": "C",
-        "text": "c) Input > output"
+        "text": "Input > output"
       },
       {
         "id": "D",
-        "text": "d) Output > input"
+        "text": "Output > input"
       }
     ],
     "correctOptionId": "C",
@@ -32729,7 +32729,7 @@ window.practiceQuestions = [
     "topic": "5- Skeletal Muscles",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "2- The autonomic nervous system, all are true except:",
+    "question": "The autonomic nervous system, all are true except:",
     "options": [
       {
         "id": "A",
@@ -32855,7 +32855,7 @@ window.practiceQuestions = [
     "topic": "Autonomic Summary",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "5- Autonomic Ganglia are characterized by all of following except:",
+    "question": "Autonomic Ganglia are characterized by all of following except:",
     "options": [
       {
         "id": "A",
@@ -32918,7 +32918,7 @@ window.practiceQuestions = [
     "topic": "Autonomic Nervous System (ANS) Physiology — Department Book",
     "examStages": [],
     "showInExamPractice": true,
-    "question": "13- Regarding the Greater splanchnic nerve, all are true EXCEPT:",
+    "question": "Regarding the Greater splanchnic nerve, all are true EXCEPT:",
     "options": [
       {
         "id": "A",
@@ -61456,7 +61456,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Cerebronic acid is present in",
+    "question": "Cerebronic acid is present in",
     "options": [
       {
         "id": "A",
@@ -61499,7 +61499,7 @@ window.practiceQuestions = [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
     "topic": "️FHB 101 General anatomy new",
-    "question": " Acylsphingosine is also known as",
+    "question": "Acylsphingosine is also known as",
     "options": [
       {
         "id": "A",
@@ -61542,7 +61542,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Number of carbon atoms in cholesterol is",
+    "question": "Number of carbon atoms in cholesterol is",
     "options": [
       {
         "id": "A",
@@ -61585,7 +61585,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " The nitrogenous base in lecithin is",
+    "question": "The nitrogenous base in lecithin is",
     "options": [
       {
         "id": "A",
@@ -61628,7 +61628,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Synthesis of thromboxans is inhibited by",
+    "question": "Synthesis of thromboxans is inhibited by",
     "options": [
       {
         "id": "A",
@@ -61753,7 +61753,7 @@ window.practiceQuestions = [
       "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
     ],
     "topic": "Anatomy MSK -1 - 101 2026",
-    "question": " Which of the following has the highest cholesterol content?",
+    "question": "Which of the following has the highest cholesterol content?",
     "options": [
       {
         "id": "A",
@@ -61796,7 +61796,7 @@ window.practiceQuestions = [
       "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
     ],
     "topic": "Lipids of Physiological Significance",
-    "question": " Sphingomyelins contain a complex amino alcohol named as",
+    "question": "Sphingomyelins contain a complex amino alcohol named as",
     "options": [
       {
         "id": "A",
@@ -62175,7 +62175,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " In cephalin, choline is replaced by",
+    "question": "In cephalin, choline is replaced by",
     "options": [
       {
         "id": "A",
@@ -62601,7 +62601,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " The carbon of the pentose in ester linkage with the phosphate in a nucleotide structure is",
+    "question": "The carbon of the pentose in ester linkage with the phosphate in a nucleotide structure is",
     "options": [
       {
         "id": "A",
@@ -62644,7 +62644,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Uracil and ribose form",
+    "question": "Uracil and ribose form",
     "options": [
       {
         "id": "A",
@@ -62687,7 +62687,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " The nucleic acid base found in mRNA but not in DNA is",
+    "question": "The nucleic acid base found in mRNA but not in DNA is",
     "options": [
       {
         "id": "A",
@@ -62730,7 +62730,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " In RNA molecule guanine content does not necessarily equal its cytosine content nor does its adenine content necessarily equal its uracil content since it is a",
+    "question": "In RNA molecule guanine content does not necessarily equal its cytosine content nor does its adenine content necessarily equal its uracil content since it is a",
     "options": [
       {
         "id": "A",
@@ -63332,7 +63332,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Genetic code is",
+    "question": "Genetic code is",
     "options": [
       {
         "id": "A",
@@ -63375,7 +63375,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " mRNA is complementary to the nucleotide sequence of",
+    "question": "mRNA is complementary to the nucleotide sequence of",
     "options": [
       {
         "id": "A",
@@ -63887,7 +63887,7 @@ window.practiceQuestions = [
       "101-msk101-1-histology-junqueira-ch18-epidermis-ad1930c4d5"
     ],
     "topic": "Junqueira Histology (MSK) Ch 18 — Epidermis",
-    "question": " Transfer RNA transfers",
+    "question": "Transfer RNA transfers",
     "options": [
       {
         "id": "A",
@@ -64098,7 +64098,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " In RNA, apart from ribose andphosphate, all following are present except",
+    "question": "In RNA, apart from ribose andphosphate, all following are present except",
     "options": [
       {
         "id": "A",
@@ -64141,7 +64141,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-nucleic-acid-chemistry-molecular-biology-d783fadf"
     ],
     "topic": "Nucleic acid Chemistry & Molecular biology",
-    "question": " In DNA, genetic information is located in",
+    "question": "In DNA, genetic information is located in",
     "options": [
       {
         "id": "A",
@@ -64184,7 +64184,7 @@ window.practiceQuestions = [
       "101-fhb101-histology-histology-course-notes-372278e5"
     ],
     "topic": "Histology Course Notes",
-    "question": " Which of the following are nucleoproteins?",
+    "question": "Which of the following are nucleoproteins?",
     "options": [
       {
         "id": "A",
@@ -65700,7 +65700,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Mitochondrial membrane is mainly composed of",
+    "question": "Mitochondrial membrane is mainly composed of",
     "options": [
       {
         "id": "A",
@@ -65743,7 +65743,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Which of the following can be synthesized in the human body if precurors are available?",
+    "question": "Which of the following can be synthesized in the human body if precurors are available?",
     "options": [
       {
         "id": "A",
@@ -65786,7 +65786,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " In glycerophospholipids, a polyunsaturated fatty acid is commonly attached to which of the following carbon atom of glycerol?",
+    "question": "In glycerophospholipids, a polyunsaturated fatty acid is commonly attached to which of the following carbon atom of glycerol?",
     "options": [
       {
         "id": "A",
@@ -65829,7 +65829,7 @@ window.practiceQuestions = [
       "101-bio101-lipids-of-physiological-significance-8a3f2b646c"
     ],
     "topic": "Lipids of Physiological Significance",
-    "question": " Lysolecithin is formed from lecithin by removal of",
+    "question": "Lysolecithin is formed from lecithin by removal of",
     "options": [
       {
         "id": "A",
@@ -65872,7 +65872,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Synthesis of prostaglandins is inhibited by",
+    "question": "Synthesis of prostaglandins is inhibited by",
     "options": [
       {
         "id": "A",
@@ -65915,7 +65915,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Which of the following is not an unsaturated fatty acid?",
+    "question": "Which of the following is not an unsaturated fatty acid?",
     "options": [
       {
         "id": "A",
@@ -65950,7 +65950,7 @@ window.practiceQuestions = [
       "101-msk101-1-anatomy-drive-1i1-37yazcmkhbzxibt8j2rcoymr-jfwn"
     ],
     "topic": "Ms. Of the Shoulder & Back (by Shaheen)",
-    "question": " The smell of fat turned rancid is due to",
+    "question": "The smell of fat turned rancid is due to",
     "options": [
       {
         "id": "A",
@@ -66001,7 +66001,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Phospholipids are important cell membrane components because",
+    "question": "Phospholipids are important cell membrane components because",
     "options": [
       {
         "id": "A",
@@ -66044,7 +66044,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Liposomes are",
+    "question": "Liposomes are",
     "options": [
       {
         "id": "C",
@@ -66095,7 +66095,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " All the following are constituents of ganglioside molecule except",
+    "question": "All the following are constituents of ganglioside molecule except",
     "options": [
       {
         "id": "A",
@@ -66138,7 +66138,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": " Milk sugar is known as",
+    "question": "Milk sugar is known as",
     "options": [
       {
         "id": "A",
@@ -66189,7 +66189,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Which of the following is not essential fatty acids?",
+    "question": "Which of the following is not essential fatty acids?",
     "options": [
       {
         "id": "A",
@@ -66232,7 +66232,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " When choline of lecithin is replaced by ethanolamine, the product is",
+    "question": "When choline of lecithin is replaced by ethanolamine, the product is",
     "options": [
       {
         "id": "A",
@@ -66275,7 +66275,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": " Cellulose is",
+    "question": "Cellulose is",
     "options": [
       {
         "id": "C",
@@ -66322,7 +66322,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": " D-Ribose is:",
+    "question": "D-Ribose is:",
     "options": [
       {
         "id": "A",
@@ -66365,7 +66365,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": " In a sugar, the end of the molecule containing the free anomeric carbon is called",
+    "question": "In a sugar, the end of the molecule containing the free anomeric carbon is called",
     "options": [
       {
         "id": "A",
@@ -66408,7 +66408,7 @@ window.practiceQuestions = [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
     "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
-    "question": " Differences between amylose and amylopectin include",
+    "question": "Differences between amylose and amylopectin include",
     "options": [
       {
         "id": "A",
@@ -66451,7 +66451,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": " Sucrose is a non-reducing sugar because",
+    "question": "Sucrose is a non-reducing sugar because",
     "options": [
       {
         "id": "A",
@@ -66494,7 +66494,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Which of the following is an example of a storage polysaccharide made by animals?",
+    "question": "Which of the following is an example of a storage polysaccharide made by animals?",
     "options": [
       {
         "id": "A",
@@ -66537,7 +66537,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Starch is a polymer made from the following monomer",
+    "question": "Starch is a polymer made from the following monomer",
     "options": [
       {
         "id": "A",
@@ -66580,7 +66580,7 @@ window.practiceQuestions = [
       "101-bio101-carbohydrates-of-physiological-significance-a07071803f"
     ],
     "topic": "Carbohydrates of Physiological Significance — 1. Carbohydrates of Physiological Significance [Reference]",
-    "question": " The type of bond that forms when a disaccharide is formed from two monosaccharides is called:",
+    "question": "The type of bond that forms when a disaccharide is formed from two monosaccharides is called:",
     "options": [
       {
         "id": "A",
@@ -66623,7 +66623,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": " Which two monosaccharides combine to form sucrose?",
+    "question": "Which two monosaccharides combine to form sucrose?",
     "options": [
       {
         "id": "A",
@@ -66666,7 +66666,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Which of the following monosaccharides are present in DNA & RNA",
+    "question": "Which of the following monosaccharides are present in DNA & RNA",
     "options": [
       {
         "id": "A",
@@ -66709,7 +66709,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Which of the following monosaccharides is an epimer to glucose",
+    "question": "Which of the following monosaccharides is an epimer to glucose",
     "options": [
       {
         "id": "A",
@@ -66752,7 +66752,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Which of the following sugar alcohol is present in vitamin B2",
+    "question": "Which of the following sugar alcohol is present in vitamin B2",
     "options": [
       {
         "id": "A",
@@ -66795,7 +66795,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-20f9f367"
     ],
     "topic": "Carbohydrates",
-    "question": " Glucuronic acid is an important component of:-",
+    "question": "Glucuronic acid is an important component of:-",
     "options": [
       {
         "id": "A",
@@ -66838,7 +66838,7 @@ window.practiceQuestions = [
       "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
     ],
     "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
-    "question": " An important mucopolysaccharide acts as anticoagulant:-",
+    "question": "An important mucopolysaccharide acts as anticoagulant:-",
     "options": [
       {
         "id": "A",
@@ -66881,7 +66881,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Human body can’t digest which of the following polysaccharides",
+    "question": "Human body can’t digest which of the following polysaccharides",
     "options": [
       {
         "id": "A",
@@ -66924,7 +66924,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Structure of molecule of glycogen contains which type of linkages",
+    "question": "Structure of molecule of glycogen contains which type of linkages",
     "options": [
       {
         "id": "A",
@@ -66967,7 +66967,7 @@ window.practiceQuestions = [
       "101-bio101-biochemistry-carbohydrates-and-protein-chemistry-54f6373c"
     ],
     "topic": "Carbohydrates",
-    "question": " Glycogen is stored in human body mainly in:-",
+    "question": "Glycogen is stored in human body mainly in:-",
     "options": [
       {
         "id": "A",
@@ -80452,7 +80452,7 @@ window.practiceQuestions = [
       "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
     ],
     "topic": "16.Median, Ulnar & Radial nerves",
-    "question": " alis One of the following is not a feature of flexor carpi radi :",
+    "question": "alis One of the following is not a feature of flexor carpi radi :",
     "options": [
       {
         "id": "A",
@@ -80495,7 +80495,7 @@ window.practiceQuestions = [
       "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
     ],
     "topic": "16.Median, Ulnar & Radial nerves",
-    "question": " ulnar joints except - he following muscles act on the radio T :",
+    "question": "ulnar joints except - he following muscles act on the radio T :",
     "options": [
       {
         "id": "A",
@@ -80538,7 +80538,7 @@ window.practiceQuestions = [
       "101-msk101-1-histology-junqueira-ch5-cells-of-connective-tissue-9f3579ecc3"
     ],
     "topic": "Junqueira Histology (MSK) Ch 5 — Cells of Connective Tissue",
-    "question": " Inar nerve injury might produce U :",
+    "question": "Inar nerve injury might produce U :",
     "options": [
       {
         "id": "A",
@@ -80581,7 +80581,7 @@ window.practiceQuestions = [
       "101-msk101-1-anatomy-drive-1jc4eiet6uoljivrzmgglkzpn46qxfxo1"
     ],
     "topic": "16.Median, Ulnar & Radial nerves",
-    "question": " tion one of the following is a feature of prona :",
+    "question": "tion one of the following is a feature of prona :",
     "options": [
       {
         "id": "A",
@@ -80624,7 +80624,7 @@ window.practiceQuestions = [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
     "topic": "️FHB 101 General anatomy new",
-    "question": " of the following is true about biceps muscle Which :",
+    "question": "of the following is true about biceps muscle Which :",
     "options": [
       {
         "id": "A",
@@ -80667,7 +80667,7 @@ window.practiceQuestions = [
       "101-fhb101-anatomy-fhb-101-general-anatomy-new-83fbdba2"
     ],
     "topic": "️FHB 101 General anatomy new",
-    "question": " statements is true regarding the Which of the following wrist joint:",
+    "question": "statements is true regarding the Which of the following wrist joint:",
     "options": [
       {
         "id": "A",
@@ -80710,7 +80710,7 @@ window.practiceQuestions = [
       "101-msk101-1-anatomy-drive-1typg9mo1nzjemyfkekbddkqn8ph-aiyg"
     ],
     "topic": "Anatomy MSK -1 - 101 2026",
-    "question": " A direct blow to the posterior aspect of the medial epicondyle of the humerus is likely to cause which of the following symptoms?",
+    "question": "A direct blow to the posterior aspect of the medial epicondyle of the humerus is likely to cause which of the following symptoms?",
     "options": [
       {
         "id": "A",

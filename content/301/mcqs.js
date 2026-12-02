@@ -1856,7 +1856,7 @@ window.practiceQuestions = [
     "topic": "Pharmacology",
     "showInExamPractice": true,
     "priority": "high",
-    "question": "Intravenous furosemide is used for rapid control of symptoms in acute :left ventricular failure. It provides quick relief of dyspnoea by",
+    "question": "Intravenous furosemide is used for rapid control of symptoms in acute left ventricular failure. It provides quick relief of dyspnoea by",
     "options": [
       {
         "id": "A",
@@ -2563,7 +2563,7 @@ window.practiceQuestions = [
     "topic": "Pharmacology",
     "showInExamPractice": true,
     "priority": "normal",
-    "question": "High ceiling diuretics are useful in the treatment of all of the :following conditions EXCEPT",
+    "question": "High ceiling diuretics are useful in the treatment of all of the following conditions EXCEPT",
     "options": [
       {
         "id": "A",

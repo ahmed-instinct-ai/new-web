@@ -17446,7 +17446,7 @@ window.practiceQuestions = [
       "midterm"
     ],
     "priority": "normal",
-    "question": "33. Barrets esophagus is a predisposing factor of",
+    "question": "Barrets esophagus is a predisposing factor of",
     "options": [
       {
         "id": "A",
