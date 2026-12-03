@@ -1,7 +1,9 @@
 if (new URLSearchParams(location.search).has("embed")) {
   document.body.classList.add("embedded");
   document.addEventListener("keydown", event => {
-    if (event.key === "Escape") window.parent.postMessage({ lecturePanel: "close" }, location.origin);
+    // "*" because a file:// page has the origin "null", which is not a valid target origin.
+    // The parent checks that the message comes from this frame's window.
+    if (event.key === "Escape") window.parent.postMessage({ lecturePanel: "close" }, "*");
   });
 }
 

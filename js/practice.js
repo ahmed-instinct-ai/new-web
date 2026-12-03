@@ -50,14 +50,19 @@ function createLecturePanel() {
     }
   });
   // Escape pressed while the lecture inside the frame has focus: the frame sends us a message.
+  // The frame is identified by its window, not by origin: on file:// every origin is "null",
+  // so an origin check either passes for anything or fails for the real frame.
   window.addEventListener("message", event => {
-    if (event.origin === location.origin && event.data?.lecturePanel === "close") close.click();
+    if (event.source !== frame.contentWindow) return;
+    if (event.data?.lecturePanel === "close") close.click();
   });
   // Back button: the history entry is already gone, so just close the panel.
-  // Forward button: the entry comes back, so bring the same passage up again.
+  // Forward button: the entry comes back, so bring the same passage up again. The passage
+  // travels in the history state, so Forward still works after a reload empties memory.
   window.addEventListener("popstate", event => {
     if (event.state?.lecturePanel) {
-      if (lecturePanelCitation) openLecturePanel(lecturePanelCitation, { fromHistory: true });
+      const citation = event.state.citation ?? lecturePanelCitation;
+      if (citation) openLecturePanel(citation, { fromHistory: true });
       return;
     }
     lecturePanelOpenedFromHistory = false;
@@ -82,7 +87,15 @@ function openLecturePanel(citation, { fromHistory = false } = {}) {
     return;
   }
   if (!lecturePanelOpenedFromHistory) {
-    history.pushState({ lecturePanel: true }, "");
+    // Keep the passage itself in the entry: memory alone loses it on reload.
+    history.pushState({
+      lecturePanel: true,
+      citation: {
+        lectureId: citation.lectureId,
+        blockIndex: citation.blockIndex,
+        lectureTitle: citation.lectureTitle
+      }
+    }, "");
     lecturePanelOpenedFromHistory = true;
   }
 }
