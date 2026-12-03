@@ -6054,6 +6054,10 @@ window.practiceQuestions = [
       {
         "file": "ENT302 / امتحان سنين فاتت  (6)",
         "driveId": "1yTjCav2LKuDH6oM4J4cQtqhuwruT43iY"
+      },
+      {
+        "file": "_Needs Review - Unclassified or Mixed / امتحانات سنين فاتت  (3)",
+        "driveId": "17VoF879Gz5fhNMdQU2-_qN1UTDq9J51M"
       }
     ],
     "examBadge": {
@@ -6416,7 +6420,7 @@ window.practiceQuestions = [
     "topic": "Otolaryngology",
     "subtopic": "Nose & sinuses",
     "subtopicOrder": 3,
-    "showInExamPractice": true,
+    "showInExamPractice": false,
     "priority": "high",
     "question": "A 28-year-old male presented to the Emergency Room 30 minutes after sustaining a blow to his face. Bleeding was noted from the nose. His nose was found to be deviated to the left side. There were no obvious facial edema or ecchymosis. X-ray showed fractured nasal bone. Reduction of this fracture should be performed",
     "options": [
@@ -6438,7 +6442,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Answer taken from the marked answer in the source file: Within a week",
+    "explanation": "Answer taken from the marked answer in the source file: Within a week. The source paper prints this same case twice, question 9 with the options \"Within a week / After 3 weeks / After 3 months / Should never be performed\" and question 25 with \"Immediately / After 24 hours / After 48 hours / After 1 week / After 3 months\". Both are highlighted as the answer and the printed key gives A for both, so the paper contradicts itself: \"Within a week\" and \"Immediately\" cannot both be right for one case. Both records are kept with their source, and the case is held out of scored practice until the paper or the lecturer settles it.",
     "sources": [
       {
         "file": "ENT302 / امتحان سنين فاتت  (6)",
@@ -7043,7 +7047,7 @@ window.practiceQuestions = [
     "topic": "Otolaryngology",
     "subtopic": "Nose & sinuses",
     "subtopicOrder": 3,
-    "showInExamPractice": true,
+    "showInExamPractice": false,
     "priority": "high",
     "question": "A 28-year-old male presented to the Emergency Room 30 minutes after sustaining a blow to his face. Bleeding was noted from the nose. His nose was found to be deviated to the left side. There were no obvious facial edema or ecchymosis. X-ray showed fractured nasal bone. Reduction of this fracture should be performed",
     "options": [
@@ -7069,7 +7073,7 @@ window.practiceQuestions = [
       }
     ],
     "correctOptionId": "A",
-    "explanation": "Answer taken from the marked answer in the source file: Immediately",
+    "explanation": "Answer taken from the marked answer in the source file: Immediately. The source paper prints this same case twice, question 9 with the options \"Within a week / After 3 weeks / After 3 months / Should never be performed\" and question 25 with \"Immediately / After 24 hours / After 48 hours / After 1 week / After 3 months\". Both are highlighted as the answer and the printed key gives A for both, so the paper contradicts itself: \"Within a week\" and \"Immediately\" cannot both be right for one case. Both records are kept with their source, and the case is held out of scored practice until the paper or the lecturer settles it.",
     "sources": [
       {
         "file": "ENT302 / امتحان سنين فاتت  (6)",
