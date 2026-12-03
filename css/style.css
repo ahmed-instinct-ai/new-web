@@ -3,6 +3,12 @@ body {
     color: white;
 }
 
+/* The hidden attribute has to win over any layout rule below (display: flex,
+   grid, inline-flex...), or a hidden panel still shows on the page. */
+[hidden] {
+    display: none !important;
+}
+
 #active-assignments,
 #completed-assignments {
     list-style: none;

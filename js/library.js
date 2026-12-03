@@ -81,7 +81,13 @@ function displayModules() {
 function selectModule(module) {
   selectedModule = module;
   libraryViewSwitch.hidden = module === null;
-  if (module) renderModuleViewSwitch(libraryViewSwitch, { semester, moduleId: module.id, active: "lectures" });
+  // Back on the module list the switch has no module to link to, so drop the
+  // old links instead of leaving the previous module's pair behind.
+  if (module) {
+    renderModuleViewSwitch(libraryViewSwitch, { semester, moduleId: module.id, active: "lectures" });
+  } else {
+    libraryViewSwitch.replaceChildren();
+  }
 }
 
 function openModule(module) {
