@@ -19,6 +19,7 @@ function createQuestionBadge(question) {
 
 let lecturePanel = null;
 let lecturePanelFrame = null;
+let lecturePanelCitation = null;
 let lecturePanelOpenedFromHistory = false;
 
 function closeLecturePanel() {
@@ -53,7 +54,12 @@ function createLecturePanel() {
     if (event.origin === location.origin && event.data?.lecturePanel === "close") close.click();
   });
   // Back button: the history entry is already gone, so just close the panel.
-  window.addEventListener("popstate", () => {
+  // Forward button: the entry comes back, so bring the same passage up again.
+  window.addEventListener("popstate", event => {
+    if (event.state?.lecturePanel) {
+      if (lecturePanelCitation) openLecturePanel(lecturePanelCitation, { fromHistory: true });
+      return;
+    }
     lecturePanelOpenedFromHistory = false;
     closeLecturePanel();
   });
@@ -62,12 +68,19 @@ function createLecturePanel() {
   lecturePanelFrame = frame;
 }
 
-function openLecturePanel(citation) {
+function openLecturePanel(citation, { fromHistory = false } = {}) {
   if (!lecturePanel) createLecturePanel();
+  lecturePanelCitation = citation;
+  // A name the screen reader can announce when the dialog opens.
+  lecturePanel.setAttribute("aria-label", `Lecture passage from ${citation.lectureTitle}`);
   // replace() loads the page without adding a browser-history step, so Back stays simple.
   lecturePanelFrame.contentWindow.location.replace(`lecture.html?id=${encodeURIComponent(citation.lectureId)}&block=${citation.blockIndex}&embed=1`);
   document.body.style.overflow = "hidden";
   if (!lecturePanel.open) lecturePanel.showModal();
+  if (fromHistory) {
+    lecturePanelOpenedFromHistory = true;
+    return;
+  }
   if (!lecturePanelOpenedFromHistory) {
     history.pushState({ lecturePanel: true }, "");
     lecturePanelOpenedFromHistory = true;
