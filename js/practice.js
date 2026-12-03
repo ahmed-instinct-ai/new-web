@@ -100,6 +100,11 @@ function openLecturePanel(citation, { fromHistory = false } = {}) {
   }
 }
 
+// A reload keeps the history entry but not the open dialog, so land on the passage again
+// when the current entry is a panel entry: that is what makes Forward work after a reload.
+const restoredLecturePanel = history.state?.lecturePanel ? history.state.citation : null;
+if (restoredLecturePanel) openLecturePanel(restoredLecturePanel, { fromHistory: true });
+
 function createCitations(question) {
   if (!Array.isArray(question.citations) || question.citations.length === 0) return null;
   const box = document.createElement("div");
