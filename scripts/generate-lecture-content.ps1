@@ -54,10 +54,15 @@ foreach ($entry in $catalog.lectures) {
                 height = $block.height
                 assetPath = Copy-FigureAsset $block.assetPath
                 detailAssetPath = Copy-FigureAsset $block.detailAssetPath
+                credit = $block.credit
+                creditUrl = $block.creditUrl
             }
             continue
         }
-        $block | Select-Object type, level, text, items, ordered, itemNumbers, columns, rows
+        # Every field the lecture page renders has to survive this projection, or a
+        # re-run would drop nested lists, expandable blocks, callout variants and
+        # figure credits from pages that already have them.
+        $block | Select-Object type, level, text, items, ordered, itemNumbers, columns, rows, layout, nested, variant, title, summary, credit, creditUrl
     }
 
     $data = @{
