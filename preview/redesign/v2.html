@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>study go · redesign sample 2 · Clinic</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --surface: #ffffff;
+    --surface-2: #eef1f4;
+    --line: #dfe3e8;
+    --line-soft: #e9ecf0;
+    --text: #0d1117;
+    --muted: #4b5563;
+    --muted-2: #8a929c;
+    --accent: #0f766e;
+    --accent-ink: #ffffff;
+    --live: #0d9488;
+    --live-soft: rgba(13, 148, 136, .10);
+    --radius: 14px;
+    --radius-sm: 10px;
+    --shadow: 0 8px 22px rgba(15, 23, 42, .07);
+    --axisw: 44px;
+    --colw: 126px;
+    --hourh: 60px;
+  }
+  body { padding-bottom: 88px; }
+  .focus { background: #ffffff; border-color: var(--line); }
+  .focus h1 { color: #0b1220; }
+  .eyebrow { color: var(--accent); }
+  .eyebrow.live { color: var(--live); }
+  .blk { background: #f7f9fa; border-left-color: var(--accent); border: 1px solid var(--line); border-left-width: 3px; }
+  .blk.live { background: rgba(13, 148, 136, .08); box-shadow: none; border-color: var(--live); border-left-width: 3px; }
+  .bar-fill { background: linear-gradient(90deg, #0f766e, #0d9488); }
+  .chip.on { background: #ecfdf5; border-color: #99f6e4; color: #0f766e; }
+  .day { background: #ffffff; border-color: var(--line); }
+  .day.sel { background: #f1f5f6; }
+  .day.today { border-color: var(--accent); }
+  .nav {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transform: none;
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    justify-content: space-around;
+    padding: 9px 10px calc(9px + env(safe-area-inset-bottom));
+    box-shadow: 0 -6px 18px rgba(15, 23, 42, .06);
+  }
+  .nav button { flex: 1; justify-content: center; border-radius: 9px; }
+  .nav button.on { background: var(--accent); color: #fff; }
+  .ribbon b { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="ribbon"><span>Sample <b>2 · Clinic</b> — mockup, not the live site</span><a href="./">all 5 samples</a></div>
+<div id="app"></div>
+<nav class="nav" id="nav"></nav>
+<script src="schedule-data.js"></script>
+<script src="shared.js"></script>
+</body>
+</html>

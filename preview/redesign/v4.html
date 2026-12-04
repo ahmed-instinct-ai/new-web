@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>study go · redesign sample 4 · Dusk</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root {
+    --bg: #120e19;
+    --surface: #1a1424;
+    --surface-2: #241b31;
+    --line: #332741;
+    --line-soft: #251c33;
+    --text: #f7f2fb;
+    --muted: #b3a6c2;
+    --muted-2: #7d6f8e;
+    --accent: #f472b6;
+    --accent-ink: #2a0b1b;
+    --live: #5eead4;
+    --live-soft: rgba(94, 234, 212, .12);
+    --radius: 24px;
+    --radius-sm: 15px;
+    --shadow: 0 20px 44px rgba(18, 6, 30, .55);
+    --axisw: 44px;
+    --colw: 132px;
+    --hourh: 62px;
+  }
+  body { background: radial-gradient(120% 70% at 50% 0%, #201730 0%, #120e19 58%) fixed; }
+  .brand .dot { box-shadow: 0 0 14px var(--accent); }
+  .focus {
+    background:
+      radial-gradient(120% 140% at 100% 0%, rgba(244, 114, 182, .16), transparent 58%),
+      linear-gradient(180deg, #241b31, #191322);
+    border-color: #3a2c4a;
+  }
+  .focus h1 { font-size: 26px; }
+  .blk { border-radius: 12px; background: #241b31; border-left-color: var(--accent); }
+  .blk.live { background: rgba(94, 234, 212, .12); }
+  .bar-fill { background: linear-gradient(90deg, #f472b6, #a78bfa); }
+  .chip.on { background: #2a2038; border-color: #453455; color: var(--accent); }
+  .day { border-radius: 15px; background: #1a1424; }
+  .day.sel { background: #241b31; }
+  .day.today { border-color: var(--accent); }
+  .nav { background: #1a1424; }
+  .nav button.on { background: var(--accent); color: var(--accent-ink); }
+  .lec-row, .qcard, .search, .gridwrap { background: #1a1424; }
+  .opt.right { border-color: var(--live); }
+  .feedback { color: var(--live); }
+</style>
+</head>
+<body>
+<div class="ribbon"><span>Sample <b>4 · Dusk</b> — mockup, not the live site</span><a href="./">all 5 samples</a></div>
+<div id="app"></div>
+<nav class="nav" id="nav"></nav>
+<script src="schedule-data.js"></script>
+<script src="shared.js"></script>
+</body>
+</html>

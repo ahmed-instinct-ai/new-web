@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>study go · redesign · 5 samples</title>
+<style>
+  :root {
+    --bg: #0a0b0d;
+    --surface: #12141a;
+    --surface-2: #1a1d24;
+    --line: #262a33;
+    --text: #f4f5f7;
+    --muted: #9ba1ac;
+    --muted-2: #6a707b;
+    --accent: #64a8ff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 26px 16px 60px; }
+  h1 { font-size: 24px; letter-spacing: -.02em; margin: 0 0 8px; }
+  .lead { color: var(--muted); font-size: 14.5px; margin: 0 0 20px; }
+  .card {
+    display: block;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    border-radius: 18px;
+    padding: 16px;
+    margin-bottom: 12px;
+    text-decoration: none;
+    color: inherit;
+  }
+  .n { font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  .card h2 { font-size: 18px; margin: 7px 0 6px; letter-spacing: -.01em; }
+  .card p { margin: 0 0 12px; color: var(--muted); font-size: 13.5px; }
+  .sw { display: flex; gap: 6px; align-items: center; }
+  .sw i { width: 22px; height: 22px; border-radius: 7px; display: block; border: 1px solid rgba(255, 255, 255, .12); }
+  .sw em { font-style: normal; font-size: 12px; color: var(--muted-2); margin-left: 6px; }
+  .note { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 16px; color: var(--muted-2); font-size: 13px; line-height: 1.65; }
+  .note b { color: var(--muted); font-weight: 600; }
+  a.live { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Study Go · 5 redesign directions</h1>
+  <p class="lead">Same site, five looks. Every sample uses the real 402 schedule, keeps the layout he picked (focus card, then the week), and shows the <b>week calendar grid</b> instead of a one-day list. Each one has three screens: Home, Library, Lecture. Tap the bottom bar inside a sample to switch screens, and tap "preview" to jump the clock so the live state shows.</p>
+
+  <a class="card" href="v1.html">
+    <div class="n">Sample 1 · Ink</div>
+    <h2>Graphite with amber</h2>
+    <p>Closest to what he liked, tightened: near-black page, amber accent for the accent and the live line, monospace times, small radii. Quiet and high contrast at night.</p>
+    <div class="sw"><i style="background:#08090b"></i><i style="background:#101216"></i><i style="background:#f5a524"></i><i style="background:#43d17f"></i><em>amber + green</em></div>
+  </a>
+
+  <a class="card" href="v2.html">
+    <div class="n">Sample 2 · Clinic</div>
+    <h2>White with teal</h2>
+    <p>Light, clean, medical. White cards on a cool grey page, teal accent, hairline borders, full-width bottom bar. Easiest to read in daylight and to print.</p>
+    <div class="sw"><i style="background:#f5f6f8"></i><i style="background:#ffffff"></i><i style="background:#0f766e"></i><i style="background:#0d9488"></i><em>teal on white</em></div>
+  </a>
+
+  <a class="card" href="v3.html">
+    <div class="n">Sample 3 · Sand</div>
+    <h2>Paper with terracotta</h2>
+    <p>Warm and calm, serif headings, cream surfaces, terracotta accent. Reads like a notebook page rather than a dashboard.</p>
+    <div class="sw"><i style="background:#f6efe4"></i><i style="background:#fffdf8"></i><i style="background:#c2410c"></i><i style="background:#3f7d4e"></i><em>terracotta + sage</em></div>
+  </a>
+
+  <a class="card" href="v4.html">
+    <div class="n">Sample 4 · Dusk</div>
+    <h2>Plum with rose</h2>
+    <p>Dark but softer: deep plum surfaces, rose accent, large radii, a glow behind the focus card. The friendliest of the dark options.</p>
+    <div class="sw"><i style="background:#120e19"></i><i style="background:#1a1424"></i><i style="background:#f472b6"></i><i style="background:#5eead4"></i><em>rose + mint</em></div>
+  </a>
+
+  <a class="card" href="v5.html">
+    <div class="n">Sample 5 · Grid</div>
+    <h2>Graphite with lime, denser</h2>
+    <p>The timetable first: smaller hour rows and narrower columns so more of the week fits on screen, lime accent, monospace labels. Built for scanning a full week at a glance.</p>
+    <div class="sw"><i style="background:#0b0d0b"></i><i style="background:#111411"></i><i style="background:#a3e635"></i><i style="background:#38e8a0"></i><em>lime + mint</em></div>
+  </a>
+
+  <div class="note">
+    <p><b>What is the same in all five:</b> the structure he picked, the focus card with the live class and its progress, the seven-day strip, then the week as a calendar grid with the hours down the side and a live time line. The grid scrolls sideways on a phone and the time axis stays pinned, which is the fix for the cut-off calendar.</p>
+    <p><b>What changes:</b> colour, type, corner shape, density, and the bottom bar.</p>
+    <p>Mockups only. Lecture text and the question card are placeholders, the search box and subject pills do not filter, and nothing on the live site links here. The live site is unchanged: <a class="live" href="https://ahmed-instinct-ai.github.io/new-web/">ahmed-instinct-ai.github.io/new-web</a></p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>study go · redesign sample 3 · Sand</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root {
+    --bg: #f6efe4;
+    --surface: #fffdf8;
+    --surface-2: #f1e7d8;
+    --line: #e2d5c2;
+    --line-soft: #ece2d3;
+    --text: #2a2219;
+    --muted: #6b5f52;
+    --muted-2: #9a8b79;
+    --accent: #c2410c;
+    --accent-ink: #fff7ed;
+    --live: #3f7d4e;
+    --live-soft: rgba(63, 125, 78, .12);
+    --radius: 20px;
+    --radius-sm: 13px;
+    --shadow: 0 12px 26px rgba(90, 60, 30, .10);
+    --display: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    --axisw: 46px;
+    --colw: 130px;
+    --hourh: 62px;
+  }
+  .brand { font-family: var(--display); font-weight: 600; letter-spacing: 0; font-size: 18px; }
+  .focus { background: linear-gradient(180deg, #fffdf8, #fbf4e8); }
+  .focus h1 { font-family: var(--display); font-weight: 600; font-size: 27px; letter-spacing: -.01em; }
+  .eyebrow { letter-spacing: .16em; }
+  .blk { border-radius: 10px; background: #fdf7ec; border-left-color: var(--accent); }
+  .blk b { font-size: 11.5px; }
+  .blk.live { background: rgba(63, 125, 78, .10); }
+  .bar-fill { background: linear-gradient(90deg, #c2410c, #e08b3a); }
+  .chip.on { background: #fbeee1; border-color: #eccfb4; color: #a33a0a; }
+  .gh { font-family: var(--display); letter-spacing: .02em; text-transform: none; font-size: 12.5px; }
+  .day { background: #fffdf8; border-color: var(--line-soft); }
+  .day.sel { background: #f6ecdd; }
+  .day.today { border-color: var(--accent); }
+  .day .n { font-family: var(--display); font-size: 17px; }
+  .nav { border-radius: 18px; background: #fffdf8; }
+  .nav button.on { background: var(--accent); color: #fff7ed; }
+  .lec-row, .qcard, .search { background: #fffdf8; }
+  .prose h2 { font-family: var(--display); font-size: 17px; font-weight: 600; }
+  .tag { color: #a33a0a; border-color: #e2d5c2; }
+  .ribbon b { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="ribbon"><span>Sample <b>3 · Sand</b> — mockup, not the live site</span><a href="./">all 5 samples</a></div>
+<div id="app"></div>
+<nav class="nav" id="nav"></nav>
+<script src="schedule-data.js"></script>
+<script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>study go · redesign sample 1 · Ink</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root {
+    --bg: #08090b;
+    --surface: #101216;
+    --surface-2: #171a20;
+    --line: #23262d;
+    --line-soft: #1a1d23;
+    --text: #f4f5f7;
+    --muted: #9ba1ac;
+    --muted-2: #6a707b;
+    --accent: #f5a524;
+    --accent-ink: #1a1206;
+    --live: #43d17f;
+    --live-soft: rgba(67, 209, 127, .12);
+    --radius: 16px;
+    --radius-sm: 11px;
+    --shadow: 0 16px 36px rgba(0, 0, 0, .55);
+    --axisw: 44px;
+    --colw: 124px;
+    --hourh: 58px;
+  }
+  body { background: radial-gradient(120% 70% at 50% 0%, #12141a 0%, #08090b 55%) fixed; }
+  .focus { background: linear-gradient(180deg, #12151a, #0c0e12); border-color: #262b34; }
+  .focus h1 { letter-spacing: -.02em; }
+  .blk { border-radius: 7px; background: #171a20; }
+  .blk b { font-family: var(--mono); font-size: 11px; letter-spacing: -.01em; }
+  .bar-fill { background: linear-gradient(90deg, #f5a524, #ffd479); }
+  .chip.on { background: #1c1f26; border-color: #2c313a; color: var(--accent); }
+  .gh { letter-spacing: .12em; }
+  .nav button.on { background: var(--accent); color: var(--accent-ink); }
+  .day { background: #0f1115; }
+  .day.sel { background: #171a20; }
+</style>
+</head>
+<body>
+<div class="ribbon"><span>Sample <b>1 · Ink</b> — mockup, not the live site</span><a href="./">all 5 samples</a></div>
+<div id="app"></div>
+<nav class="nav" id="nav"></nav>
+<script src="schedule-data.js"></script>
+<script src="shared.js"></script>
+</body>
+</html>

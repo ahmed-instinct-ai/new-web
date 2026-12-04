@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>study go · redesign sample 5 · Grid</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  :root {
+    --bg: #0b0d0b;
+    --surface: #111411;
+    --surface-2: #171b17;
+    --line: #242a24;
+    --line-soft: #1a1f1a;
+    --text: #eef5ea;
+    --muted: #95a394;
+    --muted-2: #68756a;
+    --accent: #a3e635;
+    --accent-ink: #101504;
+    --live: #38e8a0;
+    --live-soft: rgba(56, 232, 160, .12);
+    --radius: 10px;
+    --radius-sm: 8px;
+    --shadow: 0 12px 28px rgba(0, 0, 0, .5);
+    --axisw: 40px;
+    --colw: 112px;
+    --hourh: 50px;
+    --maxw: 700px;
+  }
+  .focus h1 { font-size: 23px; }
+  .focus { background: #111411; }
+  .eyebrow { font-family: var(--mono); letter-spacing: .1em; font-size: 11px; }
+  .blk b { font-family: var(--mono); font-size: 10.5px; letter-spacing: -.02em; }
+  .blk span { font-family: var(--mono); font-size: 9.5px; }
+  .gh { font-family: var(--mono); letter-spacing: .06em; font-size: 10px; }
+  .axis .tick { font-family: var(--mono); font-size: 10px; }
+  .bar-fill { background: linear-gradient(90deg, #a3e635, #38e8a0); }
+  .chip.on { background: #1b211b; border-color: #2c342c; color: var(--accent); }
+  .day { border-radius: 8px; background: #111411; }
+  .day .n { font-size: 15px; }
+  .day.sel { background: #171b17; }
+  .nav { border-radius: 12px; padding: 4px; background: #111411; }
+  .nav button { border-radius: 9px; padding: 8px 13px; font-size: 12.5px; }
+  .nav button.on { background: var(--accent); color: var(--accent-ink); }
+  .tag { color: var(--accent); font-family: var(--mono); font-size: 10px; }
+  .lec-row { padding: 11px 12px; }
+  .lec-row h3 { font-size: 13.5px; }
+</style>
+</head>
+<body>
+<div class="ribbon"><span>Sample <b>5 · Grid</b> — mockup, not the live site</span><a href="./">all 5 samples</a></div>
+<div id="app"></div>
+<nav class="nav" id="nav"></nav>
+<script src="schedule-data.js"></script>
+<script src="shared.js"></script>
+</body>
+</html>
