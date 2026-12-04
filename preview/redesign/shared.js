@@ -174,7 +174,8 @@ function renderHome(root) {
       </div>
       <p class="swipe-hint">Swipe the grid sideways for the rest of the week.</p>
     </div>`;
-  document.getElementById("demo").onclick = () => {
+  const demoButton = root.querySelector("#demo");
+  if (demoButton) demoButton.onclick = () => {
     presetIndex = (presetIndex + 1) % PRESETS.length;
     render();
   };
@@ -235,9 +236,13 @@ function renderLecture(root) {
 
 function render() {
   const root = document.getElementById("app");
-  renderHome(root);
-  renderLibrary(root);
-  renderLecture(root);
+  const home = document.createElement("div");
+  const library = document.createElement("div");
+  const lecture = document.createElement("div");
+  renderHome(home);
+  renderLibrary(library);
+  renderLecture(lecture);
+  root.replaceChildren(home, library, lecture);
   const screens = [...root.querySelectorAll(".screen")];
   const nav = document.getElementById("nav");
   const show = (name) => {
